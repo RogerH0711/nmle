@@ -1,4 +1,5 @@
 import { useEffect } from 'react'
+import { dataUrl } from './bank'
 
 const SEEN_KEY = 'nmle.title.seen.v1'
 
@@ -22,9 +23,13 @@ function markSeen() {
 // 直式的螢幕（手機、平板直放）用另一張構圖（前後兩排、Logo 在上方）；styles.css 用同一個條件
 const PORTRAIT_MEDIA = '(max-aspect-ratio: 1/1)'
 
+// 網址要帶部署版本：圖片是 CacheFirst（vite.config.ts），不帶的話換了封面，用過網站的人還是看到快取裡的舊圖
+const COVER = dataUrl('cover.webp')
+const COVER_MOBILE = dataUrl('cover-mobile.webp')
+
 /**
- * 開頭畫面：封面（Logo 已經在圖上）和「開始」。電腦是 data/cover.webp，「開始」在右下角的背景上；
- * 手機是 data/cover-mobile.webp，「開始」在下方的腿上。兩種都不會擋到臉。
+ * 開頭畫面：封面（Logo 已經在圖上）和「開始」。電腦是 data/cover.webp，「開始」在右下角（芷薰的白袍下襬旁）；
+ * 手機是 data/cover-mobile.webp，「開始」在下方的白袍下半、粉色的霧上。兩種都不會擋到臉。
  * 瀏覽器要使用者點過畫面才能播聲音，點「開始」剛好解鎖（audio.ts 在 pointerdown、keydown 時解鎖），進去就有 BGM。
  */
 export function TitleScreen({ onStart }: { onStart: () => void }) {
@@ -46,12 +51,12 @@ export function TitleScreen({ onStart }: { onStart: () => void }) {
 
   return (
     <div className="title-screen" onClick={start}>
-      <div className="title-backdrop landscape" style={{ backgroundImage: 'url(cover.webp)' }} aria-hidden="true" />
-      <div className="title-backdrop portrait" style={{ backgroundImage: 'url(cover-mobile.webp)' }} aria-hidden="true" />
+      <div className="title-backdrop landscape" style={{ backgroundImage: `url(${COVER})` }} aria-hidden="true" />
+      <div className="title-backdrop portrait" style={{ backgroundImage: `url(${COVER_MOBILE})` }} aria-hidden="true" />
       <div className="title-frame">
         <picture>
-          <source media={PORTRAIT_MEDIA} srcSet="cover-mobile.webp" />
-          <img className="title-cover" src="cover.webp" alt="醫師一階攻略～五位學姊陪你考過～：五位穿白袍的學姊站在櫻花樹下的醫學院前" />
+          <source media={PORTRAIT_MEDIA} srcSet={COVER_MOBILE} />
+          <img className="title-cover" src={COVER} alt="醫師一階攻略～五位學姊陪你考過～：五位穿白袍的學姊站在櫻花樹下的醫學院前" />
         </picture>
         <button
           className="title-start"

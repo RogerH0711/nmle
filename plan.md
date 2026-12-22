@@ -22,7 +22,7 @@
 - 禮物商店（10/20）：書籤由作答紀錄推算，送禮稍微推進熟識、在意（「獎勵與商店」）。
 - 服裝立繪（10/21–22，本機 3070，`art/outfits.py`）：劇情服裝兩套（溫芷薰「心動」浴衣、夏以晴「告白前夕」田徑服，已接到劇情的 `outfit` 欄位）、沈靜澄「心動」沒戴眼鏡的表情、服裝商店用的造型十套（每位私服一套、依個性一套），都含表情差分與去背；參數記在 `characters.md`「定稿紀錄」。
 - 服裝商店（10/22）：和禮物同一個商店畫面，私服 300 書籤（熟識）、造型 600 書籤（在意），劇情服裝看完劇情免費；買了說一句反應台詞並換上，不加好感度；換上的服裝用在劇情以外的畫面（「獎勵與商店」）。
-- 封面與遊戲名稱（10/22–25）：「醫師一階攻略～五位學姊陪你考過～」，封面 `data/cover.webp`（Logo 在圖上），用在網站開頭畫面、分享預覽（`data/cover-og.jpg`）、README（「美術與內容」的「封面」）。11/19 照 Roger 的意思換成 Animagine 畫風重畫（構圖不變、人站近、靜澄的書移到胸前，`art/cover_restyle.py`），還在修改，Roger 說定案之前不換 `data/` 的封面（11/19 曾先換上又還原）。11/19 白袍半透明、識別證被擋已修。11/27 Roger 挑了手 seed 3、光線 B 不加後製，Roger 看過說沒問題；畫質用 Real-ESRGAN 處理（人物 anime、背景 x4plus 混合），Roger 指出的五處（手、藥錠、眉心等，重畫時被糊掉）已局部重畫修好，成品 `art/bakeoff/cover/restyle/cover_preview_h3B_esrgan_detail.png`，等 Roger 說定案再換 `data/`（手機版還沒跟著重做）。11/27 同學說人物細節太少（皺褶、臉、頭髮）。試過 A（單人放大重畫）、B（換 NoobAI／WAI，結論是瓶頸在做法不在模型）、方向 1（以晴高強度重畫，進步有限），11/28 改走方向 2：每位學姊用 Animagine 照封面姿勢直接畫、修道具、去背，五位都好之後排在乾淨背景上（`cover_restyle.py direct`／`direct-fix`／`direct-qwen`）。五位都畫好、排成合照（12/22 最新一版 `art/bakeoff/cover/restyle/direct_layout_qa4.png`，`cover_restyle.py direct-layout` 的預設值就是這版），細節還在跟 Roger 來回修，還沒定案。Roger 滿意之後：Real-ESRGAN 放大 → 加 Logo → 出預覽定案 → 才換 `data/`（手機版也要重做）。中間檔在 `art/bakeoff/`，不進 repo，只有家裡 Windows 那台有（做法見 `docs/design.md`「封面」）。
+- 封面與遊戲名稱：「醫師一階攻略～五位學姊陪你考過～」，封面 `data/cover.webp`（Logo 在圖上），用在網站開頭畫面、分享預覽（`data/cover-og.jpg`）、README。12/23 Roger 定案新畫風（方向 2：每位學姊用 Animagine 直接畫、去背後合成，`art/cover_restyle.py`），電腦版、手機版（`data/cover-mobile.webp`）、分享預覽圖一起換掉 10/25 的舊封面。中間檔在 `art/bakeoff/`，不進 repo，只有家裡 Windows 那台有；做法和試過的方向見 `docs/design.md`「封面」。
 - 詳解（10/20–22，Colab 上的 Qwen 3.6 27B）：2,360 題生成、比對、名詞檢查，衝突題重新生成後換進 95 題；網站分級顯示，已比對 70.3%，10/22 上線（「詳解與題目正確率」，流程見 `pipeline/explain/README.md`）。
 
 ## 待辦
@@ -39,7 +39,7 @@
    3. ~~SEO 靜態頁~~（10/25 完成，build 時產生 `q/` 底下 2,424 頁與 `sitemap.xml`）。10/25 Roger 已在 Search Console 驗證（`data/google329b5f494802031d.html`，不能刪）、提交 sitemap、要求總覽頁建立索引，等收錄；幾天後 sitemap 還是「無法擷取」再查。10/25 每題頁加了 schema.org JSON-LD（`Quiz` + 選擇題 `Question`，含正解）；Google 的 Education Q&A 只收 Flashcard、不支援中文，目前不會有複合式搜尋結果（理由見 `docs/design.md`「公開與作品集」的 SEO）。
    4. ~~同義詞與上位概念~~（11/06 完成，搜「抗生素」找得到 gentamicin；`data/search/`，做法見 `docs/design.md`「題庫瀏覽與搜尋」）。分類表是 Claude 手整理的，11/06 Roger 看過。
 4. 依朋友回饋調整好感度門檻（`web/src/affection.ts` 的 `GOALS`，等有實際升階速度的資料；10/25 Roger：之後再說）；書籤賺法與禮物價格也一起看（`shop.ts` 的 `EARN`、`data/gifts.json`）。
-5. 封面（11/28 起改走方向 2，逐人直接畫再合成）：12/22 合照修到 qa4，等 Roger 看過；之後 Real-ESRGAN 放大、加 Logo、定案，再做手機版。做法記在 `docs/design.md`「封面」的「畫風重畫」。
+5. ~~封面重畫~~（12/23 定案，電腦版、手機版都換上 `data/`；push 之後才會上線）。
 6. 劇情 CG：要先用定稿立繪訓練每位學姊的 LoRA（10/22 Roger：之後再做，A100 的運算單元剩不多）。
 7. **105–109 年詳解**：11/26 生成完、11/27 匯出（`docs/design.md`「105–109 年」）。次主題重分完，71 題變動逐題核對，明顯分錯的 22 題寫進 `pipeline/subtopic_overrides.json`（`docs/subtopics.md`）。剩下：名詞判斷（`terms.py judge`，本機約 60 小時，等 Roger 決定怎麼跑），判斷完 `collect --results local` 再重新匯出這 18 份。
 8. 名詞判斷改用已修正的擷取規則（10/22 改好 `terms.py`）：不單獨重跑。10/25 算過新規則多抓出 393 組名詞（202 題，部分是舊名詞加上英數前綴），27B 在 3070 上估要 1–1.5 天（沒有 A100 了）；效益小，等生成 105–109 年的詳解時一起跑（11/20 題目已解析好，詳解還沒生成）。

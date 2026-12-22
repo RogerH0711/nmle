@@ -18,7 +18,7 @@ import shutil
 import sys
 from pathlib import Path
 
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFilter
 
 ART = Path(__file__).resolve().parent
 sys.path.insert(0, str(ART))
@@ -2010,6 +2010,7 @@ def draw_curve(rgb, a, pts, width, color):
 
 
 JC_GLINT = (187, 451, 26, -14)  # 白點中心、取樣的位移
+JC_BLUE_LINE = [(207, 597), (190, 628), (167, 660), (143, 687), (127, 717), (113, 745)]  # 圖層座標（×1.0974）
 
 
 def touch_up(char, rgba):
@@ -2040,6 +2041,12 @@ def touch_up(char, rgba):
         k = np.clip((1.25 - d) / 0.35, 0, 1)
         rgb, a = mix(rgb, moved[..., :3], k), np.maximum(a, moved[..., 3] * k)
         a = smooth_edge(a, region_mask(size, [(0, 1080), (165, 985), (190, 1005), (0, 1140)], 2), 2.2)
+        # 黑髮裡一條藍色的細線，縮小後變成藍色虛線 → 線上偏藍的像素換成附近髮絲的顏色（灰色的髮絲不動）
+        line = Image.new("L", size, 0)
+        ImageDraw.Draw(line).line([(x / 1.0974, y / 1.0974) for x, y in JC_BLUE_LINE], fill=255, width=9)
+        near = cv2.GaussianBlur(np.asarray(line).astype(np.float32) / 255, (0, 0), 1)
+        base = cv2.medianBlur(rgb.round().clip(0, 255).astype(np.uint8), 21).astype(np.float32)
+        rgb = mix(rgb, base, near * ramp(rgb[..., 2] - rgb[..., 0], 10, 24))
     if char == "ying":
         # 手臂旁的縫：縫留著，旁邊的白塊和半透明碎點補成周圍的布料
         x0, y0, x1, y1 = 188, 742, 240, 862
@@ -2284,27 +2291,201 @@ def legacy_mask(image, geo, geo_name, name, char, session):
     return rgba, alpha
 
 
+# ---- 方向 2 的放大：Real-ESRGAN（ncnn-vulkan 執行檔，這台 -g 0 = 3070） ----
+# 人物用 anime 模型（線條乾淨），背景用 x4plus（anime 會把失焦的櫻花做成硬邊色塊），照圖層的透明度混合。
+# 輸入用統一光線後的 2688 寬原圖，放大 4 倍再縮到 1920；先縮成 1920 再放大的話，櫻花邊緣會長出白色硬邊（12/23 比較過）
+ESRGAN = Path("C:/Tools/realesrgan/realesrgan-ncnn-vulkan.exe")
+
+
+def cmd_direct_portrait(args):
+    """手機版（1080×2340）：用電腦版修好的圖層重新排兩排。12/23
+    新的圖只畫到大腿，不能像舊手機版站在草地上 → 半身構圖，下緣用淡粉色的霧淡出（cmd_final --mobile），「開始」落在那裡。
+    畫布是成品的 PORTRAIT_UP 倍，圖層不用縮小，陰影、輪廓光的參數也跟電腦版一致；最後和放大一起縮回 1080"""
+    import numpy as np
+    src = cover_qwen.OUT / f"direct_layout_{args.tag}"
+    folder = cover_qwen.OUT / f"direct_portrait_{args.tag}"
+    (folder / "layers").mkdir(parents=True, exist_ok=True)
+    W, H = (round(v * PORTRAIT_UP) for v in cover_qwen.PORTRAIT_SIZE)
+    bg = Image.open(src / "layers" / "bg.png").convert("RGB")
+    bg = bg.resize((round(bg.width * H / bg.height), H), Image.LANCZOS)
+    x0 = round(bg.width * PORTRAIT_BG_X - W / 2)
+    bg = np.asarray(bg.crop((x0, 0, x0 + W, H))).astype(np.float32)
+    # 背景下半部（黃色草地、地磚）先化成霧，不然人物淡出的地方會透出黃色
+    t = np.clip((np.arange(H, dtype=np.float32) / PORTRAIT_UP - 1480) / 340, 0, 1)
+    k = (t * t * (3 - 2 * t) * 0.92)[:, None, None]
+    bg = bg * (1 - k) + np.array(PORTRAIT_HAZE[3]) * k
+    Image.fromarray(bg.round().astype(np.uint8)).save(folder / "layers" / "bg.png")
+    figures = {}
+    for char, (fx, fy) in PORTRAIT_FACE_AT.items():
+        layer = Image.open(src / "layers" / f"{char}.png").convert("RGBA")
+        cx, cy = PORTRAIT_FACE_IN[char]
+        layer = portrait_fix(char, layer)
+        k = PORTRAIT_SCALE * PORTRAIT_UP
+        layer = layer.resize((round(layer.width * k), round(layer.height * k)), Image.LANCZOS)
+        pos = [round(fx * PORTRAIT_UP - cx * k), round(fy * PORTRAIT_UP - cy * k)]
+        if char in PORTRAIT_ORDER[:2]:
+            y = (np.arange(layer.height, dtype=np.float32)[:, None] + pos[1]) / PORTRAIT_UP
+            lo, hi = PORTRAIT_FADE_BACK
+            t = np.clip((hi - y) / (hi - lo), 0, 1)
+            alpha = np.asarray(layer.getchannel("A")).astype(np.float32) * t * t * (3 - 2 * t)
+            layer.putalpha(Image.fromarray(alpha.round().astype(np.uint8)))
+        layer.save(folder / "layers" / f"{char}.png")
+        figures[char] = {"pos": pos, "size": list(layer.size)}
+        print(f"{char}：下緣 y={(figures[char]['pos'][1] + layer.height) / PORTRAIT_UP:.0f}", flush=True)
+    (folder / "layout.json").write_text(json.dumps({"order": PORTRAIT_ORDER, "figures": figures}, ensure_ascii=False, indent=1),
+                                        encoding="utf-8")
+    cover_qwen.cmd_unify(argparse.Namespace(layout=folder.name, variants=DIRECT_UNIFY))
+
+
+PORTRAIT_UP = 1.25
+PORTRAIT_SCALE = 0.8  # 電腦版圖層（2688 寬）→ 1080 寬的手機版
+PORTRAIT_BG_X = 0.45
+PORTRAIT_FACE_IN = {"jingcheng": (503, 324), "ying": (443, 312), "yiqing": (544, 392), "fei": (484, 363), "zhixun": (597, 387)}  # 圖層裡的臉中心
+PORTRAIT_FACE_AT = {"zhixun": (735, 825), "jingcheng": (345, 850), "ying": (215, 1240), "fei": (850, 1215), "yiqing": (540, 1185)}  # 1080×2340
+PORTRAIT_ORDER = ["zhixun", "jingcheng", "ying", "fei", "yiqing"]  # 後 → 前
+# 後排往下淡掉的範圍（1080×2340 的 y），淡在被前排擋住的地方，不然芷薰的白袍會從顏緋手臂後面露出一截。
+# 前排不各自淡出：半透明的人疊在一起會互相透出來 → 最後整張一起蓋上霧
+PORTRAIT_FADE_BACK = (1600, 1690)
+PORTRAIT_HAZE = (1760, 2085, 1.0, (253, 233, 240))  # 淡粉色的霧：開始、最濃的 y，最濃的不透明度，顏色
+
+
+def portrait_fix(char, layer):
+    """手機版換了站位，露出來的地方跟電腦版不同。座標是電腦版圖層的座標"""
+    import cv2
+    import numpy as np
+    arr = np.asarray(layer).astype(np.float32)
+    rgb, a = arr[..., :3], arr[..., 3]
+    h, w = a.shape
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    if char == "jingcheng":
+        # 書和手只從葉縈、以晴之間露出一小塊，像多一塊皮膚（10/25 Roger 也決定手機版拿掉書）→ 毛衣往下延伸
+        t = np.clip((yy - 640) / 360, 0, 1)[..., None]
+        cloth = np.array([70, 105, 164], np.float32) * (1 - t) + np.array([33, 52, 108], np.float32) * t
+        folds = Image.new("L", (w, h), 0)
+        draw = ImageDraw.Draw(folds)
+        for x0, y0, x1, y1, width in ((470, 742, 640, 800, 7), (500, 806, 700, 842, 9), (470, 885, 650, 905, 6), (520, 960, 700, 940, 9)):
+            draw.line([(x0 + (x1 - x0) * v, y0 + (y1 - y0) * v ** 1.7) for v in np.linspace(0, 1, 24)], fill=255, width=width, joint="curve")
+        shade = np.asarray(folds).astype(np.float32) / 255
+        shade = np.maximum(cv2.GaussianBlur(shade, (0, 0), 2), cv2.GaussianBlur(shade, (0, 0), 9) * 1.3).clip(0, 1)
+        cloth = cloth * (1 - 0.3 * shade[..., None])
+        k = region_mask((w, h), [(478, 640), (650, 640), (668, 720), (800, 900), (800, 1200), (420, 1200), (430, 900), (482, 720)], 1.2)
+        k = (k * np.clip((yy - 650) / 50, 0, 1))[..., None]
+        rgb = rgb * (1 - k) + cloth * k
+    under = {"yiqing": ([(700, 1020), (790, 1020), (790, 1150), (700, 1150)], (58, 62, 86)),  # 手臂和身體之間的縫，後面換了人，會露出碎塊
+             "zhixun": ([(844, 484), (878, 484), (878, 560), (852, 560)], (84, 68, 122))}.get(char)  # 捲髮裡半透明的洞，淺色背景上像白煙
+    if under:
+        k = region_mask((w, h), under[0], 1) * (1 - a / 255)
+        rgb = (rgb * a[..., None] + np.array(under[1], np.float32) * k[..., None] * 255) / np.maximum(a + k * 255, 1)[..., None]
+        a = a + k * 255
+    return Image.fromarray(np.dstack([rgb, a]).round().clip(0, 255).astype(np.uint8), "RGBA")
+
+
+def draw_petals(image):
+    """下緣的霧上飄幾片花瓣，不然整片是空的。種子固定，重跑一樣"""
+    import numpy as np
+    from PIL import ImageFilter
+    rng = np.random.default_rng(7)
+    out = image.convert("RGBA")
+    for x, y, size, blur in PORTRAIT_PETALS:
+        r, z = size * 4, 4
+        tile = Image.new("L", (r * 2, r * 2), 0)
+        v = np.linspace(0, np.pi, 40)
+        side = np.sin(v) ** 0.8 * r * 0.42
+        ys = r * 0.2 + v / np.pi * r * 1.6
+        pts = [(r + d, q) for d, q in zip(side, ys)] + [(r - d, q) for d, q in zip(side[::-1], ys[::-1])]
+        ImageDraw.Draw(tile).polygon(pts, fill=255)
+        ImageDraw.Draw(tile).polygon([(r - r * 0.14, 0), (r + r * 0.14, 0), (r, r * 0.45)], fill=0)  # 花瓣尖端的缺口
+        g = np.linspace(0, 1, r * 2)[:, None, None]
+        color = np.array([255, 250, 252]) * (1 - g) + np.array([246, 158, 190]) * g
+        petal = Image.fromarray(np.broadcast_to(color, (r * 2, r * 2, 3)).round().astype(np.uint8)).convert("RGBA")
+        petal.putalpha(tile)
+        petal = petal.resize((r * 2, max(8, round(r * 2 * rng.uniform(0.55, 1)))), Image.LANCZOS).rotate(rng.uniform(0, 360), expand=True, resample=Image.BICUBIC,
+                                                                                  fillcolor=(250, 204, 220, 0))
+        petal = petal.resize((petal.width // z, petal.height // z), Image.LANCZOS)
+        # 顏色和透明度分開模糊，透明的地方填花瓣色，不然邊緣會混到黑色、出現一圈灰
+        color = Image.new("RGB", (petal.width + 24, petal.height + 24), (250, 204, 220))
+        color.paste(petal.convert("RGB"), (12, 12), petal.getchannel("A").point(lambda v: 255 if v > 200 else 0))
+        alpha = Image.new("L", color.size, 0)
+        alpha.paste(petal.getchannel("A"), (12, 12))
+        pad = color.filter(ImageFilter.GaussianBlur(blur)).convert("RGBA")
+        pad.putalpha(alpha.filter(ImageFilter.GaussianBlur(blur)))
+        out.alpha_composite(pad, (max(0, x - pad.width // 2), y - pad.height // 2))
+    return out.convert("RGB")
+
+
+# x、y、大小、模糊；「開始」的字大約在 y 1500–1700（小手機）到 2130–2200（長手機）的正中間，花瓣避開中間
+PORTRAIT_PETALS = [(96, 1905, 21, 0.8), (1002, 1950, 24, 0.8), (212, 2030, 15, 1.2), (846, 2062, 17, 1), (56, 2120, 27, 2.2), (318, 2150, 13, 0.7),
+                   (1022, 2176, 19, 0.8), (782, 2236, 23, 1.6), (164, 2250, 20, 0.8), (470, 2290, 16, 1), (930, 2300, 28, 2.6), (640, 2050, 11, 0.9)]
+
+
+def cmd_direct_esrgan(args):
+    import subprocess
+    import numpy as np
+    Image.MAX_IMAGE_PIXELS = None
+    kind = "portrait" if args.portrait else "layout"
+    final = cover_qwen.PORTRAIT_SIZE if args.portrait else cover_qwen.FINAL
+    layout = cover_qwen.OUT / f"direct_{kind}_{args.tag}"
+    folder = OUT / f"esrgan_{kind}_{args.tag}"
+    folder.mkdir(exist_ok=True)
+    src = layout / "unify" / f"{DIRECT_UNIFY}.png"
+    size = Image.open(src).size
+    figures = json.loads((layout / "layout.json").read_text(encoding="utf-8"))["figures"]
+    mask = np.zeros((size[1], size[0]), np.uint8)
+    for char, v in figures.items():
+        full = Image.new("L", size, 0)
+        full.paste(Image.open(layout / "layers" / f"{char}.png").getchannel("A"), tuple(v["pos"]))
+        mask = np.maximum(mask, np.asarray(full))
+    out = {}
+    for model in ("realesrgan-x4plus-anime", "realesrgan-x4plus"):
+        path = folder / f"{model}.png"
+        subprocess.run([str(ESRGAN), "-i", str(src), "-o", str(path), "-n", model, "-g", "0", "-t", "128"],
+                       check=True, capture_output=True)
+        out[model] = Image.open(path).convert("RGB").resize(final, Image.LANCZOS)
+    # 外擴 2 px、模糊 2 px，人物和背景的交界沒有白邊
+    m = Image.fromarray(mask).resize(final, Image.LANCZOS).filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.GaussianBlur(2))
+    path = OUT / f"direct_{kind}_{args.tag}_esrgan.png"
+    Image.composite(out["realesrgan-x4plus-anime"], out["realesrgan-x4plus"], m).save(path)
+    print(f"放大：{path}", flush=True)
+
+
 # ---- 步驟 5：調色、Logo、輸出 ----
 # 11/19 Roger 從三種調色挑 g1（彩度 ×1.12、對比 ×1.05）：重畫後比 10/22 的舊封面淡，g2（×1.22、×1.08）橘紅太搶
 GRADE = (1.12, 1.05)
 
 
 def cmd_final(args):
+    import numpy as np
     from PIL import ImageEnhance
     src = Path(args.image)
-    image = Image.open(src).convert("RGB").resize(cover_qwen.FINAL, Image.LANCZOS)
-    image = ImageEnhance.Contrast(ImageEnhance.Color(image).enhance(GRADE[0])).enhance(GRADE[1]).convert("RGBA")
-    width, anchor, margin = cover_qwen.LOGO_LAYOUTS[cover_qwen.LOGO_PICK]
+    size = cover_qwen.PORTRAIT_SIZE if args.mobile else cover_qwen.FINAL
+    image = Image.open(src).convert("RGB").resize(size, Image.LANCZOS)
+    image = ImageEnhance.Contrast(ImageEnhance.Color(image).enhance(GRADE[0])).enhance(GRADE[1])
+    if args.mobile:
+        y0, y1, top, color = PORTRAIT_HAZE
+        t = np.clip((np.arange(size[1], dtype=np.float32) - y0) / (y1 - y0), 0, 1)
+        k = (t * t * (3 - 2 * t) * top)[:, None, None]
+        image = draw_petals(Image.fromarray((np.asarray(image) * (1 - k) + np.array(color) * k).round().astype(np.uint8)))
+    image = image.convert("RGBA")
     logo = Image.open(cover_qwen.LOGO).convert("RGBA")
-    w = round(cover_qwen.FINAL[0] * width)
+    if args.mobile:
+        w, y = round(size[0] * cover_qwen.LOGO_MOBILE[0]), cover_qwen.LOGO_MOBILE[1]
+    else:
+        width, anchor, margin = cover_qwen.LOGO_LAYOUTS[cover_qwen.LOGO_PICK]
+        w = round(size[0] * width)
+        y = size[1] - round(logo.height * w / logo.width) - round(size[1] * margin)
     logo = logo.resize((w, round(logo.height * w / logo.width)), Image.LANCZOS)
-    y = cover_qwen.FINAL[1] - logo.height - round(cover_qwen.FINAL[1] * margin)
-    image.alpha_composite(logo, ((cover_qwen.FINAL[0] - w) // 2, y))
+    image.alpha_composite(logo, ((size[0] - w) // 2, y))
     image = image.convert("RGB")
-    image.save(OUT / "cover.png")
-    image.save(OUT / "cover.webp", "WEBP", quality=88, method=6)
-    image.resize((1200, 675), Image.LANCZOS).save(OUT / "cover-og.jpg", "JPEG", quality=88, optimize=True, progressive=True)
-    for name in ("cover.webp", "cover-og.jpg"):
+    if args.mobile:
+        image.save(OUT / "cover-mobile.png")
+        image.save(OUT / "cover-mobile.webp", "WEBP", quality=86, method=6)
+        names = ("cover-mobile.webp",)
+    else:
+        image.save(OUT / "cover.png")
+        image.save(OUT / "cover.webp", "WEBP", quality=88, method=6)
+        image.resize((1200, 675), Image.LANCZOS).save(OUT / "cover-og.jpg", "JPEG", quality=88, optimize=True, progressive=True)
+        names = ("cover.webp", "cover-og.jpg")
+    for name in names:
         print(f"{OUT / name}（{(OUT / name).stat().st_size // 1024} KB）", flush=True)
 
 
@@ -2340,6 +2521,7 @@ def main():
     p.add_argument("--book", default="4")
     p = sub.add_parser("final")
     p.add_argument("image")
+    p.add_argument("--mobile", action="store_true", help="手機版：1080×2340、下緣加霧、Logo 在上方")
     p = sub.add_parser("recolor")
     p.add_argument("image")
     p.add_argument("--weight", type=float, default=1.0, help="顏色用原圖的比例")
@@ -2384,6 +2566,11 @@ def main():
     p.add_argument("names", nargs="+", help="steth 或 QWEN_EDITS 的名稱")
     p.add_argument("--seeds", default="1-4")
     p = sub.add_parser("direct-prep")
+    p = sub.add_parser("direct-esrgan")
+    p.add_argument("--tag", required=True, help="direct-layout 的 tag")
+    p.add_argument("--portrait", action="store_true", help="放大手機版（先跑 direct-portrait）")
+    p = sub.add_parser("direct-portrait")
+    p.add_argument("--tag", required=True, help="用哪一次 direct-layout 的圖層")
     p = sub.add_parser("direct-layout")
     p.add_argument("--pick", nargs="*", default=[], help="換掉 DIRECT_PICK 的某個人，角色=direct 底下的路徑")
     p.add_argument("--face", nargs="*", default=[], help="臉的大小微調，角色=倍率")
@@ -2403,7 +2590,7 @@ def main():
     if args.cmd == "model-test":  # 各模型的 i2i 組合（強度, ControlNet）；Animagine 的 0.55 實驗 A 已經有了
         # Animagine 也重跑 0.55：實驗 A 第一輪的提示詞超過 75 個 token、品質 tag 被丟掉，不能直接拿來比
         args.i2i = {"noobai": [(0.55, 0.5), (0.7, 0.4)], "wai": [(0.55, 0.5), (0.7, 0.4)], "animagine": [(0.55, 0.5), (0.7, 0.4)]}
-    {"direct": cmd_direct, "direct-prep": cmd_direct_prep, "direct-fix": cmd_direct_fix, "direct-qwen": cmd_direct_qwen, "hand-ref": cmd_hand_ref, "direct-layout": cmd_direct_layout, "model-test": cmd_model_test, "detail": cmd_detail, "detail-apply": cmd_detail_apply, "figure": cmd_figure, "closer": cmd_closer, "book": cmd_book, "book-apply": cmd_book_apply, "hand": cmd_hand, "hand-apply": cmd_hand_apply, "restyle": cmd_restyle,
+    {"direct": cmd_direct, "direct-prep": cmd_direct_prep, "direct-fix": cmd_direct_fix, "direct-qwen": cmd_direct_qwen, "hand-ref": cmd_hand_ref, "direct-layout": cmd_direct_layout, "direct-esrgan": cmd_direct_esrgan, "direct-portrait": cmd_direct_portrait, "model-test": cmd_model_test, "detail": cmd_detail, "detail-apply": cmd_detail_apply, "figure": cmd_figure, "closer": cmd_closer, "book": cmd_book, "book-apply": cmd_book_apply, "hand": cmd_hand, "hand-apply": cmd_hand_apply, "restyle": cmd_restyle,
      "final": cmd_final, "recolor": cmd_recolor, "upscale": cmd_upscale, "faces": cmd_faces, "faces-apply": cmd_faces_apply}[args.cmd](args)
 
 

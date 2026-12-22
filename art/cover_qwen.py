@@ -1383,6 +1383,11 @@ UNIFY = {
     "f": {"bg_blur": 2.5, "bg_haze": 0.08, "shadow": 0.45, "shadow_blur": 18, "shadow_offset": (12, 9),
           "ao": 0.3, "ao_blur": 8, "light": 0.05, "wrap": 0.4, "wrap_width": 8, "rim": 0.8, "thick": True,
           "bloom": 0.2, "sun_bg": (0.3, -0.1, 0.9, 0.55)},
+    # 12/21 方向 2 的畫布是 2688 寬（c 是在 1392 寬調的），同樣的位移、模糊只剩一半大，其他模型檢查說重疊處沒有接觸陰影
+    # （Roger：可以處理）→ 位移、模糊照比例放大，陰影和 ao 加強一點
+    "g": {"bg_blur": 2.5, "bg_haze": 0.08, "shadow": 0.55, "shadow_blur": 32, "shadow_offset": (22, 16),
+          "ao": 0.4, "ao_blur": 14, "light": 0.05, "wrap": 0.35, "wrap_width": 6, "rim": 0.3, "thick": True,
+          "bloom": 0.15},
 }
 SHADOW_TINT = np.array([0.72, 0.70, 0.84])  # 陰影乘上的顏色（偏紫灰）
 SUN = np.array([255, 246, 228]) / 255  # 輪廓光的顏色
@@ -1436,12 +1441,16 @@ def cmd_unify(args):
             # 有厚度的地方才加邊緣光：附近一大片都是這個人的才算（細髮絲、手指的周圍大多是透明的）
             gate = np.clip((blur(fa, 3 * k) - 0.5) / 0.3, 0, 1) if u.get("thick") else 1
             # 輪廓光：朝左上的邊緣（左上方鄰居是透明的地方）
-            edge_ul = np.clip(fa - np.roll(np.roll(fa, k, axis=0), k, axis=1), 0, 1)
+            # 衣服、頭髮中間的小縫不算邊緣（12/22：以晴手臂旁的縫多一圈米白光暈）
+            n, lab, st, _ = cv2.connectedComponentsWithStats((fa < 0.6).astype(np.uint8), connectivity=4)
+            small = np.isin(lab, [i for i in range(1, n) if st[i, cv2.CC_STAT_AREA] < 3000]).astype(np.uint8)
+            solid = np.maximum(fa, cv2.dilate(small, np.ones((7, 7), np.uint8)))
+            edge_ul = np.clip(solid - np.roll(np.roll(solid, k, axis=0), k, axis=1), 0, 1)
             rim = blur(edge_ul, k / 2) * fa * gate * u["rim"]
             frgb = screen(frgb, SUN * rim[..., None])
             # light wrap：邊緣一圈吃到身後的背景色
-            inner = cv2.erode(fa, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * k + 1,) * 2))
-            band = blur(np.clip(fa - inner, 0, 1), k / 2) * fa * gate * u["wrap"]
+            inner = cv2.erode(solid, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * k + 1,) * 2))
+            band = blur(np.clip(solid - inner, 0, 1), k / 2) * fa * gate * u["wrap"]
             frgb = screen(frgb, wrap_src * band[..., None])
             rgb = rgb * (1 - fa[..., None]) + frgb * fa[..., None]
             alpha = alpha + fa * (1 - alpha)
@@ -1449,7 +1458,9 @@ def cmd_unify(args):
         gain = 1 + u["light"] * (toward_light[..., None] * np.array([1.0, 0.6, -0.2])
                                   - (1 - toward_light)[..., None] * np.array([0.8, 0.8, 0.2]))
         rgb = np.clip(rgb * gain, 0, 1)
-        img = bg * (1 - alpha[..., None]) + rgb * alpha[..., None]
+        # rgb 是一層層疊上去的（已經乘過透明度），不能再乘一次 alpha。
+        # 12/21 Roger：頭髮、輪廓外一圈灰。之前多乘一次，半透明的邊緣變暗（alpha 0.5 的地方人物顏色只剩 0.25）
+        img = bg * (1 - alpha[..., None]) + rgb
         # bloom：亮部往外暈開
         lum = img.mean(axis=2, keepdims=True)
         glow = blur(img * np.clip((lum - 0.75) / 0.25, 0, 1), 30)

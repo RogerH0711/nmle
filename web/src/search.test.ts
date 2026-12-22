@@ -69,6 +69,9 @@ test('網址來回轉換；亂打的範圍當成全部', () => {
   const t = { scope: 'all', number: null, query: '', subject: 'pathology', topic: 'renal_male' }
   assert.deepEqual(parseBankHash(bankHash(t)), t)
   assert.equal(bankHash(t), '#/bank/all?s=pathology&t=renal_male')
+  const ranking = { scope: 'all', number: null, query: '', subject: 'all', ranking: true }
+  assert.equal(bankHash(ranking), '#/bank/topics')
+  assert.deepEqual(parseBankHash('#/bank/topics'), ranking)
   assert.equal(parseBankHash('#/bank/all?t=renal_male')?.topic, undefined)
 })
 

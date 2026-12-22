@@ -1,13 +1,15 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { User } from '@supabase/supabase-js'
 import type { ExamFile, Index, Letter, Question } from './types'
-import { dataUrl, loadPaper, paperLabel } from './bank'
+import { dataUrl, loadPaper, paperLabel, paperOf } from './bank'
 import {
-  deadline, firstAttempts, formatClock, isMockCorrect, MIN_RANKED_MINUTES, MOCK_MINUTES, PASS_SCORE, scoreMock, tooQuick,
+  deadline, firstAttempts, formatClock, isMockCorrect, MIN_RANKED_MINUTES, MOCK_MINUTES, PASS_SCORE, RANDOM_PAPERS, randomLabel, scoreMock,
+  tooQuick,
   type MockRecord, type MockSession,
 } from './mock'
 import { CharacterStage } from './CharacterStage'
 import type { Reaction } from './characters'
+import { mockCard, type ShareCard } from './shareCard'
 import { ask, dismiss } from './ConfirmDialog'
 import { dialogOpen } from './dialog'
 
@@ -44,12 +46,18 @@ export function MockHome(props: {
   user: User | null
   syncError: string | null
   onStart: (paperId: string) => void
+  onStartRandom: (randomId: string) => void
   onOpen: (recordId: string) => void
 }) {
-  const { index, records, user, syncError, onStart, onOpen } = props
-  const files = usePapers(index, records.map((r) => r.paper_id))
+  const { index, records, user, syncError, onStart, onStartRandom, onOpen } = props
+  const files = usePapers(index, records.flatMap((r) => (r.questions ? r.questions.map(paperOf) : [r.paper_id])))
   const firsts = useMemo(() => firstAttempts(records), [records])
   const score = (r: MockRecord) => {
+    if (r.questions) {
+      const wanted = new Set(r.questions)
+      const qs = [...new Set(r.questions.map(paperOf))].flatMap((id) => files.get(id)?.questions ?? []).filter((q) => wanted.has(q.id))
+      return qs.length === wanted.size ? scoreMock(qs, r.picks) : null // 還有考卷沒載完
+    }
     const f = files.get(r.paper_id)
     return f ? scoreMock(f.questions, r.picks) : null
   }
@@ -67,6 +75,20 @@ export function MockHome(props: {
         每份考卷只有第一次模擬考列入排行榜，建議選還沒刷過的考卷。{!user && '登入後成績才會列入排行榜。'}
         {syncError && <span className="sync error">　成績同步失敗，之後會自動重試。</span>}
       </p>
+
+      <section className="mock-random" aria-label="隨機組卷">
+        <div>
+          <strong>隨機組卷</strong>
+          <span>從歷年題庫照最近一次考試的學科比例抽 100 題，沒寫過的優先。規則一樣，不列入排行榜。</span>
+        </div>
+        <span className="review-actions">
+          {RANDOM_PAPERS.map((r) => (
+            <button key={r.id} className="ghost small" onClick={() => onStartRandom(r.id)}>
+              {r.paper}
+            </button>
+          ))}
+        </span>
+      </section>
 
       <table className="mock-papers">
         <tbody>
@@ -118,8 +140,8 @@ export function MockHome(props: {
                   <tr key={r.id} className="clickable" onClick={() => onOpen(r.id)}>
                     <td>{dateTime(r.started_at)}</td>
                     <td>
-                      {p ? paperLabel(p) : r.paper_id}
-                      {!firsts.has(r.id) && <span className="pending">重考，不列入排行榜</span>}
+                      {p ? paperLabel(p) : r.questions ? randomLabel(r.paper_id) : r.paper_id}
+                      {!firsts.has(r.id) && <span className="pending">{r.questions ? '不列入排行榜' : '重考，不列入排行榜'}</span>}
                     </td>
                     <td>{s ? s.score : '…'}</td>
                     <td>{duration(r)}</td>
@@ -139,7 +161,7 @@ export function MockHome(props: {
 export function MockRunner(props: {
   session: MockSession
   label: string
-  questions: Question[] // 依題號排好的可作答題目
+  questions: Question[] // 排好順序的可作答題目
   onChange: (s: MockSession) => void
   onSubmit: () => void
 }) {
@@ -169,6 +191,8 @@ export function MockRunner(props: {
 
   const pos = Math.min(session.pos, questions.length - 1)
   const q = questions[pos]
+  // 隨機組卷的題目來自不同考卷，題號改成第幾題；出處交卷後檢討時才看得到
+  const numberOf = (i: number) => (session.questions ? i + 1 : questions[i].number)
   const picked = q ? session.picks[q.id] : undefined
   const flagged = q ? session.flags.includes(q.id) : false
   const answered = questions.filter((x) => session.picks[x.id]).length
@@ -236,12 +260,12 @@ export function MockRunner(props: {
 
       <main className="card">
         <div className="qhead">
-          <span className="qnum">第 {q.number} 題</span>
+          <span className="qnum">第 {numberOf(pos)} 題</span>
           {flagged && <span className="tag warn">已標記</span>}
         </div>
         <p className="stem">{q.stem}</p>
         {q.images.map((src) => (
-          <img key={src} className="figure" src={dataUrl(src)} alt={`第 ${q.number} 題附圖`} />
+          <img key={src} className="figure" src={dataUrl(src)} alt={`第 ${numberOf(pos)} 題附圖`} />
         ))}
         <ol className="options">
           {q.options.map((text, i) => (
@@ -275,8 +299,8 @@ export function MockRunner(props: {
         {questions.map((x, i) => {
           const cls = ['cell', session.picks[x.id] && 'answered', session.flags.includes(x.id) && 'flagged', i === pos && 'current']
           return (
-            <button key={x.id} className={cls.filter(Boolean).join(' ')} onClick={() => go(i)} aria-label={`第 ${x.number} 題`}>
-              {x.number}
+            <button key={x.id} className={cls.filter(Boolean).join(' ')} onClick={() => go(i)} aria-label={`第 ${numberOf(i)} 題`}>
+              {numberOf(i)}
             </button>
           )
         })}
@@ -293,15 +317,16 @@ export function MockRunner(props: {
 export function MockResult(props: {
   record: MockRecord
   label: string
-  questions: Question[] // 這份考卷的全部題目
+  questions: Question[] // 這份考卷的全部題目（隨機組卷是抽到的那些）
   subjects: Record<string, string>
   counted: boolean // 是否列入排行榜（每份考卷的第一次）
   user: User | null
   stage: Reaction | null
   onReview: (onlyWrong: boolean) => void
+  onShare: (card: ShareCard) => void
   onBack: () => void
 }) {
-  const { record, label, questions, subjects, counted, user, stage, onReview, onBack } = props
+  const { record, label, questions, subjects, counted, user, stage, onReview, onShare, onBack } = props
   const s = scoreMock(questions, record.picks)
   const wrong = questions.filter((q) => q.valid && !isMockCorrect(q, record.picks[q.id])).length
 
@@ -319,7 +344,9 @@ export function MockResult(props: {
           <span className="muted">（正式考試是兩科平均 {PASS_SCORE} 分及格）</span>
         </p>
         <p className="board-note">
-          {!counted
+          {record.questions
+            ? '隨機組卷不列入排行榜，成績只存在這台裝置；每題的作答照常進錯題複習。'
+            : !counted
             ? '這份考卷之前考過，這次不列入排行榜。'
             : tooQuick(record)
               ? `作答不到 ${MIN_RANKED_MINUTES} 分鐘就交卷，這份考卷不列入排行榜。`
@@ -352,6 +379,9 @@ export function MockResult(props: {
             回到模擬考
           </button>
           <span className="nav-group">
+            <button className="ghost" onClick={() => onShare(mockCard(label, record, s, subjects))}>
+              分享成績
+            </button>
             <button className="ghost" onClick={() => onReview(false)}>
               檢討全部
             </button>

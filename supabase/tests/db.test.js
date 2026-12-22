@@ -2,7 +2,8 @@
 // 執行：npm run test:db
 import { before, describe, test } from 'node:test'
 import assert from 'node:assert/strict'
-import { answer, applyMigration, applySeed, as, createDb, createUser, migrations, syncedOnTime, tryAs } from './helpers.js'
+import { createHash } from 'node:crypto'
+import { answer, applyMigration, applySeed, as, createDb, createUser, migrations, readSeed, seeds, syncedOnTime, tryAs } from './helpers.js'
 
 const ROGER = '11111111-1111-4111-8111-111111111111' // 排行榜上線前就登入過的使用者
 const A = '22222222-2222-4222-8222-222222222222'
@@ -45,6 +46,12 @@ before(async () => {
 })
 
 describe('正解匯入與重新判分', () => {
+  test('seed 檔名的雜湊和內容一致：檔名沒變的話，db:push 不會執行改過的內容', () => {
+    assert.equal(seeds.length, 1, `seed 應該只有一個檔：${seeds.join('、')}`)
+    const hash = createHash('sha256').update(readSeed(seeds[0]).replaceAll('\r\n', '\n')).digest('hex').slice(0, 8)
+    assert.equal(seeds[0], `question_keys.${hash}.sql`, '重跑 python pipeline/export_keys.py')
+  })
+
   test('正解表有題目', async () => {
     const r = await db.query(`select count(*)::int as n from public.question_keys`)
     assert.ok(r.rows[0].n > 2000, `只有 ${r.rows[0].n} 題`)
@@ -1059,6 +1066,114 @@ describe('收藏、不確定、筆記（question_marks）', () => {
     await as(db, M, `select public.delete_my_account()`)
     const r = await db.query(`select count(*)::int as n from public.question_marks where user_id = $1`, [M])
     assert.equal(r.rows[0].n, 0)
+  })
+})
+
+describe('全站各題正確率（question_stats）', () => {
+  const Q = '114090_2_010' // 前面的測試沒有寫過的題目，正解在 before 讀
+  const people = Array.from({ length: 6 }, (_, i) => `5a5a5a5a-0000-4000-8000-00000000000${i}`)
+  let right, wrong
+  const stat = async (qid = Q) =>
+    (await db.query(`select answered, correct from public.question_stats where question_id = $1`, [qid])).rows[0]
+  before(async () => {
+    for (const [i, id] of people.entries()) await createUser(db, id, `真名${i}`)
+    const k = (await db.query(`select answers, free_point from public.question_keys where question_id = $1`, [Q])).rows[0]
+    assert.equal(k.free_point, false)
+    right = k.answers[0]
+    wrong = ['A', 'B', 'C', 'D'].find((x) => !k.answers.includes(x))
+    assert.equal(await stat(), undefined)
+  })
+
+  test('只算每個人第一次作答：先錯後對算答錯，重做不增加人數', async () => {
+    await answer(db, people[0], Q, wrong)
+    await answer(db, people[0], Q, right)
+    assert.deepEqual(await stat(), { answered: 1, correct: 0 })
+    await answer(db, people[1], Q, right)
+    assert.deepEqual(await stat(), { answered: 2, correct: 1 })
+  })
+
+  test('離線作答一次上傳：同一批裡同一題寫兩次，只算作答時間較早的那次', async () => {
+    await as(
+      db,
+      people[2],
+      `insert into public.answers (id, question_id, picked, correct, answered_at) values
+       ('5b5b5b5b-0000-4000-8000-000000000001', $1, $2, false, now() - interval '1 minute'),
+       ('5b5b5b5b-0000-4000-8000-000000000002', $1, $3, false, now() - interval '1 hour')`,
+      [Q, wrong, right],
+    )
+    assert.deepEqual(await stat(), { answered: 3, correct: 2 })
+  })
+
+  test('重送已存在的作答（upsert）不重複計算；沒有正解的題目不算', async () => {
+    await as(
+      db,
+      people[2],
+      `insert into public.answers (id, question_id, picked, correct, answered_at)
+       values ('5b5b5b5b-0000-4000-8000-000000000001', $1, $2, false, now()) on conflict (id) do nothing`,
+      [Q, wrong],
+    )
+    assert.deepEqual(await stat(), { answered: 3, correct: 2 })
+    await answer(db, people[2], '999999_1_001', 'A')
+    assert.equal(await stat('999999_1_001'), undefined)
+  })
+
+  test('少於 5 人寫過的題目讀不到，滿 5 人後沒登入也讀得到', async () => {
+    const read = (user) => tryAs(db, user, `select answered, correct from public.question_stats where question_id = $1`, [Q])
+    await answer(db, people[3], Q, wrong)
+    for (const user of [people[0], null]) assert.deepEqual((await read(user)).res.rows, [])
+    await answer(db, people[4], Q, right)
+    for (const user of [people[0], null]) assert.deepEqual((await read(user)).res.rows, [{ answered: 5, correct: 3 }])
+  })
+
+  test('沒有人能直接改數字', async () => {
+    for (const user of [people[0], null]) {
+      assert.equal((await tryAs(db, user, `update public.question_stats set correct = 0`)).ok, false)
+      assert.equal((await tryAs(db, user, `insert into public.question_stats values ('115090_1_001', 99, 99)`)).ok, false)
+      assert.equal((await tryAs(db, user, `delete from public.question_stats`)).ok, false)
+    }
+    assert.deepEqual(await stat(), { answered: 5, correct: 3 })
+  })
+
+  test('更正正解後重新判分：答對人數跟著改，人數不變', async () => {
+    const regrade = (answers) =>
+      db.exec(`update public.question_keys set answers = '{${answers}}' where question_id = '${Q}';
+               update public.answers a set correct = a.picked = any (k.answers), graded = true
+               from public.question_keys k where k.question_id = a.question_id and a.question_id = '${Q}'`)
+    await regrade(wrong)
+    assert.deepEqual(await stat(), { answered: 5, correct: 2 })
+    await regrade(right)
+    assert.deepEqual(await stat(), { answered: 5, correct: 3 })
+  })
+
+  test('刪除帳號不影響彙總數字', async () => {
+    assert.equal((await tryAs(db, people[4], `select public.delete_my_account()`)).ok, true)
+    assert.deepEqual(await stat(), { answered: 5, correct: 3 })
+  })
+
+  test('累計的數字和從作答紀錄重算的一致；migration 前就有的作答也補算', async () => {
+    const fresh = await createDb()
+    const at = migrations.indexOf('20261223000000_question_stats.sql')
+    for (const m of migrations.slice(0, at)) await applyMigration(fresh, m)
+    await applySeed(fresh)
+    for (const id of people) await createUser(fresh, id, '真名')
+    const write = async () => {
+      for (const [i, id] of people.entries())
+        for (const [j, qid] of [Q, '114090_2_011', '114090_2_012'].entries())
+          await answer(fresh, id, qid, 'ABCD'[(i + j) % 4], true, `${i + 1} minutes`)
+    }
+    await write()
+    for (const m of migrations.slice(at)) await applyMigration(fresh, m)
+    await write() // 全部是第二次作答，數字不能變
+    const got = (await fresh.query(`select * from public.question_stats order by 1`)).rows
+    const want = (
+      await fresh.query(
+        `select question_id, count(*)::int as answered, (count(*) filter (where correct))::int as correct from (
+           select distinct on (user_id, question_id) question_id, correct from public.answers
+           order by user_id, question_id, synced_at, answered_at, id) f group by 1 order by 1`,
+      )
+    ).rows
+    assert.equal(got.length, 3)
+    assert.deepEqual(got, want)
   })
 })
 

@@ -7,6 +7,7 @@ import { ReportButton } from './Report'
 import { shownQuestion, toShown, type Order as OptionOrder } from './options'
 import { isCorrect } from './run'
 import { FavoriteButton, NoteEditor, UnsureToggle } from './MarkControls'
+import { SiteStat } from './SiteStat'
 
 // 一題：題幹、選項、作答後的回饋（正解、詳解、問 AI）、上一題／下一題、回報疑義
 
@@ -98,6 +99,7 @@ export function QuestionCard(props: {
             {q.free_point ? '本題官方一律給分。' : `正解：${q.answers.join('、')}`}
             {q.answer_note && !q.free_point && <span className="note">（{q.answer_note}）</span>}
           </p>
+          {!q.free_point && <SiteStat questionId={q.id} />}
           <div className="mark-row">
             {/* 答錯的會進錯題複習，不用另外標；送分題不算答對 */}
             {correct && !q.free_point && <UnsureToggle questionId={q.id} />}

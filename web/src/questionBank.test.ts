@@ -4,6 +4,8 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import type { ExamFile, Index, Letter, Question } from './types.ts'
+import { topicsFromData } from '../scripts/topics.ts'
+import type { TopicsData } from './topics.ts'
 
 const root = new URL('../../', import.meta.url)
 const data = new URL('data/', root)
@@ -130,8 +132,9 @@ test('正解：格式合法，一題多解與送分題照官方', () => {
   }
 })
 
-test('question_keys.sql 的題目和 data/questions/ 一一對應，正解一致', () => {
-  const sql = readFileSync(new URL('supabase/seed/question_keys.sql', root), 'utf-8')
+test('正解 seed 的題目和 data/questions/ 一一對應，正解一致', () => {
+  const file = readdirSync(new URL('supabase/seed/', root)).find((f) => f.endsWith('.sql')) // 檔名帶內容雜湊
+  const sql = readFileSync(new URL(`supabase/seed/${file}`, root), 'utf-8')
   const rows = [...sql.matchAll(/^\('(\w+)', '\{([A-D,]*)\}', (true|false)\),?$/gm)]
   const declared = Number(/^-- (\d+) 題$/m.exec(sql)?.[1])
   assert.equal(rows.length, declared, 'seed 的列數和開頭註明的題數不同（格式可能跑掉了）')
@@ -197,4 +200,8 @@ test('data/subtopics.json：每份考卷長度對、次主題都在那一科的�
     })
   }
   assert.deepEqual(missing.slice(0, 5), [], `${missing.length} 題還沒分類`)
+})
+
+test('常考排行 data/topics.json 和題庫、次主題、搜尋分類一致（不一致就跑 npm --prefix web run topics）', () => {
+  assert.deepEqual(readJson<TopicsData>('topics.json'), JSON.parse(JSON.stringify(topicsFromData())))
 })

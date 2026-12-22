@@ -36,8 +36,12 @@ export async function applyMigration(db, file) {
   await db.exec(readFileSync(join(SUPABASE_DIR, 'migrations', file), 'utf8'))
 }
 
+/** seed 檔名帶內容雜湊，所以用列的（正常只有一個檔） */
+export const seeds = readdirSync(join(SUPABASE_DIR, 'seed')).filter((f) => f.endsWith('.sql'))
+export const readSeed = (file) => readFileSync(join(SUPABASE_DIR, 'seed', file), 'utf8')
+
 export async function applySeed(db) {
-  await db.exec(readFileSync(join(SUPABASE_DIR, 'seed', 'question_keys.sql'), 'utf8'))
+  for (const file of seeds) await db.exec(readSeed(file))
 }
 
 /** 以某位使用者（或 null 代表未登入）的身分執行，模擬前端經由 Supabase API 的請求。 */

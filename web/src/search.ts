@@ -37,7 +37,7 @@ const keyForm = (folded: string) => folded.replace(/(藥物|藥|類)+$/u, '') ||
 
 // 五個字以內的英數字（PPI、TCA、5-FU）只拿來觸發，不拿去比對內文：子字串比對又略過空白，
 // 「ppi」會中 happiness、「tca」會中 TCA cycle
-const tooShort = (folded: string) => /^[\x21-\x7e]{1,4}$/.test(folded)
+export const isShortTerm = (folded: string) => /^[\x21-\x7e]{1,4}$/.test(folded)
 
 export function buildExpansions(concepts: Concept[], synonyms: string[][]): Expansions {
   const byName = new Map(concepts.map((c) => [c.name, c]))
@@ -54,7 +54,7 @@ export function buildExpansions(concepts: Concept[], synonyms: string[][]): Expa
   const labels = new Map<string, string>()
   const add = (keys: string[], alternatives: string[]) => {
     alternatives.forEach((a) => labels.has(fold(a)) || labels.set(fold(a), a))
-    const alts = alternatives.map(fold).filter((a) => !tooShort(a))
+    const alts = alternatives.map(fold).filter((a) => !isShortTerm(a))
     for (const k of keys) {
       const key = keyForm(fold(k))
       const set = table.get(key) ?? new Set<string>()
@@ -160,7 +160,7 @@ export function highlight(text: string, terms: string[]): { text: string; mark: 
 }
 
 // ---------- 網址 ----------
-// #/bank/<範圍>[/<題號>][?q=關鍵字&s=學科&t=次主題]：範圍是 all、y113 或考卷 id。
+// #/bank/<範圍>[/<題號>][?q=關鍵字&s=學科&t=次主題]：範圍是 all、y113 或考卷 id。#/bank/topics 是常考排行。
 // 可以把搜尋結果或某一題的網址分享出去；之後的 SEO 靜態頁也連回這裡。
 
 export interface BankRoute {
@@ -169,6 +169,7 @@ export interface BankRoute {
   query: string
   subject: string
   topic?: string // 次主題 id（subtopics.ts），要搭配學科
+  ranking?: boolean // 看常考排行（TopicRanking.tsx），其他條件不用
 }
 
 const SCOPE = /^(all|y\d{3}|\d{6}_\d)$/
@@ -176,6 +177,7 @@ const SCOPE = /^(all|y\d{3}|\d{6}_\d)$/
 export function parseBankHash(hash: string): BankRoute | null {
   const m = /^#\/bank(?:\/([^/?]+))?(?:\/(\d{1,3}))?\/?(?:\?(.*))?$/.exec(hash)
   if (!m) return null
+  if (m[1] === 'topics') return { scope: 'all', number: null, query: '', subject: 'all', ranking: true }
   const scope = m[1] && SCOPE.test(m[1]) ? m[1] : 'all'
   const params = new URLSearchParams(m[3] ?? '')
   return {
@@ -188,6 +190,7 @@ export function parseBankHash(hash: string): BankRoute | null {
 }
 
 export function bankHash(r: BankRoute) {
+  if (r.ranking) return '#/bank/topics'
   const params = new URLSearchParams()
   if (r.query.trim()) params.set('q', r.query.trim())
   if (r.subject !== 'all') params.set('s', r.subject)

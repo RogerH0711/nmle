@@ -11,7 +11,7 @@ Roger 會在兩台電腦之間切換（家裡 Windows、外出 Mac），交接�
 
 ## 結構
 
-- `pipeline/`：Python，解析考選部 PDF。產出 `data/questions/`、`data/images/`、`data/index.json`，以及 `supabase/seed/question_keys.sql`。手動修正放 `pipeline/overrides/`，不要直接改產出的 JSON。
+- `pipeline/`：Python，解析考選部 PDF。產出 `data/questions/`、`data/images/`、`data/index.json`，以及正解 seed `supabase/seed/question_keys.<內容雜湊>.sql`。手動修正放 `pipeline/overrides/`，不要直接改產出的 JSON。
 - `data/`：網站的靜態資料（題庫、角色、台詞、立繪），Vite 的 `publicDir`。
 - `web/`：Vite + React + TypeScript 前端，部署到 GitHub Pages。
 - `supabase/`：migration、正解 seed、PGlite 資料庫測試。

@@ -13,7 +13,10 @@ import {
   STREAK_EVERY, type Character, type Line, type Reaction, type Situation,
 } from './characters'
 import { CharacterStage } from './CharacterStage'
-import { bestCharacter, firstAttempts, isMockCorrect, MOCK_HIGH, MOCK_MINUTES, mockQueue, scoreMock, submitTime, type MockSession } from './mock'
+import {
+  bestCharacter, drawRandom, fillRandom, firstAttempts, isMockCorrect, MOCK_HIGH, MOCK_MINUTES, mockQueue, RANDOM_PAPERS, randomLabel, randomPlan,
+  scoreMock, submitTime, type MockSession,
+} from './mock'
 import { addMock, loadSession, saveSession, switchMockUser, useMocks } from './mockStore'
 import { MockHome, MockResult, MockRunner } from './MockExam'
 import { affection as affectionOf, rival as rivalOf, STAGE_NAMES, subjectMap, type Affection } from './affection'
@@ -50,6 +53,10 @@ import { Account } from './AccountMenu'
 import { Disclaimer } from './Disclaimer'
 import { QuestionCard } from './QuestionCard'
 import { Summary } from './Summary'
+import { GoalDialog, GoalStatus } from './GoalDialog'
+import { daysLeft, goalLines, loadGoal, saveGoal } from './goal'
+import { ShareDialog } from './ShareDialog'
+import type { ShareCard } from './shareCard'
 
 const LETTERS: Letter[] = ['A', 'B', 'C', 'D']
 
@@ -124,6 +131,9 @@ export default function App() {
   const [freeShop, setFreeShop] = useState(false) // 開發者面板的免費商店（只在 npm run dev）
   const outfits = useOutfits() // 服裝清單與換上的服裝（outfits.ts）
   const [shopOpen, setShopOpen] = useState(false)
+  const [goal, setGoal] = useState(loadGoal) // 考試日期與每日題數（goal.ts）
+  const [goalOpen, setGoalOpen] = useState(false)
+  const [share, setShare] = useState<{ card: ShareCard; character?: Character } | null>(null) // 成績分享圖（ShareDialog.tsx）
 
   // 登入後讀自己的暱稱（排行榜上顯示的名字）
   useEffect(() => {
@@ -291,6 +301,14 @@ export default function App() {
   const review = useMemo(() => reviewSummary(reviewStates(answers.records)), [answers.records])
   const today = localDate()
   const answeredToday = useMemo(() => answers.records.filter((r) => dayOf(r) === today).length, [answers.records, today])
+
+  // 題庫裡還沒寫過的題數（考試倒數的每日建議用）
+  const unseen = useMemo(() => {
+    if (!index || !goalOpen) return 0
+    const papers = new Set(index.papers.map((p) => p.id))
+    const seen = new Set(answers.records.map((r) => r.question_id).filter((id) => papers.has(paperOf(id))))
+    return index.papers.reduce((n, p) => n + p.count, 0) - seen.size
+  }, [index, goalOpen, answers.records])
 
   // ---------- 禮物 ----------
   // 書籤由作答紀錄推算，減掉送出去的禮物就是餘額（shop.ts）
@@ -537,14 +555,25 @@ export default function App() {
   // ---------- 模擬考 ----------
 
   const mockRecord = mockResultId ? mocks.records.find((r) => r.id === mockResultId) : undefined
-  const paperQuestionsOf = (paperId: string) => [...questions.values()].filter((q) => paperOf(q.id) === paperId)
+  /** 一次模擬考的題目。隨機組卷照抽題的順序，全部載入完才回傳（只載到一半就開始作答會少題） */
+  const mockQuestionsOf = (paperId: string, random?: string[]) => {
+    if (!random) return [...questions.values()].filter((q) => paperOf(q.id) === paperId)
+    const list = random.flatMap((id) => questions.get(id) ?? [])
+    return list.length === random.length ? list : []
+  }
   const mergePaper = (f: ExamFile) => setQuestions((prev) => new Map([...prev, ...f.questions.map((q) => [q.id, q] as const)]))
 
   // 作答中、或正在看成績的那份考卷要先載入
-  const neededPaper = session?.paperId ?? mockRecord?.paper_id
+  const neededPaper = session ? session.paperId : mockRecord?.paper_id
+  const neededIds = session ? session.questions : mockRecord?.questions // 隨機組卷：題目散在很多份考卷
   useEffect(() => {
-    if (index && neededPaper) loadPaper(index, neededPaper).then(mergePaper).catch(() => setError('考卷載入失敗'))
-  }, [index, neededPaper])
+    if (!index || !neededPaper) return
+    if (neededIds) {
+      loadQuestions(index, neededIds)
+        .then((map) => setQuestions((prev) => new Map([...prev, ...map])))
+        .catch(() => setError('考卷載入失敗'))
+    } else loadPaper(index, neededPaper).then(mergePaper).catch(() => setError('考卷載入失敗'))
+  }, [index, neededPaper, neededIds])
 
   const updateSession = (s: MockSession | null) => {
     setSession(s)
@@ -569,18 +598,43 @@ export default function App() {
     }
   }
 
+  // 隨機組卷：照最新一份考卷的學科比例抽題（mock.ts）
+  const startRandom = async (randomId: string) => {
+    const paper = RANDOM_PAPERS.find((r) => r.id === randomId)?.paper
+    if (!index || !paper) return
+    const message = `從歷年題庫抽 100 題 ${paper}，沒寫過的優先。\n限時 ${MOCK_MINUTES / 60} 小時，開始後計時不會暫停，要交卷才會結束。\n不列入排行榜。`
+    if (!(await ask({ title: '開始隨機組卷', message, confirm: '開始' }))) return
+    try {
+      const drawn = drawRandom(index.papers, randomPlan(index.papers, paper), new Set(answers.records.map((r) => r.question_id)))
+      const map = await loadQuestions(index, drawn.flatMap((d) => d.ids))
+      setQuestions((prev) => new Map([...prev, ...map]))
+      setMockResultId(null)
+      setMockStage(null)
+      updateSession({
+        id: crypto.randomUUID(), paperId: randomId, startedAt: new Date().toISOString(), picks: {}, flags: [], pos: 0,
+        questions: fillRandom(drawn, map),
+      })
+    } catch {
+      setError('題庫載入失敗')
+    }
+  }
+
   const submitMock = () => {
     if (!session) return
-    const qs = paperQuestionsOf(session.paperId).filter((q) => q.valid)
+    const all = mockQuestionsOf(session.paperId, session.questions)
+    const qs = all.filter((q) => q.valid)
     const submittedAt = submitTime(session.startedAt)
     const picks = Object.fromEntries(qs.filter((q) => session.picks[q.id]).map((q) => [q.id, session.picks[q.id]]))
-    addMock({ id: session.id, paper_id: session.paperId, started_at: session.startedAt, submitted_at: submittedAt, picks })
+    addMock({
+      id: session.id, paper_id: session.paperId, started_at: session.startedAt, submitted_at: submittedAt, picks,
+      ...(session.questions && { questions: session.questions }),
+    })
     // 每題也寫進作答紀錄：答錯的進錯題複習，也算進週榜
     recordAnswers(
       qs.filter((q) => picks[q.id]).map((q) => ({ questionId: q.id, picked: picks[q.id], correct: isMockCorrect(q, picks[q.id]) })),
       submittedAt,
     )
-    const { score } = scoreMock(paperQuestionsOf(session.paperId), picks)
+    const { score } = scoreMock(all, picks)
     const c = characterMode && score >= MOCK_HIGH ? bestCharacter(qs, picks, characters) : undefined
     setMockStage(c ? react(c, 'mock_high', session.id) : null)
     updateSession(null)
@@ -593,11 +647,13 @@ export default function App() {
     const r = mocks.records.find((x) => x.id === recordId)
     if (!index || !r) return
     try {
-      const f = await loadPaper(index, r.paper_id)
-      const byId = new Map(f.questions.map((q) => [q.id, q]))
-      const queue = mockQueue(f.questions).filter((id) => !onlyWrong || !isMockCorrect(byId.get(id)!, r.picks[id]))
+      const byId = r.questions
+        ? await loadQuestions(index, r.questions)
+        : new Map((await loadPaper(index, r.paper_id)).questions.map((q) => [q.id, q]))
+      const queue = (r.questions?.filter((id) => byId.get(id)?.valid) ?? mockQueue([...byId.values()]))
+        .filter((id) => !onlyWrong || !isMockCorrect(byId.get(id)!, r.picks[id]))
       setStreak(0)
-      await startRun(index, { kind: 'mock', paperId: r.paper_id, subject: 'all', order: 'seq', queue, pos: 0, picks: { ...r.picks } })
+      await startRun(index, { kind: 'mock', paperId: r.questions ? null : r.paper_id, subject: 'all', order: 'seq', queue, pos: 0, picks: { ...r.picks } })
       setView('quiz')
       setOnMap(false) // 檢討模擬考直接看題目，不回地圖
     } catch {
@@ -657,6 +713,8 @@ export default function App() {
   useBack(libraryOpen, () => setLibraryOpen(false))
   useBack(shopOpen, () => setShopOpen(false))
   useBack(messagesOpen !== false, () => setMessagesOpen(false))
+  useBack(goalOpen, () => setGoalOpen(false))
+  useBack(!!share, () => setShare(null))
   useBack(guideOpen, () => setGuideOpen(false))
   useBack(loginOpen, () => setLoginOpen(false))
   useBack(playerOpen && !!player, () => setPlayerOpen(false)) // 第一次選稱呼是必選的，不能返回
@@ -701,8 +759,9 @@ export default function App() {
   // 模擬考作答中：只留計時和題目，跟正式考試一樣不能中途去刷題或看排行榜
   if (session) {
     const p = index.papers.find((x) => x.id === session.paperId)
-    const byId = new Map(paperQuestionsOf(session.paperId).map((q) => [q.id, q]))
-    const qs = mockQueue([...byId.values()]).map((id) => byId.get(id)!)
+    const loaded = mockQuestionsOf(session.paperId, session.questions)
+    const byId = new Map(loaded.map((q) => [q.id, q]))
+    const qs = session.questions ? loaded.filter((q) => q.valid) : mockQueue(loaded).map((id) => byId.get(id)!)
     return (
       <div className="app">
         <header className="bar">
@@ -712,7 +771,7 @@ export default function App() {
         {qs.length ? (
           <MockRunner
             session={session}
-            label={p ? paperLabel(p) : session.paperId}
+            label={p ? paperLabel(p) : session.questions ? randomLabel(session.paperId) : session.paperId}
             questions={qs}
             onChange={updateSession}
             onSubmit={submitMock}
@@ -726,7 +785,7 @@ export default function App() {
   }
 
   const mockPaper = mockRecord && index.papers.find((x) => x.id === mockRecord.paper_id)
-  const mockQuestions = mockRecord ? paperQuestionsOf(mockRecord.paper_id) : []
+  const mockQuestions = mockRecord ? mockQuestionsOf(mockRecord.paper_id, mockRecord.questions) : []
   const mockView = !mockRecord ? (
     <MockHome
       index={index}
@@ -734,6 +793,7 @@ export default function App() {
       user={user}
       syncError={mocks.error}
       onStart={(id) => void startMock(id)}
+      onStartRandom={(id) => void startRandom(id)}
       onOpen={(id) => {
         setMockStage(null)
         setMockResultId(id)
@@ -742,18 +802,21 @@ export default function App() {
   ) : mockQuestions.length ? (
     <MockResult
       record={mockRecord}
-      label={mockPaper ? paperLabel(mockPaper) : mockRecord.paper_id}
+      label={mockPaper ? paperLabel(mockPaper) : mockRecord.questions ? randomLabel(mockRecord.paper_id) : mockRecord.paper_id}
       questions={mockQuestions}
       subjects={index.subjects}
       counted={firstAttempts(mocks.records).has(mockRecord.id)}
       user={user}
       stage={mockStage?.key === mockRecord.id ? mockStage : null}
       onReview={(onlyWrong) => void reviewMock(mockRecord.id, onlyWrong)}
+      onShare={(card) => setShare({ card, character: characterMode ? bestCharacter(mockQuestions, mockRecord.picks, characters) : undefined })}
       onBack={() => setMockResultId(null)}
     />
   ) : (
     <div className="center">載入中…</div>
   )
+
+  const goalStatus = <GoalStatus goal={goal} today={today} answeredToday={answeredToday} onOpen={() => setGoalOpen(true)} />
 
   return (
     <div className={stage ? 'app wide' : 'app'}>
@@ -832,7 +895,7 @@ export default function App() {
           roundSize={ROUND_SIZE}
           reviewDue={review.due.length}
           listCount={lists.unsure.length + lists.favorite.length}
-          answeredToday={answeredToday}
+          goal={goalStatus}
           resume={resumeLabel}
           onStudy={studyWith}
           onStories={setStoryList}
@@ -855,6 +918,7 @@ export default function App() {
       )}
 
       {/* 角色模式的錯題複習在地圖的圖書館 */}
+      {!characterMode && goalStatus}
       {!characterMode && (
         <section className="review">
           <div>
@@ -1011,6 +1075,19 @@ export default function App() {
       {guideOpen && (
         <Guide characters={characters} subjects={index.subjects} roundSize={ROUND_SIZE} onClose={() => setGuideOpen(false)} />
       )}
+      {goalOpen && (
+        <GoalDialog
+          goal={goal}
+          today={today}
+          unseen={unseen}
+          onSave={(g) => {
+            setGoal(g)
+            saveGoal(g)
+            setGoalOpen(false)
+          }}
+          onClose={() => setGoalOpen(false)}
+        />
+      )}
       {libraryOpen && (
         <Library
           review={{ due: review.due.length, waiting: review.waiting, done: review.done }}
@@ -1033,9 +1110,16 @@ export default function App() {
           onStudy={studyWith}
           subtopics={subtopicData}
           onPractice={practiceBank}
+          exam={(daysLeft(goal, today) ?? 0) > 0 ? goalLines(goal, today, answeredToday).exam : null}
+          onShare={(card) => {
+            // 放好感度最高的那位
+            const character = [...characters].sort((a, b) => stageOf(b) - stageOf(a))[0]
+            setShare({ card, character: characterMode ? character : undefined })
+          }}
           onClose={() => setStatusOpen(false)}
         />
       )}
+      {share && <ShareDialog card={share.card} character={share.character} onClose={() => setShare(null)} />}
       {shopOpen && catalog && (
         <GiftShop
           characters={characters}

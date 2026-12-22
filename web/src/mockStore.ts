@@ -6,6 +6,8 @@ import { mergeRecords } from './merge'
 // 模擬考的本機儲存與同步，做法同 answers.ts：
 // - 作答中的模擬考只存在這台裝置，重新整理、關掉分頁再打開都能接著考，計時不會停。
 // - 交卷後的紀錄先存本機，登入後和 Supabase 的 mock_exams 雙向同步；紀錄只增不改。
+// - 隨機組卷（有 questions 的）只存在這台裝置：資料庫只收正式考卷的代號。每題作答照樣寫進作答紀錄，會同步。
+//   synced 一直是 false，所以登出時會留著，下次登入同一個帳號還看得到。
 
 const ANON = 'anon'
 const SESSION_KEY = 'nmle.mock.session.v1'
@@ -108,12 +110,12 @@ export async function syncMocks() {
     }
     setState({ records: [...known.values()].sort((a, b) => a.started_at.localeCompare(b.started_at)), error: null })
 
-    const pending = state.records.filter((r) => !r.synced)
+    const pending = state.records.filter((r) => !r.synced && !r.questions)
     if (!pending.length) return
     const { error: pushError } = await supabase
       .from('mock_exams')
       .upsert(
-        pending.map(({ synced: _, ...r }) => r),
+        pending.map(({ synced: _, questions: _q, ...r }) => r), // questions 不是資料庫的欄位
         { onConflict: 'id', ignoreDuplicates: true },
       )
     if (pushError) throw new Error(pushError.message)

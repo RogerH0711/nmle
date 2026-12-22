@@ -14,6 +14,8 @@ export function Disclaimer() {
         {/* 靜態的歷屆試題頁（build 時產生，給搜尋引擎收錄；scripts/static-pages.ts） */}
         {' ・ '}
         <a href={`${import.meta.env.BASE_URL}q/index.html`}>歷屆試題總覽</a>
+        {' ・ '}
+        <a href={`${import.meta.env.BASE_URL}q/topics.html`}>常考主題排行</a>
       </p>
     </footer>
   )

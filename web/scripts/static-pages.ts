@@ -4,7 +4,10 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import type { ExamFile, Index } from '../src/types.ts'
-import { indexPage, paperPage, paperPath, questionPage, questionPath, sitemap, STYLE, type ExplanationData } from '../src/staticPages.ts'
+import {
+  indexPage, paperPage, paperPath, questionPage, questionPath, sitemap, STYLE, TOPICS_PATH, topicsPage, type ExplanationData,
+} from '../src/staticPages.ts'
+import type { TopicsData } from '../src/topics.ts'
 
 const data = new URL('../../data/', import.meta.url)
 const dist = new URL('../dist/', import.meta.url)
@@ -19,8 +22,9 @@ function write(path: string, html: string) {
 if (!existsSync(dist)) throw new Error('找不到 dist/，先跑 vite build')
 
 const index = read<Index>('index.json')
-const paths = ['', 'q/index.html']
+const paths = ['', 'q/index.html', TOPICS_PATH]
 write('q/index.html', indexPage(index))
+write(TOPICS_PATH, topicsPage(index, read<TopicsData>('topics.json')))
 write('q/style.css', STYLE)
 
 for (const p of index.papers) {

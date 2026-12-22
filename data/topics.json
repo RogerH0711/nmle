@@ -1,0 +1,1121 @@
+{
+ "years": [
+  105,
+  115
+ ],
+ "sessions": 21,
+ "recentSessions": 6,
+ "subtopics": [
+  {
+   "subject": "anatomy",
+   "id": "head_neck",
+   "name": "頭頸部",
+   "total": 151,
+   "recent": 54
+  },
+  {
+   "subject": "biochemistry",
+   "id": "molecular",
+   "name": "分子生物學",
+   "total": 141,
+   "recent": 48
+  },
+  {
+   "subject": "physiology",
+   "id": "neuro",
+   "name": "神經生理",
+   "total": 126,
+   "recent": 33
+  },
+  {
+   "subject": "anatomy",
+   "id": "neuro",
+   "name": "神經解剖",
+   "total": 123,
+   "recent": 33
+  },
+  {
+   "subject": "microbiology",
+   "id": "adaptive",
+   "name": "後天免疫",
+   "total": 110,
+   "recent": 28
+  },
+  {
+   "subject": "physiology",
+   "id": "endocrine",
+   "name": "內分泌",
+   "total": 106,
+   "recent": 34
+  },
+  {
+   "subject": "anatomy",
+   "id": "thorax",
+   "name": "胸部",
+   "total": 103,
+   "recent": 23
+  },
+  {
+   "subject": "physiology",
+   "id": "cardio",
+   "name": "心血管與血液",
+   "total": 95,
+   "recent": 30
+  },
+  {
+   "subject": "biochemistry",
+   "id": "protein_enzyme",
+   "name": "蛋白質結構與酵素",
+   "total": 88,
+   "recent": 22
+  },
+  {
+   "subject": "public_health",
+   "id": "environment",
+   "name": "環境與職業衛生",
+   "total": 86,
+   "recent": 20
+  },
+  {
+   "subject": "pharmacology",
+   "id": "cns",
+   "name": "中樞神經藥物",
+   "total": 86,
+   "recent": 20
+  },
+  {
+   "subject": "anatomy",
+   "id": "pelvis",
+   "name": "骨盆與會陰",
+   "total": 83,
+   "recent": 22
+  },
+  {
+   "subject": "microbiology",
+   "id": "immune_disease",
+   "name": "免疫疾病",
+   "total": 81,
+   "recent": 24
+  },
+  {
+   "subject": "microbiology",
+   "id": "rna_virus",
+   "name": "RNA 病毒",
+   "total": 80,
+   "recent": 21
+  },
+  {
+   "subject": "pathology",
+   "id": "genetic_env",
+   "name": "免疫、遺傳與環境病理",
+   "total": 78,
+   "recent": 24
+  },
+  {
+   "subject": "pharmacology",
+   "id": "endocrine",
+   "name": "內分泌藥物",
+   "total": 72,
+   "recent": 18
+  },
+  {
+   "subject": "pathology",
+   "id": "resp",
+   "name": "呼吸系統與頭頸",
+   "total": 70,
+   "recent": 18
+  },
+  {
+   "subject": "biochemistry",
+   "id": "nitrogen",
+   "name": "胺基酸與含氮物代謝",
+   "total": 69,
+   "recent": 19
+  },
+  {
+   "subject": "biochemistry",
+   "id": "signaling",
+   "name": "訊息傳遞與膜生化",
+   "total": 68,
+   "recent": 17
+  },
+  {
+   "subject": "pharmacology",
+   "id": "cardio_renal",
+   "name": "心血管與腎臟藥物",
+   "total": 65,
+   "recent": 23
+  },
+  {
+   "subject": "public_health",
+   "id": "prevention",
+   "name": "傳染病防治與健康促進",
+   "total": 63,
+   "recent": 26
+  },
+  {
+   "subject": "anatomy",
+   "id": "abdomen",
+   "name": "腹部",
+   "total": 62,
+   "recent": 22
+  },
+  {
+   "subject": "microbiology",
+   "id": "other_bacteria",
+   "name": "其他細菌",
+   "total": 59,
+   "recent": 16
+  },
+  {
+   "subject": "anatomy",
+   "id": "lower_limb",
+   "name": "下肢",
+   "total": 58,
+   "recent": 17
+  },
+  {
+   "subject": "public_health",
+   "id": "biostat",
+   "name": "生物統計",
+   "total": 58,
+   "recent": 10
+  },
+  {
+   "subject": "pathology",
+   "id": "gi",
+   "name": "消化系統",
+   "total": 56,
+   "recent": 17
+  },
+  {
+   "subject": "public_health",
+   "id": "epidemiology",
+   "name": "流行病學",
+   "total": 55,
+   "recent": 16
+  },
+  {
+   "subject": "pharmacology",
+   "id": "general",
+   "name": "藥理總論與中毒",
+   "total": 55,
+   "recent": 14
+  },
+  {
+   "subject": "microbiology",
+   "id": "dna_virus",
+   "name": "DNA 病毒與病毒學總論",
+   "total": 53,
+   "recent": 16
+  },
+  {
+   "subject": "pharmacology",
+   "id": "resp_gi",
+   "name": "呼吸與消化道藥物",
+   "total": 53,
+   "recent": 15
+  },
+  {
+   "subject": "biochemistry",
+   "id": "carbohydrate",
+   "name": "醣類代謝",
+   "total": 53,
+   "recent": 13
+  },
+  {
+   "subject": "microbiology",
+   "id": "gram_positive",
+   "name": "革蘭氏陽性菌",
+   "total": 53,
+   "recent": 9
+  },
+  {
+   "subject": "microbiology",
+   "id": "bacteriology",
+   "name": "細菌學總論",
+   "total": 50,
+   "recent": 24
+  },
+  {
+   "subject": "anatomy",
+   "id": "upper_limb",
+   "name": "上肢",
+   "total": 50,
+   "recent": 14
+  },
+  {
+   "subject": "pharmacology",
+   "id": "antimicrobial",
+   "name": "抗微生物藥物",
+   "total": 49,
+   "recent": 11
+  },
+  {
+   "subject": "parasitology",
+   "id": "protozoa",
+   "name": "原蟲",
+   "total": 47,
+   "recent": 15
+  },
+  {
+   "subject": "public_health",
+   "id": "policy",
+   "name": "衛生政策與醫療管理",
+   "total": 47,
+   "recent": 15
+  },
+  {
+   "subject": "pathology",
+   "id": "neuro_msk_skin",
+   "name": "神經、骨骼肌肉與皮膚",
+   "total": 47,
+   "recent": 13
+  },
+  {
+   "subject": "pathology",
+   "id": "female_breast",
+   "name": "女性生殖與乳房",
+   "total": 46,
+   "recent": 14
+  },
+  {
+   "subject": "physiology",
+   "id": "renal",
+   "name": "腎臟、體液與酸鹼",
+   "total": 46,
+   "recent": 12
+  },
+  {
+   "subject": "physiology",
+   "id": "gi",
+   "name": "消化",
+   "total": 45,
+   "recent": 12
+  },
+  {
+   "subject": "biochemistry",
+   "id": "lipid",
+   "name": "脂質代謝",
+   "total": 44,
+   "recent": 13
+  },
+  {
+   "subject": "pathology",
+   "id": "renal_male",
+   "name": "腎臟、泌尿與男性生殖",
+   "total": 44,
+   "recent": 12
+  },
+  {
+   "subject": "microbiology",
+   "id": "fungi",
+   "name": "黴菌",
+   "total": 43,
+   "recent": 11
+  },
+  {
+   "subject": "physiology",
+   "id": "resp",
+   "name": "呼吸",
+   "total": 42,
+   "recent": 10
+  },
+  {
+   "subject": "pharmacology",
+   "id": "inflammation",
+   "name": "抗發炎與免疫藥物",
+   "total": 41,
+   "recent": 15
+  },
+  {
+   "subject": "biochemistry",
+   "id": "energy",
+   "name": "能量代謝與代謝整合",
+   "total": 40,
+   "recent": 11
+  },
+  {
+   "subject": "pharmacology",
+   "id": "anticancer",
+   "name": "抗癌藥物",
+   "total": 39,
+   "recent": 14
+  },
+  {
+   "subject": "parasitology",
+   "id": "nematode",
+   "name": "線蟲",
+   "total": 39,
+   "recent": 11
+  },
+  {
+   "subject": "pathology",
+   "id": "heme",
+   "name": "血液與淋巴",
+   "total": 39,
+   "recent": 9
+  },
+  {
+   "subject": "microbiology",
+   "id": "innate",
+   "name": "先天免疫與免疫細胞",
+   "total": 38,
+   "recent": 13
+  },
+  {
+   "subject": "biochemistry",
+   "id": "genetics",
+   "name": "分子技術與遺傳",
+   "total": 38,
+   "recent": 12
+  },
+  {
+   "subject": "histology",
+   "id": "endocrine_repro",
+   "name": "內分泌與生殖系統",
+   "total": 38,
+   "recent": 10
+  },
+  {
+   "subject": "physiology",
+   "id": "cell",
+   "name": "細胞生理與膜電位",
+   "total": 36,
+   "recent": 13
+  },
+  {
+   "subject": "histology",
+   "id": "digestive",
+   "name": "消化系統",
+   "total": 36,
+   "recent": 9
+  },
+  {
+   "subject": "physiology",
+   "id": "muscle",
+   "name": "肌肉生理",
+   "total": 34,
+   "recent": 11
+  },
+  {
+   "subject": "pharmacology",
+   "id": "autonomic",
+   "name": "自主神經藥物",
+   "total": 34,
+   "recent": 10
+  },
+  {
+   "subject": "physiology",
+   "id": "repro",
+   "name": "生殖",
+   "total": 33,
+   "recent": 7
+  },
+  {
+   "subject": "histology",
+   "id": "cell_epithelium",
+   "name": "細胞與上皮組織",
+   "total": 31,
+   "recent": 10
+  },
+  {
+   "subject": "pharmacology",
+   "id": "blood",
+   "name": "血液藥物",
+   "total": 31,
+   "recent": 10
+  },
+  {
+   "subject": "embryology",
+   "id": "head_neuro",
+   "name": "頭頸與神經系統發育",
+   "total": 31,
+   "recent": 9
+  },
+  {
+   "subject": "microbiology",
+   "id": "gram_negative",
+   "name": "革蘭氏陰性菌",
+   "total": 31,
+   "recent": 6
+  },
+  {
+   "subject": "pathology",
+   "id": "cell_injury",
+   "name": "細胞傷害與適應",
+   "total": 30,
+   "recent": 12
+  },
+  {
+   "subject": "histology",
+   "id": "muscle_nerve",
+   "name": "肌肉與神經組織",
+   "total": 29,
+   "recent": 8
+  },
+  {
+   "subject": "pathology",
+   "id": "neoplasia",
+   "name": "腫瘤總論",
+   "total": 27,
+   "recent": 11
+  },
+  {
+   "subject": "pathology",
+   "id": "cardio",
+   "name": "心血管系統",
+   "total": 27,
+   "recent": 8
+  },
+  {
+   "subject": "histology",
+   "id": "resp_urinary_skin",
+   "name": "呼吸、泌尿與皮膚",
+   "total": 25,
+   "recent": 8
+  },
+  {
+   "subject": "embryology",
+   "id": "gi_gu",
+   "name": "消化與泌尿生殖系統發育",
+   "total": 24,
+   "recent": 5
+  },
+  {
+   "subject": "histology",
+   "id": "connective_bone",
+   "name": "結締組織、軟骨與骨",
+   "total": 23,
+   "recent": 9
+  },
+  {
+   "subject": "parasitology",
+   "id": "arthropod",
+   "name": "醫學節肢動物與病媒",
+   "total": 23,
+   "recent": 5
+  },
+  {
+   "subject": "histology",
+   "id": "blood_immune",
+   "name": "血液、免疫與循環系統",
+   "total": 22,
+   "recent": 6
+  },
+  {
+   "subject": "pathology",
+   "id": "inflammation",
+   "name": "發炎與修復",
+   "total": 22,
+   "recent": 2
+  },
+  {
+   "subject": "biochemistry",
+   "id": "vitamin",
+   "name": "維生素與營養",
+   "total": 21,
+   "recent": 6
+  },
+  {
+   "subject": "parasitology",
+   "id": "cestode",
+   "name": "絛蟲",
+   "total": 21,
+   "recent": 5
+  },
+  {
+   "subject": "pathology",
+   "id": "endocrine",
+   "name": "內分泌",
+   "total": 21,
+   "recent": 5
+  },
+  {
+   "subject": "parasitology",
+   "id": "trematode",
+   "name": "吸蟲",
+   "total": 19,
+   "recent": 6
+  },
+  {
+   "subject": "pathology",
+   "id": "hemodynamics",
+   "name": "血流動力學",
+   "total": 18,
+   "recent": 5
+  },
+  {
+   "subject": "embryology",
+   "id": "early",
+   "name": "早期發育與胎盤",
+   "total": 17,
+   "recent": 8
+  },
+  {
+   "subject": "embryology",
+   "id": "musculoskeletal",
+   "name": "肌肉骨骼與體腔",
+   "total": 17,
+   "recent": 2
+  },
+  {
+   "subject": "anatomy",
+   "id": "back",
+   "name": "背部與脊柱",
+   "total": 15,
+   "recent": 1
+  },
+  {
+   "subject": "embryology",
+   "id": "cardio_resp",
+   "name": "心血管與呼吸系統發育",
+   "total": 14,
+   "recent": 6
+  },
+  {
+   "subject": "public_health",
+   "id": "law_ethics",
+   "name": "醫療法規與倫理",
+   "total": 12,
+   "recent": 3
+  },
+  {
+   "subject": "histology",
+   "id": "eye_ear",
+   "name": "眼與耳",
+   "total": 4,
+   "recent": 0
+  }
+ ],
+ "concepts": [
+  {
+   "name": "革蘭氏陰性菌",
+   "query": "革蘭氏陰性菌",
+   "total": 126,
+   "recent": 38
+  },
+  {
+   "name": "抗生素",
+   "query": "抗生素",
+   "total": 114,
+   "recent": 32
+  },
+  {
+   "name": "革蘭氏陽性菌",
+   "query": "革蘭氏陽性菌",
+   "total": 104,
+   "recent": 32
+  },
+  {
+   "name": "RNA病毒",
+   "query": "RNA病毒",
+   "total": 100,
+   "recent": 29
+  },
+  {
+   "name": "DNA病毒",
+   "query": "DNA病毒",
+   "total": 100,
+   "recent": 27
+  },
+  {
+   "name": "抗癌藥",
+   "query": "抗癌藥",
+   "total": 82,
+   "recent": 27
+  },
+  {
+   "name": "黴菌",
+   "query": "黴菌",
+   "total": 65,
+   "recent": 18
+  },
+  {
+   "name": "分枝桿菌",
+   "query": "分枝桿菌",
+   "total": 61,
+   "recent": 16
+  },
+  {
+   "name": "原蟲",
+   "query": "原蟲",
+   "total": 58,
+   "recent": 17
+  },
+  {
+   "name": "β-lactam",
+   "query": "β-lactam",
+   "total": 52,
+   "recent": 13
+  },
+  {
+   "name": "線蟲",
+   "query": "線蟲",
+   "total": 51,
+   "recent": 14
+  },
+  {
+   "name": "皮質類固醇",
+   "query": "皮質類固醇",
+   "total": 49,
+   "recent": 13
+  },
+  {
+   "name": "單株抗體",
+   "query": "單株抗體",
+   "total": 44,
+   "recent": 19
+  },
+  {
+   "name": "病媒",
+   "query": "病媒",
+   "total": 44,
+   "recent": 15
+  },
+  {
+   "name": "青黴素類",
+   "query": "青黴素類",
+   "total": 40,
+   "recent": 10
+  },
+  {
+   "name": "抗心律不整藥",
+   "query": "抗心律不整藥",
+   "total": 39,
+   "recent": 14
+  },
+  {
+   "name": "利尿劑",
+   "query": "利尿劑",
+   "total": 36,
+   "recent": 15
+  },
+  {
+   "name": "NSAID",
+   "query": "NSAID",
+   "total": 36,
+   "recent": 8
+  },
+  {
+   "name": "免疫抑制劑",
+   "query": "免疫抑制劑",
+   "total": 33,
+   "recent": 10
+  },
+  {
+   "name": "鴉片類",
+   "query": "鴉片類",
+   "total": 31,
+   "recent": 6
+  },
+  {
+   "name": "抗病毒藥",
+   "query": "抗病毒藥",
+   "total": 30,
+   "recent": 9
+  },
+  {
+   "name": "厭氧菌",
+   "query": "厭氧菌",
+   "total": 29,
+   "recent": 11
+  },
+  {
+   "name": "抗黴菌藥",
+   "query": "抗黴菌藥",
+   "total": 26,
+   "recent": 8
+  },
+  {
+   "name": "抗膽鹼藥",
+   "query": "抗膽鹼藥",
+   "total": 26,
+   "recent": 8
+  },
+  {
+   "name": "抗血小板藥",
+   "query": "抗血小板藥",
+   "total": 26,
+   "recent": 5
+  },
+  {
+   "name": "β阻斷劑",
+   "query": "β阻斷劑",
+   "total": 25,
+   "recent": 7
+  },
+  {
+   "name": "胺基醣苷",
+   "query": "胺基醣苷",
+   "total": 24,
+   "recent": 8
+  },
+  {
+   "name": "螺旋體",
+   "query": "螺旋體",
+   "total": 24,
+   "recent": 3
+  },
+  {
+   "name": "絛蟲",
+   "query": "絛蟲",
+   "total": 23,
+   "recent": 6
+  },
+  {
+   "name": "抗憂鬱劑",
+   "query": "抗憂鬱劑",
+   "total": 23,
+   "recent": 5
+  },
+  {
+   "name": "安眠藥",
+   "query": "安眠藥",
+   "total": 22,
+   "recent": 7
+  },
+  {
+   "name": "吸蟲",
+   "query": "吸蟲",
+   "total": 22,
+   "recent": 6
+  },
+  {
+   "name": "抗代謝藥",
+   "query": "抗代謝藥",
+   "total": 21,
+   "recent": 7
+  },
+  {
+   "name": "抗寄生蟲藥",
+   "query": "抗寄生蟲藥",
+   "total": 21,
+   "recent": 6
+  },
+  {
+   "name": "抗巴金森藥",
+   "query": "抗巴金森藥",
+   "total": 21,
+   "recent": 6
+  },
+  {
+   "name": "降血糖藥",
+   "query": "降血糖藥",
+   "total": 19,
+   "recent": 8
+  },
+  {
+   "name": "苯二氮平",
+   "query": "苯二氮平",
+   "total": 19,
+   "recent": 7
+  },
+  {
+   "name": "頭孢菌素",
+   "query": "頭孢菌素",
+   "total": 18,
+   "recent": 6
+  },
+  {
+   "name": "抗癲癇藥",
+   "query": "抗癲癇藥",
+   "total": 18,
+   "recent": 4
+  },
+  {
+   "name": "azole類抗黴菌藥",
+   "query": "azole類抗黴菌藥",
+   "total": 17,
+   "recent": 7
+  },
+  {
+   "name": "巨環類",
+   "query": "巨環類",
+   "total": 17,
+   "recent": 6
+  },
+  {
+   "name": "polyene",
+   "query": "polyene",
+   "total": 17,
+   "recent": 5
+  },
+  {
+   "name": "抗凝血劑",
+   "query": "抗凝血劑",
+   "total": 17,
+   "recent": 4
+  },
+  {
+   "name": "抗結核藥",
+   "query": "抗結核藥",
+   "total": 16,
+   "recent": 6
+  },
+  {
+   "name": "烷化劑",
+   "query": "烷化劑",
+   "total": 16,
+   "recent": 6
+  },
+  {
+   "name": "降血脂藥",
+   "query": "降血脂藥",
+   "total": 16,
+   "recent": 4
+  },
+  {
+   "name": "四環黴素類",
+   "query": "四環黴素類",
+   "total": 15,
+   "recent": 6
+  },
+  {
+   "name": "抗HIV藥",
+   "query": "抗HIV藥",
+   "total": 15,
+   "recent": 4
+  },
+  {
+   "name": "膽鹼酯酶抑制劑",
+   "query": "膽鹼酯酶抑制劑",
+   "total": 14,
+   "recent": 4
+  },
+  {
+   "name": "抗痛風藥",
+   "query": "抗痛風藥",
+   "total": 14,
+   "recent": 2
+  },
+  {
+   "name": "磺胺類",
+   "query": "磺胺類",
+   "total": 13,
+   "recent": 5
+  },
+  {
+   "name": "β2促效劑",
+   "query": "β2促效劑",
+   "total": 13,
+   "recent": 4
+  },
+  {
+   "name": "全身麻醉劑",
+   "query": "全身麻醉劑",
+   "total": 13,
+   "recent": 3
+  },
+  {
+   "name": "保鉀利尿劑",
+   "query": "保鉀利尿劑",
+   "total": 13,
+   "recent": 2
+  },
+  {
+   "name": "thiazide類利尿劑",
+   "query": "thiazide類利尿劑",
+   "total": 12,
+   "recent": 5
+  },
+  {
+   "name": "醣肽類",
+   "query": "醣肽類",
+   "total": 12,
+   "recent": 3
+  },
+  {
+   "name": "環利尿劑",
+   "query": "環利尿劑",
+   "total": 11,
+   "recent": 4
+  },
+  {
+   "name": "抗甲狀腺藥",
+   "query": "抗甲狀腺藥",
+   "total": 11,
+   "recent": 4
+  },
+  {
+   "name": "β-lactamase抑制劑",
+   "query": "β-lactamase抑制劑",
+   "total": 10,
+   "recent": 5
+  },
+  {
+   "name": "長春花生物鹼",
+   "query": "長春花生物鹼",
+   "total": 10,
+   "recent": 5
+  },
+  {
+   "name": "鈣離子通道阻斷劑",
+   "query": "鈣離子通道阻斷劑",
+   "total": 10,
+   "recent": 4
+  },
+  {
+   "name": "肌肉鬆弛劑",
+   "query": "肌肉鬆弛劑",
+   "total": 10,
+   "recent": 1
+  },
+  {
+   "name": "SSRI",
+   "query": "選擇性血清素回收抑制劑",
+   "total": 9,
+   "recent": 3
+  },
+  {
+   "name": "抗組織胺",
+   "query": "抗組織胺",
+   "total": 9,
+   "recent": 2
+  },
+  {
+   "name": "免疫檢查點抑制劑",
+   "query": "免疫檢查點抑制劑",
+   "total": 8,
+   "recent": 4
+  },
+  {
+   "name": "碳青黴烯",
+   "query": "碳青黴烯",
+   "total": 8,
+   "recent": 2
+  },
+  {
+   "name": "ACE抑制劑",
+   "query": "ACE抑制劑",
+   "total": 8,
+   "recent": 2
+  },
+  {
+   "name": "抗精神病藥",
+   "query": "抗精神病藥",
+   "total": 8,
+   "recent": 2
+  },
+  {
+   "name": "H2拮抗劑",
+   "query": "H2拮抗劑",
+   "total": 8,
+   "recent": 2
+  },
+  {
+   "name": "anthracycline",
+   "query": "anthracycline",
+   "total": 8,
+   "recent": 1
+  },
+  {
+   "name": "氟喹諾酮",
+   "query": "氟喹諾酮",
+   "total": 7,
+   "recent": 4
+  },
+  {
+   "name": "α阻斷劑",
+   "query": "α阻斷劑",
+   "total": 7,
+   "recent": 4
+  },
+  {
+   "name": "ARB",
+   "query": "血管張力素受體阻斷劑",
+   "total": 7,
+   "recent": 4
+  },
+  {
+   "name": "sulfonylurea",
+   "query": "sulfonylurea",
+   "total": 7,
+   "recent": 3
+  },
+  {
+   "name": "echinocandin",
+   "query": "echinocandin",
+   "total": 7,
+   "recent": 2
+  },
+  {
+   "name": "局部麻醉劑",
+   "query": "局部麻醉劑",
+   "total": 7,
+   "recent": 2
+  },
+  {
+   "name": "膽鹼促效劑",
+   "query": "膽鹼促效劑",
+   "total": 7,
+   "recent": 1
+  },
+  {
+   "name": "statin類藥物",
+   "query": "statin類藥物",
+   "total": 7,
+   "recent": 0
+  },
+  {
+   "name": "GLP-1促效劑",
+   "query": "GLP-1促效劑",
+   "total": 6,
+   "recent": 3
+  },
+  {
+   "name": "單胺氧化酶抑制劑",
+   "query": "單胺氧化酶抑制劑",
+   "total": 6,
+   "recent": 0
+  },
+  {
+   "name": "SGLT2抑制劑",
+   "query": "SGLT2抑制劑",
+   "total": 5,
+   "recent": 4
+  },
+  {
+   "name": "酪胺酸激酶抑制劑",
+   "query": "酪胺酸激酶抑制劑",
+   "total": 5,
+   "recent": 2
+  },
+  {
+   "name": "三環抗憂鬱劑",
+   "query": "三環抗憂鬱劑",
+   "total": 5,
+   "recent": 1
+  },
+  {
+   "name": "血栓溶解劑",
+   "query": "血栓溶解劑",
+   "total": 4,
+   "recent": 3
+  },
+  {
+   "name": "抗瘧藥",
+   "query": "抗瘧藥",
+   "total": 4,
+   "recent": 2
+  },
+  {
+   "name": "taxane",
+   "query": "taxane",
+   "total": 4,
+   "recent": 2
+  },
+  {
+   "name": "氫離子幫浦抑制劑",
+   "query": "氫離子幫浦抑制劑",
+   "total": 4,
+   "recent": 0
+  },
+  {
+   "name": "DPP-4抑制劑",
+   "query": "DPP-4抑制劑",
+   "total": 3,
+   "recent": 1
+  }
+ ]
+}

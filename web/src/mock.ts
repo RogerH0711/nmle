@@ -1,4 +1,5 @@
-import type { Letter, Question } from './types'
+import type { Letter, PaperInfo, Question } from './types'
+import { pickRound, subjectQuestionIds } from './run.ts'
 
 // 模擬考：一份考卷限時作答、交卷才看答案（規則同正式考試：100 題、2 小時）。
 // 分數只用題目資料和選的答案算，和資料庫的 leaderboard_mock 同一套規則：
@@ -17,9 +18,10 @@ export interface MockSession {
   picks: Record<string, Letter>
   flags: string[] // 標記「等一下再看」的題目 id
   pos: number
+  questions?: string[] // 只有隨機組卷：抽到的題目，順序就是出題順序
 }
 
-/** 交卷後的紀錄（同步到 Supabase 的 mock_exams） */
+/** 交卷後的紀錄（正式考卷的會同步到 Supabase 的 mock_exams） */
 export interface MockRecord {
   id: string
   paper_id: string
@@ -27,6 +29,7 @@ export interface MockRecord {
   submitted_at: string
   picks: Record<string, Letter>
   synced: boolean
+  questions?: string[] // 只有隨機組卷；這種紀錄只存在這台裝置，不同步（mockStore.ts）
 }
 
 export interface MockScore {
@@ -93,6 +96,7 @@ export function tooQuick(r: { started_at: string; submitted_at: string }) {
 export function firstAttempts(records: MockRecord[]) {
   const first = new Map<string, MockRecord>()
   for (const r of records) {
+    if (r.questions) continue // 隨機組卷不列入排行榜
     const cur = first.get(r.paper_id)
     if (!cur || r.started_at < cur.started_at || (r.started_at === cur.started_at && r.id < cur.id)) {
       first.set(r.paper_id, r)
@@ -120,4 +124,40 @@ export function bestCharacter<C extends { subjects: string[] }>(
     }
   }
   return best?.c
+}
+
+// ---------- 隨機組卷 ----------
+// 從歷年題庫照正式考卷的學科比例抽 100 題。不列入排行榜，也不算好感度的模擬考條件（每次題目不同，不能比較）。
+
+/** 隨機組卷的 paperId；資料庫只收正式考卷的代號，所以這種紀錄不會上傳 */
+export const RANDOM_PAPERS = [
+  { id: 'random_1', paper: '醫學(一)' },
+  { id: 'random_2', paper: '醫學(二)' },
+]
+
+export const randomLabel = (paperId: string) => `隨機組卷 ${RANDOM_PAPERS.find((r) => r.id === paperId)?.paper ?? ''}`.trim()
+
+/** 各科出幾題：照最新一份考卷的學科順序和題數（105 年的分科和現在不同，不能取平均） */
+export function randomPlan(papers: Pick<PaperInfo, 'id' | 'paper' | 'subject_runs'>[], paper: string): [subject: string, count: number][] {
+  const latest = papers.filter((p) => p.paper === paper).reduce<(typeof papers)[number] | undefined>((max, p) => (!max || p.id > max.id ? p : max), undefined)
+  const counts = new Map<string, number>()
+  for (const [lo, hi, s] of latest?.subject_runs ?? []) counts.set(s, (counts.get(s) ?? 0) + hi - lo + 1)
+  return [...counts]
+}
+
+const SPARE = 8 // 每科多抽幾題，扣掉不能出題的和送分題
+
+/** 抽題號，沒寫過的優先；每科多抽幾題，載入考卷後再用 fillRandom 決定 */
+export function drawRandom(papers: Pick<PaperInfo, 'id' | 'subject_runs'>[], plan: [string, number][], answered: Set<string>) {
+  return plan.map(([subject, count]) => ({ count, ids: pickRound(subjectQuestionIds(papers, [subject]), answered, count + SPARE) }))
+}
+
+/** 去掉不能出題的、送分題和四個選項都對的，每科取到規定的題數 */
+export function fillRandom(drawn: { count: number; ids: string[] }[], questions: Map<string, Question>): string[] {
+  return drawn.flatMap(({ count, ids }) =>
+    ids.filter((id) => {
+      const q = questions.get(id)
+      return !!q && q.valid && !q.free_point && q.answers.length < 4
+    }).slice(0, count),
+  )
 }

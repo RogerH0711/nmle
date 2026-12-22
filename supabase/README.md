@@ -1,7 +1,7 @@
 # 資料庫（Supabase）
 
 - `migrations/`：資料表、權限（Row Level Security）、判分 trigger、排行榜函式。檔名開頭是時間，依序套用。
-- `seed/question_keys.sql`：各題正解，由 `pipeline/export_keys.py` 產生，不要手動修改。
+- `seed/question_keys.<內容雜湊>.sql`：各題正解，由 `pipeline/export_keys.py` 產生，不要手動修改、不要改檔名。CLI 用路徑記錄 seed 跑過沒有，路徑一樣、內容不同時只更新雜湊、不執行 SQL，所以檔名要跟著內容變。
 - `tests/`：用 PGlite 模擬 Supabase 實際執行 migration 與 seed，檢查權限、判分、排行榜。`npm run test:db`，GitHub Actions 每次 push 都會跑，沒過就不會部署。
 - `config.toml`：Supabase CLI 的設定，`supabase init` 產生。
 
@@ -31,7 +31,7 @@ npx supabase migration repair --status applied 20261014000000 20261015000000
 1. 在 `migrations/` 新增檔案（例如 `20261020000000_mock_exam.sql`），並在 `tests/` 加對應的測試。
 2. `npm run test:db` 通過。
 3. `npm run db:push:dry` 看會套用哪些 migration。
-4. `npm run db:push` 套用 migration；正解檔有變更時也會一起執行。
+4. `npm run db:push` 套用 migration；正解有變更時也會一起匯入，要看到 `Seeding data from ...`。看到 `(hash update)` 或 `Updating seed hash` 就是**沒有**匯入。
 5. `npm run db:status` 確認遠端狀態。
 
 ## 備份線上資料
@@ -72,6 +72,20 @@ npx supabase migration repair --status applied 20261014000000 20261015000000
 1. 在排行榜看到的是暱稱，先在 Table Editor → `profiles` 用 `display_name` 找到那一筆（暱稱可能重複，對照註冊時間 `created_at`）。
 2. 把 `hidden` 改成 `true`。不雅暱稱也可以順便把 `display_name` 改回「同學」加四碼。
 3. 誤判的話改回 `false`。
+
+## 找正確率異常低的題目
+
+很多人寫過卻幾乎沒人答對的題目，可能是解析或正解錯了。在 Dashboard → SQL Editor 執行：
+
+```sql
+-- 至少 5 人寫過、第一次就答對的比例低於 20%
+select question_id, answered as 人數, correct as 答對, round(100.0 * correct / answered) as 正確率
+from question_stats
+where answered >= 5 and correct < answered * 0.2
+order by 正確率, 人數 desc;
+```
+
+確認有錯的話照「處理回報疑義」第 3 步修正。
 
 ## 查使用統計
 

@@ -3,15 +3,19 @@
 用法：
     python pipeline/export_keys.py
 
-輸出 supabase/seed/question_keys.sql，在 Supabase SQL Editor 執行。
-題庫有更新（新年度、更正答案、人工修正）就重跑一次再執行；重複執行是安全的。
+輸出 supabase/seed/question_keys.<內容雜湊>.sql，由 Roger 執行 npm run db:push 匯入。
+題庫有更新（新年度、更正答案、人工修正）就重跑一次再 push；重複執行是安全的。
+
+檔名一定要跟著內容變：Supabase CLI 用路徑記錄 seed 跑過沒有，路徑一樣、內容不同時
+只更新它記的雜湊，不會執行 SQL，也不會報錯（11/20 加 105–109 年時因此少匯入 1,800 題）。
 最後會用新的正解重新判斷已經存在的作答紀錄。
 """
+import hashlib
 import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "supabase" / "seed" / "question_keys.sql"
+SEED_DIR = ROOT / "supabase" / "seed"
 
 
 def main():
@@ -38,9 +42,14 @@ def main():
         "where k.question_id = a.question_id;",
         "",
     ]
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text("\n".join(sql), encoding="utf-8", newline="\n")
-    print(f"{len(rows)} 題 → {OUT.relative_to(ROOT)}（{OUT.stat().st_size // 1024} KB）")
+    text = "\n".join(sql)
+    out = SEED_DIR / f"question_keys.{hashlib.sha256(text.encode('utf-8')).hexdigest()[:8]}.sql"
+    SEED_DIR.mkdir(parents=True, exist_ok=True)
+    for old in SEED_DIR.glob("question_keys*.sql"):
+        if old != out:
+            old.unlink()
+    out.write_text(text, encoding="utf-8", newline="\n")
+    print(f"{len(rows)} 題 → {out.relative_to(ROOT)}（{out.stat().st_size // 1024} KB）")
 
 
 if __name__ == "__main__":

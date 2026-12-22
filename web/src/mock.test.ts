@@ -1,7 +1,10 @@
 // 模擬考的計分與計時規則（要和資料庫的 leaderboard_mock 一致）。執行：npm test
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { bestCharacter, firstAttempts, formatClock, mockQueue, scoreMock, submitTime, tooQuick, type MockRecord } from './mock.ts'
+import {
+  bestCharacter, drawRandom, fillRandom, firstAttempts, formatClock, mockQueue, randomLabel, randomPlan, scoreMock, submitTime, tooQuick,
+  type MockRecord,
+} from './mock.ts'
 import type { Letter, Question } from './types.ts'
 
 const q = (number: number, subject: string, answers: Letter[], extra: Partial<Question> = {}): Question => ({
@@ -96,4 +99,36 @@ test('高分時由負責學科得分率最高的角色說話，不是題數最�
   assert.equal(bestCharacter(qs, all([1, 2, 3, 4, 5]), [jingcheng, yiqing, fei])?.id, 'yiqing')
   // 沒有任何角色負責這份考卷的學科
   assert.equal(bestCharacter(qs, {}, [fei]), undefined)
+})
+
+test('隨機組卷：照最新一份考卷的學科題數，不受舊考卷分科不同影響', () => {
+  const papers = [
+    { id: '105020_1', paper: '醫學(一)', subject_runs: [[1, 60, 'anatomy'], [61, 100, 'microbiology']] as [number, number, string][] },
+    { id: '115090_1', paper: '醫學(一)', subject_runs: [[1, 31, 'anatomy'], [32, 98, 'physiology'], [99, 100, 'anatomy']] as [number, number, string][] },
+    { id: '115090_2', paper: '醫學(二)', subject_runs: [[1, 100, 'pathology']] as [number, number, string][] },
+  ]
+  assert.deepEqual(randomPlan(papers, '醫學(一)'), [['anatomy', 33], ['physiology', 67]])
+  assert.deepEqual(randomPlan(papers, '醫學(三)'), [])
+  assert.equal(randomLabel('random_2'), '隨機組卷 醫學(二)')
+})
+
+test('隨機組卷：沒寫過的優先；不能出題的、送分題不出，用多抽的補上', () => {
+  const papers = [{ id: '115090_1', subject_runs: [[1, 20, 'anatomy']] as [number, number, string][] }]
+  const answered = new Set(Array.from({ length: 8 }, (_, i) => `115090_1_${String(i + 1).padStart(3, '0')}`))
+  const [drawn] = drawRandom(papers, [['anatomy', 5]], answered)
+  assert.equal(drawn.ids.length, 13)
+  assert.ok(drawn.ids.slice(0, 12).every((id) => !answered.has(id)), '12 題沒寫過的要排在前面')
+  const bad = new Set(drawn.ids.slice(0, 3))
+  const all = new Map(
+    drawn.ids.map((id, i) => [id, q(Number(id.slice(-3)), 'anatomy', ['A'], bad.has(id) ? (i === 0 ? { valid: false } : { free_point: true }) : {})]),
+  )
+  assert.deepEqual(fillRandom([drawn], all), drawn.ids.slice(3, 8))
+})
+
+test('隨機組卷不算「第一次模擬考」，不列入排行榜', () => {
+  const r: MockRecord = {
+    id: 'r1', paper_id: 'random_1', started_at: '2026-12-23T01:00:00.000Z', submitted_at: '2026-12-23T02:00:00.000Z', picks: {}, synced: false,
+    questions: ['115090_1_001'],
+  }
+  assert.equal(firstAttempts([r]).size, 0)
 })

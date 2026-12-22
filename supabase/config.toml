@@ -69,7 +69,8 @@ schema_paths = []
 enabled = true
 # Specifies an ordered list of seed files to load during db reset.
 # Supports glob patterns relative to supabase directory: "./seeds/*.sql"
-sql_paths = ["./seed/question_keys.sql"]
+# 檔名帶內容雜湊（pipeline/export_keys.py）：路徑沒變的話，CLI 不會重跑改過的 seed
+sql_paths = ["./seed/question_keys.*.sql"]
 
 [db.network_restrictions]
 # Enable management of network restrictions.

@@ -7,6 +7,7 @@ import { abilities, grade, MIN_ANSWERS, PASS_RATE, RECENT, weakest, type Ability
 import { useDialog } from './dialog'
 import { questionIdsOf, subtopicAbilities, type SubtopicAbility, type SubtopicData } from './subtopics'
 import { pickRound } from './run'
+import { studyCard, type ShareCard } from './shareCard'
 
 // 雷達圖上的學科簡稱（全名太長放不下）
 const SHORT: Record<string, string> = {
@@ -30,6 +31,8 @@ interface Props {
   onStudy: (c: Character) => void
   subtopics: SubtopicData | null // 次主題（subtopics.ts）；還沒分類時是 null，不顯示
   onPractice: (ids: string[], label: string) => void // 刷某個次主題
+  exam: string | null // 考試倒數那句（goal.ts），分享圖上顯示
+  onShare: (card: ShareCard) => void
   onClose: () => void
 }
 
@@ -39,7 +42,7 @@ const SUB_ROUND = 20 // 從能力值面板刷一個次主題，一次幾題
  * 狀態面板：各科最近的正確率當成「能力值」，像模擬經營型 galgame 的能力畫面（見 docs/design.md「遊戲介面方向」）。
  * 雷達圖看整體，下面依負責的學姊分組列出各科。最弱的一科建議找負責的學姊一起讀書。
  */
-export function StatusPanel({ characters, subjectNames, records, map, onStudy, subtopics, onPractice, onClose }: Props) {
+export function StatusPanel({ characters, subjectNames, records, map, onStudy, subtopics, onPractice, exam, onShare, onClose }: Props) {
   // 學科依學姊排，沒有人負責的學科排最後
   const order = useMemo(() => {
     const owned = characters.flatMap((c) => c.subjects)
@@ -85,9 +88,22 @@ export function StatusPanel({ characters, subjectNames, records, map, onStudy, s
               各科最近 {RECENT} 題的正確率，同一題同一天只算第一次。寫滿 {MIN_ANSWERS} 題才有能力值，虛線是及格線 {PASS_RATE}%。
             </p>
           </div>
-          <button className="ghost small" onClick={onClose}>
-            關閉
-          </button>
+          <span className="review-actions">
+            {rated.length > 0 && (
+              <button
+                className="ghost small"
+                onClick={() => {
+                  const card = studyCard(records, list, subjectNames, exam)
+                  if (card) onShare(card)
+                }}
+              >
+                分享
+              </button>
+            )}
+            <button className="ghost small" onClick={onClose}>
+              關閉
+            </button>
+          </span>
         </header>
 
         <div className="status-top">

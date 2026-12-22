@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useState, type ReactNode } from 'react'
 import { dataUrl } from './bank'
 import type { Character } from './characters'
 import { WornPortrait } from './CharacterStage'
@@ -92,7 +92,7 @@ interface Props {
   roundSize: number
   reviewDue: number
   listCount: number // 圖書館的不確定、收藏清單共幾題（Library.tsx）
-  answeredToday: number
+  goal: ReactNode // 考試倒數與今天的題數（GoalDialog.tsx）
   resume: string | null // 進行中的回合（例如「和顏緋讀書 5 / 20」），沒有就是 null
   onStudy: (c: Character) => void
   onStories: (c: Character) => void
@@ -139,7 +139,7 @@ export function CampusMap(props: Props) {
           <p>點學姊所在的地點，就會開始一起讀書（{props.roundSize} 題一回合）。</p>
         </div>
         <div className="campus-actions">
-          <span className="campus-today">今天已作答 {props.answeredToday} 題</span>
+          {props.goal}
           <button className="ghost small messages-btn" onClick={props.onMessages} aria-label={props.unreadMessages ? `訊息（${props.unreadMessages} 則未讀）` : '訊息'}>
             訊息
             {props.unreadMessages > 0 && <span className="unread">{props.unreadMessages}</span>}

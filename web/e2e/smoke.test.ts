@@ -297,6 +297,97 @@ test('確認對話框：模擬考的開始與交卷；Esc、返回鍵等於取�
   await ctx.close()
 })
 
+test('考試倒數與每日目標：設定後顯示倒數和進度，重新整理還在', async () => {
+  const ctx = await newContext()
+  const page = await open(ctx)
+  const status = page.locator('.goal-status')
+  await status.click()
+  const dialog = page.getByRole('dialog', { name: '考試倒數與每日目標' })
+  await dialog.getByLabel('我的考試日期').fill(`${new Date().getFullYear() + 2}-07-17`)
+  await dialog.getByRole('button', { name: '20 題' }).click()
+  assert.match((await dialog.textContent()) ?? '', /每天約 \d+ 題可以全部寫過一次/)
+  await dialog.getByRole('button', { name: '儲存' }).click()
+  await dialog.waitFor({ state: 'detached' })
+  await page.locator('button.option').first().click()
+  assert.match((await status.textContent()) ?? '', /距離考試 \d+ 天・今天 1 \/ 20 題/)
+  await page.reload()
+  assert.match((await status.textContent()) ?? '', /距離考試 \d+ 天・今天 1 \/ 20 題/)
+  await ctx.close()
+})
+
+test('隨機組卷：100 題、題號 1–100，重新整理接著考；交卷後可以檢討、分享成績', async () => {
+  const ctx = await newContext({ mobile: true })
+  const page = await open(ctx)
+  await page.locator('button.option').first().waitFor()
+  await page.getByRole('button', { name: '模擬考', exact: true }).click()
+  await page.getByRole('region', { name: '隨機組卷' }).getByRole('button', { name: '醫學(二)' }).click()
+  await page.getByRole('alertdialog').getByRole('button', { name: '開始' }).click()
+  const cells = page.locator('.mock-grid .cell')
+  await cells.first().waitFor()
+  assert.equal(await cells.count(), 100)
+  assert.deepEqual([await cells.first().textContent(), await cells.last().textContent()], ['1', '100'])
+  await page.locator('button.option').first().click()
+  const stem = await page.locator('.stem').textContent()
+  await page.reload()
+  await cells.first().waitFor()
+  assert.equal(await page.locator('.stem').textContent(), stem, '重新整理後題目順序不變')
+  assert.match((await page.locator('.mock-count').textContent()) ?? '', /已答 1 \/ 100/)
+
+  await page.locator('.mock-bar').getByRole('button', { name: '交卷' }).click()
+  await page.getByRole('alertdialog').getByRole('button', { name: '交卷' }).click()
+  await page.locator('.mock-result').waitFor()
+  assert.match((await page.locator('.mock-result').textContent()) ?? '', /隨機組卷 醫學\(二\).*隨機組卷不列入排行榜/s)
+  await waitForCount(page, 1) // 有作答的那題進作答紀錄
+
+  await page.getByRole('button', { name: '分享成績' }).click()
+  const preview = page.locator('.share-preview')
+  await preview.waitFor()
+  assert.deepEqual(await preview.evaluate((img: HTMLImageElement) => img.decode().then(() => [img.naturalWidth, img.naturalHeight])), [1080, 1350])
+  const file = page.waitForEvent('download')
+  await page.getByRole('button', { name: '下載圖片' }).click()
+  assert.match((await file).suggestedFilename(), /^nmle-\d{4}-\d{2}-\d{2}\.png$/)
+  await page.goBack() // 返回鍵只關掉分享圖
+  await preview.waitFor({ state: 'detached' })
+
+  await page.getByRole('button', { name: '檢討全部' }).click()
+  await page.locator('button.option').first().waitFor()
+  assert.equal(await page.locator('.stem').textContent(), stem)
+  await ctx.close()
+})
+
+test('常考排行：點一列看到的題數和排行一致；網址可以直接打開', async () => {
+  const ctx = await newContext()
+  const page = await open(ctx)
+  await page.locator('button.option').first().waitFor()
+  await page.goto(`${SITE}#/bank/topics`)
+  await page.reload()
+  const row = page.locator('.topic-list button').first()
+  await row.waitFor()
+  const total = /^\d+/.exec((await row.locator('.topic-total').textContent()) ?? '')![0]
+  await row.click()
+  await page.getByRole('button', { name: `刷這 ${total} 題` }).waitFor()
+  assert.match(page.url(), /#\/bank\/all\?s=\w+&t=\w+$/)
+  await page.getByRole('button', { name: '常考排行' }).click()
+  await page.getByLabel('排行的種類').selectOption('concepts')
+  const concept = page.locator('.topic-list button').first()
+  const n = /^\d+/.exec((await concept.locator('.topic-total').textContent()) ?? '')![0]
+  await concept.click()
+  await page.getByRole('button', { name: `刷這 ${n} 題` }).waitFor()
+  await ctx.close()
+})
+
+test('首頁的 HTML 不跑程式也有用途說明和隱私權政策連結', async () => {
+  const ctx = await browser.newContext({ javaScriptEnabled: false })
+  const page = await ctx.newPage()
+  await page.goto(SITE)
+  assert.match((await page.locator('#root').textContent()) ?? '', /歷屆試題刷題/)
+  for (const name of ['隱私權政策與使用條款', '歷屆試題總覽', '常考主題排行']) {
+    const href = await page.getByRole('link', { name }).getAttribute('href')
+    assert.equal((await ctx.request.get(new URL(href!, SITE).href)).status(), 200, name)
+  }
+  await ctx.close()
+})
+
 test('資料檔網址都帶著檔案內容的雜湊', () => {
   assert.ok(dataRequests.size >= 10, `只看到 ${dataRequests.size} 個資料檔`)
   const wrong = [...dataRequests].filter((url) => {

@@ -1,0 +1,29 @@
+// 全站各題正確率：每個人第一次作答的結果，資料庫用 trigger 累計（supabase/migrations/20261223000000_question_stats.sql）。
+// 至少 5 個人寫過的題目才讀得到。這是附加資訊：離線、讀取失敗、資料表還沒建立時就不顯示，不影響作答。
+import { paperOf } from './bank'
+import { supabase } from './supabase'
+
+export interface QuestionStat {
+  answered: number // 寫過的人數
+  correct: number // 第一次就答對的人數
+}
+
+const papers = new Map<string, Promise<Map<string, QuestionStat>>>()
+
+async function fetchStats(paperId: string) {
+  const { data, error } = await supabase.from('question_stats').select('question_id, answered, correct').like('question_id', `${paperId}_%`)
+  if (error) throw new Error(error.message)
+  return new Map((data as (QuestionStat & { question_id: string })[]).map((r) => [r.question_id, r]))
+}
+
+/** 一次拿整份考卷的，同一份考卷在這次瀏覽只問一次。沒有資料回傳 null */
+export async function loadStat(questionId: string): Promise<QuestionStat | null> {
+  if (!navigator.onLine) return null // 不記成失敗，連上網路後再問
+  const paperId = paperOf(questionId)
+  let p = papers.get(paperId)
+  if (!p) {
+    p = fetchStats(paperId).catch(() => new Map())
+    papers.set(paperId, p)
+  }
+  return (await p).get(questionId) ?? null
+}

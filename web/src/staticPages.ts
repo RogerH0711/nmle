@@ -5,6 +5,7 @@ import type { ExamFile, Index, PaperInfo, Question } from './types.ts'
 import { LEVELS, parseExplanation, type ExplanationLevel } from './explanationText.ts'
 import { STATIC_PAGE_CSP } from './csp.ts'
 import { SITE } from './site.ts'
+import { perExam, type TopicsData } from './topics.ts'
 
 const NAME = '醫師一階攻略'
 const LETTERS = ['A', 'B', 'C', 'D']
@@ -27,6 +28,7 @@ function clip(s: string, n: number) {
 export const paperLabel = (p: PaperInfo) => `${p.year} 年${p.session ? `第 ${p.session} 次` : ''} ${p.paper}`
 
 export const paperPath = (paperId: string) => `q/${paperId}.html`
+export const TOPICS_PATH = 'q/topics.html'
 export const questionPath = (q: Question) => `q/${q.id.slice(0, q.id.lastIndexOf('_'))}/${q.number}.html`
 
 // 所有靜態頁共用，寫成 q/style.css
@@ -54,6 +56,9 @@ summary{cursor:pointer;font-weight:600}
 .pager{display:flex;justify-content:space-between;gap:8px;margin:12px 0}
 ul.list{list-style:none;padding:0;margin:0}
 ul.list li{padding:8px 0;border-bottom:1px solid var(--line)}
+table{width:100%;border-collapse:collapse}
+th,td{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 footer{margin-top:24px;font-size:.8rem;color:var(--muted)}
 `
 
@@ -204,11 +209,48 @@ ${qs
   })
 }
 
+/** 常考排行：各科的次主題，和常考的藥物與病原分類（topics.ts） */
+export function topicsPage(index: Index, t: TopicsData) {
+  const span = `${t.years[0]}–${t.years[1]} 年`
+  const table = (rows: { name: string; total: number; recent: number; href: string }[]) => `<table>
+<tr><th>主題</th><th class="num">平均每次</th><th class="num">近三年</th><th class="num">共幾題</th></tr>
+${rows
+  .map((r) => {
+    const { all, recent } = perExam(r, t)
+    return `<tr><td><a href="{root}${esc(r.href)}">${esc(r.name)}</a></td><td class="num">${all.toFixed(1)}</td><td class="num">${recent.toFixed(1)}</td><td class="num">${r.total}</td></tr>`
+  })
+  .join('\n')}
+</table>`
+  const body = `<nav class="crumb"><a href="{root}">${NAME}</a> › <a href="{root}q/index.html">歷屆試題</a></nav>
+<h1>醫師一階常考主題排行（${span}）</h1>
+<p>統計 ${span}共 ${t.sessions} 次考試的歷屆試題，每次考試 200 題。「平均每次」是平均一次考試出幾題，點主題可以看那些題目。</p>
+<a class="cta" href="{root}#/bank/topics">在網站上看排行、直接刷題</a>
+${Object.entries(index.subjects)
+  .map(([subject, name]) => {
+    const rows = t.subtopics.filter((s) => s.subject === subject && s.total > 0)
+    return rows.length
+      ? `<section class="card"><h2>${esc(name)}</h2>${table(rows.map((s) => ({ ...s, href: `#/bank/all?s=${s.subject}&t=${s.id}` })))}</section>`
+      : ''
+  })
+  .join('\n')}
+<section class="card"><h2>藥物與病原</h2>
+<p class="muted">題幹或選項裡出現這一類的名稱就算一題，不一定是考點；大類包含小類，會重複計算。</p>
+${table(t.concepts.filter((c) => c.total > 0).slice(0, 40).map((c) => ({ ...c, href: `#/bank/all?q=${encodeURIComponent(c.query)}` })))}</section>
+<p class="muted">次主題由 AI 依題目內容分類，可能有少數分錯。</p>`
+  return page({
+    title: `醫師一階常考主題排行（${span}）｜${NAME}`,
+    description: `醫師第一階段考試 ${span}歷屆試題各科最常考的主題、藥物與病原，平均每次考試出幾題，點進去可以直接看題目。`,
+    path: TOPICS_PATH,
+    body,
+  })
+}
+
 export function indexPage(index: Index) {
   const years = [...new Set(index.papers.map((p) => p.year))].sort((a, b) => b - a)
   const body = `<nav class="crumb"><a href="{root}">${NAME}</a></nav>
 <h1>醫師一階歷屆試題（${years[years.length - 1]}–${years[0]} 年）</h1>
 <p>考選部醫師第一階段考試歷屆試題，每題都有正解，多數附 AI 詳解。想刷題、錯題複習、模擬考，到<a href="{root}">網站</a>上做。</p>
+<p><a href="{root}${TOPICS_PATH}">常考主題排行</a>：各科最常考哪些主題、藥物與病原。</p>
 ${years
   .map(
     (y) => `<section class="card"><h2>${y} 年</h2><ul class="list">

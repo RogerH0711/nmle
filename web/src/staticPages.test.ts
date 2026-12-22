@@ -1,7 +1,7 @@
 // SEO 靜態頁的 HTML。執行：npm test
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { paperPage, questionPage, questionPath, sitemap } from './staticPages.ts'
+import { paperPage, questionPage, questionPath, sitemap, topicsPage } from './staticPages.ts'
 import { SITE } from './site.ts'
 import type { ExamFile, Index, PaperInfo, Question } from './types.ts'
 
@@ -93,4 +93,16 @@ test('題目頁 JSON-LD：一題多解、送分題、沒有附圖和學科', () 
 test('考卷頁沒有 JSON-LD', () => {
   const file: ExamFile = { exam: { id: '113020_1', year: 113, session: 1, paper: '醫學(一)' }, problems: [], questions: [q(1)] }
   assert.equal(jsonLd(paperPage(file, paper, index)).length, 0)
+})
+
+test('常考排行頁：各科列出次主題，連到題庫的篩選；沒考過的不列', () => {
+  const t = {
+    years: [105, 115] as [number, number], sessions: 21, recentSessions: 6,
+    subtopics: [{ subject: 'anatomy', id: 'head_neck', name: '頭頸部', total: 42, recent: 18 }, { subject: 'anatomy', id: 'none', name: '沒考過', total: 0, recent: 0 }],
+    concepts: [{ name: 'ARB', query: '血管張力素受體阻斷劑', total: 7, recent: 4 }],
+  }
+  const html = topicsPage({ subjects: { anatomy: '解剖學', histology: '組織學' }, papers: [] }, t)
+  assert.ok(html.includes('href="../#/bank/all?s=anatomy&amp;t=head_neck">頭頸部</a></td><td class="num">2.0</td><td class="num">3.0</td><td class="num">42</td>'))
+  assert.ok(html.includes(`#/bank/all?q=${encodeURIComponent('血管張力素受體阻斷劑')}`))
+  assert.ok(!html.includes('沒考過') && !html.includes('組織學'))
 })

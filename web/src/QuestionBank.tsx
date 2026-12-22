@@ -7,6 +7,8 @@ import { ReportButton } from './Report'
 import { FavoriteButton, NoteEditor } from './MarkControls'
 import { useMarks } from './marksStore'
 import { subtopicName, subtopicOf, type SubtopicData } from './subtopics'
+import { TopicRanking } from './TopicRanking'
+import { SiteStat } from './SiteStat'
 import {
   bankHash, buildExpansions, expandTerms, fold, highlight, inScope, parseQuery, searchBank,
   type BankRoute, type Expansions,
@@ -109,7 +111,7 @@ export function QuestionBank(props: {
     .map(([t, ...alts]) => ({ term: t, alts: alts.map((a) => expansions?.labels.get(a) ?? a) }))
 
   const update = (patch: Partial<BankRoute>) => {
-    setRoute((r) => ({ ...r, number: null, ...patch }))
+    setRoute((r) => ({ ...r, number: null, ranking: false, ...patch }))
     setShown(PAGE)
   }
 
@@ -127,6 +129,18 @@ export function QuestionBank(props: {
 
   return (
     <section className="bank">
+      <div className="bank-tabs" role="group" aria-label="題庫的檢視">
+        <button className="ghost small" aria-pressed={!route.ranking} onClick={() => update({})}>
+          找題目
+        </button>
+        <button className="ghost small" aria-pressed={!!route.ranking} onClick={() => update({ ranking: true })}>
+          常考排行
+        </button>
+      </div>
+      {route.ranking ? (
+        <TopicRanking index={index} onPick={(to) => update({ scope: 'all', query: '', subject: 'all', topic: undefined, ...to })} />
+      ) : (
+        <>
       <div className="bank-filters">
         <input
           type="search"
@@ -250,6 +264,8 @@ export function QuestionBank(props: {
             : <>找不到符合的題目。{!withExplanations && terms.length > 0 && '可以勾「也搜詳解」，或換成英文、中文的另一種寫法再試試。'}</>}
         </p>
       )}
+        </>
+      )}
     </section>
   )
 }
@@ -317,6 +333,7 @@ function BankItem(props: {
             {q.free_point ? '本題官方一律給分。' : `正解：${q.answers.join('、')}`}
             {q.answer_note && !q.free_point && <span className="note">（{q.answer_note}）</span>}
           </p>
+          {!q.free_point && <SiteStat questionId={q.id} />}
           <div className="mark-row">
             <NoteEditor questionId={q.id} />
           </div>

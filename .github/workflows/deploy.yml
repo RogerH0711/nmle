@@ -63,7 +63,7 @@ jobs:
       - run: npm ci
         working-directory: web
 
-      # 含 TypeScript 型別檢查。VITE_BUILD 加在資料檔網址後面，每次部署都讓瀏覽器抓新的資料
+      # 含 TypeScript 型別檢查。VITE_BUILD 是回報、使用統計、錯誤訊息裡寫的版本
       - run: npm run build
         working-directory: web
         env:

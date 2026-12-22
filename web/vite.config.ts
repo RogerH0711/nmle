@@ -1,6 +1,8 @@
+import { fileURLToPath } from 'node:url'
 import { defineConfig, type Plugin } from 'vite'
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
+import { dataVersions } from './scripts/data-versions.ts'
 import { APP_CSP } from './src/csp.ts'
 import { SITE } from './src/site.ts'
 
@@ -17,10 +19,25 @@ const csp: Plugin = {
   transformIndexHtml: () => [{ tag: 'meta', attrs: { 'http-equiv': 'Content-Security-Policy', content: APP_CSP }, injectTo: 'head-prepend' }],
 }
 
+const DATA = fileURLToPath(new URL('../data', import.meta.url))
+
+// 資料檔存進快取前，先確認下載到的內容和網址的雜湊（?v=）一致；不一致就只用這一次，不存。
+// GitHub Pages 的 CDN 不看 ?v=（12/23 實測），剛部署完用新網址可能抓到舊檔案，存起來的話 60 天內都是舊的。
+// 這個函式會被轉成文字寫進 sw.js，不能用到外面的變數。
+const onlyMatchingContent = {
+  cacheWillUpdate: async ({ request, response }: { request: Request; response: Response }) => {
+    const v = new URL(request.url).searchParams.get('v')
+    if (response.status !== 200 || !v) return null
+    const digest = await crypto.subtle.digest('SHA-256', await response.clone().arrayBuffer())
+    const hex = Array.from(new Uint8Array(digest), (b) => b.toString(16).padStart(2, '0')).join('')
+    return v.length >= 10 && hex.startsWith(v) ? response : null
+  },
+}
+
 // 離線與加到主畫面（PWA）：service worker 和 web manifest。開發伺服器不啟用。做法見 docs/design.md「技術架構」的離線。
 // - 預先快取的只有網站程式（index.html、JS、CSS、圖示），不含題庫和美術（data/ 有 50 MB）。
-// - 題庫、台詞、立繪、音檔用到時才快取（CacheFirst）。這些檔案的網址帶著部署版本 ?v=（bank.ts 的 dataUrl），
-//   同一個網址的內容不會變；離線時跑的是快取裡那一版的程式，要的也是同一版的網址，所以對得上。
+// - 題庫、台詞、立繪、音檔用到時才快取（CacheFirst）。這些檔案的網址帶著內容雜湊 ?v=（bank.ts 的 dataUrl），
+//   同一個網址的內容不會變；部署新版後，沒改過的檔案網址不變，快取繼續能用（離線也是）。
 // - SEO 靜態頁（q/）、隱私權政策、Search Console 驗證檔不走 service worker，直接連網路。
 // - 新版部署後，打開網站時背景下載新的 service worker，裝好就自動重新整理（autoUpdate）。
 const pwa = VitePWA({
@@ -51,20 +68,22 @@ const pwa = VitePWA({
       {
         urlPattern: ({ url, sameOrigin }) => sameOrigin && url.pathname.endsWith('.json'),
         handler: 'CacheFirst',
-        options: { cacheName: 'nmle-data', expiration: { maxEntries: 200, maxAgeSeconds: 60 * 24 * 3600 } },
+        options: { cacheName: 'nmle-data', expiration: { maxEntries: 200, maxAgeSeconds: 60 * 24 * 3600 }, plugins: [onlyMatchingContent] },
       },
       {
         urlPattern: ({ url, sameOrigin }) => sameOrigin && /\.(webp|png|jpe?g|mp3)$/.test(url.pathname),
         handler: 'CacheFirst',
-        options: { cacheName: 'nmle-media', expiration: { maxEntries: 500, maxAgeSeconds: 60 * 24 * 3600 } },
+        options: { cacheName: 'nmle-media', expiration: { maxEntries: 500, maxAgeSeconds: 60 * 24 * 3600 }, plugins: [onlyMatchingContent] },
       },
     ],
   },
 })
 
 // 題庫 JSON 和圖片放在 repo 根目錄的 data/，直接當成靜態檔案一起部署
-export default defineConfig({
+export default defineConfig(({ command }) => ({
   plugins: [react(), site, csp, pwa],
+  // bank.ts 的 dataUrl 用；開發時檔案隨時會改，不算雜湊
+  define: { __DATA_VERSIONS__: JSON.stringify(command === 'build' ? dataVersions(DATA) : {}) },
   publicDir: '../data',
   base: './',
   build: {
@@ -78,4 +97,4 @@ export default defineConfig({
       },
     },
   },
-})
+}))

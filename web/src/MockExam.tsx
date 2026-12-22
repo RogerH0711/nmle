@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { User } from '@supabase/supabase-js'
 import type { ExamFile, Index, Letter, Question } from './types'
-import { imageUrl, loadPaper, paperLabel } from './bank'
+import { dataUrl, loadPaper, paperLabel } from './bank'
 import {
   deadline, firstAttempts, formatClock, isMockCorrect, MIN_RANKED_MINUTES, MOCK_MINUTES, PASS_SCORE, scoreMock, tooQuick,
   type MockRecord, type MockSession,
@@ -241,7 +241,7 @@ export function MockRunner(props: {
         </div>
         <p className="stem">{q.stem}</p>
         {q.images.map((src) => (
-          <img key={src} className="figure" src={imageUrl(src)} alt={`第 ${q.number} 題附圖`} />
+          <img key={src} className="figure" src={dataUrl(src)} alt={`第 ${q.number} 題附圖`} />
         ))}
         <ol className="options">
           {q.options.map((text, i) => (

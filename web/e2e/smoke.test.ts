@@ -14,12 +14,14 @@ import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { preview, type PreviewServer } from 'vite'
 import { chromium, type Browser, type BrowserContext, type Page } from 'playwright'
+import { contentHash } from '../scripts/data-versions.ts'
 
 const PORT = 4174
 const SITE = `http://localhost:${PORT}/`
 let server: PreviewServer
 let browser: Browser
 const problems: string[] = [] // 所有頁面的 CSP 違規、未處理的例外和原生對話框，最後一起檢查
+const dataRequests = new Set<string>() // 所有頁面讀過的資料檔網址，最後檢查版本
 
 before(async () => {
   server = await preview({ root: fileURLToPath(new URL('..', import.meta.url)), preview: { port: PORT, strictPort: true }, logLevel: 'warn' })
@@ -49,6 +51,10 @@ async function open(ctx: BrowserContext): Promise<Page> {
   const page = await ctx.newPage()
   page.on('console', (m) => {
     if (m.type() === 'error' && /Content Security Policy|Refused to/.test(m.text())) problems.push(`CSP：${m.text()}`)
+  })
+  page.on('request', (r) => {
+    const url = r.url()
+    if (url.startsWith(SITE) && /\.(json|webp|png|jpe?g|mp3)(\?|$)/.test(url) && !url.includes('/icons/')) dataRequests.add(url)
   })
   page.on('pageerror', (e) => problems.push(`例外：${e.message}`))
   // 原生的 confirm／alert／prompt 在 App 內建的瀏覽器可能被擋，網站一律用 ConfirmDialog.tsx
@@ -184,6 +190,21 @@ test('離線：打開過的網站重新整理還能作答', async () => {
   await ctx.close()
 })
 
+test('資料檔快取：內容和網址的雜湊一致才存，剛部署完抓到的舊檔案不會留下來', async () => {
+  const ctx = await newContext()
+  const page = await open(ctx)
+  await page.evaluate(() => navigator.serviceWorker.ready)
+  await page.reload()
+  await page.waitForFunction(() => !!navigator.serviceWorker.controller)
+  const good = `gifts.json?v=${contentHash(readFileSync(new URL('../../data/gifts.json', import.meta.url)))}`
+  const stale = 'gifts.json?v=0123456789' // 網址是別的版本，伺服器卻回傳目前的內容
+  const status = await page.evaluate((urls) => Promise.all(urls.map((u) => fetch(u).then((r) => r.status))), [stale, good])
+  assert.deepEqual(status, [200, 200], '內容不一致時這一次還是能用')
+  await page.waitForFunction((u) => caches.match(new URL(u, location.href).href).then((r) => !!r), good) // 存進快取是背景進行的
+  assert.equal(await page.evaluate((u) => caches.match(new URL(u, location.href).href).then((r) => !!r), stale), false)
+  await ctx.close()
+})
+
 test('收藏、筆記；圖書館的不確定清單再答一次就移出', async () => {
   const marks = (page: Page) => page.evaluate(() => JSON.parse(localStorage.getItem('nmle.marks.v1.anon') ?? '{}'))
   const ctx = await newContext()
@@ -274,6 +295,16 @@ test('確認對話框：模擬考的開始與交卷；Esc、返回鍵等於取�
   await dialog.getByRole('button', { name: '交卷' }).click()
   await bar.waitFor({ state: 'detached' })
   await ctx.close()
+})
+
+test('資料檔網址都帶著檔案內容的雜湊', () => {
+  assert.ok(dataRequests.size >= 10, `只看到 ${dataRequests.size} 個資料檔`)
+  const wrong = [...dataRequests].filter((url) => {
+    const { pathname, searchParams } = new URL(url)
+    if (searchParams.get('v') === '0123456789') return false // 上面快取測試故意用的
+    return searchParams.get('v') !== contentHash(readFileSync(new URL(`../../data${pathname}`, import.meta.url)))
+  })
+  assert.deepEqual(wrong, [])
 })
 
 test('所有頁面沒有 CSP 違規、沒有未處理的例外、沒有原生對話框', () => {

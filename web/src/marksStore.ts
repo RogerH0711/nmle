@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from 'react'
+import { reportError } from './errorReport'
 import { fetchAllPages, supabase } from './supabase'
 import { mergeMarks, setMark, type Mark, type MarkPatch, type Marks } from './marks'
 
@@ -129,6 +130,7 @@ export async function syncMarks() {
     )
     setState({ marks, error: null })
   } catch (e) {
+    reportError('sync', e)
     if (state.owner === owner) setState({ error: String(e) })
   }
 }

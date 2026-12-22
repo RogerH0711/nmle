@@ -2,7 +2,7 @@
 //
 // - 鍵名含 user id：作答、模擬考、送禮、服裝、收藏與筆記（answers.ts、mockStore.ts、giftStore.ts、outfits.ts、marksStore.ts）。
 // - 裝置上的進度：沒有 user id，但記著這個人做過什麼。刪除帳號時一起清掉，隱私權政策寫的是「這台裝置上這個帳號的紀錄也會一起清掉」。
-// - 其他是設定（角色模式、選項打亂、聲音、看過說明、裝置代碼、使用統計、還沒送出的回報），留著。
+// - 其他是設定（角色模式、選項打亂、聲音、看過說明、裝置代碼、使用統計、還沒送出的回報和錯誤），留著。
 
 export const DEVICE_PROGRESS_KEYS = [
   'nmle.run.v2', // App.tsx：目前這一回合的題目和作答

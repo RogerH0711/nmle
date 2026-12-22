@@ -7,7 +7,7 @@ import { APP_CSP, STATIC_PAGE_CSP, SUPABASE_ORIGIN, TURNSTILE_ORIGIN } from './c
 const src = (file: string) => readFileSync(new URL(file, import.meta.url), 'utf-8')
 
 test('CSP 的 Supabase、Turnstile 網址和程式裡用的一樣（換專案時兩邊都要改）', () => {
-  assert.ok(src('./supabase.ts').includes(`'${SUPABASE_ORIGIN}'`), 'supabase.ts 的 SUPABASE_URL 和 csp.ts 不一致')
+  assert.ok(src('./supabaseConfig.ts').includes(`'${SUPABASE_ORIGIN}'`), 'supabaseConfig.ts 的 SUPABASE_URL 和 csp.ts 不一致')
   assert.ok(src('./turnstile.ts').includes(`${TURNSTILE_ORIGIN}/`), 'turnstile.ts 的 script 網址和 csp.ts 不一致')
 })
 

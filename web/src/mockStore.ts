@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from 'react'
+import { reportError } from './errorReport'
 import { fetchAllPages, supabase } from './supabase'
 import type { MockRecord, MockSession } from './mock'
 import { mergeRecords } from './merge'
@@ -123,6 +124,7 @@ export async function syncMocks() {
     const done = new Set(pending.map((r) => r.id))
     setState({ records: state.records.map((r) => (done.has(r.id) ? { ...r, synced: true } : r)) })
   } catch (e) {
+    reportError('sync', e)
     if (state.owner === owner) setState({ error: String(e) })
   }
 }

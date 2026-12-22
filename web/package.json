@@ -10,6 +10,7 @@
     "test": "node --test \"src/**/*.test.ts\"",
     "lint": "oxlint --deny-warnings src scripts e2e",
     "topics": "node scripts/topics.ts",
+    "stack": "node scripts/stack.ts",
     "typecheck": "tsc -p tsconfig.test.json --noEmit",
     "e2e": "node --test --test-concurrency=1 \"e2e/*.test.ts\""
   },

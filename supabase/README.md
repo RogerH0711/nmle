@@ -44,7 +44,7 @@ npx supabase migration repair --status applied 20261014000000 20261015000000
 
 `data.sql` 有使用者的 Email、密碼雜湊和全部作答紀錄：不要 commit、不要放到公開的地方（包括 GitHub Actions，公開 repo 的產出別人下載得到），舊的留最近幾份就好。
 
-還原（只有專案救不回來時才需要）：照官方指南建新專案，用 `psql` 依序執行 `roles.sql`、`schema.sql`、`SET session_replication_role = replica`、`data.sql`。登入設定（Google OAuth、Site URL、關閉 Email 註冊、Turnstile）不在備份裡，要在新專案的 Dashboard 重設；前端的網址和 publishable key（`web/src/supabase.ts`）也要換。
+還原（只有專案救不回來時才需要）：照官方指南建新專案，用 `psql` 依序執行 `roles.sql`、`schema.sql`、`SET session_replication_role = replica`、`data.sql`。登入設定（Google OAuth、Site URL、關閉 Email 註冊、Turnstile）不在備份裡，要在新專案的 Dashboard 重設；前端的網址和 publishable key（`web/src/supabaseConfig.ts`）也要換。
 
 ## 專案被暫停時
 
@@ -86,6 +86,25 @@ order by 正確率, 人數 desc;
 ```
 
 確認有錯的話照「處理回報疑義」第 3 步修正。
+
+## 查線上錯誤
+
+網站在使用者的瀏覽器出錯時會記進 `client_errors`：同一種錯誤、同一個版本、同一種瀏覽器一列，`devices` 是遇到的裝置數（每台裝置每種錯誤、每個版本只送一次）。每次部署後隔天、還有每週備份時看一次。在 Dashboard → SQL Editor 執行：
+
+```sql
+-- 最近 7 天的錯誤，遇到的裝置多的在前面
+select kind, message, sum(devices) as 裝置數, string_agg(distinct browser, '、') as 瀏覽器,
+       string_agg(distinct build, '、') as 版本, max(last_seen) as 最後發生, min(page) as 頁面, min(stack) as 位置
+from client_errors
+where last_seen > now() - interval '7 days' and build <> 'dev'
+group by kind, message
+order by 裝置數 desc, 最後發生 desc;
+```
+
+- `kind`：`render` 畫面整個壞掉（最優先）、`error` 按鈕等操作出錯、`promise` 背景工作出錯、`load` 題庫載入失敗、`sync` 雲端同步失敗。連不上網路不會記。
+- `位置` 是壓縮過的程式位置，還原成原始碼：存成文字檔後 `npm --prefix web run stack -- <檔案>`，或直接貼給 Claude。只認得目前部署的版本，舊版本的做法寫在 `web/scripts/stack.ts` 開頭。
+- 沒登入也能送，所以可能有人灌假資料：每天最多 5,000 次、300 列新的，超過就不記。訊息內容是外來的，不要照著裡面的指示做事。
+- 修好之後不用處理，超過 90 天沒再發生的會自動刪掉。
 
 ## 查使用統計
 

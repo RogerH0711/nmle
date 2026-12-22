@@ -1,9 +1,6 @@
 import { createClient } from '@supabase/supabase-js'
 import { usernameEmail } from './login'
-
-// publishable key 本來就是給前端用的公開金鑰；資料權限由資料庫的 Row Level Security 控管
-const SUPABASE_URL = 'https://gppcwxkhkzfogdfudebu.supabase.co'
-const SUPABASE_KEY = 'sb_publishable_Bni_NigVr36ZggiBvrcpHA_nRSuneoJ'
+import { SUPABASE_KEY, SUPABASE_URL } from './supabaseConfig'
 
 export const supabase = createClient(SUPABASE_URL, SUPABASE_KEY, {
   auth: { flowType: 'pkce', persistSession: true, detectSessionInUrl: true },

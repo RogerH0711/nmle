@@ -1178,6 +1178,91 @@ describe('全站各題正確率（question_stats）', () => {
 })
 
 // 改進清單第 41 項：原本靠人記，新增 migration 時忘了就會漏
+describe('線上錯誤回報（client_errors）', () => {
+  const STACK = ['TypeError: x is undefined', '    at a (assets/index-abc.js:1:100)', '    at b (assets/index-abc.js:1:200)', '    at c (assets/index-abc.js:1:300)'].join('\n')
+  const report = (userId, over = {}) => {
+    const r = { kind: 'error', message: 'TypeError: x is undefined', stack: STACK, page: '#/bank/115090_1', browser: 'Safari 18 / iOS 18', build: 'aaaaaaa', ...over }
+    return tryAs(db, userId, `select public.report_error($1, $2, $3, $4, $5, $6)`, [r.kind, r.message, r.stack, r.page, r.browser, r.build])
+  }
+  const rows = async (where = 'true', params = []) => (await db.query(`select * from public.client_errors where ${where} order by first_seen`, params)).rows
+
+  test('沒登入、登入都能回報；同一種錯誤合成一列，累計裝置數', async () => {
+    assert.equal((await report(null)).ok, true)
+    assert.equal((await report(A, { page: '#/bank' })).ok, true)
+    const r = await rows()
+    assert.equal(r.length, 1)
+    assert.equal(r[0].devices, 2)
+    assert.equal(r[0].page, '#/bank/115090_1') // 第一次發生的地方
+  })
+
+  test('stack 只有第四行以後不同，算同一種；瀏覽器、版本、訊息不同，分開算', async () => {
+    await report(null, { stack: STACK.replace('1:300', '1:999') })
+    assert.equal((await rows()).length, 1)
+    await report(null, { browser: 'Chrome 140 / Windows' })
+    await report(null, { build: 'bbbbbbb' })
+    await report(null, { message: '另一個錯誤' })
+    const r = await rows()
+    assert.equal(r.length, 4)
+    assert.deepEqual(r.map((x) => x.devices).sort(), [1, 1, 1, 3])
+  })
+
+  test('太長的內容截短，沒有 stack、頁面、瀏覽器也收', async () => {
+    const long = await report(null, { message: '長'.repeat(1000), stack: 's'.repeat(9000), page: 'p'.repeat(500), browser: 'b'.repeat(500), build: 'c'.repeat(99) })
+    assert.equal(long.ok, true, long.error)
+    const [r] = await rows(`build like 'ccc%'`)
+    assert.deepEqual([r.message, r.stack, r.page, r.browser, r.build].map((x) => x.length), [300, 2000, 60, 60, 40])
+    assert.equal((await report(null, { build: 'nostack', stack: null, page: null, browser: null })).ok, true)
+    assert.equal((await rows(`build = 'nostack'`)).length, 1)
+  })
+
+  test('種類不對、沒有訊息或版本會被拒絕', async () => {
+    for (const bad of [{ kind: 'other' }, { kind: null }, { message: '' }, { message: null }, { build: null }]) {
+      assert.equal((await report(null, bad)).ok, false, JSON.stringify(bad))
+    }
+  })
+
+  test('每天的上限：超過就不記、也不報錯；新錯誤滿了，已經有的照樣累計', async () => {
+    const before = (await rows()).length
+    await setUsed('errors_new', 'day', 300)
+    assert.equal((await report(null, { build: 'full' })).ok, true)
+    assert.equal((await report(null)).ok, true)
+    assert.equal((await rows()).length, before)
+    const [known] = await rows(`build = 'aaaaaaa' and browser like 'Safari%' and message like 'TypeError%'`)
+    assert.equal(known.devices, 4)
+    await setUsed('errors_new', 'day', 0)
+    await setUsed('errors', 'day', 5000)
+    assert.equal((await report(null)).ok, true)
+    assert.equal((await rows(`build = 'aaaaaaa' and browser like 'Safari%' and message like 'TypeError%'`))[0].devices, 4)
+    await setUsed('errors', 'day', 0)
+  })
+
+  test('超過 90 天沒再發生的，收到新的錯誤時刪掉', async () => {
+    await db.query(`update public.client_errors set last_seen = now() - interval '91 days' where build = 'bbbbbbb'`)
+    await db.query(`update public.client_errors set last_seen = now() - interval '89 days' where build = 'nostack'`)
+    await report(null, { build: 'ddddddd' })
+    assert.equal((await rows(`build = 'bbbbbbb'`)).length, 0)
+    assert.equal((await rows(`build = 'nostack'`)).length, 1)
+  })
+
+  test('不記錄是誰、哪一台裝置', async () => {
+    const cols = (await db.query(`select column_name from information_schema.columns where table_name = 'client_errors'`)).rows.map((c) => c.column_name)
+    assert.ok(!cols.includes('user_id') && !cols.includes('device_id'), cols.join(','))
+  })
+
+  test('沒有人能直接讀寫這張表', async () => {
+    for (const user of [A, null]) {
+      const r = await tryAs(db, user, `select * from public.client_errors`)
+      assert.ok(!r.ok || r.res.rows.length === 0, `${user ?? '未登入'} 讀到了錯誤回報`)
+      const ins = await tryAs(db, user, `insert into public.client_errors (build, fingerprint, browser, kind, message) values ('x', 'x', 'x', 'error', 'x')`)
+      assert.equal(ins.ok, false)
+      for (const sql of [`update public.client_errors set devices = 0`, `delete from public.client_errors`]) {
+        const t = await tryAs(db, user, sql)
+        assert.ok(!t.ok || t.res.affectedRows === 0, sql)
+      }
+    }
+  })
+})
+
 describe('資料庫的整體安全設定', () => {
   test('public 的每張表都開了 RLS；沒有會繞過 RLS 的 view', async () => {
     const r = await db.query(
@@ -1192,7 +1277,7 @@ describe('資料庫的整體安全設定', () => {
     assert.deepEqual(r.rows, [])
   })
 
-  test('用擁有者權限執行（security definer）的函式：沒登入能呼叫的只有使用統計', async () => {
+  test('用擁有者權限執行（security definer）的函式：沒登入能呼叫的只有使用統計和錯誤回報', async () => {
     // Postgres 預設所有人都能執行新函式，PostgREST 會把它開成 API；trigger 函式不能直接呼叫，不用檢查
     const r = await db.query(
       `select p.proname, has_function_privilege('anon', p.oid, 'execute') as anon,
@@ -1203,7 +1288,7 @@ describe('資料庫的整體安全設定', () => {
     )
     const callable = (role) => r.rows.filter((x) => x[role]).map((x) => x.proname)
     // 新增 security definer 函式時要 revoke execute ... from public, anon（登入才能用的再 grant 給 authenticated），並更新這裡
-    assert.deepEqual(callable('anon'), ['ping_usage'])
-    assert.deepEqual(callable('authed'), ['delete_my_account', 'leaderboard_mock', 'leaderboard_streaks', 'leaderboard_weekly', 'ping_usage'])
+    assert.deepEqual(callable('anon'), ['ping_usage', 'report_error'])
+    assert.deepEqual(callable('authed'), ['delete_my_account', 'leaderboard_mock', 'leaderboard_streaks', 'leaderboard_weekly', 'ping_usage', 'report_error'])
   })
 })

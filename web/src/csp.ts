@@ -3,7 +3,7 @@
 // build 時由 vite.config.ts 加進 index.html（開發伺服器會插入 inline script 和 HMR 的 websocket，加了會被擋）。
 // 新增外部服務時要加進來，否則會被瀏覽器擋下（主控台會出現 Content Security Policy 的錯誤）。
 
-export const SUPABASE_ORIGIN = 'https://gppcwxkhkzfogdfudebu.supabase.co' // supabase.ts
+export const SUPABASE_ORIGIN = 'https://gppcwxkhkzfogdfudebu.supabase.co' // supabaseConfig.ts
 export const TURNSTILE_ORIGIN = 'https://challenges.cloudflare.com' // turnstile.ts：登入的真人驗證
 
 export const APP_CSP = [

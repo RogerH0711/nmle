@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { User } from '@supabase/supabase-js'
 import type { ExamFile, Index, Letter, Question } from './types'
 import { dataUrl, loadIndex, loadPaper, loadQuestions, paperLabel, paperOf } from './bank'
+import { reportError } from './errorReport'
 import { useSubtopics } from './subtopics'
 import { recordAnswer, recordAnswers, switchUser, useAnswers } from './answers'
 import { dayOf, localDate, reviewStates, reviewSummary } from './review'
@@ -265,7 +266,10 @@ export default function App() {
         if (saved && saved.queue.length) void startRun(idx, saved)
         else if (idx.papers[0]) void openPaper(idx, idx.papers[0].id)
       })
-      .catch(() => setError('題庫載入失敗'))
+      .catch((e) => {
+        setError('題庫載入失敗')
+        reportError('load', e)
+      })
   }, [startRun, openPaper])
 
   useEffect(() => {
@@ -568,11 +572,15 @@ export default function App() {
   const neededIds = session ? session.questions : mockRecord?.questions // 隨機組卷：題目散在很多份考卷
   useEffect(() => {
     if (!index || !neededPaper) return
+    const failed = (e: unknown) => {
+      setError('考卷載入失敗')
+      reportError('load', e)
+    }
     if (neededIds) {
       loadQuestions(index, neededIds)
         .then((map) => setQuestions((prev) => new Map([...prev, ...map])))
-        .catch(() => setError('考卷載入失敗'))
-    } else loadPaper(index, neededPaper).then(mergePaper).catch(() => setError('考卷載入失敗'))
+        .catch(failed)
+    } else loadPaper(index, neededPaper).then(mergePaper).catch(failed)
   }, [index, neededPaper, neededIds])
 
   const updateSession = (s: MockSession | null) => {

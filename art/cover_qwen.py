@@ -1445,7 +1445,10 @@ def cmd_unify(args):
             n, lab, st, _ = cv2.connectedComponentsWithStats((fa < 0.6).astype(np.uint8), connectivity=4)
             small = np.isin(lab, [i for i in range(1, n) if st[i, cv2.CC_STAT_AREA] < 3000]).astype(np.uint8)
             solid = np.maximum(fa, cv2.dilate(small, np.ones((7, 7), np.uint8)))
-            edge_ul = np.clip(solid - np.roll(np.roll(solid, k, axis=0), k, axis=1), 0, 1)
+            # 左上方的鄰居超出畫面時用邊緣的值。之前用 np.roll，畫面右緣的透明繞到左緣，
+            # 靜澄貼著畫面左緣的頭髮、白袍被當成輪廓加了光，變成一條淡色直帶（12/23）
+            shifted = np.pad(solid, ((k, 0), (k, 0)), mode="edge")[:H, :W]
+            edge_ul = np.clip(solid - shifted, 0, 1)
             rim = blur(edge_ul, k / 2) * fa * gate * u["rim"]
             frgb = screen(frgb, SUN * rim[..., None])
             # light wrap：邊緣一圈吃到身後的背景色

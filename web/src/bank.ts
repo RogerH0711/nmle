@@ -3,12 +3,18 @@ import type { ExamFile, Index, PaperInfo, Question } from './types'
 const BASE = import.meta.env.BASE_URL
 const papers = new Map<string, Promise<ExamFile>>()
 
-// 部署時的 commit（GitHub Actions 帶入 VITE_BUILD）。資料檔網址加上它，每次部署都會抓新的：
-// GitHub Pages 讓瀏覽器快取每個檔案 10 分鐘，不加的話剛部署完可能新程式配到舊的題庫或角色設定。
+// 部署時的 commit（GitHub Actions 帶入 VITE_BUILD），寫在回報、使用統計和錯誤訊息裡，知道是哪一版
 export const BUILD = (import.meta.env.VITE_BUILD as string | undefined)?.slice(0, 7) ?? 'dev'
 
-/** 資料檔網址（相對於網站根目錄），加上版本號 */
-export const dataUrl = (path: string) => `${BASE}${path}?v=${BUILD}`
+// data/ 每個檔案的內容雜湊，build 時由 vite.config.ts 填入；開發伺服器是空的
+declare const __DATA_VERSIONS__: Record<string, string>
+const VERSIONS = __DATA_VERSIONS__
+
+/**
+ * 資料檔網址（相對於網站根目錄），加上內容雜湊：檔案有改才換網址，沒改的部署後不用重新下載。
+ * 不加的話，GitHub Pages 讓瀏覽器快取每個檔案 10 分鐘，剛部署完可能新程式配到舊的題庫或角色設定。
+ */
+export const dataUrl = (path: string) => `${BASE}${path}?v=${VERSIONS[path] ?? BUILD}`
 
 export function loadIndex(): Promise<Index> {
   return fetch(dataUrl('index.json')).then((r) => {
@@ -43,8 +49,6 @@ export async function loadQuestions(index: Index, ids: string[]): Promise<Map<st
   const files = await Promise.all(paperIds.map((id) => loadPaper(index, id)))
   return new Map(files.flatMap((f) => f.questions.map((q) => [q.id, q] as const)))
 }
-
-export const imageUrl = (path: string) => `${BASE}${path}`
 
 /** 115 年第 2 次 醫學(一) */
 export const paperLabel = (p: PaperInfo) => `${p.year} 年${p.session ? `第 ${p.session} 次` : ''} ${p.paper}`

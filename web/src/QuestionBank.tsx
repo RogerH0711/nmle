@@ -1,6 +1,6 @@
 import { useDeferredValue, useEffect, useMemo, useState } from 'react'
 import type { Index, Letter, Question } from './types'
-import { dataUrl, imageUrl, loadPaper, paperLabel } from './bank'
+import { dataUrl, loadPaper, paperLabel } from './bank'
 import { loadExplanationTexts } from './explanations'
 import { ExplanationPanel } from './ExplanationPanel'
 import { ReportButton } from './Report'
@@ -297,7 +297,7 @@ function BankItem(props: {
         <Marked text={q.stem} terms={terms} />
       </p>
       {q.images.map((src) => (
-        <img key={src} className="figure" src={imageUrl(src)} alt={`第 ${q.number} 題附圖`} loading="lazy" />
+        <img key={src} className="figure" src={dataUrl(src)} alt={`第 ${q.number} 題附圖`} loading="lazy" />
       ))}
 
       <ol className="bank-options">

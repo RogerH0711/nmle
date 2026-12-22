@@ -1,5 +1,5 @@
 import type { Index, Letter, Question } from './types'
-import { dataUrl, imageUrl } from './bank'
+import { dataUrl } from './bank'
 import { subtopicName, subtopicOf, useSubtopics } from './subtopics'
 import { ExplanationPanel } from './ExplanationPanel'
 import { AskAi } from './AskAi'
@@ -64,7 +64,7 @@ export function QuestionCard(props: {
 
       <p className="stem">{q.stem}</p>
       {q.images.map((src) => (
-        <img key={src} className="figure" src={imageUrl(src)} alt={`第 ${q.number} 題附圖`} />
+        <img key={src} className="figure" src={dataUrl(src)} alt={`第 ${q.number} 題附圖`} />
       ))}
 
       <ol className="options">

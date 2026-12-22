@@ -1,6 +1,6 @@
 # 醫師一階刷題 galgame：目前狀態與待辦
 
-最後更新：2026-11-20
+最後更新：2026-12-23
 
 開工只讀這份。各功能怎麼做、為什麼這樣決定、過去的回饋都在 `docs/design.md`（需要時查對應段落）；角色與台詞在 `characters.md`。
 
@@ -27,7 +27,7 @@
 
 ## 待辦
 
-**全面檢查（11/16，`reports/improvement-review.md`）**：49 項建議，照報告的「處理順序」做，狀態記在報告開頭的表。11/16 完成第一到第三組：多分頁合併、返回鍵、備份與搬家、按鈕對比、圖示與 PWA（離線）、ErrorBoundary、對話框焦點（細節在 `docs/design.md`「技術架構」），以及 oxlint、測試檔型別檢查、e2e 進 CI、App.tsx 拆出四個元件和 `run.ts`。11/20 做了第四組的不確定清單、收藏、筆記（圖書館的三個清單，雲端同步，第 25、26 項）和次主題（第 27 項，83 個，`docs/subtopics.md`；35B 分類 4,199 題、抽查約 96% 正確），11/20 已 commit、部署、`db:push`。11/20 Roger 手機實測：返回鍵會回到地圖、可以加到主畫面。
+**全面檢查（11/16，`reports/improvement-review.md`）**：49 項建議，照報告的「處理順序」做，狀態記在報告開頭的表。11/16 完成第一到第三組：多分頁合併、返回鍵、備份與搬家、按鈕對比、圖示與 PWA（離線）、ErrorBoundary、對話框焦點（細節在 `docs/design.md`「技術架構」），以及 oxlint、測試檔型別檢查、e2e 進 CI、App.tsx 拆出四個元件和 `run.ts`。11/20 做了第四組的不確定清單、收藏、筆記（圖書館的三個清單，雲端同步，第 25、26 項）和次主題（第 27 項，83 個，`docs/subtopics.md`；35B 分類 4,199 題、抽查約 96% 正確），11/20 已 commit、部署、`db:push`。11/20 Roger 手機實測：返回鍵會回到地圖、可以加到主畫面。12/23 做了第 18 項：資料檔網址改用內容雜湊，部署後只重新下載有改的檔案，題目附圖也補上版本（還沒 commit）。
 
 **Claude（依序）**
 
@@ -39,15 +39,14 @@
    3. ~~SEO 靜態頁~~（10/25 完成，build 時產生 `q/` 底下 2,424 頁與 `sitemap.xml`）。10/25 Roger 已在 Search Console 驗證（`data/google329b5f494802031d.html`，不能刪）、提交 sitemap、要求總覽頁建立索引，等收錄；幾天後 sitemap 還是「無法擷取」再查。10/25 每題頁加了 schema.org JSON-LD（`Quiz` + 選擇題 `Question`，含正解）；Google 的 Education Q&A 只收 Flashcard、不支援中文，目前不會有複合式搜尋結果（理由見 `docs/design.md`「公開與作品集」的 SEO）。
    4. ~~同義詞與上位概念~~（11/06 完成，搜「抗生素」找得到 gentamicin；`data/search/`，做法見 `docs/design.md`「題庫瀏覽與搜尋」）。分類表是 Claude 手整理的，11/06 Roger 看過。
 4. 依朋友回饋調整好感度門檻（`web/src/affection.ts` 的 `GOALS`，等有實際升階速度的資料；10/25 Roger：之後再說）；書籤賺法與禮物價格也一起看（`shop.ts` 的 `EARN`、`data/gifts.json`）。
-5. ~~封面重畫~~（12/23 定案，電腦版、手機版都換上 `data/`；push 之後才會上線）。
+5. ~~封面重畫~~（12/23 定案並上線，線上檔案和 repo 一致）。
 6. 劇情 CG：要先用定稿立繪訓練每位學姊的 LoRA（10/22 Roger：之後再做，A100 的運算單元剩不多）。
-7. **105–109 年詳解**：11/26 生成完、11/27 匯出（`docs/design.md`「105–109 年」）。次主題重分完，71 題變動逐題核對，明顯分錯的 22 題寫進 `pipeline/subtopic_overrides.json`（`docs/subtopics.md`）。剩下：名詞判斷（`terms.py judge`，本機約 60 小時，等 Roger 決定怎麼跑），判斷完 `collect --results local` 再重新匯出這 18 份。
-8. 名詞判斷改用已修正的擷取規則（10/22 改好 `terms.py`）：不單獨重跑。10/25 算過新規則多抓出 393 組名詞（202 題，部分是舊名詞加上英數前綴），27B 在 3070 上估要 1–1.5 天（沒有 A100 了）；效益小，等生成 105–109 年的詳解時一起跑（11/20 題目已解析好，詳解還沒生成）。
+7. **105–109 年詳解**：11/26 生成完、11/27 匯出（`docs/design.md`「105–109 年」）。次主題重分完，71 題變動逐題核對，明顯分錯的 22 題寫進 `pipeline/subtopic_overrides.json`（`docs/subtopics.md`）。剩下：名詞判斷（`terms.py judge`，本機約 60 小時，等 Roger 決定怎麼跑），判斷完 `collect --results local` 再重新匯出這 18 份。110–115 年用新的擷取規則多抓出 393 組名詞（202 題），不單獨重跑，要跑就一起（3070 上另加 1–1.5 天）。
 
 **Roger**
 
-- 11/20 `db:push` 完成：`question_marks`（收藏與筆記）和 105–109 年的正解 seed。這次前端先部署、資料庫後推（migration 和前端兩邊相容，中間只是同步失敗、作答不判分）。推之前發現 Supabase 專案因為 7 天沒活動被暫停，網站的登入、同步、排行榜停了一段時間；恢復步驟寫在 `supabase/README.md`「專案被暫停時」。預防：Roger 決定加排程，`.github/workflows/keepalive.yml` 每天三次查一次資料庫（官方文件的判定方式與限制寫在該檔開頭）；push 之後要到 Actions 手動跑一次確認。
-- 線上資料備份（11/20 做好 `npm run db:backup`）：詳解批次跑完後開 Docker Desktop 跑第一次，之後每週一次、`db:push` 有新 migration 之前也跑（`supabase/README.md`「備份線上資料」）。
+- Supabase 保活排程（`.github/workflows/keepalive.yml`，11/20 專案被暫停過一次後加的）：到 12/23 跑了 59 次全部成功，最長間隔約 29 小時。再被暫停時的恢復步驟在 `supabase/README.md`「專案被暫停時」。
+- **線上資料備份還沒跑過**（12/23 看家裡 Windows 沒有 `~/nmle-backups`；詳解批次已跑完，不用再等）：開 Docker Desktop 跑 `npm run db:backup`，之後每週一次、`db:push` 有新 migration 之前也跑（`supabase/README.md`「備份線上資料」）。
 - 10/25 改版通知已發；台詞改版、音檔做完再發一次。
 - 看過五位學姊的劇本、調整語氣（10/25：之後再說）。
 

@@ -381,7 +381,14 @@ Supabase（登入、進度、排行榜）← GitHub Pages 做不到的部分
 - 離線與加到主畫面（11/16，`vite-plugin-pwa`，設定在 `web/vite.config.ts`）：service worker 預先快取網站程式（index.html、JS、CSS、圖示，約 680 KB），題庫、台詞、立繪、音檔用到時才快取（CacheFirst，最多 200／500 個檔案、60 天）。資料檔的網址帶內容雜湊 `?v=`，同一網址內容不變；部署新版後沒改過的檔案繼續用快取（見上面「資料檔版本」）。SEO 靜態頁、`privacy.html`、Search Console 驗證檔、sitemap 不走 service worker。新版部署後打開網站時背景下載新版，裝好自動重新整理（`registerType: 'autoUpdate'`）。註冊程式是外部的 `registerSW.js`（inline 會被 CSP 擋）。**出問題的緊急處理**：`VitePWA` 加 `selfDestroying: true` 再部署，service worker 會自己移除。圖示由 `art/icons.py` 產生（`data/icons/`）。
 - 對話框（11/16，`web/src/dialog.ts`）：商店、說明、登入、訊息、能力值、稱呼、劇情清單共用 `useDialog`：打開時焦點移到對話框本體（不直接跳到輸入框，免得手機彈出鍵盤）、Tab 只在對話框裡循環（含 Turnstile 的 iframe）、Esc 只關最上面那個、關掉後焦點回到原本的按鈕。沒有改用原生 `<dialog>`：它的 top layer 會蓋過現有的 z-index 疊放（訊息通知、劇情），要整套重排 CSS。劇情畫面維持自己的鍵盤處理。
 - 確認與通知（11/20，`web/src/ConfirmDialog.tsx`）：取代 `window.confirm／alert／prompt`，因為 Dcard、LINE 這類 App 內建的瀏覽器可能擋掉原生對話框（刪除帳號要輸入「刪除」的 prompt 會變成永遠刪不掉）。`await ask({...})` 回傳有沒有按確定，`tell()` 是只有「知道了」的通知；`<ConfirmHost />` 掛在 `main.tsx`，同時只有一個請求。Esc、點外面、手機返回鍵都等於取消；刪除這類動作用紅色按鈕，可以要求先輸入一段文字。原生 confirm 開著時整頁的 JavaScript 是停住的，換成網頁裡的對話框後要自己處理：作答和模擬考的全頁快捷鍵看 `dialogOpen()`，對話框開著時不作用；模擬考畫面關掉（時間到自動交卷）時 `dismiss()` 關掉還開著的「確定要交卷嗎」。e2e 把任何原生對話框都當成失敗。
-- 畫面出錯（11/16，`web/src/ErrorBoundary.tsx`）：render 丟出例外時顯示說明、重新整理按鈕和可複製的錯誤訊息（版本、網址、瀏覽器、stack），不再整頁白屏。線上錯誤還沒有回報管道（要的話比照 `ping_usage` 做有上限的 RPC，見 `reports/improvement-review.md` 第 7 項）。
+- 畫面出錯（11/16，`web/src/ErrorBoundary.tsx`）：render 丟出例外時顯示說明、重新整理按鈕和可複製的錯誤訊息（版本、網址、瀏覽器、stack），不再整頁白屏。錯誤會自動回報，見下一項。
+- 線上錯誤回報（12/23，`web/src/errorReport.ts`、`errorRules.ts`、migration `20261223120000_client_errors.sql`）：網站在使用者的瀏覽器出錯時，Roger 在 Dashboard 看得到（查法見 `supabase/README.md`「查線上錯誤」）。
+  - 收五種：畫面壞掉（ErrorBoundary）、全域的 `error` 和 `unhandledrejection`、題庫載入失敗、雲端同步失敗。後兩種原本只在使用者的畫面上顯示，同步壞掉時沒人會說。
+  - 不送：連不上網路、取消的請求、瀏覽器擋自動播放，以及 stack 裡沒有我們 `assets/` 的錯誤（擴充功能、App 內建瀏覽器塞進來的 script）。
+  - 資料庫一種錯誤 × 版本 × 瀏覽器一列，累計裝置數，不是每次發生存一筆：表不會被同一個錯誤塞滿，也不用存裝置代碼。前端每台裝置每種錯誤、每個版本只送一次，所以次數就是裝置數（送出後還沒收到回應就關掉的會多算一次）。
+  - 送出前遮掉網址參數、Email、權杖、id；瀏覽器只送名稱和主要版本。直接用 `fetch`、不經過 supabase-js，不會帶登入身分，而且 `main.tsx` 第一個載入，後面的程式一載入就出錯也接得到。因此專案網址和 key 搬到 `supabaseConfig.ts`（`keepalive.yml` 也讀這個檔）。
+  - 部署時附上 source map（只有打開開發者工具才下載，service worker 不預先存），`npm --prefix web run stack` 把壓縮過的位置還原成原始碼。用本機重建的舊版本也對得回去：重建的 JS 和線上只差資料檔的雜湊，位置一樣。
+  - 不接 Sentry 這類第三方：要多一個外部服務、改 CSP 和隱私權政策，目前的量用不到。
 - 次主題（11/20，`docs/subtopics.md`、`pipeline/subtopics.json`、`pipeline/explain/classify.py`、`web/src/subtopics.ts`）：學科底下再分 83 個次主題，由本機 `qwen3.5:35b-a3b` 逐題分類，匯出成 `data/subtopics.json`（每份考卷一個陣列，約 50 KB）。能力值面板每科可以展開看次主題的正確率（最近 30 題、寫滿 5 題才有）並「刷 20 題」（沒寫過的優先），「最需要加強」多列最弱的次主題；題庫選了學科後可以再選次主題（網址 `t=`）；題目的學科標籤後面加次主題。沒有 `data/subtopics.json` 時這些都不顯示。題庫抽檢會檢查分類表和匯出一致、每題都有分類。
 - 收藏、不確定、筆記（11/20，`web/src/marks.ts`、`marksStore.ts`、`MarkControls.tsx`、`Library.tsx`，`20261120000000_question_marks.sql`）：
   - 題目右上角 ☆ 收藏；作答後可以寫筆記（只有自己看得到，2,000 字以內）；答對但其實是猜的，按「加入不確定清單」（答錯、送分題不顯示這個按鈕，答錯本來就會進錯題複習）。
@@ -423,6 +430,7 @@ Supabase（登入、進度、排行榜）← GitHub Pages 做不到的部分
 | 角色進度 | 不存，由作答紀錄、模擬考紀錄和送禮紀錄推算；看過哪些劇情存在瀏覽器 | 好感度階段、下一階進度 |
 | 模擬考成績 | Supabase `mock_exams`（已建） | 使用者、考卷、開始與交卷時間、每題選的答案；分數不存，依正解現算 |
 | 使用統計 | Supabase `usage_daily`（已建） | 隨機裝置代碼、日期、當天作答題數、角色模式、登入與否、網站版本；不含個人資料 |
+| 線上錯誤 | Supabase `client_errors`（12/23） | 種類、訊息、程式位置、頁面、網站版本、瀏覽器名稱、裝置數；不含帳號和裝置代碼 |
 | 收藏、不確定、筆記 | Supabase `question_marks`（11/20） | 使用者、題目、收藏、不確定、筆記、改的時間；每人每題一列，改的時間新的贏 |
 | 送禮紀錄 | Supabase `gifts`（已建） | 使用者、學姊、禮物、當時的價格與好感度階段、台詞 id、送禮時間；書籤餘額不存，由作答紀錄推算 |
 

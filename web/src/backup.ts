@@ -2,7 +2,7 @@
 // 為什麼需要：localStorage 綁網址，網站搬到新網域、換瀏覽器、清除瀏覽器資料時，沒登入的人的紀錄就不見了；
 // 帳號密碼註冊的人忘記密碼也找不回來。
 //
-// - 只匯出 nmle. 開頭的鍵。不帶登入權杖（sb- 開頭）、裝置代碼和使用統計（匯入後會變成兩台裝置共用同一個代碼）、
+// - 只匯出 nmle. 開頭的鍵。不帶登入權杖（sb- 開頭）、裝置代碼和使用統計（匯入後會變成兩台裝置共用同一個代碼）、還沒送出的錯誤回報、
 //   增量同步的游標（匯入後讓它重新完整同步一次比較保險）。
 // - 匯入是合併，不是覆蓋：作答、模擬考、送禮依 id 合併（重複匯入不會重複計算），看過的劇情、回報過的題目取聯集，
 //   訊息依 key 合併，收藏與筆記每題取比較新的；其他（設定、目前這一回合）只在這台裝置還沒有時才補上。
@@ -22,7 +22,7 @@ export interface Backup {
   data: Record<string, string> // localStorage 的鍵 → 原本存的字串
 }
 
-const EXCLUDED = ['nmle.device.v1', 'nmle.usage.v1']
+const EXCLUDED = ['nmle.device.v1', 'nmle.usage.v1', 'nmle.errors.v1']
 const EXCLUDED_PREFIX = ['nmle.answers.cursor.']
 
 export function exportable(key: string) {

@@ -87,6 +87,8 @@ export default defineConfig(({ command }) => ({
   publicDir: '../data',
   base: './',
   build: {
+    // 線上錯誤回報的位置靠它還原成原始碼（scripts/stack.ts）。repo 本來就公開；只有打開開發者工具才會下載
+    sourcemap: true,
     rollupOptions: {
       output: {
         // 套件和網站程式分開打包：套件很少更新，部署新版時瀏覽器可以沿用快取，只重新下載網站程式

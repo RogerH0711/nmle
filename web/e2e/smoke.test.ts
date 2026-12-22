@@ -8,6 +8,7 @@
 // Supabase 和 Turnstile 的請求全部擋掉：測的是沒登入的使用情境，不碰線上資料庫。
 import { after, before, test } from 'node:test'
 import assert from 'node:assert/strict'
+import { execFileSync } from 'node:child_process'
 import { mkdtempSync, readFileSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
@@ -34,8 +35,11 @@ after(async () => {
 })
 
 /** 新的瀏覽器環境（乾淨的 localStorage、沒有 service worker）。characterMode：角色模式；預設關掉，直接是題目畫面 */
-async function newContext({ characterMode = false, mobile = false } = {}): Promise<BrowserContext> {
-  const ctx = await browser.newContext(mobile ? { viewport: { width: 390, height: 844 } } : {})
+async function newContext({ characterMode = false, mobile = false, serviceWorkers = true } = {}): Promise<BrowserContext> {
+  const ctx = await browser.newContext({
+    ...(mobile ? { viewport: { width: 390, height: 844 } } : {}),
+    serviceWorkers: serviceWorkers ? 'allow' : 'block', // 要攔截資料檔的測試關掉：service worker 發的請求攔不到
+  })
   await ctx.route(/supabase\.co|challenges\.cloudflare\.com/, (r) => r.abort())
   await ctx.addInitScript((mode: boolean) => {
     if (location.protocol === 'about:') return
@@ -47,7 +51,7 @@ async function newContext({ characterMode = false, mobile = false } = {}): Promi
   return ctx
 }
 
-async function open(ctx: BrowserContext): Promise<Page> {
+async function open(ctx: BrowserContext, path = ''): Promise<Page> {
   const page = await ctx.newPage()
   page.on('console', (m) => {
     if (m.type() === 'error' && /Content Security Policy|Refused to/.test(m.text())) problems.push(`CSP：${m.text()}`)
@@ -62,7 +66,7 @@ async function open(ctx: BrowserContext): Promise<Page> {
     problems.push(`原生對話框：${d.message()}`)
     void d.dismiss()
   })
-  await page.goto(SITE)
+  await page.goto(SITE + path)
   return page
 }
 
@@ -385,6 +389,68 @@ test('首頁的 HTML 不跑程式也有用途說明和隱私權政策連結', as
     const href = await page.getByRole('link', { name }).getAttribute('href')
     assert.equal((await ctx.request.get(new URL(href!, SITE).href)).status(), 200, name)
   }
+  await ctx.close()
+})
+
+interface ErrorReport {
+  kind: string
+  message: string
+  stack: string
+}
+
+/** 讓錯誤回報送得出去，收下來檢查（不會真的送到線上） */
+async function catchReports(ctx: BrowserContext) {
+  const sent: { body: ErrorReport; headers: Record<string, string> }[] = []
+  await ctx.route('**/rest/v1/rpc/report_error', async (r) => {
+    sent.push({ body: r.request().postDataJSON() as ErrorReport, headers: await r.request().allHeaders() })
+    await r.fulfill({ status: 204, headers: { 'access-control-allow-origin': '*' } })
+  })
+  return sent
+}
+
+const pendingErrors = (page: Page) =>
+  page.evaluate(() => (JSON.parse(localStorage.getItem('nmle.errors.v1') ?? '{"pending":[]}') as { pending: unknown[] }).pending.length)
+
+test('線上錯誤回報：送不出去先留著，下次打開再送；同一個錯誤只送一次', async () => {
+  const ctx = await newContext({ serviceWorkers: false })
+  await ctx.route('**/index.json?*', (r) => r.fulfill({ status: 500, body: '' }))
+  const page = await open(ctx)
+  await page.getByText('題庫載入失敗').waitFor()
+  assert.equal(await pendingErrors(page), 1) // Supabase 的請求被擋掉，留在瀏覽器
+
+  const sent = await catchReports(ctx)
+  await page.reload()
+  await page.waitForFunction(() => localStorage.getItem('nmle.errors.v1')?.includes('"pending":[]'))
+  await page.getByText('題庫載入失敗').waitFor() // 又遇到同一個錯誤
+  await page.reload()
+  await page.getByText('題庫載入失敗').waitFor()
+  assert.equal(await pendingErrors(page), 0)
+  assert.equal(sent.length, 1)
+
+  const { body, headers } = sent[0]
+  assert.deepEqual(Object.keys(body).sort(), ['browser', 'build', 'kind', 'message', 'page', 'stack'])
+  assert.equal(body.kind, 'load')
+  assert.equal(body.message, 'index.json 500')
+  assert.equal(headers.authorization, undefined) // 不帶登入身分
+
+  // 壓縮過的位置還原得回原始碼
+  const web = fileURLToPath(new URL('..', import.meta.url))
+  const original = execFileSync(process.execPath, ['scripts/stack.ts', '--dist', 'dist'], { cwd: web, input: body.stack, encoding: 'utf-8' })
+  assert.match(original, /src\/bank\.ts:\d+:\d+/, `${body.stack}\n→\n${original}`)
+  await ctx.close()
+})
+
+test('畫面整個壞掉：顯示說明，並回報是哪裡壞的', async () => {
+  const ctx = await newContext({ serviceWorkers: false })
+  const sent = await catchReports(ctx)
+  await ctx.route('**/index.json?*', (r) => r.fulfill({ json: {} })) // 格式不對的題庫清單，畫面會讀不到考卷
+  const page = await open(ctx, '?code=secret#/bank/115090_1?q=heart')
+  await page.getByRole('heading', { name: '畫面出錯了' }).waitFor()
+  assert.match(await page.getByLabel('錯誤訊息').inputValue(), /網址：http:\/\/localhost:\d+\/#\/bank\/115090_1\n/) // 看得出是哪個畫面，不含參數和搜尋字
+  await page.waitForFunction(() => localStorage.getItem('nmle.errors.v1')?.includes('"pending":[]'))
+  const crash = sent.find((s) => s.body.kind === 'render')
+  assert.ok(crash, JSON.stringify(sent.map((s) => s.body)))
+  assert.match(crash.body.stack, /\n--\n/) // 後半是元件的位置
   await ctx.close()
 })
 

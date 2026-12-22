@@ -24,13 +24,13 @@ jobs:
       # 網址和 publishable key 跟前端讀同一個檔案，換專案時不用改這裡
       - uses: actions/checkout@v7
         with:
-          sparse-checkout: web/src/supabase.ts
+          sparse-checkout: web/src/supabaseConfig.ts
           sparse-checkout-cone-mode: false
 
       - name: 查詢資料庫
         run: |
-          url=$(grep -oE "https://[a-z0-9]+\.supabase\.co" web/src/supabase.ts | head -1)
-          key=$(grep -oE "sb_publishable_[A-Za-z0-9_-]+" web/src/supabase.ts | head -1)
+          url=$(grep -oE "https://[a-z0-9]+\.supabase\.co" web/src/supabaseConfig.ts | head -1)
+          key=$(grep -oE "sb_publishable_[A-Za-z0-9_-]+" web/src/supabaseConfig.ts | head -1)
           # 專案剛恢復時 API 要一兩分鐘才讀得到資料表，失敗就隔 30 秒再試，共 3 次
           for i in 1 2 3; do
             code=$(curl -s -o body.txt -w '%{http_code}' --max-time 30 -H "apikey: $key" "$url/rest/v1/profiles?select=*&limit=1" || true)

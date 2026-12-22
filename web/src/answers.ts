@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from 'react'
+import { reportError } from './errorReport'
 import { fetchAllPages, supabase } from './supabase'
 import { countAnswers } from './usage'
 import {
@@ -173,6 +174,7 @@ export async function syncNow() {
     await pushPending()
     if (state.owner === owner) setState({ status: 'synced' })
   } catch (e) {
+    reportError('sync', e)
     if (state.owner === owner) setState({ status: navigator.onLine ? 'error' : 'offline', error: String(e) })
   }
 }
@@ -242,6 +244,7 @@ function schedulePush() {
       await pushPending()
       if (state.owner === owner) setState({ status: 'synced' })
     } catch (e) {
+      reportError('sync', e)
       if (state.owner === owner) setState({ status: navigator.onLine ? 'error' : 'offline', error: String(e) })
     }
   }, PUSH_DELAY_MS)

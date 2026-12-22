@@ -2,6 +2,7 @@
 // localStorage 每個網站約 5 MB，原本存成 JSON 一筆約 130 字，3–4 萬筆就滿了，滿了之後新的作答會默默存不進去。
 // v2 一筆一行、欄位用逗號分開、時間存成 36 進位的毫秒數，一筆約 65 字，容量多一倍。
 import type { Letter } from './types'
+import { timeOf } from './review.ts'
 
 export interface StoredAnswer {
   id: string
@@ -15,7 +16,7 @@ export interface StoredAnswer {
 /** 一筆一行：id,題目 id,選的答案,對錯,作答時間,是否已同步 */
 export function encodeAnswers(records: StoredAnswer[]): string {
   return records
-    .map((r) => [r.id, r.question_id, r.picked, r.correct ? 1 : 0, Date.parse(r.answered_at).toString(36), r.synced ? 1 : 0].join(','))
+    .map((r) => [r.id, r.question_id, r.picked, r.correct ? 1 : 0, timeOf(r).toString(36), r.synced ? 1 : 0].join(','))
     .join('\n')
 }
 

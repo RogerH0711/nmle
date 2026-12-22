@@ -1,6 +1,6 @@
 import type { AnswerRecord } from './answers'
 import type { SubjectMap } from './affection'
-import { localDate } from './review.ts'
+import { dayOf, localDate } from './review.ts'
 import { mergeByKey } from './merge.ts'
 
 // 學姊傳訊息：打開網站時依作答紀錄判斷，用聊天訊息的樣子提醒（見 docs/design.md「遊戲介面方向」第 4 點）。
@@ -58,7 +58,7 @@ function topOwner<C extends Who>(characters: C[], counts: Map<string, number>) {
 export function streakDays(records: Pick<AnswerRecord, 'answered_at'>[], today = localDate()) {
   const perDay = new Map<string, number>()
   for (const r of records) {
-    const d = localDate(new Date(r.answered_at))
+    const d = dayOf(r)
     perDay.set(d, (perDay.get(d) ?? 0) + 1)
   }
   const [y, m, d] = ymd(today)
@@ -84,7 +84,7 @@ export function messageEvents<C extends Who>(input: {
   // 久沒上線：最後一次作答的日期離今天超過 comebackDays 天
   const last = records.reduce<AnswerRecord | null>((m, r) => (!m || r.answered_at > m.answered_at ? r : m), null)
   if (last) {
-    const lastDay = localDate(new Date(last.answered_at))
+    const lastDay = dayOf(last)
     const gap = daysBetween(lastDay, today)
     if (gap > comebackDays) {
       const c = ownerOf(characters, subjects.of(last.question_id)) ?? characters[0]
@@ -113,7 +113,7 @@ export function messageEvents<C extends Who>(input: {
   if (STREAK_MILESTONES.includes(days)) {
     const counts = new Map<string, number>()
     for (const r of records) {
-      if (localDate(new Date(r.answered_at)) !== today) continue
+      if (dayOf(r) !== today) continue
       const s = subjects.of(r.question_id)
       if (s) counts.set(s, (counts.get(s) ?? 0) + 1)
     }

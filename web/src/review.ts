@@ -19,6 +19,35 @@ export function localDate(d: Date = new Date()) {
   return `${y}-${m}-${day}`
 }
 
+type Timed = Pick<AnswerRecord, 'answered_at'>
+
+// 每次作答都會從全部紀錄重算好感度、錯題複習、書籤，解析日期是其中最慢的部分。
+// 紀錄只增不改，所以每筆的時間和本地日期只算一次，跟著紀錄物件記住（物件不用了，記住的也會一起釋放）。
+const whenCache = new WeakMap<Timed, { time: number; day: string }>()
+
+function when(r: Timed) {
+  let w = whenCache.get(r)
+  if (!w) {
+    const d = new Date(r.answered_at)
+    w = { time: d.getTime(), day: localDate(d) }
+    whenCache.set(r, w)
+  }
+  return w
+}
+
+/** 作答時間（毫秒） */
+export const timeOf = (r: Timed) => when(r).time
+/** 作答那天的本地日期 YYYY-MM-DD */
+export const dayOf = (r: Timed) => when(r).day
+
+/** 依作答時間由舊到新。紀錄平常就是照時間存的，已經排好就直接回傳原本的陣列，呼叫的人不要改它 */
+export function byTime<T extends Timed>(records: T[]): T[] {
+  for (let i = 1; i < records.length; i++) {
+    if (timeOf(records[i - 1]) > timeOf(records[i])) return [...records].sort((a, b) => timeOf(a) - timeOf(b))
+  }
+  return records
+}
+
 function addDays(date: string, days: number) {
   const [y, m, d] = date.split('-').map(Number)
   return localDate(new Date(y, m - 1, d + days))
@@ -27,9 +56,8 @@ function addDays(date: string, days: number) {
 // onPass：到期後按時答對（往後移一格或攻略完成）時呼叫，好感度用來算複習完成次數
 function walk(records: AnswerRecord[], onPass?: (r: AnswerRecord) => void): Map<string, ReviewState> {
   const states = new Map<string, ReviewState>()
-  const sorted = [...records].sort((a, b) => new Date(a.answered_at).getTime() - new Date(b.answered_at).getTime())
-  for (const r of sorted) {
-    const day = localDate(new Date(r.answered_at))
+  for (const r of byTime(records)) {
+    const day = dayOf(r)
     const s = states.get(r.question_id)
     if (!r.correct) {
       states.set(r.question_id, { box: 0, due: addDays(day, INTERVALS[0]), done: false })

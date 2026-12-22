@@ -46,7 +46,7 @@ test('書籤：錯題按時複習答對、一天寫滿 10 題都有', () => {
 test('餘額：賺到的減掉送出去的禮物價格', () => {
   const records = Array.from({ length: 30 }, (_, i) => rec(i + 1, true, at('2026-10-14', i)))
   const earned = earnings(records).total
-  assert.equal(balance(records, [{ price: 20 }, { price: 60 }]), earned - 80)
+  assert.equal(balance(earnings(records), [{ price: 20 }, { price: 60 }]), earned - 80)
 })
 
 test('一天只能送同一位學姊一次，別的學姊不受影響', () => {
@@ -62,7 +62,7 @@ test('買服裝：書籤照扣，但不加心意點數（好感度只靠讀書�
     { character_id: 'fei', gift_id: 'cake', stage: 0, price: 60 },
     { character_id: 'fei', gift_id: 'fei_dress', stage: 0, price: 600 }, // 服裝 id 不在 gifts.json
   ]
-  assert.equal(balance(records, gifts), earnings(records).total - 660)
+  assert.equal(balance(earnings(records), gifts), earnings(records).total - 660)
   assert.deepEqual(giftPoints(catalog, gifts, 'fei'), [{ stage: 0, points: 2 }])
   assert.deepEqual(gifts.filter((g) => isGiftRecord(catalog, g)).map((g) => g.gift_id), ['cake'])
 })

@@ -1,5 +1,6 @@
 import type { AnswerRecord } from './answers'
 import { dailyFirsts, type SubjectMap } from './affection.ts'
+import { byTime } from './review.ts'
 
 // 狀態面板的「能力值」：各科最近的正確率。和好感度一樣，完全由作答紀錄推算，不另外存。
 // 同一題同一天只算第一次，重做錯題不會把能力值刷高。
@@ -17,15 +18,12 @@ export interface Ability {
   change: number | null // 和再之前 RECENT 題比，正確率變化（百分點），不夠比時是 null
 }
 
-const time = (iso: string) => new Date(iso).getTime()
-
 const rateOf = (rs: AnswerRecord[]) =>
   rs.length >= MIN_ANSWERS ? Math.round((rs.filter((r) => r.correct).length / rs.length) * 100) : null
 
 export function abilities(subjects: string[], records: AnswerRecord[], map: SubjectMap): Ability[] {
   const bySubject = new Map<string, AnswerRecord[]>(subjects.map((s) => [s, []]))
-  const sorted = [...records].sort((a, b) => time(a.answered_at) - time(b.answered_at))
-  for (const r of dailyFirsts(sorted)) bySubject.get(map.of(r.question_id) ?? '')?.push(r)
+  for (const r of dailyFirsts(byTime(records))) bySubject.get(map.of(r.question_id) ?? '')?.push(r)
 
   return subjects.map((subject) => {
     const rs = bySubject.get(subject)!

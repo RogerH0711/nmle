@@ -1,7 +1,7 @@
 // 錯題複習（Leitner box）的推算規則。執行：npm test（Node 24 可以直接跑 TypeScript）
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { reviewStates, reviewSummary } from './review.ts'
+import { byTime, dayOf, reviewStates, reviewSummary } from './review.ts'
 
 let seq = 0
 const at = (day: string) => new Date(`${day}T10:00:00`).toISOString() // 本地時間上午 10 點
@@ -78,4 +78,16 @@ test('統計：今天到期的排前面，拖最久的最先複習', () => {
   assert.deepEqual(sum.due, ['b', 'a'])
   assert.equal(sum.waiting, 1)
   assert.equal(sum.done, 0)
+})
+
+test('byTime：已經照時間排好就回傳原本的陣列；沒排好才排序，不改到原本的', () => {
+  const a = rec('q1', '2026-10-14', true)
+  const b = rec('q2', '2026-10-15', true)
+  const c = rec('q3', '2026-10-15', true) // 和 b 同時間，保持原本的先後
+  const sorted = [a, b, c]
+  assert.equal(byTime(sorted), sorted)
+  const mixed = [b, c, a]
+  assert.deepEqual(byTime(mixed).map((r) => r.question_id), ['q1', 'q2', 'q3'])
+  assert.deepEqual(mixed.map((r) => r.question_id), ['q2', 'q3', 'q1'])
+  assert.equal(dayOf(a), '2026-10-14')
 })

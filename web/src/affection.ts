@@ -1,7 +1,7 @@
 import type { AnswerRecord } from './answers'
 import type { MockRecord } from './mock'
 import type { PaperInfo } from './types'
-import { localDate, reviewPasses } from './review.ts'
+import { byTime, dayOf, reviewPasses, timeOf } from './review.ts'
 import { GIFT_BONUS, giftBonus } from './shop.ts'
 
 // 好感度：和錯題複習一樣，完全由作答紀錄與模擬考紀錄推算，不另外存。
@@ -69,7 +69,7 @@ const time = (iso: string) => new Date(iso).getTime()
 export function dailyFirsts(records: AnswerRecord[]): AnswerRecord[] {
   const seen = new Set<string>()
   return records.filter((r) => {
-    const key = `${r.question_id}|${localDate(new Date(r.answered_at))}`
+    const key = `${r.question_id}|${dayOf(r)}`
     if (seen.has(key)) return false
     seen.add(key)
     return true
@@ -83,9 +83,7 @@ export function affection(
   map: SubjectMap,
   gifts: { stage: number; points: number }[] = [], // 送給她的禮物：送的時候的階段、心意點數（shop.ts 的 giftPoints）
 ): Affection {
-  const mine = records
-    .filter((r) => subjects.includes(map.of(r.question_id) ?? ''))
-    .sort((a, b) => time(a.answered_at) - time(b.answered_at))
+  const mine = byTime(records.filter((r) => subjects.includes(map.of(r.question_id) ?? '')))
 
   // 1 熟識
   const correct = new Set(mine.filter((r) => r.correct).map((r) => r.question_id)).size
@@ -115,7 +113,7 @@ export function affection(
     if (!total) continue
     tookMock = true
     const at = time(m.submitted_at)
-    const right = mine.filter((r) => r.correct && time(r.answered_at) === at && r.question_id.startsWith(m.paper_id + '_')).length
+    const right = mine.filter((r) => r.correct && timeOf(r) === at && r.question_id.startsWith(m.paper_id + '_')).length
     mockRate = Math.max(mockRate, (right / total) * 100)
   }
 
@@ -162,7 +160,7 @@ export function rival<C extends { id: string; subjects: string[] }>(
   min = 20,
 ): C | undefined {
   const counts = new Map<C, number>()
-  const sorted = [...records].sort((a, b) => time(b.answered_at) - time(a.answered_at))
+  const sorted = [...records].sort((a, b) => timeOf(b) - timeOf(a))
   for (const r of sorted) {
     const s = map.of(r.question_id)
     if (!s) continue

@@ -4,7 +4,7 @@ import type { ExamFile, Index, Letter, Question } from './types'
 import { dataUrl, loadIndex, loadPaper, loadQuestions, paperLabel, paperOf } from './bank'
 import { useSubtopics } from './subtopics'
 import { recordAnswer, recordAnswers, switchUser, useAnswers } from './answers'
-import { localDate, reviewStates, reviewSummary } from './review'
+import { dayOf, localDate, reviewStates, reviewSummary } from './review'
 import { getDisplayName, setDisplayName, supabase } from './supabase'
 import { LoginDialog } from './LoginDialog'
 import { Leaderboard } from './Leaderboard'
@@ -289,11 +289,13 @@ export default function App() {
   }
 
   const review = useMemo(() => reviewSummary(reviewStates(answers.records)), [answers.records])
+  const today = localDate()
+  const answeredToday = useMemo(() => answers.records.filter((r) => dayOf(r) === today).length, [answers.records, today])
 
   // ---------- 禮物 ----------
   // 書籤由作答紀錄推算，減掉送出去的禮物就是餘額（shop.ts）
   const earned = useMemo(() => earningsOf(answers.records), [answers.records])
-  const wallet = useMemo(() => balanceOf(answers.records, gifts.records), [answers.records, gifts.records])
+  const wallet = useMemo(() => balanceOf(earned, gifts.records), [earned, gifts.records])
 
   const giveGift = (c: Character, g: Gift) => {
     const stage = stageOf(c)
@@ -685,8 +687,6 @@ export default function App() {
   // 角色模式的首頁：校園地圖
   // 看排行榜、模擬考、題庫時不算在地圖上（稱呼對話框和訊息通知只在地圖上跳出）
   const showMap = characterMode && characters.length > 0 && onMap && view === 'quiz'
-  const today = localDate()
-  const answeredToday = answers.records.filter((r) => localDate(new Date(r.answered_at)) === today).length
   // 地圖下方的「繼續」：上次寫到一半的回合
   const runPaper = index.papers.find((p) => p.id === run.paperId)
   const runLabel =

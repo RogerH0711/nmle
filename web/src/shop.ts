@@ -1,7 +1,7 @@
 import type { AnswerRecord } from './answers'
 import type { Line } from './characters'
 import { eligible } from './lineRules.ts'
-import { localDate, reviewPasses } from './review.ts'
+import { dayOf, localDate, reviewPasses } from './review.ts'
 import { STREAK_MIN_DAILY } from './messages.ts'
 
 // 禮物商店（docs/design.md「獎勵與商店」）：
@@ -61,7 +61,7 @@ export function earnings(records: AnswerRecord[]): Earnings {
   const passes = reviewPasses(records).length
   const perDay = new Map<string, number>()
   for (const r of records) {
-    const d = localDate(new Date(r.answered_at))
+    const d = dayOf(r)
     perDay.set(d, (perDay.get(d) ?? 0) + 1)
   }
   const studyDays = [...perDay.values()].filter((n) => n >= STREAK_MIN_DAILY).length
@@ -74,8 +74,8 @@ export function earnings(records: AnswerRecord[]): Earnings {
 }
 
 /** 餘額。另一台裝置送的禮物先同步上來、作答紀錄還沒到時可能是負的，畫面上顯示 0 */
-export function balance(records: AnswerRecord[], gifts: Pick<GiftRecord, 'price'>[]) {
-  return earnings(records).total - gifts.reduce((sum, g) => sum + g.price, 0)
+export function balance(earned: Pick<Earnings, 'total'>, gifts: Pick<GiftRecord, 'price'>[]) {
+  return earned.total - gifts.reduce((sum, g) => sum + g.price, 0)
 }
 
 export const isLiked = (catalog: GiftCatalog, characterId: string, giftId: string) =>

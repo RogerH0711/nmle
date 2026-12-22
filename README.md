@@ -94,7 +94,7 @@ flowchart TD
 不用追蹤 Cookie 或分析工具。使用統計只記隨機的裝置代碼和每天作答題數，連不回帳號。排行榜的預設暱稱不是真名。使用者可以自己刪除帳號與所有雲端紀錄。詳見[隱私權政策與使用條款](https://rogerh0711.github.io/nmle/privacy.html)。
 
 **載入速度**
-React 與 Supabase 套件分開打包，部署新版時瀏覽器沿用套件快取。資料檔網址帶上部署的 commit，避免新程式配到快取裡的舊資料。校園地圖依螢幕寬度只載入橫式或直式其中一張。
+React 與 Supabase 套件分開打包，部署新版時瀏覽器沿用套件快取。資料檔網址帶上檔案內容的雜湊，部署新版時只重新下載有改的檔案，也不會讓新程式配到快取裡的舊資料。校園地圖依螢幕寬度只載入橫式或直式其中一張。
 
 ## 專案結構
 
@@ -104,7 +104,7 @@ React 與 Supabase 套件分開打包，部署新版時瀏覽器沿用套件快�
 | `data/` | 網站的靜態資料：題庫、角色、台詞、劇情、立繪、詳解（Vite 的 `publicDir`） |
 | `supabase/` | migration、正解 seed、PGlite 資料庫測試 |
 | `pipeline/` | Python：解析考選部 PDF（`build_exam.py`）、AI 詳解（`explain/`） |
-| `art/` | Colab 立繪與背景 notebook |
+| `art/` | 立繪、背景、封面、BGM、配音的生成工具（用途見 `art/README.md`） |
 | `docs/design.md` | 設計與決策紀錄 |
 
 ## 開發

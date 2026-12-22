@@ -4,6 +4,7 @@
 import { useEffect, useState } from 'react'
 import type { AnswerRecord } from './answers'
 import { dailyFirsts } from './affection.ts'
+import { byTime } from './review.ts'
 
 export interface SubtopicData {
   model: string
@@ -62,8 +63,7 @@ export function subtopicAbilities(
     })
   }
   const mine = new Map<string, AnswerRecord[]>(list.map((s) => [s.id, []]))
-  const sorted = [...records].sort((a, b) => Date.parse(a.answered_at) - Date.parse(b.answered_at))
-  for (const r of dailyFirsts(sorted)) {
+  for (const r of dailyFirsts(byTime(records))) {
     if (subjectOf(r.question_id) !== subject) continue
     mine.get(subtopicOf(data, r.question_id) ?? '')?.push(r)
   }

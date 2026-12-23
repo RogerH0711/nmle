@@ -90,7 +90,7 @@ export async function submitReport(questionId: string, reason: ReportReason, not
     ...pending,
     {
       id: crypto.randomUUID(),
-      device_id: deviceId(),
+      device_id: deviceId('report'),
       question_id: questionId,
       reason,
       note: note.trim().slice(0, NOTE_MAX) || null,
@@ -114,7 +114,11 @@ export function flushReports(): Promise<boolean> {
         if (!navigator.onLine) return false
         const { owner, ...r } = pending[0]
         const user = await currentUserId()
-        const { error } = await supabase.from('reports').insert({ ...r, user_id: owner && owner === user ? user : null })
+        const { error } = await supabase.from('reports').insert({
+          ...r,
+          device_id: deviceId('report'), // 舊版存著還沒送的，用的是和使用統計相同的代碼
+          user_id: owner && owner === user ? user : null,
+        })
         // 23xxx：同一個 id 已經送過（重送），或資料不合法；42501：權限不符。這些重送也沒用，從佇列拿掉，
         // 免得卡住後面的回報。回報太頻繁（觸發器擋下）或網路錯誤就留著，之後再送
         if (error && !error.code?.startsWith('23') && error.code !== '42501') return false

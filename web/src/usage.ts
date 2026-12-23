@@ -49,7 +49,7 @@ async function send() {
   rollOver()
   try {
     await supabase.rpc('ping_usage', {
-      device: deviceId(),
+      device: deviceId('usage'),
       answered: Math.min(today.answered, 5000),
       character_mode: context.characterMode,
       signed_in: context.signedIn,

@@ -6,7 +6,7 @@ import type { Scene } from './stories'
 // 重看開場：稱呼、聲音、說明、標題畫面「看過了」的紀錄
 const OPENING_KEYS = ['nmle.player.v1', 'nmle.audio.v1', 'nmle.guide.seen.v1', 'nmle.title.seen.v1']
 // 全部從頭時保留的：裝置代碼（匿名使用統計用，換新的會被當成另一個人）
-const KEEP_KEYS = ['nmle.device.v1']
+const KEEP_KEYS = ['nmle.device.v1', 'nmle.device.report.v1']
 
 /** 清掉本機紀錄後重新整理。只動這個網址（localhost）的 localStorage，正式網站的紀錄在另一個網址，不受影響 */
 function reset(all: boolean) {

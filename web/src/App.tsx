@@ -56,6 +56,7 @@ import { QuestionCard } from './QuestionCard'
 import { Summary } from './Summary'
 import { GoalDialog, GoalStatus } from './GoalDialog'
 import { daysLeft, goalLines, loadGoal, saveGoal } from './goal'
+import { MoveNotice } from './MoveNotice'
 import { ShareDialog } from './ShareDialog'
 import type { ShareCard } from './shareCard'
 
@@ -730,7 +731,14 @@ export default function App() {
 
   // 開頭畫面蓋在最前面，題庫在後面照常載入（點開始時通常已經載好）
   if (titleOpen) return <TitleScreen onStart={closeTitle} />
-  if (error) return <div className="center">{error}</div>
+  if (error)
+    return (
+      <div className="app">
+        {/* 搬家後舊網站讀不到沒存過的檔案，會停在這裡，公告也要看得到 */}
+        <MoveNotice signedIn={!!user} />
+        <div className="center">{error}</div>
+      </div>
+    )
   if (!index || !run) return <div className="center">載入中…</div>
 
   const paperQuestions = run.paperId ? [...questions.values()].filter((q) => q.id.startsWith(run.paperId + '_')) : []
@@ -877,6 +885,7 @@ export default function App() {
           />
         </div>
       </header>
+      <MoveNotice signedIn={!!user} onLogin={() => setLoginOpen(true)} />
 
       {view === 'leaderboard' ? (
         <Leaderboard user={user} index={index} onLogin={() => setLoginOpen(true)} onClose={() => setView('quiz')} />

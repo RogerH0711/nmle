@@ -567,6 +567,24 @@ describe('回報疑義', () => {
   })
 })
 
+describe('回報疑義和使用統計的裝置代碼分開', () => {
+  test('migration 把已經有的回報換成新的亂數，其他內容不變，和使用統計對不起來', async () => {
+    const shared = 'edededed-0000-4000-8000-000000000001'
+    const id = 'edededed-0000-4000-8000-0000000000aa'
+    await db.query(`insert into public.usage_daily (device_id, day, character_mode, signed_in) values ($1, current_date, true, true)`, [shared])
+    await db.query(`insert into public.reports (id, user_id, device_id, question_id, reason, note) values ($1, $2, $3, '115090_1_001', 'typo', '缺字')`, [id, B, shared])
+    const before = (await db.query(`select * from public.reports where id = $1`, [id])).rows[0]
+    await applyMigration(db, migrations.find((f) => f.includes('report_device')))
+    const after = (await db.query(`select * from public.reports where id = $1`, [id])).rows[0]
+    assert.notEqual(after.device_id, shared)
+    assert.deepEqual({ ...after, device_id: null }, { ...before, device_id: null })
+    const linked = await db.query(`select 1 from public.reports r join public.usage_daily u on u.device_id = r.device_id`)
+    assert.equal(linked.rows.length, 0)
+    await db.query(`delete from public.reports where id = $1`, [id])
+    await db.query(`delete from public.usage_daily where device_id = $1`, [shared])
+  })
+})
+
 describe('匿名使用統計', () => {
   const DEV = 'abababab-0000-4000-8000-000000000001'
   const ping = (userId, answered, device = DEV, extra = { cm: true, signed: false, build: 'abc1234' }) =>

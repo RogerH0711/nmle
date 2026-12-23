@@ -2,7 +2,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { bankHash, buildExpansions, expandTerms, highlight, parseBankHash, parseQuery, searchBank } from './search.ts'
+import { abbreviationAt, bankHash, buildExpansions, expandTerms, highlight, parseBankHash, parseQuery, searchable, searchBank } from './search.ts'
 import type { ExamFile, Index, Question } from './types.ts'
 
 const q = (id: string, stem: string, options: string[], extra: Partial<Question> = {}): Question => ({
@@ -38,7 +38,7 @@ test('範圍：某年全部、單份考卷；學科；不列沒出題的題目',
 })
 
 test('只有詳解提到的題目另外標示；關鍵字可以一半在題目、一半在詳解', () => {
-  const exp = new Map([['112020_1_010', '抑制細胞壁合成'], ['113020_2_005', '病毒感染']])
+  const exp = new Map([['112020_1_010', searchable('抑制細胞壁合成')], ['113020_2_005', searchable('病毒感染')]])
   const hits = searchBank(bank, { scope: 'all', subject: 'all', groups: g('細胞壁 vancomycin') }, exp)
   assert.deepEqual(hits.map((h) => [h.q.id, h.inExplanation]), [['112020_1_010', true]])
 })
@@ -106,7 +106,7 @@ const data = new URL('../../data/', import.meta.url)
 const readJson = <T>(path: string): T => JSON.parse(readFileSync(new URL(path, data), 'utf-8')) as T
 const all = readJson<Index>('index.json').papers.flatMap((p) => readJson<ExamFile>(p.file).questions)
 const real = buildExpansions(readJson<{ concepts: typeof concepts }>('search/concepts.json').concepts, readJson<{ groups: string[][] }>('search/synonyms.json').groups)
-const find = (query: string) => searchBank(all, { scope: 'all', subject: 'all', groups: expandTerms(parseQuery(query), real) }).map((h) => h.q)
+const find = (query: string) => searchBank(all, { scope: 'all', subject: 'all', groups: expandTerms(parseQuery(query), real), abbreviations: real.abbreviations }).map((h) => h.q)
 const literal = (query: string) => searchBank(all, { scope: 'all', subject: 'all', groups: expandTerms(parseQuery(query)) }).map((h) => h.q)
 const text = (q: Question) => [q.stem, ...q.options].join('\n').toLowerCase()
 
@@ -115,6 +115,32 @@ test('真實題庫：搜類別找得到只寫藥名、菌名的題目', () => {
     const found = find(query)
     assert.ok(found.length > literal(query).length, `「${query}」展開後沒有多找到題目`)
     assert.ok(found.some((q) => text(q).includes(member) && !text(q).includes(query)), `「${query}」找不到只寫 ${member} 的題目`)
+  }
+})
+
+test('縮寫只找獨立的字；大小寫交界（ARBs、mRNA）和中文旁邊也算', () => {
+  assert.deepEqual(abbreviationAt('ARB、ARBs，和ARB類；(ARB)', 'arb'), [0, 4, 10, 16])
+  for (const text of ['carboxylase', 'Carbamoyl', 'CARBON', 'barb']) assert.deepEqual(abbreviationAt(text, 'arb'), [], text)
+  assert.deepEqual(abbreviationAt('mRNA tRNA RNase', 'rna'), [1, 6])
+  assert.deepEqual(abbreviationAt('CD4 CD40', 'cd4'), [0])
+  const abbr = new Set(['arb'])
+  assert.deepEqual(highlight('carboxylase 與 ARBs', ['arb'], abbr).filter((p) => p.mark), [{ text: 'ARB', mark: true }])
+  assert.deepEqual(highlight('ＡＲＢ 類', ['arb'], abbr)[0], { text: 'ＡＲＢ', mark: true })
+  const list = [q('113020_1_001', 'pyruvate carboxylase', ['a', 'b', 'c', 'd']), q('113020_1_002', '下列何者是 ARB', ['a', 'b', 'c', 'd'])]
+  const filter = { scope: 'all', subject: 'all', groups: [['arb']] }
+  assert.deepEqual(ids(searchBank(list, { ...filter, abbreviations: abbr })), ['113020_1_002'])
+  assert.deepEqual(ids(searchBank(list, filter)), ['113020_1_001', '113020_1_002']) // 不是縮寫的字照舊找片段（mab、pril）
+  // 詳解裡的也一樣
+  const exp = new Map([['113020_1_001', searchable('carbon')], ['113020_1_002', searchable('x')]])
+  assert.deepEqual(ids(searchBank(list, { ...filter, abbreviations: abbr }, exp)), ['113020_1_002'])
+})
+
+test('真實題庫：打縮寫不會中別的字，全名和成員照樣找得到', () => {
+  for (const [abbr, noise, member] of [['ARB', /carbox|carbam/, 'losartan'], ['PPI', /capping|trapping/, 'omeprazole']] as const) {
+    const found = find(abbr)
+    assert.ok(found.some((x) => text(x).includes(member)), `${abbr} 找不到 ${member}`)
+    const wrong = found.filter((x) => noise.test(text(x)) && !new RegExp(`\\b${abbr}`, 'i').test(text(x)) && expandTerms(parseQuery(abbr), real)[0].slice(1).every((t) => !text(x).replace(/\s/g, '').includes(t)))
+    assert.deepEqual(wrong.map((x) => x.id), [], abbr)
   }
 })
 

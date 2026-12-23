@@ -29,13 +29,14 @@ export interface Concept {
 
 export interface Expansions {
   table: Map<string, string[]> // 比對形式（fold 過的字）→ 也要找的其他寫法（fold 過）
+  abbreviations: Set<string> // 對照表裡的英文縮寫（arb、ppi）：打這些字時只找獨立的字，見 abbreviationAt
   labels: Map<string, string> // fold 過的寫法 → 原本的寫法，畫面上列「也找了哪些」用
 }
 
 // 概念名稱比對時略過結尾的「類」「藥」「藥物」：抗生素類、抗瘧藥都對得到
 const keyForm = (folded: string) => folded.replace(/(藥物|藥|類)+$/u, '') || folded
 
-// 五個字以內的英數字（PPI、TCA、5-FU）只拿來觸發，不拿去比對內文：子字串比對又略過空白，
+// 五個字以內的英數字（PPI、TCA、5-FU）當成別的字展開出來的寫法時，只拿來觸發，不拿去比對內文：子字串比對又略過空白，
 // 「ppi」會中 happiness、「tca」會中 TCA cycle
 export const isShortTerm = (folded: string) => /^[\x21-\x7e]{1,4}$/.test(folded)
 
@@ -64,7 +65,30 @@ export function buildExpansions(concepts: Concept[], synonyms: string[][]): Expa
   }
   for (const c of concepts) add([c.name, ...(c.aliases ?? [])], names(c))
   for (const group of synonyms) add(group, group)
-  return { table: new Map([...table].map(([k, v]) => [k, [...v]])), labels }
+  const abbreviations = new Set([...table.keys()].filter((k) => isShortTerm(k) && /[a-z]/.test(k)))
+  return { table: new Map([...table].map(([k, v]) => [k, [...v]])), abbreviations, labels }
+}
+
+// 縮寫的邊界：不是英數字就算；大小寫交界也算，才找得到 ARBs、mRNA 這種寫法
+const upper = (c: string) => /[A-Z]/.test(c)
+const lower = (c: string) => /[a-z]/.test(c)
+const letter = (c: string) => upper(c) || lower(c)
+const digits = (a: string, b: string) => /\d/.test(a) && /\d/.test(b)
+
+/**
+ * 縮寫在文字裡出現的位置，只算獨立的字：打 ARB 不要中 carboxylase，打 PPI 不要中 capping。
+ * raw 要保留大小寫和空白（全形先轉半形）。
+ */
+export function abbreviationAt(raw: string, term: string): number[] {
+  const found: number[] = []
+  const text = raw.toLowerCase()
+  for (let i = text.indexOf(term); i >= 0; i = text.indexOf(term, i + 1)) {
+    const [before, first, last, after] = [raw[i - 1] ?? '', raw[i], raw[i + term.length - 1], raw[i + term.length] ?? '']
+    const starts = !digits(before, first) && (!letter(before) || !letter(first) || (lower(before) && upper(first)))
+    const ends = !digits(last, after) && (!letter(after) || !letter(last) || (upper(last) && lower(after)))
+    if (starts && ends) found.push(i)
+  }
+  return found
 }
 
 /**
@@ -82,6 +106,7 @@ export interface BankFilter {
   scope: string // 'all'、'y113'（某年全部考卷）或考卷 id
   subject: string // 'all' 或學科 id
   groups: string[][] // expandTerms 的結果：每組至少要有一個出現
+  abbreviations?: ReadonlySet<string> // Expansions 的 abbreviations：這些字只找獨立的
 }
 
 /** 考卷 id 是否在範圍內：115090_1 的年度是前三碼 */
@@ -96,20 +121,31 @@ export interface Hit {
   inExplanation: boolean // 題目沒有、只有詳解提到
 }
 
-// 題幹加選項的比對形式，每題只算一次（搜尋框每打一個字都會重新篩）
-const folded = new WeakMap<Question, string>()
-function foldQuestion(q: Question) {
-  let f = folded.get(q)
-  if (f === undefined) folded.set(q, (f = fold([q.stem, ...q.options].join('\n'))))
-  return f
+/** 拿來比對的文字：folded 給一般的字，raw 給縮寫（要看大小寫和空白才知道是不是獨立的字） */
+export interface Searchable {
+  folded: string
+  raw: string
+}
+
+export const searchable = (text: string): Searchable => ({ folded: fold(text), raw: text.normalize('NFKC') })
+
+// 題幹加選項，每題只算一次（搜尋框每打一個字都會重新篩）
+const cache = new WeakMap<Question, Searchable>()
+function searchableQuestion(q: Question) {
+  let s = cache.get(q)
+  if (s === undefined) cache.set(q, (s = searchable([q.stem, ...q.options].join('\n'))))
+  return s
 }
 
 /**
- * 依範圍、學科、關鍵字篩出題目。explanations：題目 id → 詳解全文（已經 fold 過），有給才搜詳解。
+ * 依範圍、學科、關鍵字篩出題目。explanations：題目 id → 詳解全文，有給才搜詳解。
  * 只列可出題的題目（valid），順序照傳進來的（考卷、題號）。
  */
-export function searchBank(questions: Question[], filter: BankFilter, explanations?: Map<string, string>): Hit[] {
+export function searchBank(questions: Question[], filter: BankFilter, explanations?: Map<string, Searchable>): Hit[] {
   const hits: Hit[] = []
+  // 先用 folded 篩（快），縮寫再確認是不是獨立的字
+  const has = (s: Searchable | undefined, t: string) =>
+    !!s && s.folded.includes(t) && (!filter.abbreviations?.has(t) || abbreviationAt(s.raw, t).length > 0)
   for (const q of questions) {
     if (!q.valid) continue
     if (filter.subject !== 'all' && q.subject !== filter.subject) continue
@@ -118,37 +154,42 @@ export function searchBank(questions: Question[], filter: BankFilter, explanatio
       hits.push({ q, inExplanation: false })
       continue
     }
-    const own = foldQuestion(q)
-    const matches = (text: string) => filter.groups.every((g) => g.some((t) => text.includes(t)))
-    if (matches(own)) {
+    const own = searchableQuestion(q)
+    if (filter.groups.every((g) => g.some((t) => has(own, t)))) {
       hits.push({ q, inExplanation: false })
       continue
     }
     const exp = explanations?.get(q.id)
-    if (exp && matches(own + '\n' + exp)) hits.push({ q, inExplanation: true })
+    if (exp && filter.groups.every((g) => g.some((t) => has(own, t) || has(exp, t)))) hits.push({ q, inExplanation: true })
   }
   return hits
 }
 
 /** 把原文切成一般文字和符合關鍵字的片段，畫面上標示用。比對規則和 searchBank 一樣（略過空白、不分全半形大小寫）。 */
-export function highlight(text: string, terms: string[]): { text: string; mark: boolean }[] {
+export function highlight(text: string, terms: string[], abbreviations?: ReadonlySet<string>): { text: string; mark: boolean }[] {
   if (!terms.length) return [{ text, mark: false }]
   const chars = [...text]
   // 比對字串的每個字對應到原文第幾個字
   let folded = ''
+  let raw = ''
   const origin: number[] = []
+  const rawOrigin: number[] = []
   chars.forEach((c, i) => {
     const f = foldChar(c)
+    const r = c.normalize('NFKC')
     folded += f
+    raw += r
     for (let k = 0; k < f.length; k++) origin.push(i) // 以 UTF-16 單位對應，和 indexOf 回傳的位置一致
+    for (let k = 0; k < r.length; k++) rawOrigin.push(i)
   })
   const marked = Array.from({ length: chars.length }, () => false)
+  const mark = (from: number, to: number) => marked.fill(true, from, to + 1)
   for (const t of terms) {
-    for (let at = folded.indexOf(t); at >= 0; at = folded.indexOf(t, at + 1)) {
-      const from = origin[at]
-      const to = origin[at + t.length - 1]
-      for (let i = from; i <= to; i++) marked[i] = true
+    if (abbreviations?.has(t)) {
+      for (const at of abbreviationAt(raw, t)) mark(rawOrigin[at], rawOrigin[at + t.length - 1])
+      continue
     }
+    for (let at = folded.indexOf(t); at >= 0; at = folded.indexOf(t, at + 1)) mark(origin[at], origin[at + t.length - 1])
   }
   const parts: { text: string; mark: boolean }[] = []
   chars.forEach((c, i) => {

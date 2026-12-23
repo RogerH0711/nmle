@@ -976,19 +976,20 @@ button.link:hover {
     order: 2;
   }
 
-  /* 錯題複習：文字和按鈕放同一行 */
+  /* 錯題複習：文字自己一行，按鈕（開始複習、不確定、收藏）在下一行 */
   .review {
-    flex-wrap: nowrap;
+    gap: 6px;
     margin-bottom: 8px;
     padding: 8px 10px;
   }
 
   .review > div {
-    flex: 1;
-    min-width: 0;
+    flex: 1 1 100%;
   }
 
   .review-stats {
+    display: inline;
+    margin-left: 8px;
     font-size: 0.8rem;
   }
 
@@ -4082,4 +4083,42 @@ ul.login-note {
 .boot p {
   margin: 0 0 8px;
   color: var(--muted);
+}
+
+/* 搬網域的公告（MoveNotice.tsx） */
+.move-notice {
+  margin-bottom: 12px;
+  padding: 12px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--r-m);
+}
+
+.move-notice p {
+  margin: 4px 0 10px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.move-notice p[role='status'] {
+  margin: 10px 0 0;
+}
+
+.move-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.move-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 12px;
+  border-radius: var(--r-s);
+  background: var(--accent-strong);
+  color: #fff;
+  font-size: 0.9rem;
+  text-decoration: none;
 }

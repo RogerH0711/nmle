@@ -23,7 +23,7 @@ export interface TopicsData {
 
 const paperOf = (questionId: string) => questionId.slice(0, questionId.lastIndexOf('_'))
 
-/** 搜尋這個概念要打的字。縮寫（ARB）會誤中 carboxylase 這類字，改用比較長的別名 */
+/** 搜尋這個概念要打的字。縮寫（ARB）不好認，改用比較長的別名 */
 export function conceptQuery(c: Concept) {
   const names = [c.name, ...(c.aliases ?? [])].filter((n) => !/\s/.test(n)) // 有空格的會被拆成好幾個關鍵字
   if (!isShortTerm(fold(c.name))) return c.name
@@ -54,7 +54,7 @@ export function buildTopics(index: Index, questions: Question[], subtopics: Subt
       .map((c) => {
         const query = conceptQuery(c)
         const groups = expandTerms(parseQuery(query), expansions)
-        return { name: c.name, query, ...count(searchBank(questions, { scope: 'all', subject: 'all', groups }).map((h) => h.q)) }
+        return { name: c.name, query, ...count(searchBank(questions, { scope: 'all', subject: 'all', groups, abbreviations: expansions.abbreviations }).map((h) => h.q)) }
       })
       .sort(most),
   }

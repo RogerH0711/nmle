@@ -10,8 +10,8 @@ import { subtopicName, subtopicOf, type SubtopicData } from './subtopics'
 import { TopicRanking } from './TopicRanking'
 import { SiteStat } from './SiteStat'
 import {
-  bankHash, buildExpansions, expandTerms, fold, highlight, inScope, parseQuery, searchBank,
-  type BankRoute, type Expansions,
+  bankHash, buildExpansions, expandTerms, highlight, inScope, parseQuery, searchable, searchBank,
+  type BankRoute, type Expansions, type Searchable,
 } from './search'
 
 const LETTERS: Letter[] = ['A', 'B', 'C', 'D']
@@ -42,7 +42,7 @@ export function QuestionBank(props: {
   const [route, setRoute] = useState(props.initial)
   const [questions, setQuestions] = useState<Question[] | null>(null)
   const [withExplanations, setWithExplanations] = useState(false)
-  const [explanations, setExplanations] = useState<Map<string, string> | null>(null)
+  const [explanations, setExplanations] = useState<Map<string, Searchable> | null>(null)
   const [shown, setShown] = useState(PAGE)
   const [error, setError] = useState(false)
   const [expansions, setExpansions] = useState<Expansions | null>(null)
@@ -88,7 +88,7 @@ export function QuestionBank(props: {
     Promise.all(paperIds.map(loadExplanationTexts))
       .then((maps) => {
         if (!alive) return
-        setExplanations(new Map(maps.flatMap((m) => [...m].map(([id, text]) => [id, fold(text)] as const))))
+        setExplanations(new Map(maps.flatMap((m) => [...m].map(([id, text]) => [id, searchable(text)] as const))))
       })
       .catch(() => alive && setWithExplanations(false))
     return () => {
@@ -98,13 +98,14 @@ export function QuestionBank(props: {
 
   const groups = useMemo(() => expandTerms(parseQuery(query), expansions ?? undefined), [query, expansions])
   const terms = useMemo(() => groups.flat(), [groups]) // 標示用：原本的字和展開的寫法都標
+  const abbreviations = expansions?.abbreviations
   const hits = useMemo(() => {
     if (!questions) return []
-    const all = searchBank(questions, { scope: route.scope, subject: route.subject, groups }, explanations ?? undefined)
+    const all = searchBank(questions, { scope: route.scope, subject: route.subject, groups, abbreviations }, explanations ?? undefined)
     const topic = route.subject !== 'all' && subtopics ? route.topic : undefined
     const shown = all.filter((h) => (!onlyFavorites || marks[h.q.id]?.favorite) && (!topic || subtopicOf(subtopics!, h.q.id) === topic))
     return route.number === null ? shown : shown.filter((h) => h.q.number === route.number)
-  }, [questions, route.scope, route.subject, route.number, route.topic, groups, explanations, onlyFavorites, marks, subtopics])
+  }, [questions, route.scope, route.subject, route.number, route.topic, groups, abbreviations, explanations, onlyFavorites, marks, subtopics])
   // 「抗生素」也找了 gentamicin、vancomycin…：讓人知道為什麼會出現沒有這個字的題目
   const expanded = groups
     .filter((g) => g.length > 1)
@@ -246,6 +247,7 @@ export function QuestionBank(props: {
             index={index}
             topic={subtopics ? subtopicName(subtopics, h.q.subject, subtopicOf(subtopics, h.q.id)) : null}
             terms={terms}
+            abbreviations={abbreviations}
             inExplanation={h.inExplanation}
             open={route.number !== null}
             onPermalink={() => update({ scope: h.q.id.slice(0, h.q.id.lastIndexOf('_')), number: h.q.number, query: '', subject: 'all' })}
@@ -270,10 +272,10 @@ export function QuestionBank(props: {
   )
 }
 
-function Marked({ text, terms }: { text: string; terms: string[] }) {
+function Marked({ text, terms, abbreviations }: { text: string; terms: string[]; abbreviations?: ReadonlySet<string> }) {
   return (
     <>
-      {highlight(text, terms).map((p, i) => (p.mark ? <mark key={i}>{p.text}</mark> : p.text))}
+      {highlight(text, terms, abbreviations).map((p, i) => (p.mark ? <mark key={i}>{p.text}</mark> : p.text))}
     </>
   )
 }
@@ -283,11 +285,12 @@ function BankItem(props: {
   index: Index
   topic: string | null // 次主題名稱
   terms: string[]
+  abbreviations?: ReadonlySet<string>
   inExplanation: boolean
   open: boolean // 單題網址：直接展開正解
   onPermalink: () => void
 }) {
-  const { q, index, topic, terms, inExplanation, onPermalink } = props
+  const { q, index, topic, terms, abbreviations, inExplanation, onPermalink } = props
   const [revealed, setRevealed] = useState(props.open)
   const paper = index.papers.find((p) => q.id.startsWith(p.id + '_'))
 
@@ -310,7 +313,7 @@ function BankItem(props: {
       </div>
 
       <p className="stem">
-        <Marked text={q.stem} terms={terms} />
+        <Marked text={q.stem} terms={terms} abbreviations={abbreviations} />
       </p>
       {q.images.map((src) => (
         <img key={src} className="figure" src={dataUrl(src)} alt={`第 ${q.number} 題附圖`} loading="lazy" />
@@ -321,7 +324,7 @@ function BankItem(props: {
           <li key={i} className={revealed && !q.free_point && q.answers.includes(LETTERS[i]) ? 'is-answer' : undefined}>
             <span className="key">{LETTERS[i]}</span>
             <span>
-              <Marked text={text} terms={terms} />
+              <Marked text={text} terms={terms} abbreviations={abbreviations} />
             </span>
           </li>
         ))}

@@ -59,7 +59,17 @@
     },
     "15": {
       "text": "**答案：C**\n\n**關鍵觀念**\n前庭神經核（vestibular nuclei）位於腦幹（brainstem）橋腦（pons）與延髓（medulla oblongata）交界處。它們主要處理平衡感與空間位置資訊。這些神經核主要投射至小腦快核（fastigial nucleus），而非齒狀核（dentate nucleus）。此系統參與姿勢調節與眼球（eyeball）運動控制。\n\n**選項解析**\n- (A) 前庭脊髓徑（vestibulospinal tract）由前庭神經核發出。此徑路下行至脊髓（spinal cord），主要調節肌肉（muscle）張力以維持姿勢平衡。故敘述正確。\n- (B) 部分前庭神經纖維併入內側縱束（medial longitudinal fasciculus）。此束連接眼球運動神經核與前庭系統，協調頭眼運動。故敘述正確。\n- (C) 前庭小腦主要連結小腦快核與絨球結節葉（flocculonodular lobe）。齒狀核屬於新小腦，負責複雜運動計畫與時間控制。因此前庭神經核不主要與齒狀核相連。故敘述錯誤。\n- (D) 前庭神經核參與前庭眼球反射（vestibulo-ocular reflex）。此反射能在頭部移動時穩定眼球影像於視網膜（retina）上。故敘述正確。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "fastigial nucleus",
+          "correct": "頂核"
+        },
+        {
+          "en": "flocculonodular lobe",
+          "correct": "絨球小結葉"
+        }
+      ]
     },
     "16": {
       "text": "**答案：A**\n\n**關鍵觀念**\n海馬（hippocampus）是大腦邊緣系統（limbic system）的重要構造。它負責記憶形成與空間導航功能。其最主要的傳入纖維來自內鼻皮質（entorhinal cortex）。這條路徑稱為穿通徑（perforant path）。資訊經此傳入齒狀回（dentate gyrus）。\n\n**選項解析**\n- (A) 內鼻皮質是海馬的主要輸入來源。它透過穿通徑提供感覺資訊。此選項正確。\n- (B) 扣帶迴（cingulate gyrus）屬於邊緣葉（limbic lobe）。主要參與情緒調節、記憶整合與決策。並非海馬最主要傳入纖維來源。\n- (C) 杏仁核（amygdala）與海馬有連接。但主要負責情緒處理。其輸出路徑不構成海馬的主要輸入。\n- (D) 韁核（habenular nucleus）位於上丘腦（epithalamus）。參與獎賞及厭惡迴路。與海馬傳入纖維無直接主要關聯。",
@@ -103,7 +113,13 @@
     },
     "26": {
       "text": "**答案：C**\n\n**關鍵觀念**\n腰神經叢（lumbar plexus）主要支配下腹部及下肢的骨骼肌（skeletal muscle）。肉膜肌（dartos muscle）屬於陰囊（scrotum）平滑肌（smooth muscle），受交感神經（sympathetic nerve）支配而非體幹神經（somatic nerve）。因此腰神經叢受損時，此肌肉功能不受影響。\n\n**選項解析**\n- (A) 腹橫肌（transversus abdominis muscle）受髂腹下神經（iliohypogastric nerve）及髂腹股溝神經（ilioinguinal nerve）支配，這些神經源自腰神經叢。\n- (B) 提睪肌（cremaster muscle）由生殖股神經（genitofemoral nerve）的生殖器支（genital branch）支配，該神經源自腰神經叢。\n- (C) 肉膜肌位於陰囊淺筋膜（superficial fascia）內，主要受交感神經纖維支配，不屬於腰神經叢的體幹神經支配範圍。\n- (D) 閉孔外肌（obturator externus）由閉孔神經（obturator nerve）支配，該神經源自腰神經叢。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "somatic nerve",
+          "correct": "體神經"
+        }
+      ]
     },
     "27": {
       "text": "**答案：D**\n\n**關鍵觀念**\n子宮（uterus）的韌帶附著位置是解剖學重點。主韌帶（cardinal ligament）主要支持子頸（cervix），而非子宮體（uterine body）。其他韌帶多與子宮體兩側或前壁相連，提供穩定性。解剖位置差異是解題關鍵。此區分有助於判斷手術範圍。\n\n**選項解析**\n- (A) 卵巢韌帶（ovary ligament）連接卵巢（ovary）與子宮，附著於子宮體下外側。\n- (B) 子宮圓韌帶（round ligament of the uterus）起自子宮角（uterine cornua）附近，向前延伸經腹股溝管（inguinal canal）。\n- (C) 闊韌帶（broad ligament）為腹膜皺襞，連接子宮體兩側至骨盆壁（pelvic wall）。\n- (D) 主韌帶位於子頸旁。它包含血管（blood vessel）及神經（nerve）。此結構不直接連接子宮體兩側。它又稱橫子頸韌帶，負責固定子宮下段。其附著點位於子頸與膀胱（bladder）間。因此本題正確選項為 D。",
@@ -111,7 +127,13 @@
     },
     "28": {
       "text": "**答案：C**\n\n**關鍵觀念**\n陰部神經（pudendal nerve）源自骶叢（sacral plexus），主要支配會陰區（perineum）感覺與外生殖器（external genitalia）運動。其典型分支包含下直腸神經（inferior rectal nerve）、會陰神經（perineal nerve）及陰莖背神經（dorsal nerve of penis）。前陰囊神經（anterior scrotal nerve）則源自腰叢（lumbar plexus）神經，不屬於陰部神經系統。此題考點在於區分不同神經對陰囊皮膚的支配來源。\n\n**選項解析**\n- (A) 陰莖背神經是陰部神經末梢分支，負責陰莖背側皮膚感覺。\n- (B) 下直腸神經為陰部神經早期分支，支配肛門外括約肌（external anal sphincter）及肛周皮膚。\n- (C) 前陰囊神經源自髂腹股溝神經（ilioinguinal nerve）與生殖股神經（genitofemoral nerve），非陰部神經分支。\n- (D) 後陰囊神經（posterior scrotal nerve）由會陰神經分出，屬於陰部神經系統之一。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "sacral plexus",
+          "correct": "薦神經叢"
+        }
+      ]
     },
     "29": {
       "text": "**答案：B**\n\n**關鍵觀念**\n內側迴旋股動脈（medial circumflex femoral artery）與外側迴旋股動脈（lateral circumflex femoral artery）主要供應大腿後群肌肉（posterior thigh muscles）。這兩條血管均直接起源於深股動脈（deep femoral artery）。它們在腹股溝韌帶（inguinal ligament）下方發出。此關係對髖關節（hip joint）重要。內側分支負責股骨頭（femoral head）血供，骨折易受損。\n\n**選項解析**\n- (A) 股動脈（femoral artery）非直接分支，錯誤。\n- (B) 深股動脈為共同來源，正確。\n- (C) 前者非源自股動脈，錯誤。\n- (D) 後者非源自深股動脈，錯誤。",
@@ -127,7 +149,13 @@
     },
     "32": {
       "text": "**答案：B**\n\n**關鍵觀念**\n人類絨毛膜促性腺激素（human chorionic gonadotrophin）是早期妊娠的重要標記物。\n此激素由胎盤（placenta）的特定細胞（cells）分泌，用於維持黃體（corpus luteum）功能。\n它的主要作用是刺激黃體持續製造孕激素（progesterone），以支持胚胎著床與發育。\n若缺乏此激素，黃體會退化，導致妊娠失敗。\n\n**選項解析**\n- (A) 腦下腺（pituitary gland）前葉（anterior lobe）主要分泌促性腺激素，如濾泡刺激素（FSH）與黃體生成素（LH）。它不會製造人類絨毛膜促性腺激素，兩者結構相似但來源不同。\n- (B) 融合滋養層（syncytiotrophoblast）是胎盤外層細胞，負責分泌人類絨毛膜促性腺激素。這是正確答案，因為它是胚胎植入後最早分泌此激素的組織（tissue）。\n- (C) 黃體受人類絨毛膜促性腺激素刺激後，會分泌孕激素。它本身不製造該激素，而是其反應器官。\n- (D) 蛻膜（decidua）是子宮內膜（endometrium）的母體部分，提供胚胎營養與保護。它並非人類絨毛膜促性腺激素的來源，僅作為著床場所。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "progesterone",
+          "correct": "黃體素"
+        }
+      ]
     },
     "33": {
       "text": "**答案：B**\n\n**關鍵觀念**\n胚胎第四週時，橫中隔（septum transversum）位於頸部區域。此結構是膈肌（diaphragm）發育的重要來源之一。當時其位置對應於頸節（cervical somites）的高度。隨著胎兒生長，橫中隔會向尾側移動。膈神經（phrenic nerve）起源於頸髓（cervical spinal cord）C3 至 C5 節段。這與橫中隔的初始位置相吻合。此現象解釋了為何膈神經受損會影響呼吸功能。最終橫中隔會移至胸骨柄（manubrium sterni）水平。\n\n**選項解析**\n- (A) 枕節（occipital somites）位於頭部後方，主要參與顱底（skull base）形成。此區域不參與橫中隔定位。\n- (B) 頸節正確，第四週時橫中隔位於此高度。這是胚胎學標準位置描述。\n- (C) 胸節（thoracic somites）位置較低，是後來膈肌形成的終點區域。並非初始位置所在處。\n- (D) 腰節（lumbar somites）位置更靠下，與此時期不符。腰節參與腹部結構發育。",
@@ -155,7 +183,13 @@
     },
     "39": {
       "text": "**答案：D**\n\n**關鍵觀念**\n脂肪組織（adipose tissue）依功能與形態分為白色與棕色兩種。\n白色脂肪細胞（white adipocyte）主要負責儲存三酸甘油酯（triglyceride）以提供能量。\n棕色脂肪細胞（brown adipocyte）富含線粒體（mitochondria），用於非顫抖性產熱。\n新生兒體內棕色脂肪組織（brown adipose tissue）含量豐富，成年後逐漸減少。\n\n**選項解析**\n- (A) 白色脂肪組織（white adipose tissue）主要儲存能量，而非產生熱能，敘述顛倒。\n- (B) 脂肪小滴（lipid droplet）位於細胞質（cytoplasm）內，並非由漿膜（plasma membrane）包裹結構。\n- (C) 白色脂肪細胞具單一大型脂肪小滴，棕色則為多顆小型。\n- (D) 棕色脂肪組織在新生兒期含量多，隨成長逐漸減少，敘述正確。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "mitochondria",
+          "correct": "粒線體"
+        }
+      ]
     },
     "40": {
       "text": "**答案：D**\n\n**關鍵觀念**\n神經元（neuron）受傷後，軸突（axon）與細胞體（cell body）會發生特定變化。\n周邊神經系統（PNS）與中樞神經系統（CNS）的修復機制存在顯著差異。\n髓鞘（myelin）分解清除主要由特定類型的膠質細胞（glial cell）負責執行。\n\n**選項解析**\n- (A) 軸突斷裂後，遠端部分會發生順行性退化（anterograde degeneration）。此為正確敘述。\n- (B) 神經元細胞體受損時，尼氏小體（Nissl body）消失稱為染色質溶解（chromatolysis）。此為正確敘述。\n- (C) 周邊神經系統受傷處，單核球（monocyte）衍生之吞噬細胞（monocyte-derived macrophage）會聚集清除碎片。此為正確敘述。\n- (D) 中樞神經系統受傷處，髓鞘分解主要由小膠質細胞（microglia）負責，而非寡樹突膠細胞（oligodendrocyte）。寡樹突膠細胞主要負責形成髓鞘，並非清除損傷。此為錯誤敘述。",
@@ -359,7 +393,13 @@
     },
     "91": {
       "text": "**答案：（D）**\n\n**關鍵觀念**\nGlutathione（glutathione）是細胞內重要的抗氧化物質。它由三個特定胺基酸（amino acid）組成。它負責維持細胞氧化還原狀態。它保護細胞免受氧化壓力損傷。其還原形式 GSH 可被氧化為 GSSG。再經酵素還原再生以循環使用。此過程依賴特定的還原酵素與輔因子參與。\n\n**選項解析**\n- (A) Glutathione（glutathione）確實由谷氨酸（Glutamic acid）、半胱胺酸（Cysteine）及甘胺酸（Glycine）三種胺基酸組成。此敘述正確。\n- (B) 某些 Leukotriene（leukotriene）的生合成路徑中，需要 Glutathione（glutathione）參與轉化反應。此敘述正確。\n- (C) GSH 被氧化時，兩個分子間會形成雙硫鍵（disulfide bond）。產生 Glutathione disulfide（glutathione disulfide）。此敘述正確。\n- (D) Glutathione reductase（glutathione reductase）還原 GSSG 時，利用的是 NADPH（NADPH）作為電子供體。而非三磷酸腺苷（ATP）。因此此敘述錯誤，為本題答案。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Glutamic acid",
+          "correct": "麩胺酸"
+        }
+      ]
     },
     "92": {
       "text": "**答案：（D）**\n\n**關鍵觀念**\n腎上腺素（epinephrine）屬於兒茶酚胺類（catecholamine）。其生合成路徑起始於特定胺基酸（amino acid）。此過程主要發生在腎上腺髓質（adrenal medulla）。限速酵素 (enzyme) 為酪氨酸羥化酶（tyrosine hydroxylase）。\n\n**選項解析**\n- (A) 甘胺酸（glycine）是抑制性神經傳導物質，非兒茶酚胺前驅物。\n- (B) 色胺酸（tryptophan）為血清素（serotonin）與褪黑激素（melatonin）的前驅物。\n- (C) 組胺酸（histidine）可轉化為組織胺（histamine），與此無關。\n- (D) 酪胺酸（tyrosine）經酪氨酸羥化酶作用生成 L-DOPA，再逐步合成腎上腺素。中間產物包含多巴胺（dopamine）與正腎上腺素（norepinephrine）。最終由苯乙醇胺 N-甲基轉移酶（PNMT）甲基化形成。此酵素存在於腎上腺髓質細胞（cell）內。",
@@ -367,7 +407,13 @@
     },
     "93": {
       "text": "**答案：A**\n\n**關鍵觀念**\n轉氨基作用（transamination）是胺基酸代謝的重要反應。此過程需要酵素（enzyme）參與，將胺基轉移給α-酮酸。α-酮戊二酸（α-ketoglutarate）是最常見的胺基接受體。它接受胺基後會直接生成谷氨酸（glutamic acid）。此反應依賴維生素 B6 作為輔因子。此反應可逆，是氮平衡的關鍵步驟。\n\n**選項解析**\n- (A) α-酮戊二酸是轉氨基作用的主要胺基接受體。它與胺基供體反應後，碳骨架會變成谷氨酸。因此此選項正確。\n- (B) 丙酮酸（pyruvate）接受胺基後會生成丙胺酸（alanine）。它無法直接合成谷氨酸，需經其他代謝途徑。\n- (C) 乙醯乙酸（acetoacetate）屬於酮體，不參與轉氨基作用。它沒有α-胺基結構可形成谷氨酸。\n- (D) 草醯乙酸（oxaloacetate）接受胺基後會生成天門冬胺酸（aspartic acid）。它不是合成谷氨酸的直接前驅物。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "glutamic acid",
+          "correct": "麩胺酸"
+        }
+      ]
     },
     "94": {
       "text": "**答案：（C）**\n\n**關鍵觀念**\n血清素（serotonin）屬於單胺類神經傳導物質（neurotransmitter）。其生合成路徑起始於必須胺基酸（essential amino acid）。此胺基酸為色胺酸（tryptophan）。此過程需先經羥化酶（hydroxylase）作用。接著再經脫羧酶（decarboxylase）作用。\n\n**選項解析**\n- (A) 精胺酸（arginine）主要參與尿素循環（urea cycle）及一氧化氮（nitric oxide）合成，不生成血清素。\n- (B) 麩胺酸（glutamic acid）是興奮性神經傳導物質，可轉化為抑制性 GABA（gamma-aminobutyric acid），非血清素來源。\n- (C) 色胺酸在肝臟（liver）與腦部（brain）經羥化酶作用，生成羥基色胺酸（5-hydroxytryptophan）。接著再經脫羧酶作用，最終形成血清素。此為正確選項。\n- (D) 酪胺酸（tyrosine）是多巴胺（dopamine）、正腎上腺素（norepinephrine）與腎上腺素（epinephrine）的前驅物，路徑不同。",
@@ -379,7 +425,13 @@
     },
     "96": {
       "text": "**答案：（C）**\n\n**關鍵觀念**\n電子傳遞鏈（Electron Transport Chain）位於線粒體（mitochondria）內膜。\n此過程產生質子梯度。這驅動 ATP 合成酶（ATP synthase）生成三磷酸腺苷（ATP）。\n電子流從複合體 I（Complex I）或複合體 II（Complex II）開始。\n泛醌（Coenzyme Q, CoQ）作為移動載體，將電子匯集後傳至複合體 III（Complex III）。\n細胞色素 c（Cytochrome c, Cyt c）則將電子從複合體 III（Complex III）帶至複合體 IV（Complex IV）。\n\n**選項解析**\n- (A) 敘述正確。氧分子（O₂）為電子最終的接受者，與氫離子（H⁺）結合生成水（H₂O）。\n- (B) 敘述正確。NADH（Nicotinamide adenine dinucleotide）在複合體 I（Complex I）處被氧化。它釋放電子進入傳遞鏈。\n- (C) 敘述錯誤。Coenzyme Q（CoQ）並非連接複合體 I（Complex I）與複合體 II（Complex II）。\n- (D) 敘述正確。細胞色素 c（Cytochrome c, Cyt c）負責將電子由複合體 III（Complex III）傳遞至複合體 IV（Complex IV）。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "mitochondria",
+          "correct": "粒線體"
+        }
+      ]
     },
     "97": {
       "text": "**答案：C**\n\n**關鍵觀念**\n細胞週期（cell cycle）從 G1 期（G1 phase）進入 S 期（S phase）。此過程在於 DNA（DNA）合成所需酵素（enzyme）的轉錄啟動。此過程受視網膜母細胞瘤蛋白（retinoblastoma protein, pRb）與 E2F 轉錄因子（E2F transcription factor）調控。當 CDK2（cyclin-dependent kinase 2）複合體磷酸化 pRb 時，E2F 被釋放並啟動基因轉錄。\n\n**選項解析**\n- (A) p53 蛋白質（p53 protein）活化通常會停滯細胞週期，以修復 DNA 損傷或誘導凋亡，不會促進 S 期進入。\n- (B) p21 蛋白質（p21 protein）是 CDK（cyclin-dependent kinase）抑制劑，結合後會阻斷激酶活性，使細胞停在 G1 期。\n- (C) CDK2 磷酸化視網膜母細胞瘤蛋白後，pRb 失去與 E2F 結合能力。釋放出的 E2F 轉錄因子可啟動 DNA 合成相關酵素基因轉錄，促進細胞進入 S 期。\n- (D) pRb-E2F 複合體（complex）形成時會抑制轉錄因子活性，阻礙細胞進入 S 期，而非促進。",

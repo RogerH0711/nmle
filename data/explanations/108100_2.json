@@ -47,7 +47,13 @@
     },
     "12": {
       "text": "**答案：(C)**\n\n**關鍵觀念**\n雷氏症候群（Reye syndrome）是一種罕見但嚴重的兒童疾病。\n此症候群特徵為急性腦病變與肝臟（liver）脂肪變性。\n臨床證據顯示，兒童感染特定病毒後服用阿司匹靈（Aspirin）會大幅增加風險。\n最常見的關聯病毒為流感病毒（Influenza virus）或水痘病毒（Varicella virus）。\n\n**選項解析**\n- (A) 德國麻疹病毒（Rubella virus）主要引起先天性德國麻疹症候群，與雷氏症候群無直接關聯。\n- (B) 麻疹病毒（Measles virus）感染後可能併發肺炎或腦炎，但未見與水楊酸類（salicylates）藥物使用之明確風險連結。\n- (C) 流感病毒感染期間若給兒童使用阿司匹靈，會誘發線粒體（mitochondria）功能障礙。\n  這機制可能導致肝臟代謝異常及腦部水腫，進而引發雷氏症候群。\n- (D) 狂犬病病毒（Rabies virus）主要侵犯中樞神經系統（central nervous system），致死率極高，其病理機轉與水楊酸類藥物無關。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "mitochondria",
+          "correct": "粒線體"
+        }
+      ]
     },
     "13": {
       "text": "**答案：D**\n\n**關鍵觀念**\n這題考的是披膜病毒科（Togaviridae）病毒的生態宿主關係。\n大部分蟲媒病毒（Arbovirus）以鳥類為主要自然宿主。\n人類通常是終末宿主。\n基孔肯雅病毒（Chikungunya virus）在流行期間，人類是重要的擴增宿主。\n其他選項的病毒，人類感染後通常不具傳播能力給媒介昆蟲。\n人類若為天然宿主，意味著病毒能在人群間持續傳播而不依賴動物儲存庫。\n\n**選項解析**\n- (A) 辛德畢斯病毒（Sindbis virus）：主要宿主為鳥類，人類為偶然宿主，無法維持病毒循環。\n- (B) 塞姆利基森林病毒（Semliki Forest virus）：生態循環主要在鳥類與蚊蟲之間，人類非主要宿主。\n- (C) 西尼羅腦炎病毒（West Nile encephalitis virus）：人類是終末宿主，無法將病毒傳給蚊子，不參與傳播鏈。\n- (D) 基孔肯雅病毒：人類在流行時可作為主要擴增宿主，與埃及斑蚊（Aedes aegypti）形成城市循環。此特性使人類成為天然宿主。",
@@ -199,7 +205,12 @@
     },
     "51": {
       "text": "**答案：（A）**\n\n**關鍵觀念**\n旅行性下痢（Traveler's diarrhea）常由腸道致病性大腸桿菌（Enterotoxigenic Escherichia coli）引起。\n若症狀嚴重或抗生素（Antibiotics）治療必要時，氟喹諾酮類（Fluoroquinolones）藥物為首選。\n此類藥物能抑制細菌 DNA 旋轉酶（DNA gyrase），有效殺滅革蘭氏陰性桿菌（Gram-negative bacilli）。\n其口服吸收良好，組織濃度高。適合治療腸道感染（Intestinal infection）且副作用相對可控。\n\n**選項解析**\n- (A) 左氧氟沙星（Levofloxacin）屬於氟喹諾酮類抗生素，對旅行性下痢常見之革蘭氏陰性桿菌具高活性。\n- (B) 磺胺醋酰鈉（Sulfacetamide）主要用於眼科局部感染，不適用於全身性腸道感染治療。\n- (C) 甲氧苄啶（Trimethoprim）常與磺胺類併用，但細菌抗藥性高，非旅行性下痢首選藥物。\n- (D) 萬古黴素（Vancomycin）主要針對革蘭氏陽性菌（Gram-positive bacteria）感染，如偽膜性腸炎（Pseudomembranous colitis），對革蘭氏陰性桿菌無效。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Enterotoxigenic Escherichia coli"
+        }
+      ]
     },
     "52": {
       "text": "**答案：（C）**\n\n**關鍵觀念**\nSirolimus（rapamycin）屬於 分子標靶（mTOR）抑制劑，能阻斷細胞週期進程。\n此藥可抑制冠狀動脈平滑肌細胞（smooth muscle cell）增生，減少術後再狹窄風險。\n藥物洗脫支架（drug-eluting stent）常包覆此類藥物以發揮局部作用。\n其機制為干擾生長因子訊號傳導，有效阻止血管平滑肌細胞增生與組織修復過度。\n\n**選項解析**\n- (A) 環孢靈（cyclosporine）為鈣調磷酸酶（calcineurin）抑制劑，主要用於器官移植排斥反應治療。\n- (B) 他克莫司（tacrolimus/FK 506）亦屬鈣調磷酸酶抑制劑，腎毒性較環孢靈低。\n- (C) Sirolimus（rapamycin）能結合 FK 結合蛋白 -12（FKBP-12），阻斷 mTOR 訊號路徑活化。\n- (D) 硫唑嘌呤（azathioprine）為嘌呤類抗代謝物，用於自體免疫疾病或移植維持治療。",
@@ -231,7 +242,13 @@
     },
     "59": {
       "text": "**答案：（C）**\n\n**關鍵觀念**\n異煙肼（Isoniazid）屬於抗結核藥物（drug）。\n此藥為治療肺結核（pulmonary tuberculosis）之首選。\n此藥主要作用於抑制結核分枝桿菌（Mycobacterium tuberculosis）。\n其機制為抑制細胞壁（cell wall）中髓質酸（mycolic acid）的生物合成。\n其代謝過程主要在肝臟（liver）進行。\n由 N-acetyltransferase 酵素（enzyme）負責乙醯化反應。\n\n**選項解析**\n- (A) 此選項錯誤，異煙肼作用靶點為細胞壁成分，並非抑制細胞膜（cell membrane）之生成。\n- (B) 此選項錯誤，異煙肼口服吸收迅速且完全，臨床常以口服方式給藥治療肺結核。\n- (C) 此選項正確，藥物代謝主要依賴肝臟內的 N-acetyltransferase 酵素進行乙醯化作用。慢速乙醯化者易累積毒性，需監測肝功能。\n- (D) 此選項錯誤，視神經病變（optic neuritis）是乙胺丁醇（Ethambutol）之典型副作用，異煙肼較易引起周邊神經病變（peripheral neuropathy）或肝毒性反應。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "mycolic acid",
+          "correct": "分枝桿菌酸"
+        }
+      ]
     },
     "60": {
       "text": "**答案：C**\n\n**關鍵觀念**\n磺胺類抗生素（Sulfonamides）能穿透胎盤（placenta）進入胎兒循環。\n它們會與血紅素（hemoglobin）競爭白蛋白（albumin）結合位置。\n缺乏葡萄糖 -6-磷酸脫氫酶（glucose-6-phosphate dehydrogenase）的新生兒易發生溶血作用。\n未結合膽紅素（bilirubin）增加會導致核黃疸（kernicterus）。\n\n**選項解析**\n- (A) 酯化紅黴素（erythromycin estolate）主要引起孕婦肝膽淤積性黃疸，非胎兒神經（nerve）受損。\n- (B) 鏈黴素（streptomycin）屬氨基糖苷類（aminoglycosides），易導致聽覺神經（auditory nerve）損傷或腎毒性，非軟骨（cartilage）受損。\n- (C) 磺胺類抗生素會取代血紅素上的膽紅素結合位置。\n- 缺乏葡萄糖 -6-磷酸脫氫酶的新生兒易發生溶血作用。\n- 未結合膽紅素增加會導致核黃疸，故孕婦晚期禁用。\n- (D) 四環黴素（tetracycline）會影響胎兒骨骼（bone）與牙齒（teeth）發育，造成牙齒變色。\n- 灰嬰症候群（gray baby syndrome）是氯黴素（chloramphenicol）代謝不足所致，非四環黴素。",
@@ -259,7 +276,13 @@
     },
     "66": {
       "text": "**答案：B**\n\n**關鍵觀念**\n阿司匹靈（aspirin）屬於非類固醇消炎藥（NSAID）。兒童在病毒感染期間使用此藥物，可能引發線粒體（mitochondria）功能障礙。這會導致急性腦病變（encephalopathy）與肝臟（liver）脂肪變性。此病症稱為雷氏症候群（Reye syndrome）。因此臨床禁忌於兒童退燒時使用。\n\n**選項解析**\n- (A) 乙醯胺酚（acetaminophen）是兒童常用退燒藥，不會引發雷氏症候群，安全性較高。\n- (B) 阿司匹靈會抑制環氧酶（cyclooxygenase），在病毒感染下易誘發線粒體毒性。此為最可能導致雷氏症候群的藥物，故選此項。\n- (C) 舒林酸（sulindac）雖屬非類固醇消炎藥，但與兒童雷氏症候群無顯著相關性，非首選答案。\n- (D) 布洛芬（ibuprofen）為兒童退燒首選之一，安全性高，不具備此特定副作用風險，故排除。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "mitochondria",
+          "correct": "粒線體"
+        }
+      ]
     },
     "67": {
       "text": "**答案：（B）**\n\n**關鍵觀念**\n帕金森病（Parkinson's disease）主要因黑質（substantia nigra）多巴胺（dopamine）神經元退化所致。治療目標在於提升中樞神經系統（central nervous system）的多巴胺活性。單胺氧化酶 B（monoamine oxidase B）抑制劑可減少多巴胺分解，從而改善症狀。\n\n**選項解析**\n- (A) 卡比多巴（carbidopa）並非多巴胺的前驅藥物（precursor），它無法穿透血腦屏障（blood-brain barrier）。它是外周性多巴脫羧酶（dopa decarboxylase）抑制劑，用於減少左旋多巴（levodopa）的外周代謝。\n- (B) 拉沙吉林（rasagiline）確實是 B 型單胺氧化酶（monoamine oxidase B）的抑制劑。此藥物能阻斷多巴胺在腦內的降解，延長其作用時間。因此本選項敘述正確。\n- (C) 普拉克索（pramipexole）是多巴胺受體（dopamine receptor）激動劑，而非抑制劑。它直接刺激特定受體以模擬多巴胺效果。\n- (D) 苯甲托品（benztropine）為抗膽鹼藥（anticholinergic），主要作用於毒蕈鹼受體（muscarinic receptor）。它並非促進神經末梢多巴胺釋放，此功能較接近金剛烷胺（amantadine）。",

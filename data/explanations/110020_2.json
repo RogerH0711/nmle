@@ -7,13 +7,7 @@
     },
     "2": {
       "text": "**答案：B**\n\n**關鍵觀念**\n膜孔蛋白質（porins）存在於革蘭氏陰性菌（Gram-negative bacteria）的外膜（outer membrane）。它們會摺疊成桶狀結構。此結構中央形成親水性通道。該通道允許小分子親水性物質（hydrophilic substances）被動擴散。此機制維持細菌基本代謝。\n\n**選項解析**\n- (A) 膜孔蛋白質位於外膜。內膜（inner membrane）主要負責電子傳遞與主動運輸。此選項位置敘述錯誤。\n- (B) 膜孔蛋白質通道內壁具親水性。此特性可讓親水性分子（hydrophilic molecules）順利通過。此選項敘述正確。\n- (C) 內毒素（endotoxin）即脂多糖（lipopolysaccharide）。其主要功能為引發宿主免疫反應。膜孔蛋白質僅負責物質運輸。兩者功能無關。\n- (D) 纖毛（fimbriae）為細菌表面附著構造。膜孔蛋白質屬於外膜通道蛋白。兩者結構與功能皆不同。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "lipopolysaccharide",
-          "correct": "脂多醣"
-        }
-      ]
+      "level": "checked"
     },
     "3": {
       "text": "**答案：A**\n\n**關鍵觀念**\n單核球增生李斯特菌（Listeria monocytogenes）屬於革蘭氏陽性桿菌（Gram-positive bacillus）。該菌具有周生鞭毛（peritrichous flagella）。此構造使細菌在室溫下呈現翻滾運動性（tumbling motility）。該菌屬於兼性胞內寄生菌（facultative intracellular pathogen）。該菌同時具備嗜冷性（psychrotrophic）生長能力。\n\n**選項解析**\n- (A) 正確。該菌為革蘭氏陽性桿菌。細菌具周生鞭毛。此特徵使其表現明顯運動性（motility）。\n- (B) 錯誤。該菌為兼性胞內寄生菌。細菌並非絕對胞內寄生（obligate intracellular parasite）。\n- (C) 錯誤。該菌具嗜冷性。細菌於攝氏四度環境仍可增殖。\n- (D) 錯誤。主要傳染途徑為消化道（gastrointestinal tract）感染。細菌並非透過飛沫（aerosol）傳播。",
@@ -41,13 +35,7 @@
     },
     "9": {
       "text": "**答案：B**\n\n**關鍵觀念**\n反轉錄病毒科（Retroviridae）的基因體為單股RNA（Single-stranded RNA）。該科傳統分類包含三個亞科。腫瘤病毒亞科（Oncovirinae）主要引發動物腫瘤。慢病毒亞科（Lentivirinae）的致病潛伏期較長。泡沫病毒亞科（Spumavirinae）在細胞培養時會產生泡沫狀現象。環狀病毒亞科（Orbivirinae）實際歸類於雙股RNA病毒科（Reoviridae）。該亞科與反轉錄病毒科無關。\n\n**選項解析**\n- (A) 腫瘤病毒亞科屬於反轉錄病毒科。此選項錯誤。\n- (B) 環狀病毒亞科屬於雙股RNA病毒科。此選項正確。\n- (C) 慢病毒亞科屬於反轉錄病毒科。此選項錯誤。\n- (D) 泡沫病毒亞科屬於反轉錄病毒科。此選項錯誤。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Reoviridae",
-          "correct": "呼腸孤病毒科"
-        }
-      ]
+      "level": "checked"
     },
     "10": {
       "text": "**答案：D**\n\n**關鍵觀念**\n傳染性蛋白質（prion）缺乏核酸（nucleic acid）。其致病機轉依賴錯誤摺疊的蛋白質（misfolded protein）誘導正常蛋白質變性。傳統針對核酸的消毒法對此無效。去除感染能力需依賴強鹼水解或高濃度氧化劑破壞蛋白質（protein）結構。\n\n**選項解析**\n- (A) 高壓滅菌（autoclaving）可破壞氫鍵與疏水作用力。長時間高溫能部分降解錯誤摺疊的蛋白質。此法具一定去活化效果。\n- (B) 次氯酸（hypochlorite）具強氧化性。氧化作用能斷裂肽鍵並破壞二硫鍵。此法可有效降低感染性。\n- (C) 氫氧化鈉（sodium hydroxide）為強鹼溶液。鹼性環境能促進蛋白質去摺疊與水解。此法為標準去活化程序之一。\n- (D) 紫外線（ultraviolet radiation）主要作用於核酸的嘧啶二聚體。傳染性蛋白質不含核酸。紫外線無法破壞其空間構造。此法最無效。",
@@ -63,7 +51,12 @@
     },
     "13": {
       "text": "**答案：A**\n\n**關鍵觀念**\n人類免疫缺陷病毒（Human immunodeficiency virus, HIV）屬於披膜病毒科（Retroviridae）。病毒顆粒表面具有套膜蛋白質（envelope protein）。此蛋白質負責與宿主細胞表面受體結合。結合後可啟動病毒融合與入侵過程。\n\n**選項解析**\n- (A) 正確。gp120 為 HIV 套膜糖蛋白（envelope glycoprotein）的外側次單位。它主要負責辨識並結合 CD4 受體（CD4 receptor）與共受體（co-receptor）。\n- (B) 錯誤。gp21 並非 HIV 的結構蛋白。此分子量標示在病毒學中無對應構造。\n- (C) 錯誤。p66 為 HIV 的反轉錄酶（reverse transcriptase）次單位。它位於病毒核心內部，不屬於套膜構造。\n- (D) 錯誤。p55 為 HIV 的結構前體蛋白（structural precursor protein）。它同樣位於病毒核心，非套膜成分。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "Retroviridae"
+        }
+      ]
     },
     "14": {
       "text": "**答案：B**\n\n**關鍵觀念**\n致病性皮癬菌（Dermatophytes）主要感染角質層（stratum corneum）。實驗室鑑定依賴菌絲（hyphae）形態與孢子（spores）特徵。表皮癬菌屬（Epidermophyton）僅產生大分生孢子（macroconidia）。小孢癬菌屬（Microsporum）以大量大分生孢子為主。毛癬菌屬（Trichophyton）則以大量小分生孢子（microconidia）為主。\n\n**選項解析**\n- (A) 錯誤。皮癬菌具高度傳染性。可透過直接接觸或共用物品人傳人。\n- (B) 正確。表皮癬菌屬在實驗室培養時僅形成大分生孢子。該屬菌種完全不產生小分生孢子。\n- (C) 錯誤。小孢癬菌屬的典型特徵是產生大量大分生孢子。該屬菌種反而極少產生小分生孢子。\n- (D) 錯誤。毛癬菌屬主要產生大量小分生孢子。該屬菌種通常極少產生大分生孢子。",
@@ -75,13 +68,7 @@
     },
     "16": {
       "text": "**答案：A**\n\n**關鍵觀念**\n真菌菌絲（hyphae）之分類主要依據細胞壁橫隔（septum）之有無。具有橫隔者稱為隔菌絲（septate hyphae）。橫隔中央具孔洞以允許細胞質（cytoplasm）流動。缺乏橫隔者稱為多核體菌絲（coenocytic hyphae）。此類菌絲內部充滿多個細胞核（nucleus）。此二分法為真菌學鑑定之核心原則。\n\n**選項解析**\n- (A) 正確。隔菌絲具橫隔分隔細胞區段。多核體菌絲無橫隔且含多個細胞核。兩者涵蓋真菌菌絲之基本形態。\n- (B) 錯誤。發芽管（germ tube）為酵母菌（yeast）孢子（spore）萌發時延伸之管狀結構。其屬於過渡形態而非菌絲基本分類。\n- (C) 錯誤。假菌絲（pseudohyphae）為酵母細胞（yeast cell）反覆出芽且未分離所形成。其細胞間具明顯收縮，非真正菌絲形態。\n- (D) 錯誤。鎖狀連接菌絲（clamp connection hyphae）為擔子菌門（Basidiomycota）特有之橫隔構造。其用於維持雙核狀態，非基本形態。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "septum",
-          "correct": "中隔"
-        }
-      ]
+      "level": "checked"
     },
     "17": {
       "text": "**答案：A**\n\n**關鍵觀念**\n目前臨床使用的百日咳疫苗（pertussis vaccine）已全面改用無細胞疫苗（acellular vaccines）。此類疫苗僅萃取病原菌的特定抗原成分。全細胞疫苗（whole-cell vaccines）因副作用較多，已逐漸淘汰。無細胞疫苗的免疫原性足夠，且安全性顯著提升。\n\n**選項解析**\n- (A) 正確。現代百日咳疫苗屬於無細胞疫苗。其主要成分包含百日咳毒素（pertussis toxin）與絲狀血凝素（filamentous hemagglutinin）等純化抗原。\n- (B) 錯誤。脂多醣體（lipopolysaccharides）為革蘭氏陰性菌（Gram-negative bacteria）外膜成分。該菌缺乏此結構，且非疫苗成分。\n- (C) 錯誤。減毒疫苗（attenuated vaccines）需使用活菌培養。該菌在體外極難維持毒力，故無法製成減毒疫苗。\n- (D) 錯誤。莢膜多醣體（capsular polysaccharides）常見於肺炎鏈球菌（Streptococcus pneumoniae）。該菌無莢膜結構，因此不以此類多醣體作為疫苗設計基礎。",
@@ -97,13 +84,7 @@
     },
     "20": {
       "text": "**答案：B**\n\n**關鍵觀念**\n專業性抗原呈獻細胞（professional antigen-presenting cells）活化初始CD4 T細胞（naïve CD4 T cells）依賴MHC class II分子（MHC class II molecules）。該分子會結合吞噬體（phagosome）處理後的肽段（peptides）。此複合物與T細胞受器（T cell receptor）及CD4共受器（CD4 co-receptor）交互作用後啟動免疫反應。\n\n**選項解析**\n- (A) MHC class I分子（MHC class I molecules）主要表現於所有具核細胞（nucleated cells）。其功能為將胞內抗原（endogenous antigens）呈獻給CD8 T細胞（CD8 T cells）。此選項不符合題意。\n- (B) MHC class II分子專一表現於專業性抗原呈獻細胞。其負責將外源性抗原（exogenous antigens）呈獻給CD4 T細胞（CD4 T cells）。此為正確答案。\n- (C) MHC class III分子（MHC class III molecules）主要包含補體（complement）與細胞激素（cytokines）。其不具抗原呈獻功能。此選項錯誤。\n- (D) 模式識別受器（pattern recognition receptors）主要識別病原體相關分子模式（pathogen-associated molecular patterns）。其功能為啟動先天免疫（innate immunity）而非呈獻抗原。此選項錯誤。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "nucleated cells",
-          "correct": "有核細胞"
-        }
-      ]
+      "level": "checked"
     },
     "21": {
       "text": "**答案：D**\n\n**關鍵觀念**\n抗體多樣性（antibody diversity）指抗體可變區（variable region）辨識抗原（antigen）的能力。此多樣性源於B細胞（B cell）在骨髓（bone marrow）發育時的V(D)J重組（V(D)J recombination）。重組會產生組合多樣性（combinatorial diversity）與連接多樣性（junctional diversity）。抗體轉換（isotype switching）僅改變恆定區（constant region），不影響抗原結合特異性（specificity）。\n\n**選項解析**\n- (A) 敘述正確。Susumu Tonegawa教授因發現抗體多樣性機制獲得諾貝爾醫學獎（Nobel Prize in Physiology or Medicine）。\n- (B) 敘述正確。抗體多樣性確實在B細胞早期發育階段產生。\n- (C) 敘述正確。V(D)J重組（V(D)J recombination）會隨機挑選基因片段（gene segments）並添加核苷酸（nucleotides）。此過程形成組合多樣性與連接多樣性。\n- (D) 敘述錯誤。抗體轉換僅替換抗體（antibody）的恆定區。此過程不改變可變區的胺基酸（amino acid）序列。因此抗體轉換不會增加辨識抗原的多樣性。",
@@ -127,17 +108,7 @@
     },
     "26": {
       "text": "**答案：D**\n\n**關鍵觀念**\n腫瘤免疫編輯（Tumor immunoediting）描述免疫系統（Immune system）與腫瘤細胞（Tumor cells）的互動。過程分消除期、平衡期與逃逸期。免疫監測系統（Immune surveillance system）會施加選擇壓力。壓力會篩選出抗藥性腫瘤細胞。細胞會發生突變（Mutation）或改變抗原表現（Antigen expression）。最終導致腫瘤細胞逃逸。\n\n**選項解析**\n- (A) 敘述正確。免疫監測系統的壓力會促使腫瘤細胞產生突變。\n- (B) 敘述正確。免疫壓力會篩選出抗原表現消失的腫瘤細胞。\n- (C) 敘述正確。腫瘤細胞會改變細胞特性（Cellular characteristics）以逃避免疫辨識。\n- (D) 敘述錯誤。腫瘤免疫編輯的核心在於篩選逃逸株。此機制不會促進T細胞（T cells）的毒殺能力（Cytotoxicity）。該選項描述的是免疫治療（Immunotherapy）效應。因此本題選D。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Cytotoxicity",
-          "correct": "細胞毒性"
-        },
-        {
-          "en": "Immunotherapy",
-          "correct": "免疫療法"
-        }
-      ]
+      "level": "checked"
     },
     "27": {
       "text": "**答案：C**\n\n**關鍵觀念**\n移植後十分鐘內發生的排斥屬於超急性排斥反應（Hyperacute rejection）。此反應由受者體內預存的抗體（Pre-existing antibodies）引發。抗體會立即結合移植物血管內皮細胞（Endothelial cells）表面的抗原（Antigen）。結合後會迅速活化補體系統（Complement system）並導致血栓形成。\n\n**選項解析**\n- (A) 主要組織相容性複合體（Major histocompatibility complex）第一型不合主要引發急性細胞性排斥反應（Acute cellular rejection）。此過程需數天至數週，非十分鐘內發生。\n- (B) 主要組織相容性複合體第二型不合主要參與急性體液性排斥反應（Acute humoral rejection）。此反應發生時間較晚，不符合題意。\n- (C) 病人體內已存有對抗移植物的抗體。此為超急性排斥反應的核心機轉。抗體與抗原結合後會立即引發血管病變與組織壞死。\n- (D) H抗原（H antigen）不合並非人類移植排斥的臨床分類。人類移植主要評估ABO血型抗原（ABO blood group antigens）與人類白血球抗原（Human leukocyte antigen）的配對。",
@@ -157,27 +128,11 @@
     },
     "31": {
       "text": "**答案：B**\n\n**關鍵觀念**\n顆粒性包生絛蟲（Echinococcus granulosus）的生活史包含終端宿主（definitive host）與中間宿主（intermediate host）。犬科動物（canine）為終端宿主。羊隻為主要中間宿主。人類因誤食蟲卵（egg）而成為異常中間宿主。幼蟲（larva）主要在肝臟（liver）發育成包生囊（hydatid cyst）。\n\n**選項解析**\n- (A) 人類感染途徑為誤食被犬糞便污染的蔬菜或水源。食入未煮熟羊肉會感染旋毛蟲（Trichinella spiralis）。此選項錯誤。\n- (B) 幼蟲隨血流抵達肝臟後會緩慢增生。病灶會形成單房性的包生囊。此為本病最典型的臨床表現。此選項正確。\n- (C) 肺泡狀囊（alveolar cyst）為肺泡狀包生絛蟲（Echinococcus multilocularis）所致。該蟲病灶呈多房性且具侵襲性。此選項錯誤。\n- (D) 人類為異常中間宿主。體內僅有幼蟲階段。患者糞便中不會排出蟲卵或六鉤幼蟲（oncosphere）。此選項錯誤。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "canine",
-          "correct": "犬的"
-        },
-        {
-          "en": "Echinococcus multilocularis",
-          "correct": "多房性包生絛蟲"
-        }
-      ]
+      "level": "checked"
     },
     "32": {
       "text": "**答案：C**\n\n**關鍵觀念**\n吸蟲類（Trematoda）感染可能引發異位寄生（Ectopic parasitism）。腦部異位病變（Ectopic brain lesion）多見於具神經嗜性或易經門脈系統（Portal venous system）逆流至體循環的物種。薑片蟲（Fasciolopsis buski）成蟲僅固定於十二指腸（Duodenum）與空腸（Jejunum）黏膜。該蟲缺乏主動移行能力，極少離開腸道。臨床表現以腸道症狀為主。\n\n**選項解析**\n- (A) 日本血吸蟲（Schistosoma japonicum）蟲卵可經動靜脈分流（Arteriovenous shunt）進入腦循環（Cerebral circulation），引發腦型血吸蟲病（Cerebral schistosomiasis）。此為常見異位病變。\n- (B) 衛氏肺吸蟲（Paragonimus westermani）幼蟲（Larva）具組織移行能力，可穿透橫膈（Diaphragm）進入中樞神經系統（Central nervous system），造成腦型肺吸蟲病（Cerebral paragonimiasis）。此為典型神經症狀來源。\n- (C) 薑片蟲成蟲僅吸附於小腸黏膜（Small intestinal mucosa），不具移行特性，幾乎不會造成腦部異位病變。故為正確選項。\n- (D) 異形異形吸蟲（Heterophyes heterophyes）蟲體微小，可經門腔分流（Portosystemic shunt）進入腦部，引發腦部肉芽腫（Cerebral granuloma）。文獻有罕見報告。",
-      "level": "conflict",
-      "terms": [
-        {
-          "en": "Trematoda",
-          "correct": "吸蟲綱"
-        }
-      ]
+      "level": "conflict"
     },
     "33": {
       "text": "**答案：B**\n\n**關鍵觀念**\n瘧疾（malaria）併發症多與免疫反應有關。\n黑水熱（blackwater fever）屬免疫介導溶血。\n患者會產生針對紅血球（red blood cell）的抗體（antibody）。\n抗體結合受感染紅血球後會引發破裂。\n\n**選項解析**\n- (A) 錯誤。三日瘧原蟲（Plasmodium malariae）引起的腎絲球性腎炎（glomerulonephritis）屬免疫複合體（immune complex）沉積。非原蟲直接沉積。\n- (B) 正確。黑水熱與自體免疫相關。患者產生抗體攻擊受瘧原蟲感染的紅血球。紅血球破裂導致溶血。\n- (C) 錯誤。熱帶脾腫大症候群（tropical splenomegaly syndrome）主要與 B 淋巴球（B lymphocyte）異常活化有關。患者過度產生免疫球蛋白 M（immunoglobulin M）。非 T 淋巴球（T lymphocyte）增生。\n- (D) 錯誤。惡性瘧原蟲（Plasmodium falciparum）引發的低血糖症（hypoglycemia）主因是寄生蟲消耗葡萄糖。宿主代謝與藥物也會加重。非血壓降低所致。",
@@ -199,13 +154,7 @@
     },
     "36": {
       "text": "**答案：A**\n\n**關鍵觀念**\n病例對照研究（case-control study）由疾病結果回溯暴露史。此設計需依賴既有資料選取對象。建立對照組（control group）時若無法代表源人群（source population），便易產生選擇性偏差（selection bias）。世代追蹤研究（cohort study）由暴露狀態前瞻性追蹤疾病發生。參與者基線明確，故較不易受此偏差影響。\n\n**選項解析**\n- (A) 正確。病例對照研究仰賴回顧性資料。對照組的代表性常受限制。因此容易產生選擇性偏差。\n- (B) 錯誤。世代追蹤研究需長期追蹤參與者。此過程耗時較長。病例對照研究利用既有資料。研究時間較短。\n- (C) 錯誤。病例對照研究針對特定疾病選取對象。統計效力較高。通常所需樣本數（sample size）較世代追蹤研究少。\n- (D) 錯誤。病例對照研究可同時蒐集多種暴露因子（exposure factors）資料。能夠探討單一疾病的多重病因（multiple etiologies）。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "exposure factors",
-          "correct": "曝露因子"
-        }
-      ]
+      "level": "checked"
     },
     "37": {
       "text": "**答案：D**\n\n**關鍵觀念**\n此題考查流行病學（Epidemiology）的抽樣原則。比較不同族群的流感（Influenza）罹患率（Incidence rate）時，必須維持分層抽樣（Stratified sampling）的獨立性。合併不同風險族群會掩蓋真實的年齡差異。正確估計需符合獨立同分配（Independent and identically distributed）假設。\n\n**選項解析**\n- (A) 隨機抽樣（Random sampling）排除互相傳染個體，可避免資料相關性。此做法符合獨立性要求。\n- (B) 估計值成立需假設同質性與獨立性。此為二項分配（Binomial distribution）的基本前提。\n- (C) 安養中心居民易受環境影響。群聚效應（Clustering effect）會破壞獨立假設。此敘述正確。\n- (D) 年輕人與老年人感染風險不同。直接合併樣本（Pooled sample）會產生辛普森悖論（Simpson's paradox）。此做法忽略族群差異，最不恰當。此為統計學常見錯誤。",
@@ -265,35 +214,21 @@
     },
     "52": {
       "text": "**答案：C**\n\n**關鍵觀念**\nβ-內醯胺類（β-lactam）抗生素的抗藥性主要來自細菌產生β-內醯胺酶（β-lactamase）。此酵素會水解β-內醯胺環（β-lactam ring）。藥物因而無法結合轉肽酶（transpeptidase）。臨床常加用β-內醯胺酶抑制劑（β-lactamase inhibitor）來克服此問題。\n\n**選項解析**\n- (A) 錯誤。安比西林（ampicillin）吸收受食物降低。安莫西林（amoxicillin）吸收不受飲食影響。\n- (B) 錯誤。狄克洛西林（dicloxacillin）為耐酸藥物。它在胃酸中穩定且口服吸收良好。\n- (C) 正確。安莫西林易受細菌酵素破壞。β-內醯胺酶（β-lactamase）會水解其結構。此為最主要抗藥機轉。\n- (D) 錯誤。納夫西林（nafcillin）為耐酶藥物。它主要經肝臟（liver）代謝。膽道（bile duct）為主要排泄途徑。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "dicloxacillin",
-          "correct": "二氯噻青黴素"
-        }
-      ]
+      "level": "checked"
     },
     "53": {
       "text": "**答案：C**\n\n**關鍵觀念**\n單株抗體（monoclonal antibody）可針對特定細胞表面抗原發揮療效。三功能單株抗體（trifunctional monoclonal antibody）能同時結合腫瘤細胞（tumor cell）與免疫細胞（immune cell）。此設計可活化免疫細胞並引導其攻擊腫瘤細胞。\n\n**選項解析**\n- (A) 錯誤。alemtuzumab 針對 CD52 抗原（CD52 antigen）。此藥會大量清除淋巴細胞（lymphocyte）。治療慢性淋巴細胞性白血病（chronic lymphocytic leukemia）時極易引發淋巴細胞減少（lymphopenia）。\n- (B) 錯誤。bevacizumab 阻斷血管內皮生長因子（vascular endothelial growth factor, VEGF）。此藥會抑制內皮細胞（endothelial cell）增生。術後立即使用會干擾傷口癒合，屬禁忌。\n- (C) 正確。catumaxomab 為三功能單株抗體。其一端結合上皮細胞黏附分子（epithelial cell adhesion molecule, EpCAM）。另一端結合 T 細胞（T cell）上的 CD3 抗原（CD3 antigen）。此結構可活化 T 細胞並引導其殺傷腫瘤細胞。\n- (D) 錯誤。cetuximab 阻斷表皮生長因子受體（epidermal growth factor receptor, EGFR）。ramucirumab 則阻斷血管內皮生長因子受體二型（vascular endothelial growth factor receptor 2, VEGFR2）。兩者靶點不同。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "chronic lymphocytic leukemia",
-          "correct": "慢性淋巴球性白血病"
-        },
-        {
-          "en": "lymphopenia",
-          "correct": "淋巴球減少症"
-        }
-      ]
+      "level": "checked"
     },
     "54": {
       "text": "**答案：C**\n\n**關鍵觀念**\n此題考查抗癌藥物（anticancer drugs）的作用機轉。拓樸異構酶II（topoisomerase II）負責調節DNA超螺旋結構。抑制此酵素會使DNA雙股斷裂無法修復。細胞進入凋亡途徑而死亡。\n\n**選項解析**\n- (A) 巴氏黴素（busulfan）屬於烷化劑（alkylating agents）。它主要與DNA鹼基形成共價鍵。作用機轉並非抑制拓樸異構酶II。\n- (B) 環磷醯胺（cyclophosphamide）屬於前藥（prodrug）。它在肝臟代謝活化後產生烷化基團。主要機轉為交叉連結DNA雙股。不具拓樸異構酶II抑制作用。\n- (C) 伊達黴素（idarubicin）屬於人類黴素類（anthracyclines）。它能嵌入DNA鹼基對之間。同時抑制拓樸異構酶II活性。導致DNA雙股斷裂而發揮抗癌效果。\n- (D) 甲氨蝶呤（methotrexate）屬於抗葉酸劑（antifolates）。它競爭性抑制二氫葉酸還原酶（dihydrofolate reductase）。阻斷嘌呤與胸腺嘧啶合成。與拓樸異構酶II無關。",
       "level": "terms",
       "terms": [
         {
-          "en": "methotrexate",
-          "correct": "胺甲葉酸"
+          "en": "busulfan"
+        },
+        {
+          "en": "anthracyclines"
         }
       ]
     },
@@ -301,10 +236,6 @@
       "text": "**答案：A**\n\n**關鍵觀念**\n本題考查抗代謝藥物（antimetabolite）機轉。CMF療法用於乳癌（breast cancer）。該方案含環磷醯胺（cyclophosphamide）、甲氨蝶呤（methotrexate）與氟尿嘧啶（5-fluorouracil）。氟尿嘧啶屬嘧啶類似物（pyrimidine analog）。其代謝產物氟尿嘧啶核苷酸（5-fluorouridine monophosphate）會抑制胸苷酸合成酶（thymidylate synthase）。脫氧核糖核酸（deoxyribonucleic acid）複製因而受阻。\n\n**選項解析**\n- (A) 氟尿嘧啶（5-fluorouracil）符合描述。其代謝物確實抑制胸苷酸合成酶。\n- (B) 賽塔拉濱（cytarabine）用於白血病（leukemia）。機轉為抑制DNA聚合酶（DNA polymerase）。\n- (C) 甲氨蝶呤屬葉酸類似物（folate analog）。機轉為抑制二氫葉酸還原酶（dihydrofolate reductase）。\n- (D)  Vincristine（vincristine）屬植物鹼類（plant alkaloid）。機轉為結合微管蛋白（tubulin）並抑制微管（microtubule）聚合。",
       "level": "terms",
       "terms": [
-        {
-          "en": "methotrexate",
-          "correct": "胺甲葉酸"
-        },
         {
           "en": "deoxyribonucleic acid",
           "correct": "去氧核醣核酸"
@@ -353,7 +284,13 @@
     },
     "66": {
       "text": "**答案：C**\n\n**關鍵觀念**\n抗蕈毒性藥物（antimuscarinic drug）若帶季銨鹽（quaternary ammonium）結構，極性較高。此類藥物不易通過血腦屏障（blood-brain barrier）。中樞神經系統（central nervous system）副作用因此較少。臨床多設計為吸入性（inhalational）劑型，直接作用於呼吸道（respiratory tract）平滑肌。\n\n**選項解析**\n- (A) 妥吡卡胺（tropicamide）屬叔銨化合物（tertiary amine）。脂溶性高且易進入中樞。主要用於眼科（ophthalmology）散瞳，無長效支氣管（bronchus）舒張作用。\n- (B) 異丙托溴銨（ipratropium）雖為季銨鹽且不易進入中樞。但其作用時間較短。半衰期（half-life）僅數小時，不符題目特徵。\n- (C) 噻托溴銨（tiotropium）為長效型蕈毒鹼受體（muscarinic receptor）阻斷劑。分子帶季銨鹽基團，極性高且難通過血腦屏障。吸入後選擇性阻斷呼吸道受體。半衰期可達二十五小時，適合慢性阻塞性肺病（chronic obstructive pulmonary disease）患者每日單次給藥。\n- (D) 苯扎托品（benztropine）為脂溶性較高之中樞性抗膽鹼藥物。主要治療帕金森氏症（Parkinson disease）肌肉僵硬。不適用於呼吸道疾病。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "tertiary amine",
+          "correct": "三級胺"
+        }
+      ]
     },
     "67": {
       "text": "**答案：A**\n\n**關鍵觀念**\n吸入型氣喘（asthma）藥物需具備局部作用特性。短效型β2受體作用劑（short-acting β2 agonist）透過計量吸入器（metered-dose inhaler）直接遞送至肺臟（lungs）。藥物主要結合支氣管平滑肌（bronchial smooth muscle）上的受體。進入血液的藥量極少且代謝迅速，因此生體可用率（bioavailability）趨近於零。\n\n**選項解析**\n- (A) 沙丁胺醇（albuterol）為短效型β2受體作用劑（short-acting β2 agonist）。吸入後直接作用於肺臟局部。全身吸收極微且代謝迅速，符合題目描述。\n- (B) 孟魯司特（montelukast）為白三烯受體拮抗劑（leukotriene receptor antagonist）。此藥僅有口服劑型，非吸入給藥。\n- (C) 氟尼索龍（flunisolide）為吸入型皮質類固醇（inhaled corticosteroid）。此藥用於長期控制發炎，非短效急救藥物。\n- (D) 替阿托品（tiotropium）為長效型抗膽鹼藥物（long-acting muscarinic antagonist）。此藥作用時間長達二十四小時，不符合短效特性。",
@@ -365,13 +302,7 @@
     },
     "69": {
       "text": "**答案：A**\n\n**關鍵觀念**\n本題考查褪黑激素受體（melatonin receptor）致效劑的應用。該受體包含MT₁受體（melatonin receptor 1）與MT₂受體（melatonin receptor 2）。活化此受體可調節睡眠覺醒週期。此機轉適用於治療睡眠失調（insomnia）。\n\n**選項解析**\n- (A) 塔西美隆（tasimelteon）為MT₁與MT₂受體致效劑。此藥物模擬內源性褪黑激素（melatonin）作用。主要改善生理時鐘睡眠覺醒障礙（circadian rhythm sleep-wake disorder）。選項正確。\n- (B) 舒馬普坦（sumatriptan）為血清素受體（serotonin receptor）致效劑。此藥物活化5-HT₁B受體（serotonin 1B receptor）與5-HT₁D受體（serotonin 1D receptor）。用於治療偏頭痛（migraine）。與睡眠無關。\n- (C) 瑞匹諾坦（repinotan）同屬血清素受體致效劑。此藥物機轉與舒馬普坦相似。用於偏頭痛治療。不具褪黑激素受體活性。\n- (D) 奧立司他（orlistat）為胃脂肪酶（gastric lipase）與胰脂肪酶（pancreatic lipase）抑制劑。此藥物減少脂肪吸收。用於肥胖症（obesity）治療。與睡眠無關。",
-      "level": "conflict",
-      "terms": [
-        {
-          "en": "insomnia",
-          "correct": "失眠"
-        }
-      ]
+      "level": "conflict"
     },
     "70": {
       "text": "**答案：B**\n\n**關鍵觀念**\n隅角開放性青光眼（open-angle glaucoma）的主要病理機轉為房水（aqueous humor）排出受阻。前列腺素類似物（prostaglandin analogs）可促進房水經由葡萄膜鞏膜途徑（uveoscleral pathway）排出。此類藥物能顯著降低眼內壓（intraocular pressure）。臨床常作為第一線用藥。\n\n**選項解析**\n- (A) 前列地爾（alprostadil）為前列腺素E1（prostaglandin E1）類似物。主要用於治療血管性勃起功能障礙（erectile dysfunction）。無降眼內壓效果。\n- (B) 拉坦前列素（latanoprost）為前列腺素F2α（prostaglandin F2α）類似物。可促進房水排出。能有效控制隅角開放性青光眼。\n- (C) 米索前列醇（misoprostol）為前列腺素E1類似物。主要用於預防非類固醇抗發炎藥（nonsteroidal anti-inflammatory drugs）引起的胃潰瘍（gastric ulcer）。不用於眼科治療。\n- (D) 地諾前列酮（dinoprostone）為前列腺素E2（prostaglandin E2）。主要用於促進子宮收縮（uterine contraction）以引產。無降眼內壓作用。",
@@ -413,17 +344,7 @@
     },
     "78": {
       "text": "**答案：B**\n\n**關鍵觀念**\n全身性紅斑性狼瘡（systemic lupus erythematosus）的病理機轉主要為第三型過敏反應（type III hypersensitivity）。循環免疫複合物（immune complex）廣泛沉積於血管壁與多器官組織。此沉積會活化補體系統（complement system）並引發急性炎症反應（inflammatory response）。血管內皮細胞（vascular endothelial cell）受損後，急性血管炎（acute vasculitis）常伴隨類纖維蛋白性壞死（fibrinoid necrosis）。\n\n**選項解析**\n- (A) 錯誤。腎絲球病變（glomerular lesion）主要由循環免疫複合物沉積引起。此病變並非針對腎絲球基底膜（glomerular basement membrane）的自體抗體所致。\n- (B) 正確。急性血管炎是典型病變之一。血管壁確實會出現類纖維蛋白性壞死。\n- (C) 錯誤。皮膚病變的免疫沉積主要位於真皮與表皮交界處（dermo-epidermal junction）。此沉積並非導致水泡（blister）的主因。\n- (D) 錯誤。紅色鐵絲環構造（wire-loop formation）是擴散性增生性狼瘡腎絲球腎炎（diffuse proliferative lupus glomerulonephritis）的特徵。它不屬於膜性病變型（membranous type）。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "inflammatory response",
-          "correct": "發炎反應"
-        },
-        {
-          "en": "blister",
-          "correct": "水疱"
-        }
-      ]
+      "level": "checked"
     },
     "79": {
       "text": "**答案：B**\n\n**關鍵觀念**\n鏈球菌（Streptococcus）感染主要分為甲型鏈球菌（Group A Streptococcus）與肺炎鏈球菌（Streptococcus pneumoniae）。甲型鏈球菌可引發化膿性病灶與過敏性併發症。肺炎鏈球菌是社區型肺炎（Community-acquired pneumonia）的常見病原。壞死性腸炎（Necrotizing enteritis）多由梭狀桿菌（Clostridium）引起，鏈球菌感染較少直接導致此病變。\n\n**選項解析**\n- (A) 肺炎鏈球菌是引起大葉性肺炎（Lobar pneumonia）的最主要細菌。\n- (B) 壞死性腸炎通常由產氣莢膜梭菌（Clostridium perfringens）造成。鏈球菌極少引起此病變。\n- (C) 甲型鏈球菌分泌紅疹毒素（Erythrogenic toxin）會導致猩紅熱（Scarlet fever）。\n- (D) 甲型鏈球菌感染後可引發免疫複合物（Immune complex）沉積，造成急性腎小球腎炎（Acute glomerulonephritis）。",
@@ -431,13 +352,7 @@
     },
     "80": {
       "text": "**答案：D**\n\n**關鍵觀念**\n黃麴毒素（aflatoxin B1）需經肝臟細胞色素P450酵素（cytochrome P450 enzyme）代謝活化。活化產物會與去氧核糖核酸（deoxyribonucleic acid）形成穩定加合物。此加合物會特異性破壞腫瘤抑制基因（tumor suppressor gene）。基因失活會解除細胞週期管制並引發肝臟惡性腫瘤。此機轉為臨床重要致癌途徑。\n\n**選項解析**\n- (A) 錯誤。MYC原癌基因（MYC proto-oncogene）多受染色體易位影響。非本毒素主要標的。\n- (B) 錯誤。RAS原癌基因（RAS proto-oncogene）常見於消化道腫瘤。與此毒素關聯較低。\n- (C) 錯誤。RB腫瘤抑制基因（RB tumor suppressor gene）主要調控細胞週期。非本毒素主要標的。\n- (D) 正確。TP53腫瘤抑制基因（TP53 tumor suppressor gene）為本題答案。該毒素代謝物會特異性突變此基因。突變位點位於第249號密碼子。突變會使蛋白質失去功能。進而導致肝細胞癌（hepatocellular carcinoma）發生。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "deoxyribonucleic acid",
-          "correct": "去氧核醣核酸"
-        }
-      ]
+      "level": "checked"
     },
     "81": {
       "text": "**答案：A**\n\n**關鍵觀念**\n造血系統惡性腫瘤（hematologic malignancies）活化原癌基因（proto-oncogene）之最常見機制為染色體易位（translocation）。此核型改變會將強效啟動子（promoter）移至原癌基因上游。進而產生具持續性酪胺酸激酶（tyrosine kinase）活性之融合基因（fusion gene）。\n\n**選項解析**\n- (A) 染色體易位為正確選項。此改變最常直接活化原癌基因。例如慢性骨髓性白血病（chronic myeloid leukemia）之BCR-ABL融合基因（BCR-ABL fusion gene）。\n- (B) 染色體缺失（deletion）多導致腫瘤抑制基因（tumor suppressor gene）功能喪失。較少直接活化致癌基因。\n- (C) 基因擴增（gene amplification）常見於實體腫瘤（solid tumors）。例如乳癌（breast cancer）之HER2基因（HER2 gene）擴增。在造血系統腫瘤中較不典型。\n- (D) 非整倍體（aneuploidy）代表染色體數目異常。主要造成基因體不穩定性（genomic instability）。非活化致癌基因之最常見核型改變。",
@@ -461,13 +376,7 @@
     },
     "86": {
       "text": "**答案：D**\n\n**關鍵觀念**\n鼻咽上皮細胞癌（Nasopharyngeal carcinoma）的治療反應與組織形態直接相關。角化型腫瘤對放射治療（Radiotherapy）敏感度低。非角化型腫瘤對放射治療反應佳。預後隨分型改變。\n\n**選項解析**\n- (A) 世界衛生組織（World Health Organization）分類不含腺癌（Adenocarcinoma）。應為角化型鱗狀上皮細胞癌（Keratinizing squamous cell carcinoma）與非角化型上皮細胞癌（Non-keratinizing carcinoma）。故錯誤。\n- (B) EBER-1原位雜交法（EBER-1 in situ hybridization）用於偵測Epstein-Barr病毒（Epstein-Barr virus）DNA。此法僅為未分化型腫瘤（Undifferentiated tumor）輔助工具。非主要診斷工具。故錯誤。\n- (C) 預後與組織形態型別有關。非角化型預後較佳。角化型預後較差。故錯誤。\n- (D) 角化型鱗狀上皮細胞癌對放射治療反應較差。非角化型腫瘤對放射治療較敏感。符合教科書原則。故正確。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Nasopharyngeal carcinoma",
-          "correct": "鼻咽癌"
-        }
-      ]
+      "level": "checked"
     },
     "87": {
       "text": "**答案：A**\n\n**關鍵觀念**\n肺氣腫（emphysema）的病理機轉與蛋白酶（protease）及抗蛋白酶（antiprotease）失衡有關。肺泡壁彈性纖維（elastin）的降解主要由嗜中性白血球（neutrophil）分泌之彈性蛋白酶（elastase）引起。此失衡現象為慢性阻塞性肺病（chronic obstructive pulmonary disease）的核心病變。\n\n**選項解析**\n- (A) 嗜中性白血球會釋放彈性蛋白酶。此酵素可直接分解肺泡壁彈性纖維。此為正確選項。\n- (B) 淋巴球（lymphocyte）主要負責特異性免疫調節。其細胞內缺乏分解彈性纖維之酵素。此為錯誤選項。\n- (C) 嗜酸性白血球（eosinophil）主要參與過敏反應與寄生蟲防禦。其顆粒成分不含彈性蛋白酶。此為錯誤選項。\n- (D) 嗜鹼性白血球（basophil）主要釋放組織胺（histamine）與肝素（heparin）。其不具備破壞肺泡壁彈性纖維之功能。此為錯誤選項。",
@@ -479,7 +388,13 @@
     },
     "89": {
       "text": "**答案：B**\n\n**關鍵觀念**\n肝炎病毒（Hepatitis virus）的基因體類型是分類依據。B型肝炎病毒（Hepatitis B virus）屬於嗜肝DNA病毒科（Hepadnaviridae）。其基因體為部分雙股環狀去氧核醣核酸（DNA）。病毒複製需依賴反轉錄酶（Reverse transcriptase）。其他肝炎病毒皆為核糖核酸病毒（RNA virus）。\n\n**選項解析**\n- (A) A型肝炎病毒（Hepatitis A virus）屬於微小RNA病毒科（Picornaviridae）。基因體為單股正鏈核糖核酸（RNA）。本選項錯誤。\n- (B) B型肝炎病毒基因體為去氧核醣核酸。複製過程需依賴反轉錄機制。本選項正確。\n- (C) C型肝炎病毒（Hepatitis C virus）屬於披膜病毒科（Flaviviridae）。基因體為單股正鏈核糖核酸。本選項錯誤。\n- (D) D型肝炎病毒（Hepatitis D virus）屬於缺陷病毒（Defective virus）。基因體為單股負鏈核糖核酸。本選項錯誤。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "Flaviviridae",
+          "correct": "黃病毒科"
+        }
+      ]
     },
     "90": {
       "text": "**答案：D**\n\n**關鍵觀念**\n偽膜性腸炎（pseudomembranous colitis）是一種急性腸黏膜（intestinal mucosa）發炎疾病。此病主要發生於廣效型抗生素（broad-spectrum antibiotics）使用後。抗生素會破壞腸道正常菌群（normal gut flora）。這會導致艱難梭菌（Clostridium difficile）過度增殖並釋放毒素（toxins）。診斷主要依賴糞便毒素檢測（stool toxin assay），而非細菌培養（bacterial culture）。\n\n**選項解析**\n- (A) 正確。廣效型抗生素會改變腸道菌相，是主要危險因子。\n- (B) 正確。艱難梭菌是此病最主要的致病微生物。\n- (C) 正確。組織切片可見偽膜（pseudomembrane）由壞死上皮（necrotic epithelium）、纖維蛋白（fibrin）、黏蛋白（mucin）與嗜中性白血球（neutrophils）構成。\n- (D) 錯誤。臨床診斷以糞便毒素檢測為主。細菌培養耗時且靈敏度不足，不作為常規診斷方法。",
@@ -491,17 +406,16 @@
     },
     "92": {
       "text": "**答案：A**\n\n**關鍵觀念**\n外因性皮質醇增多症（Cushing syndrome）主要由長期使用糖皮質激素（glucocorticoids）引起。過量藥物會透過負回饋（negative feedback）機制抑制下視丘（hypothalamus）。腦下垂體（pituitary gland）隨後減少促腎上腺皮質激素（adrenocorticotropic hormone, ACTH）的分泌。腎上腺皮質（adrenal cortex）長期缺乏ACTH的營養性刺激。此生理變化最終導致皮質萎縮（cortical atrophy）。\n\n**選項解析**\n- (A) 正確。外源性藥物會強烈抑制ACTH分泌。腎上腺皮質因失去刺激而發生萎縮。\n- (B) 錯誤。瀰漫性增生（diffuse hyperplasia）常見於腦下垂體腺瘤（pituitary adenoma）。此病變屬於ACTH依賴型疾病。\n- (C) 錯誤。微結節性增生（micronodular hyperplasia）多見於長期ACTH過度刺激。此變化與外因性藥物無關。\n- (D) 錯誤。巨結節性增生（macronodular hyperplasia）屬雙側腎上腺（bilateral adrenal glands）自主性增生。此病變不受ACTH調節。",
-      "level": "conflict",
-      "terms": [
-        {
-          "en": "adrenocorticotropic hormone, ACTH",
-          "correct": "促腎上腺皮質素"
-        }
-      ]
+      "level": "conflict"
     },
     "93": {
       "text": "**答案：A**\n\n**關鍵觀念**\n黃色肉芽腫性腎盂腎炎（xanthogranulomatous pyelonephritis）屬於慢性腎盂腎炎（chronic pyelonephritis）的變異型。腎實質（renal parenchyma）會遭到大量富含脂質的巨噬細胞（macrophage）浸潤。這些巨噬細胞吞噬脂質後會轉化為泡沫細胞（foam cell）。此病理變化多伴隨長期尿路（urinary tract）阻塞。\n\n**選項解析**\n- (A) 變形桿菌（Proteus）可大量分泌尿素酶（urease）。尿素酶會水解尿素並使尿液鹼化。鹼性環境極易促使磷酸鎂胺酸鹽結石（struvite stone）沉積。結石阻塞尿路會引發反覆感染，為本病最常見成因。\n- (B) 糞鏈球菌（Streptococcus faecalis）較少導致此類特殊肉芽腫病變。\n- (C) 克雷白氏桿菌（Klebsiella）雖屬常見尿路致病菌，但與本病關聯性較低。\n- (D) 金黃色葡萄球菌（Staphylococcus aureus）多經血行播散引起腎膿瘍（renal abscess），非本病病原。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "struvite stone"
+        }
+      ]
     },
     "94": {
       "text": "**答案：B**\n\n**關鍵觀念**\n甲狀腺髓質癌（medullary carcinoma）源自甲狀腺C細胞（C-cell）。此類神經內分泌細胞（neuroendocrine cell）會大量分泌降鈣素（calcitonin）。降鈣素在細胞外聚合，即形成腫瘤間質常見的類澱粉沉積（amyloid deposits）。\n\n**選項解析**\n- (A) 砂樣小體（psammoma bodies）常見於甲狀腺乳突狀癌（papillary thyroid carcinoma）。此選項特徵配對錯誤。\n- (B) 腫瘤細胞確實源自甲狀腺C細胞。細胞間質常見類澱粉沉積。此為正確描述。\n- (C) 甲狀腺濾泡細胞（follicular cell）會分化為甲狀腺乳突狀癌或甲狀腺濾泡狀癌（follicular thyroid carcinoma）。此選項來源與特徵皆錯誤。\n- (D) 甲狀腺濾泡細胞並非甲狀腺髓質癌的來源。此選項來源錯誤。",
@@ -517,13 +431,7 @@
     },
     "97": {
       "text": "**答案：B**\n\n**關鍵觀念**\n睪丸腫瘤（testicular tumor）的發生年齡與組織學類型密切相關。三歲以下幼童的睪丸腫瘤以卵黃囊瘤（yolk sac tumor）最為常見。此腫瘤屬於非精原細胞性腫瘤（nonseminomatous germ cell tumor）。腫瘤細胞會分泌甲胎蛋白（alpha-fetoprotein）。臨床可藉此標記物追蹤療效。\n\n**選項解析**\n- (A) 精細胞瘤（seminoma）好發於二十至四十歲成人。此腫瘤不分泌甲胎蛋白。故不正確。\n- (B) 卵黃囊瘤是嬰幼兒期最常見的睪丸惡性腫瘤。腫瘤組織可見薛氏小體（Schiller-Duval body）。血清甲胎蛋白會顯著上升。故正確。\n- (C) 絨毛癌（choriocarcinoma）多見於青少年或成人。腫瘤細胞會分泌人類絨毛膜促性腺激素（human chorionic gonadotropin）。故不正確。\n- (D) 胚胎癌（embryonal carcinoma）好發於二十至三十歲青年。此腫瘤生長迅速且易早期轉移。故不正確。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "alpha-fetoprotein",
-          "correct": "甲型胎兒蛋白"
-        }
-      ]
+      "level": "checked"
     },
     "98": {
       "text": "**答案：A**\n\n**關鍵觀念**\n骨肉瘤（osteosarcoma）診斷需確認惡性細胞分泌類骨組織（osteoid）。MYC基因（MYC gene）放大代表高階級腫瘤。基因變異（gene alteration）直接影響臨床預後。\n\n**選項解析**\n- (A) 敘述錯誤。第12對染色體（chromosome 12）區段放大與MYC蛋白（MYC protein）過表現，實際見於高階級骨肉瘤（high-grade osteosarcoma）。低階級骨肉瘤（low-grade osteosarcoma）缺乏此特徵。\n- (B) 敘述正確。原發性骨肉瘤（primary osteosarcoma）好發於骨骼快速生長期。患者多為十至二十歲青少年。\n- (C) 敘述正確。李–佛美尼症候群（Li-Fraumeni syndrome）患者帶有胚系TP53基因（germ-line TP53 gene）突變。細胞凋亡（apoptosis）機制受損。罹癌風險升高。\n- (D) 敘述正確。病理診斷（pathological diagnosis）核心為顯微鏡觀察。必須確認惡性間葉細胞（malignant mesenchymal cells）直接產生類骨組織。",
@@ -531,7 +439,12 @@
     },
     "99": {
       "text": "**答案：A**\n\n**關鍵觀念**\n阿茲海默症（Alzheimer disease）的大腦（brain）病變以兩種特徵性構造為主。第一種是神經炎性斑塊（neuritic plaque）。它由沉積的β類澱粉蛋白（amyloid beta）構成。第二種是神經原纖維纏結（neurofibrillary tangle）。它由過度磷酸化的tau蛋白（tau protein）組成。這兩項改變會導致神經元（neuron）死亡。\n\n**選項解析**\n- (A) ①與②皆為阿茲海默症的典型病理特徵。此選項正確。\n- (B) 棒狀小體（nemaline rod）見於肌肉（muscle）疾病。它與神經退化無關。此選項錯誤。\n- (C) 棒狀小體不屬於中樞神經系統（central nervous system）病變。此選項錯誤。\n- (D) 嗜鋇小體（Lewy body）是帕金森氏症（Parkinson disease）的特徵。它由α突觸核蛋白（alpha-synuclein）構成。此選項錯誤。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "Lewy body"
+        }
+      ]
     },
     "100": {
       "text": "**答案：D**\n\n**關鍵觀念**\n第一型單純疱疹病毒腦炎（Herpes Simplex Virus Type 1 Encephalitis）屬於病毒性腦炎（viral encephalitis）。病變好發於顳葉（temporal lobe）與額葉（frontal lobe）。組織學主要呈現出血性壞死（hemorrhagic necrosis）。病理切片可見神經元（neuron）變性與血管充血。\n\n**選項解析**\n- (A) 正確。受感染的細胞會形成Cowdry type A 核內包涵體（Cowdry type A intranuclear inclusion）。\n- (B) 正確。腦實質血管周圍常見血管周圍淋巴細胞套（perivascular lymphocytic cuff）。\n- (C) 正確。活化的小膠質細胞（microglial cell）聚集會形成小膠質細胞結節（microglial nodule）。\n- (D) 錯誤。乾酪樣壞死性肉芽腫（caseous necrotizing granuloma）是結核病（tuberculosis）的典型病變。病毒性腦炎屬於急性炎症。此病變不會出現乾酪樣壞死（caseous necrosis）。",

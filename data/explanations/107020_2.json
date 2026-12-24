@@ -35,7 +35,16 @@
     },
     "9": {
       "text": "**答案：B**\n\n**關鍵觀念**\n此題考抗生素（Antibiotics）作用機轉與葉酸（Folate）代謝途徑。細菌需自行合成葉酸以製造核酸前驅物，人類則從食物攝取。甲氧葉酸嘧啶（Trimethoprim）與磺胺（Sulfonamide）皆干擾此途徑不同步驟。紅黴素（Erythromycin）則作用於蛋白質合成階段。\n\n**選項解析**\n- (A) 克拉維酸（Clavulanic acid）本身無抗菌活性，通常需與青黴素類併用。它作為β-內醯酶抑制劑（Beta-lactamase inhibitor）。它能保護抗生素不被酵素破壞。單獨使用無法治療感染，故錯誤。\n- (B) 甲氧葉酸嘧啶抑制二氫葉酸還原酶（dihydrofolate reductase）。它阻斷四氫葉酸生成。這會導致細菌葉酸合成受阻，故敘述正確。\n- (C) 紅黴素屬大環內酯類抗生素，結合核糖體（Ribosome）50S 次單元。它抑制蛋白質合成，而非細胞壁合成。細胞壁合成抑制劑包含青黴素或頭孢菌素，故錯誤。\n- (D) 磺胺競爭二氫葉酸合成酶（dihydropteroate synthase），抑制葉酸前驅物利用。DNA 旋轉酶（gyrase）抑制劑為喹諾酮類（Quinolones），如環丙沙星（Ciprofloxacin），故錯誤。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Beta-lactamase inhibitor"
+        },
+        {
+          "en": "dihydropteroate synthase",
+          "correct": "二氫蝶酸合成酶"
+        }
+      ]
     },
     "10": {
       "text": "**答案：A**\n\n**關鍵觀念**\n本雅病毒（Bunyaviruses）大多屬於節肢動物傳播疾病（Arbovirus）。\n多數種類透過蚊子或蜱蟲作為媒介進行傳播。\n然而漢坦病毒屬（Hantavirus）例外，主要經由齧齒類動物排泄物氣溶膠傳播。\n\n**選項解析**\n- (A) 漢坦病毒（Hantaan virus）屬於本雅病毒，但宿主為齧齒類動物。\n  人類感染多因吸入受污染鼠尿或糞便形成的氣溶膠所致。\n  因此不屬於節肢動物傳播，此為正確選項。\n- (B) 裂谷熱病毒（Rift valley fever virus）主要透過蚊子傳播給牲畜與人類。\n  屬於典型的節肢動物媒介傳播疾病。\n- (C) 加利福尼亞腦炎病毒（California encephalitis virus）由蚊子作為主要傳播媒介。\n  常見於美國西部地區，符合本雅病毒一般特性。\n- (D) 克里米亞-剛果出血熱病毒（Crimean-Congo hemorrhagic fever virus）透過蜱蟲叮咬傳播。\n  亦屬於節肢動物傳播的範疇，非例外情況。",
@@ -47,7 +56,13 @@
     },
     "12": {
       "text": "**答案：C**\n\n**關鍵觀念**\n小兒麻痺病毒（Poliovirus）屬於披膜病毒科（Picornaviridae），是無套膜的單股正鏈 核糖核酸（RNA）病毒。\n該病毒顆粒結構穩定，耐酸鹼與膽汁，主要透過糞口途徑傳播。\n易經下水道系統污染水源造成感染，亦稱脊髓灰質炎（Poliomyelitis）。\n預防疫苗包含沙克（Salk）殺毒疫苗與沙賓（Sabin）減毒活疫苗，兩者皆有效但特性不同。\n\n**選項解析**\n- (A) 小兒麻痺病毒基因體為單股正鏈 RNA，並非雙股 RNA。\n- (B) 此病毒無病毒套膜（envelope），且腸病毒屬易發生抗原突變，醣蛋白質（glycoprotein）並非其特徵。\n- (C) 小兒麻痺病毒顆粒結構穩定，耐酸鹼與膽汁，可經糞口途徑透過汙染水源造成感染。此特性使其在環境中存活時間較長，增加傳播風險。\n- (D) 沙克疫苗為殺毒疫苗，沙賓疫苗為減毒活疫苗，選項敘述顛倒。沙克疫苗注射使用，沙賓疫苗口服使用，副作用與傳播風險不同。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Picornaviridae",
+          "correct": "小RNA病毒科"
+        }
+      ]
     },
     "13": {
       "text": "**答案：D**\n\n**關鍵觀念**\n病毒（virus）的複製（replication）最適溫度決定了其組織嗜性（tissue tropism）。人類來源的呼吸道病毒（respiratory virus）通常適應較低溫度，適合在上呼吸道（upper respiratory tract）生長。動物來源病毒則能耐受體溫，易造成全身性感染（systemic infection）。此特性可用於區分不同宿主來源的病毒株，反映其酵素（enzyme）活性與細胞（cell）受體的適應差異。\n\n**選項解析**\n- (A) 間質肺炎病毒（Metapneumovirus）主要引起下呼吸道感染，非此溫度特徵典型代表。\n- (B) 腺病毒（Adenovirus）可感染多種組織，但無此明確的動物與人類株溫差特性。\n- (C) 呼吸道細胞融合病毒（Respiratory syncytial virus）雖好發於上呼吸道，但此溫度差異非其核心鑑別點。\n- (D) 冠狀病毒（Coronavirus）符合題目描述，人類株偏好攝氏 33-35 度，動物株則能在 37 度生長並致全身感染。這顯示其複製效率受溫度調節，影響感染範圍。",
@@ -63,7 +78,12 @@
     },
     "16": {
       "text": "**答案：D**\n\n**關鍵觀念**\n麴菌（Aspergillus）屬於有隔菌絲（septate hyphae）的真菌（fungi）。\n其特徵性構造為頂端膨大的孢子囊頭（conidial head）。\n孢子梗（conidiophore）頂端的瓶狀細胞稱為瓶狀體（phialide）。\n這些結構用於產生無性孢子（asexual spores），是鑑別診斷的重要依據。\n此形態特徵可用於與毛黴菌目（Mucorales）區分。\n麴菌的菌絲在顯微鏡下呈現規則分隔。\n頂囊（vesicle）位於孢子梗的最上方。\n\n**選項解析**\n- (A) 假根（rhizoid）常見於毛黴菌目，如根黴菌（Rhizopus）。\n- (B) 厚壁孢子（chlamydospores）較常與白色念珠菌（Candida albicans）相關聯。\n- (C) 麴菌的菌絲具有橫隔膜，並非無分隔。\n- (D) 瓶狀體是麴菌孢子梗頂端產生分生孢子（conidia）的特徵構造。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "conidial head"
+        }
+      ]
     },
     "17": {
       "text": "**答案：B**\n\n**關鍵觀念**\n棘白素類（Echinocandins）藥物主要作用於真菌（fungi）細胞壁（cell wall）的合成過程。\n其抑制β-(1,3)-葡聚醣合成酶（beta-(1,3)-glucan synthase）的活性。\n該酵素負責合成細胞壁中的葡聚醣（glucan）成分，維持細胞結構完整。\n抗藥性常因 FKS1 或 FKS2 基因突變導致酵素結構改變而產生。\n\n**選項解析**\n- (A) 氟胞嘧啶（Flucytosine）主要干擾核酸合成，其抗藥機制多與代謝酵素缺陷有關。\n- (B) 棘白素類正確，因藥物靶點為葡聚醣合成酶，基因突變會直接影響結合能力。\n- (C) 丙烯胺類（Allylamines）抑制角鯊烯環氧化酶（squalene epoxidase），阻斷麥角固醇（ergosterol）生成。\n- (D) 兩性黴素B（Amphotericin B）與細胞膜（cell membrane）上的麥角固醇結合形成孔洞，非影響細胞壁合成。",
@@ -103,7 +123,13 @@
     },
     "27": {
       "text": "**答案：B**\n\n**關鍵觀念**\n腫瘤細胞（tumor cell）逃避免疫監視的機轉包含多種策略。\n例如降低抗原呈現或分泌抑制性細胞因子（cytokine）。\n風濕因子（rheumatoid factor）是抗體（antibody），非腫瘤細胞分泌之保護機制。\n此題考查腫瘤免疫逃逸的具體分子與細胞行為。\n\n**選項解析**\n- (A) 腫瘤細胞表面常缺乏黏著分子（adhesion molecules）及共同刺激分子（co-stimulatory molecules）。\n  這使得 T 細胞（T cell）無法獲得第二信號，導致免疫耐受。\n- (B) 風濕因子是針對自身免疫球蛋白 G（IgG）之抗體，並非腫瘤細胞分泌以自我保護的物質。\n  此為自體免疫疾病（autoimmune disease）相關指標，與腫瘤逃脫無關。\n- (C) 腫瘤可分泌抑制 T 細胞作用的因子，如轉化生長因子β（TGF-beta），降低免疫反應。\n  這有助於腫瘤在體內存活與擴散。\n- (D) 腫瘤可分泌物質包裹自己，形成免疫優勢場所（tumor-induced privileged site），阻擋免疫細胞進入。\n  此機制類似某些組織的免疫豁免特性。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "cytokine",
+          "correct": "細胞激素"
+        }
+      ]
     },
     "28": {
       "text": "**答案：（D）**\n\n**關鍵觀念**\n免疫調節劑（Immunomodulators）與細胞毒性藥物（Cytotoxic agents）的作用機轉不同。\n一般細胞毒性藥物主要干擾脫氧核糖核酸（DNA）合成，影響所有分裂中的細胞。\nRapamycin 則透過抑制 mTOR 酵素，特異性阻斷 T 細胞（T cells）活化訊號傳導。\n此藥針對適應性免疫反應（Adaptive immune responses）中的淋巴球（Lymphocytes）增殖進行調節。\n\n**選項解析**\n- (A) Azathioprine（硫唑嘌呤）屬於抗代謝物，干擾嘌呤合成，會抑制所有快速分裂的細胞。\n- (B) Cyclophosphamide（環磷酰胺）為烷化劑，造成 DNA 交聯，對所有分裂細胞具毒性。\n- (C) Mycophenolate（麥考酚酸）抑制次黃嘌呤磷酸核糖轉移酵素，主要阻斷淋巴球嘧啶合成，但仍屬代謝抑制。\n- (D) Rapamycin（雷帕黴素）結合 FKBP12 蛋白（Proteins），形成複合物後抑制 mTOR 酵素活性。\n此機轉特異性阻斷 T 細胞對 IL-2 的反應，不直接破壞 DNA，故不同於一般細胞毒性藥物。",
@@ -123,7 +149,13 @@
     },
     "32": {
       "text": "**答案：（C）**\n\n**關鍵觀念**\n寄生蟲學（Parasitology）中，絛蟲（Cestode）的生活史常涉及中間宿主（Intermediate host）。部分種類需依賴節肢動物（Arthropod）作為中間宿主才能發育。此題考點在於辨識哪些絛蟲以跳蚤或甲蟲為媒介。\n\n**選項解析**\n- (A) ①錯誤，豬肉絛蟲（Taenia solium）的中間宿主是豬（Pig），屬於哺乳類動物。\n- (B) ④錯誤，單胞絛蟲（Echinococcus granulosus）的中間宿主為草食性動物如羊或牛。\n- (C) 正確，犬複殖器絛蟲（Dipylidium caninum）以跳蚤（Flea）幼蟲為中間宿主。其發育階段形成囊尾蚴（Cysticercoid）。縮小包膜絛蟲（Hymenolepis diminuta）則以甲蟲（Beetle）幼蟲為中間宿主。兩者皆屬節肢動物門，故②③正確。\n- (D) ④錯誤，單胞絛蟲不依賴節肢動物傳播，此組合不符合事實。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Cysticercoid",
+          "correct": "擬囊尾蚴"
+        }
+      ]
     },
     "33": {
       "text": "**答案：（B）**\n\n**關鍵觀念**\n本題屬於寄生蟲學（Parasitology）考題。重點在於區分不同阿米巴（amoeba）與纖毛蟲（ciliate）的細胞器特徵。需熟記滋養體（trophozoites）與囊體的結構差異。正確判斷形態學（morphology）敘述的真偽。醫師國考第一階段重視基礎寄生蟲鑑別。\n\n**選項解析**\n- (A) 齒齦阿米巴（Entamoeba gingivalis）的滋養體可吞噬紅血球（red blood cells）。此敘述在題目設定中視為正確。\n- (B) 嗜碘阿米巴（Iodamoeba bütschlii）的滋養體雖含肝醣，但具很大肝醣泡（glycogen vacuole）之描述不精確。通常大肝醣體特徵多見於囊體階段，而非滋養體主要鑑別點。\n- (C) 大腸纖毛蟲（Balantidium coli）確實為體型最大的人體寄生性原蟲（human parasitic protozoa）。此敘述符合教科書定義。\n- (D) 大腸纖毛蟲具有大核（macronucleus）及小核（micronucleus）。此為纖毛蟲典型特徵，敘述正確無誤。",
@@ -223,7 +255,12 @@
     },
     "57": {
       "text": "**答案：(A)**\n\n**關鍵觀念**\n新生兒動脈導管（ductus arteriosus）的開放狀態受前列腺素（prostaglandin）調節。\n非類固醇消炎藥（NSAID）能抑制環氧化酶（cyclooxygenase, COX）。\n此作用會減少前列腺素合成，從而促進動脈導管閉合。\n吲哚美辛（indomethacin）是臨床首選藥物，亦常用於治療痛風（gout）。\n\n**選項解析**\n- (A) 吲哚美辛屬於非類固醇消炎藥，能抑制前列腺素合成。\n  此機制可促進新生兒動脈導管閉合，亦用於治療痛風。\n- (B) 埃托拉昔（etodolac）雖為非類固醇消炎藥，但並非治療動脈導管閉鎖不全（patent ductus arteriosus）的標準用藥。\n  其臨床應用主要集中於骨關節炎或發炎性疼痛。\n- (C) 酮洛芬（ketoprofen）同樣具有抑制環氧化酶活性，但缺乏促進動脈導管閉合之適應症。\n  此藥物較少用於新生兒重症治療情境。\n- (D) 萘普生（naproxen）為長效型非類固醇消炎藥，半衰期較長。\n  在促進動脈導管閉合方面，效果不如吲哚美辛穩定且常用。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "etodolac"
+        }
+      ]
     },
     "58": {
       "text": "**答案：B**\n\n**關鍵觀念**\n長期使用鴉片類藥物（Opioids）會導致中樞神經系統（central nervous system）產生適應性變化。\n突然停止用藥時，交感神經系統（sympathetic nervous system）會出現反彈性過度活化。\n這會引發一系列自主神經功能亢進的生理反應。\n鴉片受體（opioid receptors）被抑制後，去甲腎上腺素（norepinephrine）釋放增加。\n戒斷症狀通常在停藥後數小時內出現。\n\n**選項解析**\n- (A) 流淚（lacrimation）是鴉片戒斷常見的自主神經症狀之一，常伴隨流鼻涕與打噴嚏。\n- (B) 戒斷時交感興奮，心跳及血壓應該上升而非下降。因此此項描述與事實相反。\n- (C) 中樞神經系統過度興奮會導致精神亢奮（agitation）。\n- (D) 睡眠障礙是戒斷反應的常見表現，包含失眠症（insomnia）。",
@@ -247,11 +284,22 @@
     },
     "63": {
       "text": "**答案：D**\n\n**關鍵觀念**\n細菌葉酸 (folate) 合成途徑包含兩個連續步驟。此過程由不同酵素催化。磺胺類藥物（sulfonamides）抑制二氫蝶啶合酶（dihydropteroate synthase）。該作用阻斷對氨基苯甲酸（PABA）轉化。甲氧苄啶（trimethoprim）則抑制二氫葉酸還原酶（dihydrofolate reductase）。此作用阻斷二氫葉酸轉為四氫葉酸（tetrahydrofolate）。兩者併用可產生協同抗菌作用。此法可降低細菌產生抗藥性機率。\n\n**選項解析**\n- (A) 塔佐巴坦（tazobactam）是β-內醯胺酶抑制劑（beta-lactamase inhibitor）。本身無抗菌活性。主要與青黴素類（penicillins）併用以保護藥物結構。\n- (B) 替考拉寧（teicoplanin）屬於糖肽類抗生素（glycopeptide antibiotics）。作用機轉為結合細胞壁前驅物 D-Ala-D-Ala (D-alanyl-D-alanine)。此舉抑制細胞壁合成。\n- (C) 妥布黴素（tobramycin）為氨基糖苷類抗生素（aminoglycosides）。與細菌核糖體 30S 次單元（ribosome 30S subunit）結合。干擾蛋白質合成起始階段。\n- (D) 甲氧苄啶可特異性抑制細菌二氫葉酸還原酶。與磺胺類藥物作用於葉酸合成不同步驟。故產生協同效果。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "dihydropteroate synthase",
+          "correct": "二氫蝶酸合成酶"
+        }
+      ]
     },
     "64": {
       "text": "**答案：（C）**\n\n**關鍵觀念**\n綠膿桿菌（Pseudomonas aeruginosa）是醫院內感染常見致病菌。\n治療需選用抗綠膿桿菌青黴素類藥物（antipseudomonal penicillins）。\n此類藥物常與氨基糖苷類抗生素（aminoglycosides）合併使用，以產生協同作用。\n聯合用藥可破壞細菌細胞壁合成，增加藥物進入菌體內。\n\n**選項解析**\n- (A) 氨苄青黴素（ampicillin）屬於廣效型青黴素，但對綠膿桿菌無活性。\n- (B) 萘夫西林（nafcillin）主要用於抗耐甲氧西林金黃色葡萄球菌（methicillin-resistant Staphylococcus aureus），不具抗綠膿桿菌作用。\n- (C) 羧苄青黴素（ticarcillin）屬於抗綠膿桿菌青黴素類藥物，可與氨基糖苷類抗生素併用增強療效。\n- (D) 青黴素 G（penicillin G）為窄效型青黴素，僅對革蘭氏陽性菌（Gram-positive bacteria）有效，無法治療綠膿桿菌感染。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "ticarcillin"
+        }
+      ]
     },
     "65": {
       "text": "**答案：(C)**\n\n**關鍵觀念**\n本題考抗血小板凝集藥物（antiplatelet drugs）的作用機轉差異。\n血小板聚集的最終共同路徑依賴纖維蛋白原（fibrinogen）與糖蛋白 IIb/IIIa（glycoprotein IIb/IIIa）受體結合。\n阻斷此受體可強效抑制血小板凝集作用。\n此藥物常用於急性冠心症治療。\n\n**選項解析**\n- (A) 氯吡格雷（clopidogrel）屬於噻吩並吡啶類藥物（thienopyridine），不可逆作用於 P2Y12 受體（P2Y12 receptor），非糖蛋白 IIb/IIIa。\n- (B) 雙嘧達莫（dipyridamole）抑制磷酸二酯酵素（phosphodiesterase）或阻斷腺苷（adenosine）攝取，增加 cAMP。\n- (C) 阿昔單抗（abciximab）為單株抗體（monoclonal antibody），專一性結合糖蛋白 IIb/IIIa 受體，阻斷纖維蛋白原連結血小板。\n- (D) 阿斯匹靈（aspirin）抑制環氧酵素（cyclooxygenase），減少血栓素 A2（thromboxane A2）合成，不可逆作用於血小板。",
@@ -275,7 +323,12 @@
     },
     "70": {
       "text": "**答案：B**\n\n**關鍵觀念**\n乙醯胺咪（Ethosuximide）是治療失神發作（absence seizure）的首選藥物。其作用機轉為抑制丘腦（thalamus）皮層迴路中的 T 型鈣離子通道（T-type calcium channels）。這能減少神經元（neurons）異常放電，從而控制癲癇（epilepsy）發作。此藥對其他類型癲癇通常無效。\n\n**選項解析**\n- (A) 全面強直陣攣發作（generalized tonic-clonic seizure）通常使用苯妥英鈉（phenytoin）或丙戊酸（valproic acid）。乙醯胺咪對此類發作無效，故不選。\n- (B) 失神發作是乙醯胺咪的主要適應症。藥物能抑制丘腦神經元的節律性放電，因此此選項正確。\n- (C) 部分發作（partial seizure）通常使用卡馬西平（carbamazepine）。乙醯胺咪對局部病灶引起的發作效果不佳，故不選。\n- (D) 肌陣攣發作（myoclonic seizure）常用丙戊酸或氯硝西泮（clonazepam）。使用乙醯胺咪可能無法控制症狀，故不選。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Ethosuximide"
+        }
+      ]
     },
     "71": {
       "text": "**答案：(A)**\n\n**關鍵觀念**\n惡性高熱症（malignant hyperthermia）是一種遺傳性骨骼肌疾病。\n此症狀常由吸入性麻醉劑（inhalational anesthetic）或去極化肌肉鬆弛劑（depolarizing muscle relaxant）誘發。\n病理機轉涉及鈣離子（calcium ion）通道異常導致細胞內鈣濃度升高。\n去極化肌肉鬆弛劑會導致鈣離子大量釋放。\n丹曲林（dantrolene）是治療此症的首選藥物，能阻斷肌質網（sarcoplasmic reticulum）釋放鈣離子。\n\n**選項解析**\n- (A) 丹曲林能抑制肌質網釋放鈣離子，緩解肌肉收縮與代謝亢進。\n- (B) 異氟烷（isoflurane）屬於吸入性麻醉劑，可能誘發惡性高熱症而非治療。\n- (C) 地西泮（diazepam）為苯二氮平類（benzodiazepines）藥物，用於抗焦慮或鎮靜，無此特效。\n- (D) 茶鹼（theophylline）主要用於支氣管哮喘（bronchial asthma），與肌肉鈣離子調節無關。",

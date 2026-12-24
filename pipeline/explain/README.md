@@ -91,19 +91,23 @@ $py = ".venv-gpu\Scripts\python.exe"
 & $py pipeline\explain\check.py all --model qwen3.5:35b-a3b --judge qwen3.5:35b-a3b  # 比對
 ```
 
-總控跑完後匯出到網站（`data/explanations/`，依比對與名詞檢查分級，截斷的題目不匯出）：
+總控跑完後匯出到網站（`data/explanations/`，依比對與名詞檢查分級，截斷的題目不匯出）。名詞提示 12/24 起以 `term_review.json` 為準（`scan` 重新標記、`review` 套用），不再用 27B 的判定；考卷 id 要列出來，用 `all` 會把沒有生成過的 105–109 年也算進去：
 
 ```powershell
-& $py pipeline\explain\export_web.py all
+$e27 = Get-ChildItem data\questions\11*.json | ForEach-Object BaseName
+& $py pipeline\explain\terms.py scan @e27 --model qwen3.6:27b-fp8-v2 --think
+& $py pipeline\explain\terms.py review @e27 --model qwen3.6:27b-fp8-v2 --think
+& $py pipeline\explain\export_web.py @e27
 ```
 
-105–109 年（11/27，本機 35B，沒有參考詳解所以不比對）：`all` 用的是 110–115 年的 27B，這幾份要列出考卷 id 並指定模型名稱。名詞判斷沒有 Colab 時用 `judge` 在本機跑（中斷後重跑會接著做）：
+`term_review.json` 每筆是 `en`（正規化後的英文）、`zh`（譯錯的中文，含前文）、`correct`（建議的中文；藥名不寫，網站顯示「以英文為準」）、`note`（考題也這樣寫、但確定譯錯的原因）。改完重跑 `review` 和 `export_web.py`。
+
+105–109 年（11/27，本機 35B，沒有參考詳解所以不比對）：`all` 用的是 110–115 年的 27B，這幾份要列出考卷 id 並指定模型名稱。名詞判斷沒有用本機模型跑（`judge` 約 60 小時），改由 Claude 讀去掉重複的清單，譯錯的列在 `term_review.json`，用 `review` 套用（12/24，標準與結果見 `docs/design.md`「名詞判斷改由 Claude 讀清單」）：
 
 ```powershell
 $e = "105020_1 105020_2 106020_1 106020_2 106100_1 106100_2 107020_1 107020_2 107100_1 107100_2 108030_1 108030_2 108100_1 108100_2 109020_1 109020_2 109100_1 109100_2".Split()
 & $py pipeline\explain\terms.py scan @e --model qwen3.5:35b-a3b --think
-& $py pipeline\explain\terms.py judge @e --model qwen3.5:35b-a3b --think
-& $py pipeline\explain\terms.py collect --model qwen3.5:35b-a3b --think --results local
+& $py pipeline\explain\terms.py review @e --model qwen3.5:35b-a3b --think
 & $py pipeline\explain\export_web.py @e --model qwen3.5:35b-a3b --model-name Qwen3.5-35B-A3B
 ```
 

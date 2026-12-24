@@ -15,13 +15,7 @@
     },
     "4": {
       "text": "**答案：B**\n\n**關鍵觀念**\n海馬回（hippocampus）屬於邊緣系統（limbic system）。其輸出纖維會匯聚成穹窿（fornix）。穹窿向前延伸並終止於乳頭體（mamillary body）。此神經路徑主要負責記憶資訊的傳遞。\n\n**選項解析**\n- (A) 終紋（stria terminalis）起始於杏仁核（amygdala）。它主要投射至下視丘（hypothalamus）。此路徑參與情緒調節，並非海馬回的輸出纖維。\n- (B) 穹窿由海馬回纖維組成。它穿過間腦（diencephalon）腹側。纖維最終連接至乳頭體。此為正確答案。\n- (C) 內側前腦束（medial forebrain bundle）走行於下視丘內側。它連結中腦（midbrain）與前腦（forebrain）。此束主要參與獎賞迴路與自主神經調節。\n- (D) 內側縱束（medial longitudinal fasciculus）位於腦幹（brainstem）被蓋部。它協調眼球運動與頭部姿勢。此束與前腦記憶路徑無關。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "hippocampus",
-          "correct": "海馬迴"
-        }
-      ]
+      "level": "checked"
     },
     "5": {
       "text": "**答案：C**\n\n**關鍵觀念**\n交感節前神經元（sympathetic preganglionic neuron）的細胞體位於脊髓灰質（gray matter of spinal cord）的第七層（lamina VII）。此區域又稱為中間外側核（intermediolateral nucleus）。這些神經元主要分佈於脊髓胸段（thoracic spinal cord）與上腰椎段（upper lumbar segments）。它們負責接收下視丘（hypothalamus）的下行指令。並支配交感神經節（sympathetic ganglion）。\n\n**選項解析**\n- (A) 正確。交感節前神經元的細胞體確實位於脊髓灰質的第七層。\n- (B) 正確。該神經元會接受下視丘脊髓徑（hypothalamospinal fiber）傳來的下行調節訊號。\n- (C) 錯誤。脊髓背核（nucleus dorsalis of Clarke）位於第七層，但屬於感覺傳導路徑。其細胞體主要構成背側脊髓小腦徑（dorsal spinocerebellar tract），負責本體感覺（proprioception）傳導，與交感神經無關。\n- (D) 正確。交感節前神經元主要分佈於脊髓胸段的 T1 至 T12 節段。",
@@ -37,13 +31,7 @@
     },
     "8": {
       "text": "**答案：C**\n\n**關鍵觀念**\n本題考查顱神經（Cranial nerves）穿過顱底（Skull base）孔裂的位置。舌咽神經（Glossopharyngeal nerve）傳導口咽部（Oropharynx）與舌後三分之一（Posterior third of tongue）感覺。迷走神經（Vagus nerve）支配喉部肌肉（Laryngeal muscles）控制發聲。兩者共同穿過頸靜脈孔（Jugular foramen）。腫瘤壓迫此孔會同時造成題述症狀。\n\n**選項解析**\n- (A) 盲孔（Foramen cecum）位於額骨（Frontal bone）與蝶骨（Sphenoid bone）交界。主要通過導血管（Emissary vein）。與本題神經無關。\n- (B) 圓孔（Foramen rotundum）位於顳骨（Temporal bone）岩部。主要通過上頜神經（Maxillary nerve）。病變僅引起中面部感覺異常。不會導致聲音嘶啞。\n- (C) 頸靜脈孔位於顳骨與枕骨（Occipital bone）之間。舌咽神經、迷走神經與副神經（Accessory nerve）由此穿出。壓迫此處會同時影響發聲與咽舌感覺。符合題幹。\n- (D) 枕骨大孔（Foramen magnum）位於枕骨中央。主要通過延髓（Medulla oblongata）與椎動脈（Vertebral artery）。病變多引起腦幹（Brainstem）或脊髓（Spinal cord）症狀。與本題不符。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Emissary vein",
-          "correct": "導靜脈"
-        }
-      ]
+      "level": "checked"
     },
     "9": {
       "text": "**答案：B**\n\n**關鍵觀念**\n甲狀舌骨膜（thyrohyoid membrane）連接甲狀軟骨（thyroid cartilage）與舌骨（hyoid bone）。內喉神經（internal laryngeal nerve）源自迷走神經（vagus nerve）。該神經會與喉上動脈（superior laryngeal artery）共同穿過此膜。穿入後主要負責聲帶（vocal fold）上方黏膜的知覺傳導。\n\n**選項解析**\n- (A) 舌咽神經（glossopharyngeal nerve）主要支配咽部（pharynx）與舌後三分之一（posterior third of tongue）。該神經走行於頸部側面，不會穿過此膜。\n- (B) 內喉神經正確。此神經確實穿過甲狀舌骨膜進入喉部（larynx）。\n- (C) 外喉神經（external laryngeal nerve）主要支配環甲肌（cricothyroid muscle）。該神經行走於甲狀舌骨膜深面，但不會穿入喉腔。\n- (D) 喉返神經（recurrent laryngeal nerve）沿氣管食道溝（tracheoesophageal groove）上行。該神經由甲狀軟骨與環狀軟骨（cricoid cartilage）之間進入喉部。",
@@ -61,7 +49,12 @@
     },
     "11": {
       "text": "**答案：A**\n\n**關鍵觀念**\n鼓室腔（tympanic cavity）為中耳（middle ear）的含氣空腔。耳咽管（auditory tube）主要功能是調節鼓室腔內壓力。該管道向前下方延伸。該管道直接開口於鼓室腔的前壁（anterior wall）。此解剖位置確保鼻咽部（nasopharynx）與中耳氣壓平衡。\n\n**選項解析**\n- (A) 正確。耳咽管確實開口於鼓室腔前壁。\n- (B) 錯誤。鼓室腔後壁主要連接乳突小房（mastoid antrum）。該處並無耳咽管開口。\n- (C) 錯誤。鼓室腔內壁為迷路壁（labyrinthine wall）。該壁分隔中耳與內耳（inner ear）。\n- (D) 錯誤。鼓室腔外壁主要為鼓膜（tympanic membrane）。該結構負責傳導聲波。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "mastoid antrum"
+        }
+      ]
     },
     "12": {
       "text": "**答案：A**\n\n**關鍵觀念**\n喉部肌肉（laryngeal muscles）主要控制聲帶（vocal folds）開闔。後環杓肌（posterior cricoarytenoid muscle）是喉部唯一的外展肌。該肌肉收縮會拉動杓狀軟骨（arytenoid cartilage）外旋。此動作可直接擴大聲門裂（rima glottidis）以利通氣。\n\n**選項解析**\n- (A) 正確。此肌收縮可使杓狀軟骨外旋，進而拉開聲帶並打開聲門裂。\n- (B) 錯誤。外側環杓肌（lateral cricoarytenoid muscle）收縮會使杓狀軟骨內旋，導致聲帶內收與聲門裂關閉。\n- (C) 錯誤。橫杓肌（transverse arytenoid muscle）為內收肌。其收縮會拉近兩側杓狀軟骨，使聲門裂變窄。\n- (D) 錯誤。斜杓肌（oblique arytenoid muscle）主要協助關閉喉室（laryngeal ventricle）。其收縮無助於聲門裂打開。",
@@ -101,13 +94,7 @@
     },
     "21": {
       "text": "**答案：B**\n\n**關鍵觀念**\n闌尾（appendix）源自中腸（midgut）發育。中腸衍生物的臟器痛（visceral pain）會伴隨交感神經（sympathetic nerve）傳入脊髓（spinal cord）。這些感覺纖維主要進入第十胸髓（T10）節段。大腦會將深部痛覺誤判為來自同節段支配的皮膚。因此初期疼痛會定位於肚臍（umbilicus）周圍的皮節（dermatome）。\n\n**選項解析**\n- (A) 第六胸髓（T6）支配劍突（xiphoid process）附近。此節段與闌尾傳入路徑無關。\n- (B) 第十胸髓對應肚臍皮節。中腸痛覺纖維確實傳入此節段。此為正確選項。\n- (C) 第一腰髓（L1）支配腹股溝（inguinal region）。闌尾轉為腹膜炎（peritonitis）時，疼痛才會轉移至此。\n- (D) 第五腰髓（L5）支配足背（dorsum of foot）。此節段與腹部臟器痛覺傳入無關。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "visceral pain",
-          "correct": "內臟痛"
-        }
-      ]
+      "level": "checked"
     },
     "22": {
       "text": "**答案：A**\n\n**關鍵觀念**\n腹股溝管（inguinal canal）是腹前外側壁（anterior abdominal wall）的斜行通道。子宮圓韌帶（round ligament of uterus）會由此管穿過。此構造連接子宮（uterus）與大陰唇（labium majus）。它與精索（spermatic cord）同源。\n\n**選項解析**\n- (A) 正確。子宮圓韌帶自子宮角（cornu of uterus）發出。它向前下方行走並穿過腹股溝管。最終止於大陰唇深面。\n- (B) 錯誤。卵巢韌帶（ligament of ovary）連接卵巢（ovary）與子宮角。它位於骨盆腔（pelvic cavity）內。不經過腹股溝管。\n- (C) 錯誤。子宮薦骨韌帶（uterosacral ligament）自子宮頸（cervix）向後延伸。它附著於薦骨（sacrum）前方。主要功能為固定子宮。\n- (D) 錯誤。主韌帶（cardinal ligament）位於子宮頸旁側。它連接子宮與骨盆側壁（lateral pelvic wall）。屬於盆膈（pelvic diaphragm）支撐構造。",
@@ -139,13 +126,7 @@
     },
     "29": {
       "text": "**答案：C**\n\n**關鍵觀念**\n膝跳反射（knee jerk reflex）屬於單突觸（monosynaptic）深層腱反射（deep tendon reflex）。此反射弧的感受器位於股四頭肌（quadriceps femoris）內。叩擊膝蓋骨韌帶（patellar tendon）會牽拉肌肉梭（muscle spindle）。感覺神經元（sensory neuron）將訊號傳入脊髓前角（anterior horn of spinal cord）。運動神經元（motor neuron）經股神經（femoral nerve）支配股四頭肌收縮。此反射主要評估第二腰椎至第四腰椎（L2～L4）脊髓節段（spinal segment）的功能完整性。\n\n**選項解析**\n- (A) 第九至第十二胸髓（T9～T12）節段主要支配腹部肌肉。此區段與腹壁反射（abdominal reflex）相關。與膝跳反射無關。\n- (B) 第十一胸髓至第一腰椎（T11～L1）節段主要參與提睪反射（cremasteric reflex）。此反射檢測生殖股神經（genitofemoral nerve）功能。與膝跳反射無關。\n- (C) 第二至第四腰椎（L2～L4）節段為膝跳反射的正確對應區段。臨床叩擊膝蓋骨韌帶可評估此區段神經傳導路徑。答案正確。\n- (D) 第五腰椎至第二薦椎（L5～S2）節段主要支配下肢後側肌群。此區段負責踝反射（ankle jerk reflex）與足底反射（plantar reflex）。與膝跳反射無關。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "muscle spindle",
-          "correct": "肌梭"
-        }
-      ]
+      "level": "checked"
     },
     "30": {
       "text": "**答案：B**\n\n**關鍵觀念**\n腓骨長肌（fibularis longus）的肌腱會繞過外踝（lateral malleolus）後方。該肌腱沿足底（plantar surface）外側橫向走行。最終附著於第一蹠骨（first metatarsal）與內側楔狀骨（medial cuneiform）。此特殊走行路徑可協助維持縱向足弓（longitudinal arch）穩定。\n\n**選項解析**\n- (A) 腓骨短肌（fibularis brevis）肌腱附著於第五蹠骨（fifth metatarsal）基底部。不會橫跨至足底內側。主要功能為外翻足部。此肌群位於小腿外側。\n- (B) 腓骨長肌肌腱確實由外側橫跨足底。其止點位於第一蹠骨與內側楔狀骨。完全符合題幹描述。此肌群位於小腿外側。\n- (C) 屈拇長肌（flexor hallucis longus）肌腱位於足底內側深層。主要負責屈曲拇趾（hallux）。不具橫跨足底之特性。此肌群位於小腿後側深層。\n- (D) 屈趾長肌（flexor digitorum longus）肌腱走行於足底中線附近。主要負責屈曲第二至第五趾。止點不在第一蹠骨。此肌群位於小腿後側淺層。",
@@ -171,13 +152,7 @@
     },
     "34": {
       "text": "**答案：C**\n\n**關鍵觀念**\n中腎管（mesonephric duct）在男性胚胎發育中會保留。其末端背側會突出並分化。此突出結構最終形成精囊（seminal vesicle）。該器官主要負責分泌精液（semen）成分。此發育過程受睪固酮（testosterone）調節。\n\n**選項解析**\n- (A) 前列腺（prostate gland）源自尿道嵴（urethral ridge）的內胚層（endoderm）。其發育依賴雙氫睪固酮（dihydrotestosterone）。非中腎管衍生。\n- (B) 前列腺囊（prostatic utricle）源自副中腎管（paramesonephric duct）的退化殘跡。此結構為女性子宮（uterus）的同源器官。非中腎管衍生。\n- (C) 精囊直接由中腎管末端背側突出形成。符合題意。\n- (D) 尿道球腺（bulbourethral gland）源自尿道下段的外胚層（ectoderm）與內胚層交界處。其分泌物主要用於潤滑。非中腎管衍生。",
-      "level": "conflict",
-      "terms": [
-        {
-          "en": "dihydrotestosterone",
-          "correct": "二氫睪固酮"
-        }
-      ]
+      "level": "conflict"
     },
     "35": {
       "text": "**答案：D**\n\n**關鍵觀念**\n胚胎第四週時，胎兒心臟（fetal heart）接收三對靜脈血液。這三對系統分別回收胚胎本體、卵黃囊（yolk sac）與絨毛膜（chorion）的血液。子宮內膜靜脈（endometrial vein）屬於母體循環。母胎血管系統彼此獨立。\n\n**選項解析**\n- (A) 卵黃囊靜脈（vitelline vein）：正確。此靜脈回收卵黃囊血液。該靜脈直接注入心竇（sinus venosus）。\n- (B) 臍靜脈（umbilical vein）：正確。此靜脈將含氧血從胎盤（placenta）運回。血液最終流入胎兒心臟。\n- (C) 總主靜脈（common cardinal vein）：正確。此靜脈回收頭部與上肢血液。該靜脈直接注入心竇。\n- (D) 子宮內膜靜脈：錯誤。此靜脈屬母體子宮（uterus）回流系統。母胎血液在胎盤交換物質。兩者血管不相通。故不注入胎兒心臟。",
@@ -271,13 +246,7 @@
     },
     "53": {
       "text": "**答案：D**\n\n**關鍵觀念**\n血清素（serotonin）主要調節情緒與腸道蠕動。其受體多數為G蛋白偶聯受體（G protein-coupled receptors）。選擇性血清素再攝取抑制劑（selective serotonin reuptake inhibitors）可提升突觸間隙（synaptic cleft）濃度。此機轉能改善憂鬱症（depression）症狀。\n\n**選項解析**\n- (A) 錯誤。人體血清素含量最多的部位是腸道（gastrointestinal tract）。大腦（brain）與血液（blood）含量相對較少。\n- (B) 錯誤。血清素受體（serotonin receptors）主要為G蛋白偶聯受體。僅5-HT3受體屬於配體門控離子通道（ligand-gated ion channel）。\n- (C) 錯誤。血清素神經元（serotonergic neurons）在清醒（wakefulness）時活性最高。快速動眼睡眠期（rapid eye movement sleep）時活性會顯著降低。\n- (D) 正確。選擇性血清素再攝取抑制劑可阻斷突觸前膜（presynaptic membrane）的再攝取。此作用能提升突觸間隙濃度。臨床上廣泛用於治療憂鬱症。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "gastrointestinal tract",
-          "correct": "胃腸道"
-        }
-      ]
+      "level": "checked"
     },
     "54": {
       "text": "**答案：C**\n\n**關鍵觀念**\n快痛（fast pain）主要由具髓鞘的 A-delta 纖維（A-delta fiber）傳導。此類纖維傳導速度較快，能精確定位疼痛位置。慢痛（slow pain）則由無髓鞘的 C 纖維（C fiber）負責。兩者在中樞神經系統（central nervous system）的傳導路徑與感受特性不同。\n\n**選項解析**\n- (A) C 纖維缺乏髓鞘（myelin sheath），傳導速度慢，主要傳遞慢痛。\n- (B) 痛覺傳入神經纖維（pain afferent fiber）活化後，主要釋放谷胺酸（glutamate）與 P 物質（substance P），而非血清素（serotonin）。\n- (C) A-delta 纖維具有髓鞘，傳導速度快，負責傳遞快痛。\n- (D) 快痛傳導路徑明確，患者通常能精確指出疼痛點，定位能力優於慢痛。",
@@ -285,7 +254,12 @@
     },
     "55": {
       "text": "**答案：A**\n\n**關鍵觀念**\n興奮收縮偶合（excitation-contraction coupling）機轉因肌肉類型而異。骨骼肌與心肌依賴橫小管（transverse tubule, T-tubule）傳導動作電位。平滑肌（smooth muscle）缺乏橫小管系統，收縮不依賴此結構。\n\n**選項解析**\n- (A) 平滑肌無典型橫小管結構。該選項稱平滑肌需經橫小管活化電壓依賴性鈣離子通道（voltage-dependent calcium channel）屬錯誤。\n- (B) 橫小管膜上的電壓依賴性鈣離子通道確實稱為二氫吡啶受器（dihydropyridine receptor）。此敘述正確。\n- (C) 骨骼肌（skeletal muscle）橫小管受器活化後，會機械性改變肌漿網（sarcoplasmic reticulum）鵝膏鹼受器（ryanodine receptor）構型。此敘述正確。\n- (D) 心肌（cardiac muscle）橫小管通道活化後，鈣離子（calcium ion）流入細胞質。此鈣離子會誘發肌漿網釋出鈣離子。此敘述正確。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "ryanodine receptor"
+        }
+      ]
     },
     "56": {
       "text": "**答案：C**\n\n**關鍵觀念**\n二氧化碳（CO₂）在血液（blood）中主要透過三種途徑運送。第一種是直接溶解於血漿（plasma）中。第二種是進入紅血球（red blood cell）後，經碳酸酐酶（carbonic anhydrase）催化生成碳酸氫根離子（bicarbonate ion）。第三種是與血紅素（hemoglobin）的胺基結合。這三種機制共同維持氣體運輸。\n\n**選項解析**\n- (A) 正確。約百分之五的二氧化碳（CO₂）直接溶解於血漿中。\n- (B) 正確。多數二氧化碳（CO₂）進入紅血球後，會由碳酸酐酶催化轉化為碳酸（carbonic acid）。\n- (C) 錯誤。2,3-二磷酸甘油酸（2,3-biphosphoglycerate）主要調節血紅素對氧氣的親和力。它不參與二氧化碳（CO₂）的結合。二氧化碳（CO₂）是與血紅素的胺基結合，而非與鐵離子（iron ion）結合。\n- (D) 正確。約百分之二十的二氧化碳（CO₂）會與紅血球內的血紅素結合，形成氨基甲酸血紅素（carbamino hemoglobin）。",
@@ -305,13 +279,7 @@
     },
     "60": {
       "text": "**答案：B**\n\n**關鍵觀念**\n微血管（capillary）液體交換遵循星氏力學方程式（Starling equation）。淨過濾壓（net filtration pressure）等於微血管流體靜壓（hydrostatic pressure）減去組織間液（interstitial fluid）流體靜壓。再減去血漿蛋白質（plasma protein）滲透壓（osmotic pressure）與組織間液滲透壓之差。正值代表液體濾過（filtration）流出微血管。負值代表液體重吸收（reabsorption）流入微血管。\n\n**選項解析**\n- (A) 數值計算錯誤。負值雖代表流入，但結果不符公式。\n- (B) 代入數據計算為十五減零，再減去二十八減三。結果為負十毫米汞柱。負值表示滲透壓勝於流體靜壓。液體傾向流入微血管。此為正確答案。\n- (C) 數值計算錯誤。正值才代表流出微血管。\n- (D) 數值計算錯誤。未正確扣除滲透壓差值。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "hydrostatic pressure",
-          "correct": "靜水壓"
-        }
-      ]
+      "level": "checked"
     },
     "61": {
       "text": "**答案：A**\n\n**關鍵觀念**\n平靜呼吸（quiet breathing）的吸氣（inspiration）過程屬於主動動作。呼吸肌（respiratory muscles）收縮會擴大胸腔容積。此過程必須克服肺臟（lungs）與胸廓（thoracic cage）的彈性阻力。肌肉收縮會消耗代謝能量並產生機械作功。呼氣（expiration）過程則完全依賴組織的彈性回縮力（elastic recoil）。該階段無需肌肉主動收縮。因此呼氣階段不消耗額外能量。\n\n**選項解析**\n- (A) 正確。吸氣需肌肉收縮克服阻力，故僅此階段需要作功。\n- (B) 錯誤。呼氣為被動過程，不依賴肌肉收縮，故無作功。\n- (C) 錯誤。吸氣作功量大於零，呼氣作功量等於零，兩者不相等。\n- (D) 錯誤。吸氣為主動過程，必須消耗能量以完成氣體交換。",
@@ -343,37 +311,15 @@
     },
     "68": {
       "text": "**答案：D**\n\n**關鍵觀念**\n生長激素（growth hormone）促進蛋白質（protein）合成與脂肪（lipid）分解。它會拮抗胰島素（insulin）的降血糖作用。長期分泌不足會導致低血糖症（hypoglycemia），而非高血糖。\n\n**選項解析**\n- (A) 正確。生長激素受體（growth hormone receptor）結合激素後會發生二聚合作用（dimerization）。此構型改變能活化下游的訊號傳導路徑（signal transduction pathway）。\n- (B) 正確。生長激素分泌過多會刺激肌肉（muscle）生長。全身組織（tissue）的蛋白質合成速率會顯著上升。\n- (C) 正確。肢端肥大症（acromegaly）源於生長激素過度分泌。體抑素（somatostatin）可抑制腺垂體（anterior pituitary）激素釋放。臨床常用其類似物藥物治療此疾病。\n- (D) 錯誤。生長激素具升血糖效應。長期分泌不足會減少肝臟（liver）糖質新生（gluconeogenesis）。患者易出現低血糖症，而非血糖升高。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "lipid",
-          "correct": "脂質"
-        },
-        {
-          "en": "anterior pituitary",
-          "correct": "前垂體"
-        }
-      ]
+      "level": "checked"
     },
     "69": {
       "text": "**答案：C**\n\n**關鍵觀念**\n鈉依賴葡萄糖共同轉運蛋白（Sodium-glucose cotransporter, SGLT）利用鈉離子（Sodium ion）梯度進行次級主動運輸（Secondary active transport）。此構造主要存在於腎臟近端小管（Renal proximal tubule）與小腸（Small intestine）。胰島素（Insulin）主要調控葡萄糖轉運蛋白四（Glucose transporter 4, GLUT4）轉位，並不直接作用於 SGLT。\n\n**選項解析**\n- (A) 錯誤。SGLT 屬於次級主動運輸，並非促進性擴散（Facilitated diffusion）。\n- (B) 錯誤。SGLT 主要分布於腎臟與小腸，肝臟（Liver）與脂肪組織（Adipose tissue）主要依賴葡萄糖轉運蛋白（Glucose transporter, GLUT）。\n- (C) 正確。SGLT 活性取決於鈉離子梯度，胰島素不直接調控其轉運功能。\n- (D) 錯誤。SGLT2 抑制劑（SGLT2 inhibitor）阻斷腎臟葡萄糖再吸收，促進尿糖（Glucosuria）排泄，會降低血糖。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Glucosuria",
-          "correct": "糖尿"
-        }
-      ]
+      "level": "checked"
     },
     "70": {
       "text": "**答案：B**\n\n**關鍵觀念**\n酪胺酸衍生物類荷爾蒙（tyrosine-derived hormones）包含兒茶酚胺類（catecholamines）與甲狀腺荷爾蒙（thyroid hormones）。這些分子主要調節壓力反應（stress response）、新陳代謝（metabolism）與生長發育（growth and development）。生理時鐘（circadian rhythm）則由視交叉上核（suprachiasmatic nucleus）分泌的褪黑激素（melatonin）主導，其前驅物為色胺酸（tryptophan），與酪胺酸（tyrosine）路徑無關。\n\n**選項解析**\n- (A) 壓力反應主要依賴腎上腺髓質（adrenal medulla）分泌的兒茶酚胺類啟動。此選項關聯性高。\n- (B) 生理時鐘由視交叉上核與褪黑激素主導。此選項與題幹關聯性最小。\n- (C) 新陳代謝受甲狀腺荷爾蒙與兒茶酚胺類共同促進。此選項關聯性高。\n- (D) 生長發育高度依賴甲狀腺荷爾蒙對中樞神經系統（central nervous system）與骨骼（bone）的成熟作用。此選項關聯性高。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "bone",
-          "correct": "骨"
-        }
-      ]
+      "level": "checked"
     },
     "71": {
       "text": "**答案：A**\n\n**關鍵觀念**\n腎上腺（adrenal gland）皮質分為三層。最外層的絲球帶（zona glomerulosa）主要分泌鹽質類固醇（mineralocorticoids）。醛固酮（aldosterone）屬於鹽質類固醇。其分泌主要受腎素（renin）與血管收縮素（angiotensin）系統調節。\n\n**選項解析**\n- (A) 絲球帶位於腎上腺皮質最外層。此區負責合成醛固酮。該選項正確。\n- (B) 囊狀帶（zona fasciculata）位於皮質中層。此區主要分泌皮質醇（cortisol）。該選項錯誤。\n- (C) 網狀帶（zona reticularis）位於皮質最內層。此區主要分泌雄性激素（androgens）。該選項錯誤。\n- (D) 髓質（medulla）位於腎上腺中心。此區主要分泌兒茶酚胺（catecholamines）。該選項錯誤。",
@@ -413,13 +359,7 @@
     },
     "80": {
       "text": "**答案：B**\n\n**關鍵觀念**\n大腸桿菌（Escherichia coli）的 DNA 聚合酶 I（DNA polymerase I）具備三種酵素（enzyme）活性。該酵素主要參與 DNA（deoxyribonucleic acid）修復與 RNA 引物（RNA primer）移除。所有 DNA 聚合酶皆只能進行五端至三端（5'→3'）的核酸鏈延伸。此題考查 DNA 聚合酶 I 的活性組合與方向性限制。考生需熟記該酵素具備聚合與兩種核酸水解活性。\n\n**選項解析**\n- (A) 正確。該酵素具有五端至三端（5'→3'）DNA 聚合活性（5'→3' DNA polymerase activity），用於填補 DNA 缺口（gap）。\n- (B) 錯誤。生物體內不存在三端至五端（3'→5'）DNA 聚合活性（3'→5' DNA polymerase activity）。DNA 鏈的延伸方向恆為五端至三端。\n- (C) 正確。該酵素具有五端至三端（5'→3'）DNA 核酸水解活性（5'→3' DNA exonuclease activity），主要用於切除前方的 RNA 引物。\n- (D) 正確。該酵素具有三端至五端（3'→5'）DNA 核酸水解活性（3'→5' DNA exonuclease activity），負責校對並移除錯配的核苷酸（nucleotide）。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "gap",
-          "correct": "裂隙"
-        }
-      ]
+      "level": "checked"
     },
     "81": {
       "text": "**答案：B**\n\n**關鍵觀念**\n聚合酶連鎖反應（polymerase chain reaction）利用體外酶促反應放大核酸（nucleic acid）片段。該系統依賴耐熱的 DNA 聚合酶（DNA polymerase）催化磷酸二酯鍵（phosphodiester bond）形成。反應所需能量直接來自底物（substrate）水解。引子（primer）提供起始端點。模板（template）決定複製序列。緩衝液（buffer）維持適當的酸鹼值。反應需經過變性、退火與延伸三個步驟。此設計可避免酵素（enzyme）失活。\n\n**選項解析**\n- (A) 正確。DNA 聚合酶負責延伸新生鏈。實驗室常使用耐熱菌株分離的催化劑。此為必要成分。\n- (B) 錯誤。三磷酸腺苷（adenosine triphosphate）並非反應底物。聚合反應的能量由原料水解直接提供。系統不需額外添加此分子。\n- (C) 正確。脫氧核糖核苷三磷酸（deoxyribonucleoside triphosphates）是合成新鏈的原料。其高能磷酸鍵水解可驅動聚合。此為必要成分。\n- (D) 正確。鎂離子（magnesium ion）是聚合酶的輔助因子。它能穩定酶與核酸的結合。此為必要成分。",
@@ -495,7 +435,12 @@
     },
     "99": {
       "text": "**答案：A**\n\n**關鍵觀念**\n測定特定核糖核酸（RNA）數量需依賴序列特異性探針（probe）或引子（primer）。這些技術透過鹼基配對原則進行定量分析。核糖核酸免疫沉澱（RNA immunoprecipitation）主要用於分析蛋白質與核糖核酸的交互作用。該方法無法直接提供目標分子的絕對或相對濃度數據。\n\n**選項解析**\n- (A) 核糖核酸免疫沉澱利用特異性抗體（antibody）抓取結合之蛋白質。此技術目的在於鑑定結合之核糖核酸種類。它不具備定量特定核糖核酸總量的功能。\n- (B) 核糖核酸深度定序（RNA deep sequencing）可同時測序所有轉錄本（transcript）。計算讀數即可精確評估特定核糖核酸的相對表現量。\n- (C) 核糖核酸微陣列（RNA microarray）利用固相載體上的互補探針進行雜合。螢光強度變化能反映特定核糖核酸的豐度。\n- (D) 反轉錄－即時聚合酶連鎖反應（reverse transcription-real time polymerase chain reaction）將核糖核酸轉錄為互補脫氧核糖核酸（complementary deoxyribonucleic acid）。循環閾值（cycle threshold）可精確計算初始模板數量。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "complementary deoxyribonucleic acid"
+        }
+      ]
     },
     "100": {
       "text": "**答案：C**\n\n**關鍵觀念**\n限制酶（restriction enzymes）主要存在於原核生物（prokaryotes）中。這類酵素屬於DNA內切酶（endonuclease）。它能辨識雙股DNA（deoxyribonucleic acid）上的特定核苷酸序列（nucleotide sequence）。酵素會在辨識序列內部或附近進行切割。此機制可保護細菌（bacteria）免受噬菌體（bacteriophage）感染。\n\n**選項解析**\n- (A) 限制酶作用於細胞質內的核酸（nucleic acid）。它不作用於細胞膜（cell membrane）上的通道蛋白（channel protein）。此描述錯誤。\n- (B) 該酵素作用底物為DNA（deoxyribonucleic acid）。它並非核糖核酸酶（ribonuclease）。降解mRNA（messenger ribonucleic acid）的酵素屬於另一類核酸酶。此選項錯誤。\n- (C) 限制酶確實為具序列特異性（sequence-specific）的DNA內切酶。它能精確切割外來DNA（deoxyribonucleic acid）的特定位置。此描述正確。\n- (D) 催化胺基酸（amino acid）與tRNA（transfer ribonucleic acid）結合的酵素是胺基酸tRNA合成酶（aminoacyl-tRNA synthetase）。此功能與限制酶無關。此選項錯誤。",

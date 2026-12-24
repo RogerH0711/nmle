@@ -3,23 +3,11 @@
   "questions": {
     "1": {
       "text": "**答案：D**\n\n**關鍵觀念**\n內頸動脈（internal carotid artery）進入顱腔（cranial cavity）後會分出數支血管。其顱內分支包含眼動脈（ophthalmic artery）、後交通動脈（posterior communicating artery）與前脈絡叢動脈（anterior choroidal artery）。內頸動脈終端分為前大腦動脈（anterior cerebral artery）與中大腦動脈（middle cerebral artery）。前交通動脈（anterior communicating artery）僅連接左右前大腦動脈，並非內頸動脈的直接分支。\n\n**選項解析**\n- (A) 眼動脈發自內頸動脈，供應眼部（orbit）結構。\n- (B) 中大腦動脈為內頸動脈終末支，供應大腦皮質（cerebral cortex）。\n- (C) 前脈絡叢動脈直接發自內頸動脈，供應脈絡叢（choroid plexus）。\n- (D) 前交通動脈連接雙側前大腦動脈，不發自內頸動脈。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "orbit",
-          "correct": "眶"
-        }
-      ]
+      "level": "checked"
     },
     "2": {
       "text": "**答案：A**\n\n**關鍵觀念**\n此題考查脊髓（spinal cord）半切症候群（Brown-Séquard syndrome）的傳導路徑。皮質脊髓束（corticospinal tract）在延髓（medulla）交叉。損傷後會造成同側運動功能障礙。背側柱（dorsal column）負責深層感覺。該路徑同樣在延髓交叉。損傷後會造成同側震動覺喪失。脊髓丘腦束（spinothalamic tract）負責痛溫覺。該路徑在進入脊髓後一至兩個節段即交叉。損傷後會造成對側痛溫覺異常。臨床常見於穿透性外傷。診斷需依賴詳細神經學檢查。\n\n**選項解析**\n- (A) 正確。病變位於右側胸段脊髓。右側皮質脊髓束中斷。導致右側下肢出現上運動神經元（upper motor neuron）病變的無力症狀。\n- (B) 錯誤。震動覺由背側柱傳導。路徑未交叉前受損。症狀應為同側（右側）下肢深層感覺受損。\n- (C) 錯誤。痛覺由脊髓丘腦束傳導。路徑已在脊髓內交叉。症狀應為對側（左側）下肢痛溫覺異常。\n- (D) 錯誤。病變位於胸段脊髓。上肢神經支配來自頸段脊髓。故上肢運動功能不受影響。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "dorsal column",
-          "correct": "背柱"
-        }
-      ]
+      "level": "checked"
     },
     "3": {
       "text": "**答案：D**\n\n**關鍵觀念**\n腭扁桃腺（palatine tonsil）的血液供應來源多元。面動脈（facial artery）的扁桃腺支與舌動脈（lingual artery）的背側支為主要供血來源。升咽動脈（ascending pharyngeal artery）的分支同樣參與供血。上甲狀腺動脈（superior thyroid artery）主要供應甲狀腺（thyroid gland）與喉部（larynx），不分支至腭扁桃腺。\n\n**選項解析**\n- (A) 面動脈會發出扁桃腺支，直接供應腭扁桃腺血液。此選項錯誤。\n- (B) 舌動脈的背側支會延伸至咽峽部（isthmus of fauces），參與腭扁桃腺供血。此選項錯誤。\n- (C) 升咽動脈會分出扁桃腺支，為腭扁桃腺供血來源之一。此選項錯誤。\n- (D) 上甲狀腺動脈主要供應甲狀腺與喉部，無分支至腭扁桃腺。此選項正確。",
@@ -99,33 +87,15 @@
     },
     "22": {
       "text": "**答案：B**\n\n**關鍵觀念**\n平靜呼吸（quiet breathing）時，吸氣主要依賴橫膈膜（diaphragm）與肋間外肌（external intercostal muscles）收縮。呼氣屬於被動過程，肋間內肌（internal intercostal muscles）通常不參與收縮。強制呼吸（forced breathing）時，肋間內肌才會主動收縮以輔助呼氣。\n\n**選項解析**\n- (A) 平靜吸氣時，肋間外肌收縮可固定肋骨（ribs）位置。此作用能維持肋間空間（intercostal space）穩定，協助產生胸腔負壓。敘述正確。\n- (B) 平靜呼吸時，肋間外肌負責吸氣，呼氣則為被動彈性回縮。肋間內肌不會與肋間外肌交替收縮。敘述錯誤。\n- (C) 打噴嚏（sneezing）屬於強制呼氣動作。此時肋間內肌會快速強烈收縮。此機制能有效擠壓胸腔（thoracic cavity）內空氣排出。敘述正確。\n- (D) 深呼吸（deep breathing）時，肋間外肌收縮可抬高肋骨。肋間內肌收縮則可壓下肋骨。兩者協作能顯著改變胸腔容積（thoracic volume），並增加肺活量（vital capacity）。敘述正確。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "intercostal space",
-          "correct": "肋間隙"
-        }
-      ]
+      "level": "checked"
     },
     "23": {
       "text": "**答案：B**\n\n**關鍵觀念**\n上縱隔（superior mediastinum）內構造由前往後排列有固定順序。最前方為頭臂靜脈（brachiocephalic veins）。中間層包含主動脈弓（aortic arch）及其分支。後方則為氣管（trachea）與食道（esophagus）。此排列順序是解剖學常考重點。考生需熟記靜脈在前、動脈居中、呼吸道與消化道在後的空間關係。\n\n**選項解析**\n- (A) 氣管位於食道前方。主動脈弓與肺動脈幹（pulmonary trunk）位置較前。順序錯誤。\n- (B) 頭臂靜脈最靠前。主動脈弓居中。氣管在後。食道最靠後。順序正確。\n- (C) 主動脈弓位於氣管前方。肺動脈幹主要位於中縱隔（middle mediastinum）。順序錯誤。\n- (D) 頭臂靜脈應位於主動脈弓前方。此選項順序顛倒。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "middle mediastinum",
-          "correct": "中縱膈"
-        }
-      ]
+      "level": "checked"
     },
     "24": {
       "text": "**答案：C**\n\n**關鍵觀念**\n十二指腸懸肌（suspensory muscle of duodenum）又稱特雷茨韌帶（ligament of Treitz）。此構造主要由平滑肌（smooth muscle）纖維組成。這些纖維向上延伸並與橫膈肌（diaphragm）右側腳（right crus）相連續。其功能為固定十二指腸空腸曲（duodenojejunal flexure）的位置。\n\n**選項解析**\n- (A) 腰大肌（psoas major muscle）位於腹膜後腔（retroperitoneal cavity）。此肌肉主要負責屈曲髖關節（hip joint）。它不參與十二指腸懸肌的形成。\n- (B) 腰方肌（quadratus lumborum muscle）位於脊柱（vertebral column）兩側。此肌肉主要負責側彎軀幹（trunk）。它與十二指腸懸肌無關。\n- (C) 橫膈肌右側腳的平滑肌纖維向上延伸。這些纖維構成十二指腸懸肌的主體。此選項符合解剖學教科書描述。\n- (D) 肋下肌（subcostal muscle）位於後胸壁（posterior thoracic wall）內側。此肌肉主要協助呼吸運動。它不延伸至腹腔內固定腸道。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "right crus",
-          "correct": "橫膈右腳"
-        }
-      ]
+      "level": "checked"
     },
     "25": {
       "text": "**答案：C**\n\n**關鍵觀念**\n肝臟（liver）內臟面（visceral surface）與腹腔（abdominal cavity）後壁多處器官緊密相鄰。相鄰器官會在肝臟表面形成壓迹（impression）。這些壓迹是解剖學的重要標誌。胰臟（pancreas）位於肝臟下方且偏左。胰臟與肝臟內臟面之間有胃（stomach）與橫結腸（transverse colon）間隔。因此肝臟內臟面不會直接接觸胰臟。\n\n**選項解析**\n- (A) 肝臟右葉後方緊貼右腎上腺（suprarenal gland）。右腎上腺會在肝臟表面形成腎上腺壓迹（suprarenal impression）。此選項正確。\n- (B) 肝臟左葉後方鄰近食道（esophagus）。食道會在肝臟表面形成食道壓迹（esophageal impression）。此選項正確。\n- (C) 胰臟位於腹膜後腔（retroperitoneal space）。胰臟與肝臟之間有胃與橫結腸阻擋。兩者無直接接觸。故無胰臟壓迹（pancreatic impression）。此選項為正確答案。\n- (D) 肝臟右葉下方緊貼結腸（colon）肝曲。結腸會在肝臟表面形成結腸壓迹（colic impression）。此選項正確。",
@@ -173,13 +143,7 @@
     },
     "36": {
       "text": "**答案：A**\n\n**關鍵觀念**\n汗腺（sweat gland）屬於皮膚附件（skin appendage）。皮膚附件的發育起源與表皮（epidermis）一致。表皮由體表外胚層（surface ectoderm）下陷形成。汗腺的分泌部（secretory part）直接由表皮向下增生而成。\n\n**選項解析**\n- (A) 體表外胚層正確。汗腺的分泌部由表皮向下增生形成。表皮源自體表外胚層。\n- (B) 神經嵴（neural crest）錯誤。神經嵴主要形成周圍神經節（peripheral ganglion）與黑色素細胞（melanocyte）。此細胞群不參與汗腺發育。\n- (C) 咽弓之中胚層（pharyngeal mesoderm）錯誤。咽弓之中胚層主要構成頭頸部骨骼（bone）與肌肉（muscle）。此組織與汗腺無關。\n- (D) 間葉組織（mesenchyme）錯誤。間葉組織主要形成真皮（dermis）與結締組織（connective tissue）。汗腺的導管部（duct part）周圍雖有間葉組織包覆，但分泌部仍源自外胚層（ectoderm）。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "bone",
-          "correct": "骨"
-        }
-      ]
+      "level": "checked"
     },
     "37": {
       "text": "**答案：C**\n\n**關鍵觀念**\n運動終板（motor end plate）屬於神經肌肉接合部（neuromuscular junction）。其結構包含突觸前膜（presynaptic membrane）、突觸間隙（synaptic cleft）與突觸後膜（postsynaptic membrane）。突觸後膜由肌纖維膜（sarcolemma）內陷形成接合皺襞（junctional fold）。此構造可增加受體（receptor）分布面積。此設計能提升神經傳導效率。\n\n**選項解析**\n- (A) 錯誤。突觸間隙位於軸突終端（axon terminal）與肌纖維膜之間。許旺細胞（Schwann cell）僅包覆軸突終端外側。\n- (B) 錯誤。神經傳導物質受體（neurotransmitter receptor）主要分布於突觸後膜。軸突終端負責釋放神經傳導物質（neurotransmitter）。\n- (C) 正確。接合皺襞確實由肌纖維膜內陷形成。此為突觸後膜的特徵構造。\n- (D) 錯誤。突觸小泡（synaptic vesicle）主要儲存於軸突終端內。肌纖維膜上僅分布受體。",
@@ -233,7 +197,12 @@
     },
     "48": {
       "text": "**答案：C**\n\n**關鍵觀念**\n視覺資訊傳入初級視覺皮質（primary visual cortex）後會分流至腹側路徑（ventral stream）。該路徑主要投射至顳葉皮質（temporal cortex）以處理物體形狀。此區域受損會導致視覺失認症（visual agnosia），患者視野（visual field）正常但無法辨識物體。\n\n**選項解析**\n- (A) 錯誤。視放射（optic radiation）上半部受損會造成對側下方視野缺損。此選項與題幹描述不符。\n- (B) 錯誤。邁耶迴路（Meyer's loop）受損會造成對側上方視野缺損。此選項亦不符合題幹描述。\n- (C) 正確。顳葉皮質為腹側路徑的終點。此處病變會破壞形狀辨識功能。患者視野保留。患者無法描述物體形狀。\n- (D) 錯誤。頂葉皮質（parietal cortex）主要處理空間定位。此處受損多引起光學失用症（optic ataxia）。此病變不會單獨造成形狀辨識障礙。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "optic ataxia"
+        }
+      ]
     },
     "49": {
       "text": "**答案：B**\n\n**關鍵觀念**\n腎上腺髓質（adrenal medulla）接受交感神經節前纖維（sympathetic preganglionic fibers）支配。這些神經末梢釋放乙醯膽鹼（acetylcholine）作為主要神經傳導物質。乙醯膽鹼會結合嗜鉻細胞（chromaffin cells）表面的菸鹼型受體（nicotinic receptors）。此結合會觸發細胞內鈣離子內流，進而促使腎上腺素（epinephrine）與去甲腎上腺素（norepinephrine）釋放至血液中。\n\n**選項解析**\n- (A) 腎上腺素是嗜鉻細胞分泌的荷爾蒙，並非支配該處的交感神經末梢所釋放。\n- (B) 乙醯膽鹼為交感神經節前纖維的標準傳導物質，正確。\n- (C) 降鈣素基因相關胜肽（calcitonin gene-related peptide）主要分布於周邊感覺神經與腦部，與此題無關。\n- (D) γ-胺基丁酸（gamma-aminobutyric acid）為中樞神經系統主要的抑制性神經傳導物質，不參與此路徑。",
@@ -261,13 +230,7 @@
     },
     "55": {
       "text": "**答案：A**\n\n**關鍵觀念**\n骨骼肌（skeletal muscle）收縮需消耗三磷酸腺苷（adenosine triphosphate, ATP）。起始前幾秒鐘主要依賴磷酸肌酸（creatine phosphate）系統供能。肌酸激酶（creatine kinase）催化磷酸基轉移至二磷酸腺苷（adenosine diphosphate, ADP）。反應無氧且極快。\n\n**選項解析**\n- (A) 正確。磷酸肌酸儲存於肌細胞內，能迅速轉移磷酸基給ADP生成ATP。此途徑專供起始數秒的高強度收縮。\n- (B) 錯誤。氧化磷酸化（oxidative phosphorylation）位於粒線體（mitochondria），需氧氣與較長時間啟動。該途徑主要供應持久性運動。\n- (C) 錯誤。糖解作用（glycolysis）分解葡萄糖（glucose）產能，但啟動較慢。此系統約在數十秒後才成為主力。\n- (D) 錯誤。脂肪酸（fatty acid）無法進入糖解作用途徑。其需經β-氧化（beta-oxidation）後，再進入檸檬酸循環（citric acid cycle）產能。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "creatine kinase",
-          "correct": "肌胺酸激酶"
-        }
-      ]
+      "level": "checked"
     },
     "56": {
       "text": "**答案：A**\n\n**關鍵觀念**\n竇房結（Sinoatrial node）細胞具有自動節律性。其動作電位（Action potential）的上升前會經歷起搏電位（Pacemaker potential）。此階段稱為舒張期去極化（Diastolic depolarization）。膜電位會從最大舒張電位緩慢上升。此過程主要依賴離子通道的開啟。funny電流（Funny current）會促使鈉離子（Sodium ion）流入細胞。同時T型鈣離子通道（T-type calcium channel）也會開啟。鈣離子（Calcium ion）隨之流入細胞內。兩種陽離子內流共同造成膜電位去極化。當膜電位達到閾值時，L型鈣離子通道（L-type calcium channel）才會大量開啟。\n\n**選項解析**\n- (A) 正確。起搏電位的產生確實由鈉離子與鈣離子內流共同驅動。\n- (B) 錯誤。鈣離子在此階段為流入細胞，並非流出。\n- (C) 錯誤。鈉離子在此階段為流入細胞，並非流出。\n- (D) 錯誤。兩種離子皆為流入細胞內，並非流出。",
@@ -305,13 +268,7 @@
     },
     "63": {
       "text": "**答案：A**\n\n**關鍵觀念**\n脂溶性維生素（Fat-soluble vitamins）包含維生素A（Vitamin A）、維生素D（Vitamin D）、維生素E（Vitamin E）與維生素K（Vitamin K）。它們主要參與骨骼代謝、視覺功能、抗氧化作用與血液凝固機轉。考生需熟記各維生素的生理功能與臨床缺乏症。\n\n**選項解析**\n- (A) 維生素K（Vitamin K）主要作為肝臟（Liver）合成凝血因子（Coagulation factors）的輔酶（Cofactor）。它與肌肉張力調節無關，此敘述最不恰當。\n- (B) 活化態維生素D（Active Vitamin D）能結合腸道細胞核內受體。此作用可促進十二指腸（Duodenum）對鈣離子（Calcium ion）的吸收。\n- (C) 維生素E（Vitamin E）屬於脂溶性抗氧化劑。它能保護細胞膜（Cell membrane）上的不飽和脂肪酸免受自由基（Free radicals）損傷。\n- (D) 維生素A（Vitamin A）是視網膜（Retina）中視紫質（Rhodopsin）的合成原料。此機轉對維持暗視覺（Scotopic vision）功能至關重要。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Cofactor",
-          "correct": "輔因子"
-        }
-      ]
+      "level": "checked"
     },
     "64": {
       "text": "**答案：A、B**\n\n**關鍵觀念**\n遠曲小管（distal convoluted tubule）管腔（tubular lumen）側主要依賴鈉氯同向運輸子（Na⁺-Cl⁻ cotransporter）重吸收鈉離子（Na⁺）。該運輸子需維持細胞（cell）內低鈉與負電位環境。組織間液（interstitial fluid）側的鈉鉀泵（Na⁺/K⁺-ATPase）負責將鈉離子（Na⁺）排出細胞。鉀離子通道（K⁺ channel）與氯離子通道（Cl⁻ channel）共同維持跨膜電位與離子平衡。此機制確保同向運輸子（cotransporter）持續運作。\n\n**選項解析**\n- (A) 鉀離子通道（K⁺ channel）正確。該通道讓鉀離子（K⁺）流出細胞。此動作維持細胞內負電位。負電位促進管腔側鈉離子（Na⁺）進入。\n- (B) 氯離子通道（Cl⁻ channel）正確。該通道讓氯離子（Cl⁻）順濃度梯度排出。此動作防止細胞內氯離子（Cl⁻）堆積。離子平衡維持運輸子運轉效率。\n- (C) 鈉離子通道（Na⁺ channel）錯誤。組織間液側主要依賴主動運輸排出鈉離子（Na⁺）。此處並無鈉離子通道（Na⁺ channel）參與。\n- (D) 水通道（H₂O channel）錯誤。水通道主要負責被動水分移動。水分移動不直接驅動離子運輸子。",
@@ -382,16 +339,17 @@
         {
           "en": "phenylalanine",
           "correct": "苯丙胺酸"
-        },
-        {
-          "en": "tyrosine",
-          "correct": "酪胺酸"
         }
       ]
     },
     "78": {
       "text": "**答案：A**\n\n**關鍵觀念**\n羧化反應（carboxylation）需輔酶（coenzyme）活化二氧化碳（carbon dioxide）。生物素（biotin）側鏈可與二氧化碳共價結合。此結合形成碳酸鹽中間物（carboxylate intermediate）。該中間物能將羧基轉移至底物。\n\n**選項解析**\n- (A) 生物素為羧化反應專屬輔酶。其結構可攜帶二氧化碳並轉移至底物。此選項正確。\n- (B) 菸鹼醯胺腺嘌呤二核苷酸（nicotinamide adenine dinucleotide）主要參與氧化還原反應（redox reaction）。其功能為傳遞氫離子與電子。此選項錯誤。\n- (C) 黃素腺嘌呤二核苷酸（flavin adenine dinucleotide）亦為氧化還原反應輔酶。其主要傳遞氫原子與電子。此選項錯誤。\n- (D) 硫胺素焦磷酸（thiamine pyrophosphate）主要參與脫羧反應（decarboxylation）。其功能為穩定碳負離子中間物（carbanion intermediate）。此選項錯誤。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "carboxylate intermediate"
+        }
+      ]
     },
     "79": {
       "text": "**答案：B**\n\n**關鍵觀念**\n迴文序列（palindromic sequence）指雙股去氧核糖核酸（double-stranded deoxyribonucleic acid）正股與負股在相同方向閱讀時，鹼基（base）排列完全相同。此結構具旋轉對稱性（rotational symmetry）。限制酵素（restriction enzyme）常以此序列為辨識目標。\n\n**選項解析**\n- (A) 此序列之反向互補序列（reverse complement sequence）與原序列不同。故不屬於迴文序列。\n- (B) 此序列之反向互補序列與原序列完全一致。符合雙股去氧核糖核酸迴文序列定義。\n- (C) 此序列之反向互補序列與原序列不同。故不屬於迴文序列。\n- (D) 此序列之反向互補序列與原序列不同。故不屬於迴文序列。",
@@ -436,10 +394,6 @@
       "level": "terms",
       "terms": [
         {
-          "en": "ribosomal RNA",
-          "correct": "核醣體核醣核酸"
-        },
-        {
           "en": "ribozyme",
           "correct": "核糖酵素"
         }
@@ -455,13 +409,7 @@
     },
     "90": {
       "text": "**答案：B**\n\n**關鍵觀念**\n細胞合成三磷酸腺苷（ATP）可依賴底物級磷酸化（Substrate-level phosphorylation）。此機轉需代謝物帶有高能磷酸鍵（High-energy phosphate bond）。該基團可經激酶（Kinase）直接轉移至二磷酸腺苷（ADP）。\n\n**選項解析**\n- (A) 1,3-雙磷酸甘油酸（1,3-bisphosphoglycerate）帶有高能磷酸鍵。磷酸甘油酸激酶（Phosphoglycerate kinase）可催化基團轉移至ADP。此反應能直接生成ATP。\n- (B) 3-磷酸甘油酸（3-phosphoglycerate）僅具普通磷酸酯鍵（Normal phosphate ester bond）。該分子缺乏足夠磷酸基團轉移位能（Phosphate group transfer potential）。細胞無法直接利用此化合物合成ATP。\n- (C) 磷酸肌酸（Phosphocreatine）為肌肉細胞（Muscle cell）的能量緩衝物。肌酸激酶（Creatine kinase）可催化基團轉移至ADP。此反應能迅速再生ATP。\n- (D) 磷酸烯醇式丙酮酸（Phosphoenolpyruvate）具高轉移位能（High transfer potential）。丙酮酸激酶（Pyruvate kinase）可催化基團轉移至ADP。此步驟能直接生成ATP。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Substrate-level phosphorylation",
-          "correct": "受質級磷酸化"
-        }
-      ]
+      "level": "checked"
     },
     "91": {
       "text": "**答案：B**\n\n**關鍵觀念**\n氣喘（Asthma）發作時，肺部小氣道（Airway）平滑肌（Smooth muscle）會發生強烈收縮。花生四烯酸（Arachidonic acid）代謝途徑中的白三烯（Leukotriene）是強效的收縮物質。白三烯需與細胞（Cell）表面的白三烯受體（Leukotriene receptor）結合才能引發反應。因此阻斷該受體可直接抑制氣道收縮。此機轉為臨床開發氣喘用拮抗劑（Antagonist）的核心原則。\n\n**選項解析**\n- (A) 環氧合酶（Cyclooxygenase）主要催化前列腺素（Prostaglandin）合成。前列腺素對平滑肌的作用較弱且具雙向性。抑制此酵素無法有效緩解收縮。\n- (B) 白三烯受體介導白三烯的收縮效應。使用受體拮抗劑可精準阻斷訊號。此為目前治療氣喘的重要藥物標的。\n- (C) 前列腺素H2（Prostaglandin H2）為環氧合酶途徑的中間產物。其本身不直接引起顯著收縮。抑制此分子缺乏臨床效益。\n- (D) 磷脂酶A2（Phospholipase A2）負責釋放花生四烯酸。抑制此酵素會同時阻斷前列腺素與白三烯合成。此策略會干擾生理功能，副作用過大。",

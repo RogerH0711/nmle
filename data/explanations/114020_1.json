@@ -46,10 +46,6 @@
           "correct": "第二咽弓"
         },
         {
-          "en": "mandibular nerve",
-          "correct": "下頜神經"
-        },
-        {
           "en": "first pharyngeal arch",
           "correct": "第一咽弓"
         },
@@ -113,7 +109,13 @@
     },
     "24": {
       "text": "**答案：D**\n\n**關鍵觀念**\n薦神經叢（sacral plexus）由腰骶幹（lumbosacral trunk）與薦神經前支（anterior rami of sacral nerves）交織而成。此神經叢位於骨盆側壁（lateral pelvic wall）。該神經叢主要支配骨盆底（pelvic floor）與下肢後側肌肉（posterior compartment muscles of lower limb）。閉孔神經（obturator nerve）實際源自腰神經叢（lumbar plexus）。該神經主要支配大腿內側群肌肉（medial compartment muscles of thigh）。\n\n**選項解析**\n- (A) 臀上神經（superior gluteal nerve）為薦神經叢分支。此神經穿過坐骨大孔（greater sciatic foramen）離開骨盆。此神經支配臀中肌（gluteus medius muscle）與臀小肌（gluteus minimus muscle）。\n- (B) 閉孔內肌神經（nerve to obturator internus）為薦神經叢分支。此神經穿過坐骨小孔（lesser sciatic foramen）離開骨盆。此神經支配閉孔內肌（obturator internus muscle）與上孖肌（superior gemellus muscle）。\n- (C) 陰部神經（pudendal nerve）為薦神經叢分支。此神經穿過坐骨小孔進入會陰部（perineum）。此神經支配會陰部肌肉與皮膚。\n- (D) 閉孔神經源自腰神經叢。此神經穿過閉孔（obturator foramen）進入大腿內側。此神經非薦神經叢分支，故為正確答案。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "lumbosacral trunk",
+          "correct": "腰薦神經幹"
+        }
+      ]
     },
     "25": {
       "text": "**答案：D**\n\n**關鍵觀念**\n男性尿道（male urethra）依解剖位置分為三段。海綿體尿道（spongy urethra）位於陰莖海綿體（corpus spongiosum）內部。尿道球腺（bulbourethral gland）的排泄管直接開口於此段。此構造主要分泌黏液以潤滑尿道。醫師需熟記各腺體開口位置。解剖學考試常以尿道分段與腺體開口為命題重點。學生應掌握各構造之相對位置。此知識有助於理解男性生殖生理。\n\n**選項解析**\n- (A) 前列腺（prostate gland）的腺管開口於前列腺尿道（prostatic urethra）。該位置位於骨盆深層。\n- (B) 精囊（seminal vesicle）本身無直接開口。其分泌物需經由射精管（ejaculatory duct）排出。\n- (C) 射精管穿過前列腺後開口。其開口位於前列腺尿道的精阜（verumontanum）。\n- (D) 尿道球腺位於尿生殖膈（urogenital diaphragm）深層。其排泄管向前下方行走。該管最終開口於海綿體尿道近端。此為正確答案。",
@@ -192,8 +194,8 @@
       "level": "terms",
       "terms": [
         {
-          "en": "hydrochloric acid",
-          "correct": "鹽酸"
+          "en": "mitochondrion",
+          "correct": "粒線體"
         }
       ]
     },
@@ -287,13 +289,7 @@
     },
     "66": {
       "text": "**答案：A**\n\n**關鍵觀念**\n腎臟（kidney）處理物質取決於過濾、重吸收與分泌的平衡。計算每日過濾負荷（filtered load）需乘以腎絲球過濾率（glomerular filtration rate）。若每日排泄量（excretion rate）小於過濾負荷，代表腎小管（renal tubule）進行重吸收（reabsorption）。若排泄量大於過濾負荷，則代表進行分泌（secretion）。本題透過比較兩者即可判斷。\n\n**選項解析**\n- (A) 正確。正常腎絲球過濾率約為每日 180 公升。每日過濾負荷為 180 公升乘以 0.3 毫克每公升，等於 54 毫克。每日排泄量為 1.5 公升乘以 10 毫克每公升，等於 15 毫克。排泄量低於過濾負荷，故腎小管進行重吸收。\n- (B) 錯誤。若進行分泌，排泄量應高於過濾負荷。本題數據不符。\n- (C) 錯誤。若僅過濾（filtration only），排泄量應等於過濾負荷。本題排泄量較低。\n- (D) 錯誤。腎臟負責排泄與調節，不負責合成（anabolism）代謝產物。此選項無關。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "anabolism",
-          "correct": "合成代謝"
-        }
-      ]
+      "level": "checked"
     },
     "67": {
       "text": "**答案：C**\n\n**關鍵觀念**\n腎元（nephron）依腎小球（renal corpuscle）位置分為皮質腎元（cortical nephron）與近髓質腎元（juxtamedullary nephron）。皮質腎元佔多數。其亨利氏迴圈（loop of Henle）較短。此迴圈僅延伸至外髓質（outer medulla）淺層。因此皮質腎元通常缺乏亨利氏下降細小管（thin descending limb）與亨利氏上升細小管（thin ascending limb）。\n\n**選項解析**\n- (A) 兩種腎元皆具備近曲小管（proximal convoluted tubule）。此結構負責重吸收濾過液（filtrate）。故本選項錯誤。\n- (B) 兩種腎元皆含有近直小管（proximal straight tubule）。此段位於髓放線（medullary ray）內。故本選項錯誤。\n- (C) 皮質腎元的亨利氏迴圈較短且缺乏細小管段。近髓質腎元則具有明顯的亨利氏上升細小管（thin ascending limb, Henle's loop）。故本選項正確。\n- (D) 兩種腎元皆具備遠曲小管（distal convoluted tubule）。此段負責精調鈉離子（sodium ion）濃度。故本選項錯誤。",
@@ -305,13 +301,7 @@
     },
     "69": {
       "text": "**答案：A**\n\n**關鍵觀念**\n副甲狀腺素（parathyroid hormone）主要調節血中鈣離子（calcium ion）與磷離子（phosphate ion）濃度。此激素會提升血鈣並降低血磷。兩側副甲狀腺（parathyroid gland）切除後，體內缺乏該激素，會導致低血鈣與高血磷。\n\n**選項解析**\n- (A) 兩側副甲狀腺切除後，體內缺乏副甲狀腺素。腎臟（kidney）對磷離子的重吸收會增加。因此術後血漿磷離子濃度會升高，而非降低。此敘述錯誤。\n- (B) 缺乏副甲狀腺素會引起低血鈣。低血鈣會降低神經細胞（nerve cell）的閾值。這會導致肌肉神經系統（neuromuscular system）過度興奮。此敘述正確。\n- (C) 副甲狀腺素會作用於腎臟。此激素會活化1α-羥化酶（1α-hydroxylase）。該酵素能促進維生素 D（vitamin D）轉為活化態。此敘述正確。\n- (D) 副甲狀腺素會結合骨細胞（bone cell）表面受器。此作用會活化破骨細胞（osteoclast）。活化後的破骨細胞會增加骨吸收作用（bone resorption）。此敘述正確。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "phosphate ion",
-          "correct": "磷酸離子"
-        }
-      ]
+      "level": "checked"
     },
     "70": {
       "text": "**答案：C**\n\n**關鍵觀念**\n甲狀腺荷爾蒙（thyroid hormone）在血液中主要與血漿蛋白（plasma protein）結合。游離型（free form）比例極低。甲狀腺荷爾蒙受器（thyroid hormone receptor）主要與三碘甲狀腺素（triiodothyronine）結合。\n\n**選項解析**\n- (A) 促甲狀腺荷爾蒙（thyroid-stimulating hormone）促進甲狀球蛋白（thyroglobulin）分解。此過程會釋放甲狀腺荷爾蒙。正確。\n- (B) 甲狀腺（thyroid gland）分泌的甲狀腺荷爾蒙以四碘甲狀腺素（thyroxine）為主。正確。\n- (C) 四碘甲狀腺素與三碘甲狀腺素在血液中皆高度結合血漿蛋白。兩者游離型比例均極低。選項稱三碘甲狀腺素以游離型居多屬錯誤。\n- (D) 進入目標細胞（target cell）後，四碘甲狀腺素轉化為三碘甲狀腺素。三碘甲狀腺素才是與甲狀腺荷爾蒙受器結合的主要分子。正確。",
@@ -327,13 +317,7 @@
     },
     "73": {
       "text": "**答案：A**\n\n**關鍵觀念**\n生殖週期（menstrual cycle）中期會啟動正向回饋（positive feedback）機轉。成熟濾泡（Graafian follicle）會持續分泌雌二醇（estradiol）。當雌二醇濃度持續升高並維持數天，會直接作用於下視丘（hypothalamus）與腦下垂體前葉（anterior pituitary）。此作用會大幅增加促性腺激素釋放激素（gonadotropin-releasing hormone）的脈衝頻率與分泌量。腦下垂體前葉隨後會大量釋放濾泡刺激素（follicle-stimulating hormone）與黃體生成素（luteinizing hormone）。此分泌高峰能促使卵細胞（oocyte）完成減數分裂（meiosis）並順利引發排卵（ovulation）。\n\n**選項解析**\n- (A) 雌二醇在週期中期達臨界濃度時，會啟動正向回饋機轉，正確誘發性促素（gonadotropins）高峰。\n- (B) 黃體素（progesterone）主要分泌於黃體期（luteal phase），負責維持子宮內膜（endometrium）穩定，並對下視丘產生負向回饋（negative feedback）。\n- (C) 前列腺素（prostaglandin）主要參與子宮收縮（uterine contraction）與局部發炎反應，並非調節腦下垂體（pituitary gland）分泌的全身性荷爾蒙（hormone）。\n- (D) 二氫睪固酮（dihydrotestosterone）為睪固酮（testosterone）的活性代謝產物，主要作用於男性附屬性器官（accessory sex organs）發育，與女性排卵機轉無關。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "gonadotropins",
-          "correct": "促性腺激素"
-        }
-      ]
+      "level": "checked"
     },
     "74": {
       "text": "**答案：B**\n\n**關鍵觀念**\n生理條件（physiological conditions）下，分子（molecule）間的作用力強度差異顯著。共價鍵（covalent bonds）透過電子（electron）共享形成，鍵能最高。非共價鍵結（non-covalent interactions）易受水溶液（aqueous solution）或溫度影響而斷裂。蛋白質（protein）的三級結構（tertiary structure）主要依賴弱作用力（weak interactions）維持。\n\n**選項解析**\n- (A) 離子鍵（ionic bonds）依賴正負電荷吸引。水溶液環境會大幅削弱其穩定度。\n- (B) 共價鍵鍵結能量遠高於其他作用力。生理環境中極難自行斷裂。\n- (C) 氫鍵（hydrogen bonds）屬於弱電性吸引力。高溫或極性溶劑（polar solvent）易使其解離。\n- (D) 凡得瓦力（van der Waals interactions）作用距離極短且能量最低。分子熱運動即可輕易破壞。",
@@ -341,13 +325,7 @@
     },
     "75": {
       "text": "**答案：B**\n\n**關鍵觀念**\n蛋白質主鏈（Protein backbone）構象由兩個二面角（Dihedral angle）決定。第一個為 phi (Φ) 角（Phi angle）。第二個為 psi (Ψ) 角（Psi angle）。phi (Φ) 角為氮原子（Nitrogen）與 C-alpha（Alpha carbon）鍵的旋轉。psi (Ψ) 角為 C-alpha（Alpha carbon）與羰基碳原子（Carbonyl carbon）鍵的旋轉。兩軸交點皆為 C-alpha（Alpha carbon）。\n\n**選項解析**\n- (A) 氮原子僅參與 phi (Φ) 角定義，非共同中心。\n- (B) C-alpha 位於 phi (Φ) 角與 psi (Ψ) 角之間，為主鏈旋轉樞紐。\n- (C) 羰基碳原子僅參與 psi (Ψ) 角定義。其與氮原子間的肽鍵（Peptide bond）因共軛效應無法旋轉。\n- (D) C-beta 屬側鏈（Side chain）原子，不參與主鏈二面角定義。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Peptide bond",
-          "correct": "胜肽鍵"
-        }
-      ]
+      "level": "checked"
     },
     "76": {
       "text": "**答案：B**\n\n**關鍵觀念**\n酵素（enzyme）主要功能是降低反應所需的活化能（activation energy）。酵素無法改變反應的熱力學平衡（thermodynamic equilibrium）位置。酵素僅加速反應達到平衡的速率。酵素本身在反應前後不會被消耗。此為生物化學基礎原則。\n\n**選項解析**\n- (A) 敘述正確。具有酵素功能的生物分子不一定是蛋白質（protein）。部分核酸（nucleic acid）也具有催化活性，稱為核酶（ribozyme）。\n- (B) 敘述錯誤。酵素只能改變反應速率，無法改變熱力學平衡狀態。平衡常數由反應物（reactant）與產物（product）的自由能（free energy）差決定。\n- (C) 敘述正確。酵素能透過提供替代反應路徑來降低活化能。此機制可顯著提升反應速率。\n- (D) 敘述正確。酵素在催化反應後會釋放產物。酵素大多可回復至初始狀態並重複使用。",
@@ -391,13 +369,7 @@
     },
     "87": {
       "text": "**答案：B**\n\n**關鍵觀念**\n五碳糖磷酸途徑（pentose phosphate pathway）非氧化階段負責糖類互轉。核酮糖 5-磷酸（ribulose 5-phosphate）需異構化為核糖 5-磷酸（ribose 5-phosphate）或木酮糖 5-磷酸（xylulose 5-phosphate）。轉酮酶（transketolase）與轉醛醇酶（transaldolase）會催化二碳與三碳基團轉移。此過程最終可將五碳糖重新組裝為葡萄糖 6-磷酸（glucose 6-phosphate）。\n\n**選項解析**\n- (A) 單碳代謝作用（one carbon metabolism）主要參與胺基酸與核酸合成，與糖類互轉無關。\n- (B) 轉酮酶與轉醛醇酶為該階段核心酵素，可將五碳糖轉回六碳糖。\n- (C) 磷酸五碳糖甲基轉移酶（phosphopentose methyltransferase）及其羥化酶（hydroxylase）非此途徑酵素。\n- (D) 磷酸五碳糖羧化酶（phosphopentose carboxylase）及其還原酶（reductase）不參與碳骨架重組。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "pentose phosphate pathway",
-          "correct": "戊糖磷酸徑路"
-        }
-      ]
+      "level": "checked"
     },
     "88": {
       "text": "**答案：A**\n\n**關鍵觀念**\n烏頭酸酶（aconitase）催化檸檬酸（citrate）轉為異檸檬酸（isocitrate）的過程屬於分子內重排。此反應先移除一分子水形成中間產物。隨後水分子重新加回相鄰碳原子。整體機制屬於脫水和再水合作用（dehydration and rehydration）。此步驟不改變碳骨架數量。反應亦不發生氧化還原或碳鍵斷裂。\n\n**選項解析**\n- (A) 正確。烏頭酸酶先催化檸檬酸脫水生成順烏頭酸（cis-aconitate）。接著催化順烏頭酸再水合生成異檸檬酸。此為標準的脫水和再水合作用機轉。\n- (B) 錯誤。脫羥基化指移除羥基並改變氧化態。此反應僅移動羥基位置。並未發生羥基的氧化移除。\n- (C) 錯誤。脫氫作用涉及電子與質子轉移。此步驟由異檸檬酸脫氫酶（isocitrate dehydrogenase）負責。烏頭酸酶不參與氧化還原反應。\n- (D) 錯誤。脫羧化作用會釋放二氧化碳（carbon dioxide）。此反應發生於丙酮酸脫羧酶（pyruvate decarboxylase）或α-酮戊酸脫氫酶複合體（α-ketoglutarate dehydrogenase complex）。烏頭酸酶反應不改變碳原子數。",
@@ -441,7 +413,13 @@
     },
     "98": {
       "text": "**答案：C**\n\n**關鍵觀念**\n多聚核苷酸激酶（polynucleotide kinase）可催化磷酸基（phosphate group）轉移反應。該酵素會將脫氧腺嘌呤核苷三磷酸（deoxyadenosine triphosphate）的γ磷酸基轉移至多聚核苷酸（polynucleotide）的5'端羥基（hydroxyl group）。此機制廣泛應用於探針（probe）的末端標記技術。標記反應必須依賴位於最外側的γ磷酸基。若放射性標記位於α或β位置，則無法被酵素識別與轉移。\n\n**選項解析**\n- (A) α磷酸基會參與脫氧核糖核酸（deoxyribonucleic acid）鏈的磷酸二酯鍵（phosphodiester bond）合成，不適用於激酶標記反應。\n- (B) β磷酸基位於分子中間位置，酵素催化時不會將其轉移至核酸末端。\n- (C) γ磷酸基位於原料最外側，可被多聚核苷酸激酶直接轉移至探針5'端，為正確標記材料。\n- (D) 未標記放射性的腺嘌呤核苷三磷酸（adenosine triphosphate）無法提供影像偵測所需的放射性訊號。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "deoxyribonucleic acid",
+          "correct": "去氧核醣核酸"
+        }
+      ]
     },
     "99": {
       "text": "**答案：C**\n\n**關鍵觀念**\n選殖質體（cloning plasmids）為重組去氧核醣核酸（recombinant DNA）技術載體。質體（plasmids）需複製起點（origin of replication）才能自主複製。質體必帶抗生素抗藥性基因（antibiotic resistance gene）作篩選標記。此標記可挑出成功轉殖菌落。\n\n**選項解析**\n- (A) 錯誤。環狀質體（circular plasmids）於大腸桿菌（Escherichia coli）複製時，絕對需要複製起點。\n- (B) 錯誤。質體容量有限，僅能承載數千鹼基對（base pairs）片段。大片段需改用其他載體。\n- (C) 正確。質體必含抗生素抗藥性基因。此基因使轉殖細胞於含藥培養基存活，提供篩選標記。\n- (D) 錯誤。外來片段插入依賴限制性內切酶（restriction endonuclease）與去氧核醣核酸連接酶（DNA ligase）。環化重組酶（Cre recombinase）用於位點重組，非插入必需。",

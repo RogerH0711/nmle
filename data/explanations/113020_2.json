@@ -39,23 +39,11 @@
     },
     "10": {
       "text": "**答案：A**\n\n**關鍵觀念**\n普里昂（prion）是一種感染性蛋白質（infectious protein）。它會誘導正常細胞（cell）蛋白質發生錯誤摺疊。此病變主要累及中樞神經系統（central nervous system）。但病原體並非僅限於腦部存在。\n\n**選項解析**\n- (A) 普里昂可存在於淋巴組織（lymphoid tissue）與周邊神經（peripheral nerves）。血液與脊髓液（cerebrospinal fluid）亦可能檢出。因此僅在腦部測到的敘述最不適當。\n- (B) 普里昂對常規滅菌法（conventional sterilization methods）具高度抗性。一般對抗病毒（virus）的化學及物理方法無法使其失活。此敘述正確。\n- (C) 患者腦組織會呈現海綿狀腦病變（spongiform encephalopathy）。神經元（neuron）死亡與空泡化是典型病理特徵。此敘述正確。\n- (D) 普里昂不含核酸（nucleic acid）。其完全以蛋白質（protein）形式進行感染與複製。此敘述正確。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "cerebrospinal fluid",
-          "correct": "腦脊髓液"
-        }
-      ]
+      "level": "checked"
     },
     "11": {
       "text": "**答案：C**\n\n**關鍵觀念**\n微小病毒 B19（Parvovirus B19）屬於單股 DNA 病毒（single-stranded DNA virus）。該病毒主要透過呼吸道飛沫（respiratory droplets）傳播。病毒會特異性感染骨髓（bone marrow）中的紅血球先驅細胞（erythroid precursor）。感染會導致細胞溶解與造血功能（hematopoiesis）暫時停滯。此特性為血液學與微生物學的重要考題。\n\n**選項解析**\n- (A) 錯誤。該病毒為單股 DNA 病毒，非雙股結構。\n- (B) 錯誤。主要傳播途徑為呼吸道飛沫，非糞口傳染。\n- (C) 正確。病毒會結合紅血球先驅細胞表面的 P 抗原（P antigen）。結合後會引發暫時性再生不良性貧血（transient aplastic crisis）。\n- (D) 錯誤。感染兒童通常引起第五病（fifth disease）。嬰兒玫瑰疹（roseola infantum）由人類疱疹病毒第六型（human herpesvirus 6）引起。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "hematopoiesis",
-          "correct": "造血作用"
-        }
-      ]
+      "level": "checked"
     },
     "12": {
       "text": "**答案：B**\n\n**關鍵觀念**\n普里昂蛋白（prion）疾病的核心機轉是異常型普里昂蛋白（PrP^SC）能作為種子，誘導正常型普里昂蛋白（PrP^C）轉變為異常構型。此過程會促使蛋白質大量聚集成不溶性的普里昂纖維（prion fibril）。即時震盪誘導轉換法（RT-QuIC）正是利用此聚合特性，透過螢光訊號（fluorescence signal）監測纖維形成速度以快速偵測病原。\n\n**選項解析**\n- (A) 正常型普里昂蛋白（PrP^C）主要呈α螺旋（alpha helix）結構。此構型穩定且具水溶性，不會自行聚集成纖維。\n- (B) 異常型普里昂蛋白（PrP^SC）富含β摺疊（beta sheet）結構。此構型極易聚集成普里昂纖維。此聚合特性正是 RT-QuIC 的檢測基礎。\n- (C) 蛋白質轉換方向為 PrP^SC 誘導 PrP^C 轉變。病機中不存在反向轉換現象。\n- (D) 異常型普里昂蛋白（PrP^SC）對蛋白酶（protease）具有高度抗性。其半衰期實際上較正常型長，而非較短。",
@@ -71,35 +59,11 @@
     },
     "15": {
       "text": "**答案：A**\n\n**關鍵觀念**\n輪狀病毒（rotavirus）是嬰幼兒急性腸胃炎（acute gastroenteritis）最常見病原。該病毒主要侵犯十二指腸（duodenum）與空腸（jejunum）絨毛上皮細胞。感染後會導致絨毛萎縮與吸收不良。此機轉極易引發嚴重水瀉（diarrhea）與脫水（dehydration）。\n\n**選項解析**\n- (A) 正確。輪狀病毒好發於嬰幼兒。臨床表現為水瀉、嘔吐（vomiting）與發燒（fever）。體液流失常導致脫水需住院補液。\n- (B) 錯誤。流感病毒（influenza virus）主要侵犯呼吸道（respiratory tract）。臨床以高燒與咳嗽為主，罕見腸胃道症狀。\n- (C) 錯誤。B型肝炎病毒（hepatitis B virus）主要感染肝臟（liver）。臨床多表現為肝炎（hepatitis），不會造成急性腸胃炎。\n- (D) 錯誤。EB病毒（Epstein-Barr virus）主要引起傳染性單核白血球增多症（infectious mononucleosis）。典型症狀為咽峽炎（pharyngitis）與淋巴腺（lymph node）腫大，與腸胃道無關。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "diarrhea",
-          "correct": "腹瀉"
-        },
-        {
-          "en": "fever",
-          "correct": "發熱"
-        },
-        {
-          "en": "pharyngitis",
-          "correct": "咽炎"
-        },
-        {
-          "en": "lymph node",
-          "correct": "淋巴結"
-        }
-      ]
+      "level": "checked"
     },
     "16": {
       "text": "**答案：C**\n\n**關鍵觀念**\n新興黴菌屬（Emergomyces）屬於溫度雙型性真菌（thermally dimorphic fungus）。此病原菌主要引起機會性感染（opportunistic infection）。患者多伴隨人類免疫缺乏病毒（Human Immunodeficiency Virus）感染。臨床常以呼吸道（respiratory tract）吸入孢子（spore）為起始。病原菌易播散至皮膚與骨骼（bone）。\n\n**選項解析**\n- (A) 正確。該菌在攝氏二十五度培養時呈絲狀（mold form）。攝氏三十七度培養時轉為酵母狀（yeast form）。\n- (B) 正確。感染主要經由呼吸道吸入孢子引起。真菌易血行播散，常出現皮膚病灶（skin lesions）。\n- (C) 錯誤。此菌為典型機會性病原菌。多數感染者具有明顯免疫不全（immunodeficiency）背景。健康人極少發病。\n- (D) 正確。急性期可使用安黴黴素B（amphotericin B）治療。維持期可改用三唑類抗真菌藥（triazole）。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "opportunistic infection",
-          "correct": "伺機性感染"
-        }
-      ]
+      "level": "checked"
     },
     "17": {
       "text": "**答案：D**\n\n**關鍵觀念**\n棘白菌素（Echinocandin）的作用機轉為抑制β-(1,3)-D-葡聚糖合成酶（β-(1,3)-D-glucan synthase）。此酵素負責建構真菌（fungus）細胞壁（cell wall）的β-(1,3)-D-葡聚糖（β-(1,3)-D-glucan）骨架。該藥物對富含此分子的真菌具有高度殺菌活性。臨床主要用於治療念珠菌（Candida spp.）與麴菌（Aspergillus spp.）感染。\n\n**選項解析**\n- (A) 毛黴菌（Mucormycetes spp.）細胞壁主要成分為幾丁質（chitin）。其缺乏目標分子，故對棘白菌素具天然抗性。\n- (B) 隱球菌（Cryptococcus spp.）細胞壁外圍有厚層膠質莢膜（capsule）。其細胞壁目標分子含量極低，治療效果不佳。\n- (C) 鐮孢菌（Fusarium spp.）對棘白菌素具天然抗藥性。臨床指南不建議單用此藥治療。\n- (D) 麴菌細胞壁富含目標分子。棘白菌素可有效破壞其細胞壁完整性，故為正確選項。",
@@ -243,7 +207,13 @@
     },
     "52": {
       "text": "**答案：A**\n\n**關鍵觀念**\n肺囊蟲肺炎（Pneumocystis pneumonia）由肺囊蟲（Pneumocystis jirovecii）引起。此病原體屬真菌（fungus）。治療首選為甲氧苄啶（trimethoprim）與磺胺甲基異噁唑（sulfamethoxazole）複方。此藥物阻斷葉酸（folate）合成。甲氧苄啶抑制二氫葉酸還原酶（dihydrofolate reductase）。磺胺甲基異噁唑抑制二氫葉酸合成酶（dihydropteroate synthase）。兩者具協同效果。\n\n**選項解析**\n- (A) 正確。此複方為指南首選。\n- (B) 錯誤。萬古黴素（vancomycin）與慶大黴素（gentamicin）僅對細菌（bacteria）有效。\n- (C) 錯誤。盤尼西林V（penicillin V）與鏈黴素（streptomycin）無抗真菌活性。\n- (D) 錯誤。安莫西林（amoxicillin）與克拉維酸（clavulanic acid）為β內醯胺酶抑制劑（beta-lactamase inhibitor）複方。不適用於此病。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "dihydropteroate synthase",
+          "correct": "二氫蝶酸合成酶"
+        }
+      ]
     },
     "53": {
       "text": "**答案：D**\n\n**關鍵觀念**\n長春花生物鹼類（vinca alkaloids）主要作用於微管蛋白（tubulin）。此類藥物會抑制微管聚合（microtubule polymerization）。細胞分裂中期的紡錘體（spindle apparatus）因此無法形成。腫瘤細胞（tumor cells）的有絲分裂（mitosis）會被阻斷。不同長春花生物鹼類的劑量限制性毒性（dose-limiting toxicity）有所差異。\n\n**選項解析**\n- (A) 骨髓抑制（bone marrow suppression）是文布拉斯汀（vinblastine）的主要劑量限制性毒性。文克里斯汀（vincristine）對此影響較輕微。\n- (B) 禿頭（alopecia）常見於多種抗腫瘤藥物（antineoplastic agents）。此副作用並非文克里斯汀的特異性表現。\n- (C) 心臟毒性（cardiotoxicity）主要見於蒽環類（anthracyclines）藥物。長春花生物鹼類罕見此反應。\n- (D) 周邊神經病變（peripheral neuropathy）是文克里斯汀的主要劑量限制性毒性。此藥物會損害軸突（axon）的微管結構。患者常出現四肢末端感覺異常（paresthesia）或反射消失。",
@@ -299,7 +269,12 @@
     },
     "66": {
       "text": "**答案：C**\n\n**關鍵觀念**\n本題考查抗高血壓藥物與升壓藥的機轉差異。降壓藥物多透過阻斷交感神經（sympathetic nervous system）作用或擴張血管來達成。升壓藥則透過活化血管收縮分子（molecule）來提高血壓。考生需熟悉各藥物的作用類型與臨床用途。\n\n**選項解析**\n- (A) 多沙唑啉（doxazosin）為α1受體阻斷劑。此藥可放鬆血管平滑肌（vascular smooth muscle）。血管擴張後會降低血壓。\n- (B) 氯胍（clonidine）為中樞性α2受體作用劑。此藥能抑制交感神經衝動。中樞交感活性下降會降低血壓。\n- (C) 米多君（midodrine）為α1受體作用劑。此藥會促進血管收縮。臨床主要用於治療姿勢性低血壓（orthostatic hypotension）。因此不具有降壓效果。\n- (D) 倍他洛爾（betaxolol）為β1受體阻斷劑。此藥可減慢心率並降低心輸出量。心臟負荷減輕會降低血壓。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "clonidine"
+        }
+      ]
     },
     "67": {
       "text": "**答案：B**\n\n**關鍵觀念**\n吸入性類固醇（inhaled corticosteroids）的局部副作用與藥物在口腔的濃度有關。前驅藥物（prodrug）設計可讓活性成分在肺部局部活化。此機制能降低上呼吸道的藥物沉積。因此可減少口腔念珠菌病（candidiasis）的發生率。\n\n**選項解析**\n- (A) 布地奈德（budesonide）為直接活性藥物。它在呼吸道黏膜直接發揮作用。藥物沉積於口腔易引發局部感染。\n- (B) 西可奈德（ciclesonide）屬於前驅藥物。它需經氣管酯解酶（esterase）水解。水解後才轉為活性代謝物（des-ciclesonide）。此設計使藥物在肺部局部活化。口腔與咽喉的藥物濃度較低。故較不易引起口腔念珠菌病。\n- (C) 氟尼索龍（flunisolide）為直接活性藥物。它不需要酵素轉換即可結合受體。局部沉積同樣會增加感染風險。\n- (D) 莫米他松（mometasone）亦為直接活性藥物。它在吸入後立即發揮抗發炎作用。缺乏局部活化機制。因此無法降低口腔副作用。",
@@ -371,7 +346,16 @@
     },
     "81": {
       "text": "**答案：A**\n\n**關鍵觀念**\n紫外線（Ultraviolet light）屬於非游離輻射（Non-ionizing radiation）。它主要被細胞核內的脫氧核糖核酸（Deoxyribonucleic acid）吸收。相鄰的嘧啶鹼基（Pyrimidine base）會發生共價鍵結。此結構稱為嘧啶二聚體（Pyrimidine dimer）。此損傷會阻礙脫氧核糖核酸聚合酶（DNA polymerase）進行複製。細胞若無法修復此錯誤，便會引發突變與癌化。此為皮膚癌（Skin cancer）發生之重要分子機轉。\n\n**選項解析**\n- (A) 正確。紫外線能量較低，主要誘導相鄰胸腺嘧啶（Thymine）或胞嘧啶（Cytosine）形成共價鍵。此即嘧啶二聚體之典型病變。\n- (B) 錯誤。雙股脫氧核糖核酸（Double-stranded DNA）斷裂多由游離輻射（Ionizing radiation）引起。紫外線能量不足以直接切斷磷酸二酯鍵（Phosphodiester bond）。\n- (C) 錯誤。染色體（Chromosome）轉位常見於骨髓增生性腫瘤（Myeloproliferative neoplasm）。此為染色體斷裂後錯誤重接所致，非紫外線主要機制。\n- (D) 錯誤。基因擴增（Gene amplification）多見於腫瘤細胞（Tumor cell）對藥物產生抗藥性時。此為複製壓力（Replication stress）結果，與紫外線直接損傷無關。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "Deoxyribonucleic acid",
+          "correct": "去氧核醣核酸"
+        },
+        {
+          "en": "Double-stranded DNA"
+        }
+      ]
     },
     "82": {
       "text": "**答案：B**\n\n**關鍵觀念**\n本題考溶血性尿毒症症候群（Hemolytic Uremic Syndrome）機轉。腸出血性大腸桿菌（Enterohemorrhagic Escherichia coli）分泌志賀毒素（Shiga toxin）。毒素特異性結合腎小球內皮細胞（Glomerular endothelial cells）。此結合引發血管內皮細胞（Vascular endothelial cells）廣泛損傷。內皮損傷會啟動微血管血小板聚集。\n\n**選項解析**\n- (A) 錯誤。金屬蛋白酶（ADAMTS13）活性下降是血栓性血小板減少性紫斑症（Thrombotic Thrombocytopenic Purpura）機制。\n- (B) 正確。志賀毒素直接破壞血管內皮細胞。此損傷引發微血管病變性溶血性貧血（Microangiopathic hemolytic anemia）與急性腎損傷（Acute kidney injury）。\n- (C) 錯誤。本病凝血級聯反應（Coagulation cascade）正常。部分凝血活酶時間（Partial thromboplastin time）不會延長。\n- (D) 錯誤。馮維勒布蘭德因子（Von Willebrand factor）抗體與本病無關。此抗體見於自體免疫性馮維勒布蘭德氏症（Acquired von Willebrand syndrome）。",
@@ -379,21 +363,15 @@
     },
     "83": {
       "text": "**答案：D**\n\n**關鍵觀念**\n白色梗塞（white infarct）好發於具有端動脈（end-artery）供應的實質器官（solid organ）。此類器官缺乏側支循環（collateral circulation）。血液阻斷後引發缺血壞死（ischemic necrosis）。壞死區因血液無法滲入而呈現蒼白。\n\n**選項解析**\n- (A) 睪丸扭轉（testicular torsion）會先阻斷靜脈（vein）回流。後續造成靜脈高壓與血液滲出。屬於紅色梗塞（red infarct）。\n- (B) 肺臟梗塞（pulmonary infarction）發生於具有雙重血液供應（dual blood supply）的器官。支氣管動脈（bronchial artery）會使血液滲入壞死區。屬於紅色梗塞。\n- (C) 小腸梗塞（small intestine infarction）好發於組織鬆軟的器官。血管阻塞後易伴隨出血。屬於紅色梗塞。\n- (D) 腎臟梗塞（renal infarction）發生於端動脈供應的實質器官。側支循環極少。壞死區呈現典型蒼白外觀。屬於白色梗塞。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "end-artery",
-          "correct": "終動脈"
-        }
-      ]
+      "level": "checked"
     },
     "84": {
       "text": "**答案：A**\n\n**關鍵觀念**\n胎兒期動脈導管（ductus arteriosus）依賴前列腺素 E2（prostaglandin E2）維持開放。出生後肺泡（alveoli）擴張會降低前列腺素 E2（prostaglandin E2）濃度。導管隨之收縮閉合。若導管持續開放，可給予非類固醇抗發炎藥（nonsteroidal anti-inflammatory drugs）抑制環氧化酶（cyclooxygenase）。此舉能減少前列腺素 E2（prostaglandin E2）合成，促使導管閉合。\n\n**選項解析**\n- (A) 正確。開放動脈導管（patent ductus arteriosus）的治療核心為抑制前列腺素 E2（prostaglandin E2）。使用消炎痛（indomethacin）或布洛芬（ibuprofen）可達此目的。\n- (B) 錯誤。心房中膈缺損（atrial septal defect）屬心房中膈（atrial septum）發育缺陷。其病變與前列腺素 E2（prostaglandin E2）無關。\n- (C) 錯誤。心室中膈缺損（ventricular septal defect）多為室間隔（interventricular septum）發育異常。藥物無法透過調節前列腺素 E2（prostaglandin E2）來修復。\n- (D) 錯誤。主動脈閉鎖（aortic atresia）為主動瓣膜（aortic valve）發育異常。此病需依賴動脈導管維持體循環（systemic circulation）。抑制前列腺素 E2（prostaglandin E2）反而會危及生命。",
       "level": "terms",
       "terms": [
         {
-          "en": "atrial septum",
-          "correct": "心房中隔"
+          "en": "aortic valve",
+          "correct": "主動脈瓣"
         }
       ]
     },
@@ -434,8 +412,7 @@
       "level": "terms",
       "terms": [
         {
-          "en": "Calcium",
-          "correct": "鈣"
+          "en": "Islet amyloid polypeptide"
         }
       ]
     },
@@ -445,23 +422,11 @@
     },
     "95": {
       "text": "**答案：D**\n\n**關鍵觀念**\n放射狀疤痕（radial scar）屬於良性乳房病變（benign breast lesion）。其組織學（histology）特徵為中央纖維化（central fibrosis）與周圍腺管（ducts）呈放射狀排列。此病變在影像學（imaging）檢查常呈現不規則星狀陰影。臨床特徵與乳癌（breast cancer）高度相似，必須依賴活檢（biopsy）才能確診。\n\n**選項解析**\n- (A) 錯誤。放射狀疤痕的發生機制與第一型糖尿病（type 1 diabetes）無已知關聯。\n- (B) 錯誤。此病變多為自發性增生，並非外傷（trauma）或手術（surgery）後的常見後遺症。\n- (C) 錯誤。乳頭含血分泌物（bloody nipple discharge）常見於乳管內乳突腫（intraductal papilloma）或惡性腫瘤（malignant tumor），非本病典型症狀。\n- (D) 正確。病變因中央膠原纖維（collagen fiber）增生而呈不規則星狀。此形態在乳房攝影（mammography）上易與侵襲性乳癌（invasive breast cancer）混淆，故為最適當敘述。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "intraductal papilloma",
-          "correct": "乳管內乳突瘤"
-        }
-      ]
+      "level": "checked"
     },
     "96": {
       "text": "**答案：A**\n\n**關鍵觀念**\n原位乳癌（carcinoma in situ）的惡性細胞僅局限於乳腺導管（mammary duct）或腺泡（acini）內。病變尚未突破基底膜（basement membrane）。完整的肌上皮層（myoepithelial layer）是區分原位癌與侵襲性乳癌（invasive breast cancer）的關鍵指標。病理切片若見此層完整，即可排除間質侵襲。\n\n**選項解析**\n- (A) 正確。原位乳癌的腫瘤細胞被完整的肌上皮層包圍。此結構完整代表病變未發生間質侵襲。免疫組織化學染色（immunohistochemical staining）可清楚標示此層。\n- (B) 錯誤。明顯的纖維化（fibrosis）及纖維母細胞（fibroblast）增生屬於腫瘤間質反應（tumor stromal reaction）。此現象常見於侵襲性乳癌。原位癌通常缺乏此種間質反應。\n- (C) 錯誤。淋巴球漿細胞（lymphoplasma cell）浸潤屬於宿主免疫反應（host immune response）。其有無與原位癌的診斷無關。發炎細胞（inflammatory cells）浸潤程度無法作為分期依據。\n- (D) 錯誤。雌激素受體（estrogen receptor）陽性僅反映腫瘤的荷爾蒙表現型（hormone phenotype）。此特徵用於指導內分泌治療（endocrine therapy）。受體狀態無法區分原位或侵襲性病變。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "mammary duct",
-          "correct": "輸乳管"
-        }
-      ]
+      "level": "checked"
     },
     "97": {
       "text": "**答案：C**\n\n**關鍵觀念**\n子宮內膜癌（endometrial carcinoma）依發生機轉分為第一型（type I）與第二型（type II）。第一型與雌激素（estrogen）過度刺激有關。第二型與雌激素無關。兩者在組織型、前驅病灶與預後上有明顯差異。\n\n**選項解析**\n- (A) 敘述正確。第一型患者年齡通常較輕。第二型好發於高齡族群。\n- (B) 敘述正確。第一型主要組織型為子宮內膜樣腺癌（endometrioid adenocarcinoma）。其典型前驅病灶為非典型子宮內膜增生（atypical endometrial hyperplasia）。\n- (C) 敘述錯誤。第二型包含漿液性癌（serous carcinoma）。漿液性癌具有明確的前驅病灶。該病灶稱為子宮內膜內上皮性癌（endometrial intraepithelial carcinoma）。此選項稱罕見前驅病灶與事實不符。\n- (D) 敘述正確。第二型細胞分化較差。其臨床表現確實比第一型更為惡性。",

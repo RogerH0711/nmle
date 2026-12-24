@@ -11,23 +11,11 @@
     },
     "3": {
       "text": "**答案：A**\n\n**關鍵觀念**\n前庭神經核（vestibular nuclei）位於腦幹（brainstem）。該核團發出纖維參與前庭眼反射（vestibulo-ocular reflex）。內側縱束（medial longitudinal fasciculus）連接前庭神經核與動眼神經核（oculomotor nucleus）、滑車神經核（trochlear nucleus）及外展神經核（abducens nucleus）。此構造協調眼球共軛運動與身體平衡。\n\n**選項解析**\n- (A) 內側縱束正確。該束接收前庭神經核投射。纖維上行至動眼神經核與滑車神經核。纖維下行至外展神經核。此徑路整合前庭訊號調節眼球運動。\n- (B) 背側縱束（dorsal longitudinal fasciculus）錯誤。此束連接下丘腦（hypothalamus）與腦幹自主神經核團。功能主司內分泌調節。不參與眼球運動。\n- (C) 內側前腦束（medial forebrain bundle）錯誤。此為邊緣系統（limbic system）徑路。連接下丘腦與中腦（midbrain）。功能涉及情緒調節。與平衡無關。\n- (D) 蓋膜中央徑（central tegmental tract）錯誤。此徑路連接紅核（red nucleus）與下橄欖核（inferior olivary nucleus）。不負責前庭反射。",
-      "level": "conflict",
-      "terms": [
-        {
-          "en": "hypothalamus",
-          "correct": "下視丘"
-        }
-      ]
+      "level": "conflict"
     },
     "4": {
       "text": "**答案：C**\n\n**關鍵觀念**\n穹窿（fornix）是連接海馬迴結構（hippocampal formation）與下丘腦（hypothalamus）的重要白質纖維束。其神經纖維走向由後向前延伸。解剖學上依序劃分為四個連續區段。考生需熟記纖維發源處至終止處的排列順序。此順序直接對應神經傳導的實際路徑。臨床常以此區段定位腦內病變位置。\n\n**選項解析**\n- (A) 順序錯誤。繖部（fimbria）雖為起始端，但體部（body）並非緊接其後。\n- (B) 順序錯誤。腳部（crura）位於中段，且柱部（columns）位於最末端。\n- (C) 順序正確。纖維自海馬迴結構發出後先形成繖部。隨後纖維匯聚成腳部。兩側腳部在胼胝體（corpus callosum）下方匯合成體部。最後向前下延伸為柱部並止於乳頭體（mamillary body）。\n- (D) 順序錯誤。腳部位於繖部之後，並非起始部位。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "hypothalamus",
-          "correct": "下視丘"
-        }
-      ]
+      "level": "checked"
     },
     "5": {
       "text": "**答案：A**\n\n**關鍵觀念**\n本題考查脊髓（spinal cord）傳導路徑。後索（posterior funiculus）傳遞本體感覺（proprioception）與震動覺（vibration sense）。溫痛覺（temperature and pain sensation）由脊髓丘腦束（spinothalamic tract）傳導，該束位於側索（lateral funiculus）與前索（anterior funiculus）。後索受損會導致特定感覺喪失。\n\n**選項解析**\n- (A) 正確。後索受損導致同側本體感覺與震動覺喪失。溫痛覺路徑完好。\n- (B) 錯誤。前索傳導粗觸覺（crude touch）。不影響本體感覺。\n- (C) 錯誤。側索含脊髓丘腦側束（lateral spinothalamic tract）。損傷導致對側溫痛覺喪失。\n- (D) 錯誤。前角（anterior horn）含下運動神經元（lower motor neuron）。損傷引起肌肉萎縮（muscle atrophy）。不影響感覺。",
@@ -51,7 +39,12 @@
     },
     "10": {
       "text": "**答案：C**\n\n**關鍵觀念**\n篩泡（ethmoidal bulla）位於鼻腔（nasal cavity）外側壁。它是由中篩竇（middle ethmoidal sinus）的氣房（air cells）向外膨出所形成。此結構是鼻竇解剖的重要地標。醫師需熟悉其位置以規劃鼻內視鏡手術。\n\n**選項解析**\n- (A) 額竇（frontal sinus）位於額骨（frontal bone）內。其引流開口位於中鼻道（middle meatus）前部。它不會形成篩泡。\n- (B) 前篩竇（anterior ethmoidal sinus）的氣房較小。它們通常開口於中鼻道的篩竇漏鬥（ethmoidal infundibulum）。它們不構成篩泡的主體。\n- (C) 中篩竇的氣房較大且位置較深。它們向外膨出並形成篩泡。此選項符合解剖學事實。\n- (D) 上頷竇（maxillary sinus）位於上頜骨（maxilla）內。其自然開口位於中鼻道後上方。它與篩泡的形成無關。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "ethmoidal infundibulum"
+        }
+      ]
     },
     "11": {
       "text": "**答案：C**\n\n**關鍵觀念**\n下拉眉毛內角屬於面部表情肌（facial expression muscles）的動作。此動作由面神經（facial nerve）支配。提上眼瞼肌（levator palpebrae superioris）屬於眼球外肌（extraocular muscles）。它受動眼神經（oculomotor nerve）支配。其主要功能為提起上眼瞼（superior eyelid）。它不影響眉毛位置。\n\n**選項解析**\n- (A) 眼輪匝肌（orbicularis oculi muscle）收縮可牽拉眉毛內側向下。\n- (B) 降眉間肌（procerus muscle）起自鼻骨（nasal bone）。收縮時會下拉眉毛內角。\n- (C) 提上眼瞼肌位於眼眶（orbit）內。主要作用為開啟眼睛。不參與眉毛移動。\n- (D) 皺眉肌（corrugator supercilii muscle）位於眉毛內側深層。收縮時會將眉毛向內下方牽引。",
@@ -59,13 +52,7 @@
     },
     "12": {
       "text": "**答案：D**\n\n**關鍵觀念**\n第九對腦神經（Glossopharyngeal nerve）主要負責咽部（Pharynx）與舌（Tongue）後方的傳導。該神經僅支配單一骨骼肌（Skeletal muscle），即莖突咽肌（Stylopharyngeus muscle）。此神經亦負責舌後三分之一（Posterior one-third of tongue）的味覺與一般感覺。\n\n**選項解析**\n- (A) 舌後三分之一的肌肉運動由第十二對腦神經（Hypoglossal nerve）支配。此選項錯誤。\n- (B) 耳廓（Auricle）的一般感覺主要由第七對腦神經（Facial nerve）與第十對腦神經（Vagus nerve）分支負責。此選項錯誤。\n- (C) 腭帆張肌（Tensor veli palatini muscle）由第五對腦神經（Trigeminal nerve）的下顎神經（Mandibular nerve）支配。此選項錯誤。\n- (D) 莖突咽肌是第九對腦神經唯一支配的骨骼肌。此選項正確。",
-      "level": "conflict",
-      "terms": [
-        {
-          "en": "Mandibular nerve",
-          "correct": "下頜神經"
-        }
-      ]
+      "level": "conflict"
     },
     "13": {
       "text": "**答案：C**\n\n**關鍵觀念**\n舌下神經（Hypoglossal nerve）主要負責支配舌肌（Tongue muscles）的運動功能。該神經自頸部上行時，會緊貼舌骨舌肌（Hyoglossus muscle）的外表面走行。當神經繼續向前行進時，會穿過下頜舌骨肌（Mylohyoid muscle）的深層。此解剖位置關係為臨床與考試的重要重點。\n\n**選項解析**\n- (A) 舌動脈（Lingual artery）走行於舌骨舌肌的深層，並非外表面。\n- (B) 舌咽神經（Glossopharyngeal nerve）主要支配舌後三分之一黏膜感覺，不經過舌骨舌肌外側。\n- (C) 舌下神經確實走行於舌骨舌肌外表面，並向前進入下頜舌骨肌深層，符合題意。\n- (D) 上喉神經（Superior laryngeal nerve）為迷走神經（Vagus nerve）分支，主要穿過甲狀舌骨膜（Thyrohyoid membrane），與本題解剖路徑無關。",
@@ -129,7 +116,12 @@
     },
     "28": {
       "text": "**答案：C**\n\n**關鍵觀念**\n距骨體（body of talus）後方具有距骨溝（groove for flexor hallucis longus）。屈拇長肌（flexor hallucis longus）肌腱正好嵌入此溝內。該肌腱位於踝關節（ankle joint）後方。它會穿過踝管（tarsal tunnel）進入足底。此解剖位置使其能直接跨越距骨體後方。\n\n**選項解析**\n- (A) 脛後肌（tibialis posterior）肌腱走行於內踝（medial malleolus）後方。它位於踝管最內側。它不跨越距骨體後方。\n- (B) 屈趾長肌（flexor digitorum longus）肌腱位於脛後肌外側。它走行於距骨體後方的內側緣。它不直接跨越距骨體正後方。\n- (C) 屈拇長肌肌腱位於距骨溝內。它正好跨過距骨體後方。它隨後進入足底支配拇趾（hallux）。\n- (D) 腓骨長肌（fibularis longus）肌腱走行於外踝（lateral malleolus）後方。它繞過跟骨（calcaneus）外側。它不經過距骨體後方。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "groove for flexor hallucis longus"
+        }
+      ]
     },
     "29": {
       "text": "**答案：D**\n\n**關鍵觀念**\n齒狀韌帶（denticulate ligament）是由軟膜（pia mater）向兩側延伸所形成的三角形薄膜。此結構沿著脊髓（spinal cord）的側面規律排列。其主要功能是將脊髓固定於椎管（vertebral canal）內。此設計能有效減少脊髓在體位改變時的位移。此韌帶邊緣通常具有約二十對的齒狀突起（denticles）。\n\n**選項解析**\n- (A) 脊髓為中樞神經系統（central nervous system）的主幹，本身不具形成韌帶的組織特性。\n- (B) 硬膜（dura mater）為最外層的厚實結締組織（connective tissue），主要提供機械性保護。\n- (C) 蛛網膜（arachnoid mater）位於中間層，其下方為蛛網膜下腔（subarachnoid space）。\n- (D) 軟膜緊貼脊髓表面，其側向延伸的尖端會附著於硬膜，正確構成齒狀韌帶。",
@@ -137,17 +129,7 @@
     },
     "30": {
       "text": "**答案：C**\n\n**關鍵觀念**\n薦棘韌帶（sacrospinous ligament）連接薦骨（sacrum）與坐骨棘（ischial spine）。此韌帶將大坐骨孔（greater sciatic foramen）與小坐骨孔（lesser sciatic foramen）分隔。陰部神經（pudendal nerve）自大坐骨孔穿出骨盆腔（pelvic cavity）。神經會勾繞坐骨棘與薦棘韌帶。隨後神經穿入小坐骨孔進入會陰部（perineum）。因此該區域外傷極易壓迫或損傷陰部神經。\n\n**選項解析**\n- (A) 臀上神經（superior gluteal nerve）自大坐骨孔穿梨狀肌（piriformis muscle）上方離開。其走行位於骨盆外側。該神經不經過薦棘韌帶附近。\n- (B) 臀下神經（inferior gluteal nerve）自大坐骨孔穿梨狀肌下方離開。其位置較偏外側與後方。此神經不受薦棘韌帶影響。\n- (C) 陰部神經走行緊貼坐骨棘與韌帶。韌帶撕裂或局部血腫會直接壓迫此神經。此為正確選項。\n- (D) 閉孔神經（obturator nerve）由閉孔管（obturator canal）離開骨盆腔。其位置位於骨盆前下方。該神經與薦棘韌帶無解剖關聯。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "greater sciatic foramen",
-          "correct": "坐骨大孔"
-        },
-        {
-          "en": "lesser sciatic foramen",
-          "correct": "坐骨小孔"
-        }
-      ]
+      "level": "checked"
     },
     "31": {
       "text": "**答案：C**\n\n**關鍵觀念**\n內側半月板（medial meniscus）周邊緣與脛側副韌帶（tibial collateral ligament）深層纖維緊密相連。此結構使兩者活動度受限。膝關節（knee joint）受外翻外力時，內側結構易同時撕裂。臨床常見兩者併發損傷。\n\n**選項解析**\n- (A) 髂脛束（iliotibial tract）止於脛骨（tibia）外側。其位置偏外側，不會與內側半月板同時受損。\n- (B) 膕肌肌腱（tendon of popliteus muscle）連接外側半月板（lateral meniscus）後角。此結構位於外側，與內側損傷無關。\n- (C) 脛側副韌帶深層纖維直接附著於內側半月板。兩者緊密相鄰，外力衝擊時極易併發撕裂。\n- (D) 腓側副韌帶（fibular collateral ligament）獨立行走於關節囊（joint capsule）外側。其未與外側半月板相連，不影響內側結構。",
@@ -163,17 +145,7 @@
     },
     "34": {
       "text": "**答案：A**\n\n**關鍵觀念**\n生理性臍疝（physiological umbilical herniation）屬正常發育過程。中腸（midgut）與肝臟（liver）於第六週快速增生。此時腹腔（abdominal cavity）容積相對不足。中腸迴圈會暫時突出至臍帶（umbilical cord）內。此現象約於第十週後自然復位。\n\n**選項解析**\n- (A) 正確。第六週時中腸生長速度超過腹腔擴張速度。腸管（intestinal loop）會暫時疝入臍帶內。此即生理性臍疝的發生時機。\n- (B) 錯誤。第八週時腸管仍位於臍帶內。尚未開始復位。\n- (C) 錯誤。第十週時腸管已開始返回腹腔。生理性臍疝已進入復位階段。\n- (D) 錯誤。第十二週時腸管已完全復位。臍輪（umbilical ring）逐漸閉合。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "intestinal loop",
-          "correct": "腸套"
-        },
-        {
-          "en": "umbilical ring",
-          "correct": "臍環"
-        }
-      ]
+      "level": "checked"
     },
     "35": {
       "text": "**答案：C**\n\n**關鍵觀念**\n骨骼系統（skeletal system）的發育主要源自中胚層（mesoderm）與神經嵴（neural crest）。中胚層主要形成軀幹（trunk）與四肢（limbs）的骨骼。神經嵴細胞遷移至頭面部，分化為大部分顱面骨（craniofacial bones）。內胚層（endoderm）與神經外胚層（neuroectoderm）不參與骨骼組織的生成。此為胚胎學（embryology）基礎重點。\n\n**選項解析**\n- (A) 內胚層主要發育為消化道（digestive tract）與呼吸道（respiratory tract）上皮。此選項錯誤。\n- (B) 神經外胚層主要形成中樞神經系統（central nervous system）。此選項錯誤。\n- (C) 中胚層構成軀幹與四肢骨骼。神經嵴構成顱面骨。兩者為骨骼系統主要來源。此選項正確。\n- (D) 內胚層與神經外胚層均非骨骼來源。此選項錯誤。",
@@ -201,13 +173,7 @@
     },
     "41": {
       "text": "**答案：B**\n\n**關鍵觀念**\n呼吸道導氣部（conducting portion）的組織結構會隨管徑變小而改變。支氣管（bronchus）內襯假復層纖毛柱狀上皮（pseudostratified ciliated columnar epithelium）。終端細支氣管（terminal bronchiole）內襯簡單立方上皮（simple cuboidal epithelium）。杯狀細胞（goblet cells）與黏膜腺體（mucous glands）會在此層級消失。克拉拉細胞（Clara cells）開始出現。此細胞負責分泌表面活性物質。\n\n**選項解析**\n- (A) 正確。兩者管壁均含有平滑肌細胞（smooth muscle cells）。平滑肌比例在細支氣管階段會顯著增加。\n- (B) 錯誤。支氣管上皮含有杯狀細胞。終端細支氣管上皮已無杯狀細胞。此為導氣部結構轉變的重要標記。\n- (C) 正確。兩者固有層均富含彈性纖維（elastic fiber）。彈性纖維有助於呼氣時的管腔回縮。\n- (D) 正確。兩者均屬於導氣部。氣體交換（gas exchange）需至呼吸性細支氣管（respiratory bronchiole）才開始出現。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "mucous glands",
-          "correct": "黏液腺"
-        }
-      ]
+      "level": "checked"
     },
     "42": {
       "text": "**答案：C**\n\n**關鍵觀念**\n肝臟（liver）結構以肝小葉（hepatic lobule）為單位。肝血竇（hepatic sinusoid）內皮細胞（endothelial cell）具窗孔（fenestrae）。此內皮屬不連續型內皮（discontinuous endothelium）。狄氏空間（space of Disse）介於肝血竇與肝細胞（hepatocyte）之間。此空間負責物質交換。\n\n**選項解析**\n- (A) 庫弗氏細胞（Kupffer cell）源自單核球細胞（monocyte）。其功能為吞噬，非貯存養分。\n- (B) 肝血竇內皮細胞具窗孔且無基底膜（basement membrane）。此屬不連續型內皮。\n- (C) 狄氏空間確實位於肝血竇與肝細胞之間。此敘述正確。\n- (D) 伊東細胞（Ito cell）又稱星狀細胞（hepatic stellate cell）。其功能為貯存維生素A（vitamin A），無吞噬作用。",
@@ -221,10 +187,6 @@
       "text": "**答案：B**\n\n**關鍵觀念**\n近腎絲球器（juxtaglomerular apparatus）含三種特化細胞。分別為緻密斑（macula densa）、腎絲球旁細胞（juxtaglomerular cell）與腎絲球外系膜細胞（extraglomerular mesangial cell）。三者共同調節腎臟血流與腎素（renin）分泌。\n\n**選項解析**\n- (A) 輸入小動脈（afferent arteriole）內皮細胞（endothelial cell）不參與。參與者為平滑肌細胞（smooth muscle cell）特化而成的腎絲球旁細胞。\n- (B) 緻密斑位於遠曲小管（distal convoluted tubule）起始段。此處上皮細胞（epithelial cell）特化並緊貼血管。此為正確選項。\n- (C) 近曲小管（proximal convoluted tubule）負責重吸收。其細胞未參與此構造。\n- (D) 絲球體（glomerulus）內系膜細胞（mesangial cell）僅提供支撐。參與者為腎絲球（renal corpuscle）外側的腎絲球外系膜細胞。",
       "level": "terms",
       "terms": [
-        {
-          "en": "glomerulus",
-          "correct": "腎絲球"
-        },
         {
           "en": "renal corpuscle",
           "correct": "腎小體"
@@ -241,13 +203,7 @@
     },
     "47": {
       "text": "**答案：D**\n\n**關鍵觀念**\n細胞進入分裂期時會形成紡綞絲（spindle fiber）。紡綞絲負責牽引染色體（chromosome）移動至細胞兩極。這些纖維主要由微管（microtubule）聚合而成。微管具備動態不穩定性以協助分裂進行。細胞支架（cytoskeleton）包含三種主要纖維結構。\n\n**選項解析**\n- (A) 肌動蛋白絲（actin filament）主要參與細胞收縮與形態改變。此選項錯誤。\n- (B) 肌凝蛋白絲（myosin filament）主要作為分子機轉蛋白運作。此選項錯誤。\n- (C) 中間絲（intermediate filament）主要負責維持細胞結構的機械強度。此選項錯誤。\n- (D) 微管由中心體（centrosome）發射並組成紡綞絲。此選項正確。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "spindle fiber",
-          "correct": "紡錘絲"
-        }
-      ]
+      "level": "checked"
     },
     "48": {
       "text": "**答案：B**\n\n**關鍵觀念**\n此題考查冷熱水試驗（caloric test）的前庭眼反射（vestibulo-ocular reflex）機轉。頭部前傾三十度可使水平半規管（horizontal semicircular canal）處於垂直平面，冷水注入左耳會使淋巴液（endolymph）變重並朝離壺腹（ampulla）方向流動。此流動會降低左側前庭神經（vestibular nerve）放電頻率，大腦誤判頭部向右轉，進而產生向右的快相（fast phase）。眼震（nystagmus）方向以快相為準，因此臨床觀察到的眼震向右。\n\n**選項解析**\n- (A) 錯誤。冷水刺激左耳會引發對側的快相，不會向左。\n- (B) 正確。冷水使左側淋巴液離壺腹流動，降低左側訊號，快相補償性向右。\n- (C) 錯誤。單一冷刺激只會產生單一方向的持續眼震，不會改變方向。\n- (D) 錯誤。快相方向固定向右，不會先向右再向左。",
@@ -267,13 +223,7 @@
     },
     "52": {
       "text": "**答案：D**\n\n**關鍵觀念**\n過衝（Overshoot）階段由鈉離子（Sodium ion）大量內流引起。電壓閘控鈉通道（Voltage-gated sodium channel）此時大量開啟。細胞膜（Cell membrane）對鈉離子通透性最高。下衝（Undershoot）又稱超極化（Hyperpolarization）期。電壓閘控鉀通道（Voltage-gated potassium channel）關閉較慢。鉀離子（Potassium ion）持續外流使膜電位低於靜息電位（Resting potential）。細胞膜對鉀離子通透性最高。\n\n**選項解析**\n- (A) 過衝期主要依賴鈉離子內流。此選項順序錯誤。\n- (B) 過衝期與下衝期的離子通透性不同。兩者不可能同時以鉀離子為主。\n- (C) 下衝期由鉀離子外流主導。鈉離子通道在此已失活。\n- (D) 過衝期鈉離子通透性達峰值。下衝期鉀離子通透性較高。此選項正確。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Resting potential",
-          "correct": "靜止電位"
-        }
-      ]
+      "level": "checked"
     },
     "53": {
       "text": "**答案：D**\n\n**關鍵觀念**\n兒茶酚胺類（catecholamine）神經傳導物質（neurotransmitter）具有兒茶酚（catechol）核心結構。此結構包含一個苯環（benzene ring）與兩個相鄰的羥基（hydroxyl group）。多巴胺（dopamine）、正腎上腺素（norepinephrine）與腎上腺素（epinephrine）皆符合此化學特徵，並參與交感神經系統（sympathetic nervous system）調節。\n\n**選項解析**\n- (A) 多巴胺屬於兒茶酚胺類。它由左旋多巴（L-DOPA）經酵素（enzyme）作用生成。此物質主要調節運動控制與獎賞迴路。\n- (B) 正腎上腺素屬於兒茶酚胺類。它由多巴胺進一步羥化而成。此物質主要作用於周邊交感神經節後纖維（postganglionic sympathetic fibers）。\n- (C) 腎上腺素屬於兒茶酚胺類。它由正腎上腺素甲基化產生。此物質主要由腎上腺髓質（adrenal medulla）分泌入血。\n- (D) 組織胺（histamine）不屬於兒茶酚胺類。它由胺基酸（amino acid）組胺酸（histidine）脫羧生成。其化學結構為咪唑環（imidazole ring），與兒茶酚胺類完全不同。此物質主要參與過敏反應（allergic reaction）與胃酸分泌（gastric acid secretion）。",
@@ -327,13 +277,7 @@
     },
     "64": {
       "text": "**答案：D**\n\n**關鍵觀念**\n腸道（intestine）吸收蛋白質（protein）分解產物主要依賴次級主動運輸。小腸上皮細胞（enterocyte）頂側膜（apical membrane）具備多種共同運輸蛋白（cotransporter）。這些運輸蛋白多數依賴鈉離子（Na⁺）或氫離子（H⁺）梯度驅動。此機制確保胺基酸（amino acid）與寡胜肽（oligopeptide）能逆濃度進入細胞。\n\n**選項解析**\n- (A) 錯誤。腸道可吸收單一胺基酸與二胜肽（dipeptide）或三胜肽（tripeptide）。\n- (B) 錯誤。分解蛋白質的酵素主要來自胰腺（pancreas）與小腸黏膜（intestinal mucosa）。肝臟（liver）僅分泌膽汁（bile），不含蛋白分解酵素。\n- (C) 錯誤。凝乳蛋白酵素（chymotrypsin）屬於內切酵素（endopeptidase）。它會切斷胜肽鏈內部的特定化學鍵。外切酵素（exopeptidase）則從胜肽鏈末端逐一切除胺基酸。\n- (D) 正確。胺基酸與胜肽（peptide）的吸收多依賴鈉依賴型（Na⁺-dependent）或氫依賴型（H⁺-dependent）共同運輸蛋白。此設計利用離子梯度提供吸收動力。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "pancreas",
-          "correct": "胰臟"
-        }
-      ]
+      "level": "checked"
     },
     "65": {
       "text": "**答案：C**\n\n**關鍵觀念**\n小腸（small intestine）吸收葡萄糖（glucose）與胺基酸（amino acid）依賴次級主動運輸（secondary active transport）。此機轉由腸上皮細胞（intestinal epithelial cell）的鈉離子（sodium ion）梯度驅動。細胞外鈉離子濃度下降會削弱共運輸體（cotransporter）動力。吸收效率因此顯著降低。\n\n**選項解析**\n- (A) 血中胰島素（insulin）主要調節骨骼肌（skeletal muscle）與脂肪組織（adipose tissue）的葡萄糖攝取。它不參與腸道吸收機轉。\n- (B) 血中鉀離子（potassium ion）濃度變化主要影響神經肌肉興奮性。它與腸道營養共運輸無關。\n- (C) 腸上皮細胞外之鈉離子濃度是驅動共運輸的關鍵動力。濃度降低會使次級主動運輸停止。此為正確選項。\n- (D) 腸上皮細胞外之鈣離子（calcium ion）主要參與細胞訊號傳導。它不負責葡萄糖與胺基酸的跨膜運輸。",
@@ -365,13 +309,7 @@
     },
     "72": {
       "text": "**答案：C**\n\n**關鍵觀念**\n胰島素（insulin）不足會引發糖尿病酮酸中毒（diabetic ketoacidosis）。細胞（cell）無法利用葡萄糖（glucose）而分解脂肪（lipid）。此過程產生酮體（ketone bodies）。酮體會導致代謝性酸中毒（metabolic acidosis）。身體會過度呼吸代償。此機制降低二氧化碳（carbon dioxide）分壓。故無呼吸性酸中毒（respiratory acidosis）。\n\n**選項解析**\n- (A) 正確。胰島素缺乏會解除脂肪分解抑制。血中酮體因此增加。\n- (B) 正確。血糖（blood glucose）過高會超過腎臟（kidney）再吸收閾值。尿液糖分會引發滲透壓性利尿（osmotic diuresis）。\n- (C) 錯誤。酮酸中毒（ketoacidosis）屬於代謝性酸中毒。患者會過度呼吸以排出二氧化碳。此代償會導致呼吸性鹼化（respiratory alkalosis）。故呼吸性酸中毒最不可能發生。\n- (D) 正確。胰島素不足會活化激素敏感性脂肪酶（hormone-sensitive lipase）。脂肪組織會釋放游離脂肪酸（free fatty acid）。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "lipid",
-          "correct": "脂質"
-        }
-      ]
+      "level": "checked"
     },
     "73": {
       "text": "**答案：C**\n\n**關鍵觀念**\n兩種細胞－兩種性促素學說（two-cell, two-gonadotropin theory）主要說明卵巢（ovary）合成雌激素（estrogen）的機轉。黃體生成素（luteinizing hormone）促使膜細胞（theca cell）合成雄激素（androgen），該物質隨後擴散至顆粒細胞（granulosa cell）。濾泡刺激素（follicle-stimulating hormone）誘導顆粒細胞表現芳香化酶（aromatase），將雄激素轉化為雌二醇（17β-estradiol）。此過程必須依賴兩種細胞與兩種性促素協同作用。\n\n**選項解析**\n- (A) 錯誤。睪丸（testis）合成睪固酮（testosterone）主要依賴間質細胞（Leydig cell）與黃體生成素。此路徑僅需單一細胞類型參與。\n- (B) 錯誤。黃體素（progesterone）主要由黃體（corpus luteum）分泌。此機制與濾泡期雌激素合成無關。\n- (C) 正確。此學說完整描述卵巢濾泡期雌二醇（17β-estradiol）的生成路徑。\n- (D) 錯誤。雄烯二酮（androstenedione）僅為膜細胞合成的中間產物。卵巢最終釋放的主要激素為雌二醇（17β-estradiol）。",
@@ -425,13 +363,7 @@
     },
     "84": {
       "text": "**答案：B**\n\n**關鍵觀念**\n蛋白質轉譯（Protein translation）延伸階段的核糖體轉位（Ribosomal translocation）需要消耗能量。此過程由延伸因子（Elongation factor）催化並驅動核糖體（Ribosome）移動。延伸因子會水解三磷酸鳥苷（Guanosine triphosphate）以改變構型。水解產物為二磷酸鳥苷（Guanosine diphosphate）與無機磷酸（Inorganic phosphate）。此機轉確保多肽鏈（Polypeptide chain）正確延伸。\n\n**選項解析**\n- (A) 三磷酸腺苷（Adenosine triphosphate）主要用於氨基酸活化（Amino acid activation）。轉位步驟不直接消耗此分子。\n- (B) 延伸因子結合三磷酸鳥苷後促進轉位。水解反應釋放能量並生成二磷酸鳥苷與無機磷酸。此為正確機制。\n- (C) 三磷酸腺苷水解為單磷酸腺苷（Adenosine monophosphate）與焦磷酸（Pyrophosphate）常見於脂肪酸活化（Fatty acid activation）。此步驟不採用此路徑。\n- (D) 三磷酸鳥苷水解通常只切除末端磷酸基團。直接生成單磷酸鳥苷（Guanosine monophosphate）與焦磷酸不符合轉位機轉。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Amino acid activation",
-          "correct": "胺基酸活化"
-        }
-      ]
+      "level": "checked"
     },
     "85": {
       "text": "**答案：A**\n\n**關鍵觀念**\n小分子（small molecule）在原核細胞（prokaryotic cell）中主要透過結合調節蛋白（regulatory protein）來影響基因轉錄（gene transcription）。這些小分子會改變調節蛋白的蛋白質構型（protein conformation）。構型改變會影響調節蛋白與啟動子（promoter）的親和力。小分子本身通常不會直接與去氧核糖核酸（DNA）結合。\n\n**選項解析**\n- (A) 小分子缺乏與去氧核糖核酸直接結合的結構域，故不以此機轉調節轉錄。\n- (B) 小分子可結合活化子（activator），改變其與去氧核糖核酸的結合能力，屬於常見機轉。\n- (C) 小分子結合抑制子（repressor）後會誘導蛋白質構型變化，屬於常見機轉。\n- (D) 構型變化會直接影響抑制子與去氧核糖核酸的結合親和力，屬於常見機轉。",
@@ -443,7 +375,15 @@
     },
     "87": {
       "text": "**答案：C**\n\n**關鍵觀念**\n胺醯-tRNA 合成酶（aminoacyl-tRNA synthetases）負責將胺基酸（amino acid）正確連結至對應的轉譯核糖核酸（transfer RNA）。此酵素（enzyme）對胺基酸與轉譯核糖核酸皆具高度特異性。反應需消耗三磷酸腺苷（adenosine triphosphate）並形成高能酯鍵。此步驟確保遺傳密碼（genetic code）能準確轉譯為蛋白質。\n\n**選項解析**\n- (A) 正確。酵素會將胺基酸共價結合至轉譯核糖核酸的三磷酸腺苷端（three prime end）。\n- (B) 正確。活化反應會水解三磷酸腺苷並釋放焦磷酸根（pyrophosphate）。\n- (C) 錯誤。該酵素對特定胺基酸與對應轉譯核糖核酸均有嚴格辨識能力，無法接受任意轉譯核糖核酸作為受質（substrate）。\n- (D) 正確。細胞內通常存在二十種專一性酵素，分別對應二十種標準胺基酸。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "transfer RNA"
+        },
+        {
+          "en": "three prime end"
+        }
+      ]
     },
     "88": {
       "text": "**答案：B**\n\n**關鍵觀念**\n糖解作用（glycolysis）途徑包含十步酵素反應。其中僅有一步屬於氧化還原反應（redox reaction）。該步驟會將氫電子轉移給輔酶 NAD⁺（nicotinamide adenine dinucleotide）。此反應同時生成高能磷酸化合物。\n\n**選項解析**\n- (A) 錯誤。烯醇酶（enolase）催化磷酸烯醇式丙酮酸（phosphoenolpyruvate）生成。此反應屬於脫水反應。不涉及電子轉移。\n- (B) 正確。甘油醛三磷酸脫氫酶（glyceraldehyde-3-phosphate dehydrogenase）催化甘油醛三磷酸（glyceraldehyde-3-phosphate）氧化。反應將電子轉移給 NAD⁺。此為糖解作用唯一氧化還原步驟。\n- (C) 錯誤。丙酮酸脫氫酶（pyruvate dehydrogenase）參與丙酮酸（pyruvate）轉化為乙醯輔酶A（acetyl-CoA）。此反應發生於線粒體基質。不屬於糖解作用途徑。\n- (D) 錯誤。丙酮酸激酶（pyruvate kinase）催化磷酸烯醇式丙酮酸生成丙酮酸。此反應屬於基團轉移反應。不產生還原型輔酶 NADH（nicotinamide adenine dinucleotide reduced form）。",
@@ -464,10 +404,6 @@
         {
           "en": "Glycosphingolipid",
           "correct": "鞘醣脂"
-        },
-        {
-          "en": "Fucose",
-          "correct": "岩藻醣"
         }
       ]
     },
@@ -477,7 +413,13 @@
     },
     "93": {
       "text": "**答案：C**\n\n**關鍵觀念**\n泰薩氏症（Tay-Sachs disease）是一種鞘脂質症（sphingolipidosis）。此病屬於脂質儲存症（lipid storage disease）。患者體內特定分子無法分解。代謝產物會堆積在神經細胞（nerve cell）內。最終導致進行性神經系統退化（nervous system degeneration）。遺傳方式為常染色體隱性遺傳（autosomal recessive inheritance）。\n\n**選項解析**\n- (A) 正確。此疾病分類屬於脂質儲存症。細胞內脂質異常堆積為主要特徵。\n- (B) 正確。代謝產物堆積會破壞中樞神經系統（central nervous system）。臨床表現為進行性神經系統退化。\n- (C) 錯誤。神經節醣脂（ganglioside）的分解場所位於溶酶體（lysosome）。內質網（endoplasmic reticulum）主要負責脂質合成。選項所述分解位置錯誤。\n- (D) 正確。致病機轉為溶酶體內的乙醯氨基己糖苷酶A（N-acetylhexosaminidase A）功能缺失。酵素（enzyme）缺陷導致底物無法水解。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "autosomal recessive inheritance",
+          "correct": "體染色體隱性遺傳"
+        }
+      ]
     },
     "94": {
       "text": "**答案：D**\n\n**關鍵觀念**\n血基質（heme）合成路徑又稱琥珀酸–甘胺酸路徑（succinate-glycine pathway）。此路徑起始於粒線體（mitochondria）基質（matrix）。中間產物會移至細胞質（cytoplasm）進行反應。最終步驟必須回到粒線體完成。\n\n**選項解析**\n- (A) 正確。路徑起始酵素（enzyme）為δ-氨基酮戊酸合成酶（δ-aminolevulinic acid synthase）。該酵素催化甘胺酸（glycine）與琥珀醯輔酶A（succinyl-CoA）縮合。\n- (B) 正確。血基質的卟啉環（porphyrin ring）碳骨架確實源自這兩種前驅物。\n- (C) 正確。起始反應需要磷酸吡哆醛（pyridoxal phosphate）作為輔酶（coenzyme）。\n- (D) 錯誤。血基質合成並非全在細胞質進行。起始與終末步驟皆發生於粒線體。中間步驟才轉移至細胞質。",
@@ -505,13 +447,7 @@
     },
     "100": {
       "text": "**答案：B**\n\n**關鍵觀念**\n限制性片段長度多態性（restriction fragment length polymorphisms）利用限制性內切酶（restriction endonuclease）切割去氧核糖核酸（deoxyribonucleic acid）。序列差異使片段長度不同。片段需經凝膠電泳（gel electrophoresis）分離。去氧核糖核酸轉印至固相膜。標記探針（probe）與目標序列雜交（hybridization）。此技術稱為南方墨點法（Southern blotting）。\n\n**選項解析**\n- (A) 西方墨點法（Western blotting）用於檢測蛋白質（protein）。此法不適用於去氧核糖核酸分析。\n- (B) 南方墨點法專用於去氧核糖核酸檢測。該法可確認限制性片段長度多態性的片段大小。此為正確答案。\n- (C) 北方墨點法（Northern blotting）用於檢測核糖核酸（ribonucleic acid）。此法不適用於去氧核糖核酸指紋鑑定（DNA fingerprinting）。\n- (D) 長條墨點法（slot blotting）用於定量檢測。該法無法提供片段長度資訊。此法不適合用於指紋鑑定。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "deoxyribonucleic acid",
-          "correct": "去氧核醣核酸"
-        }
-      ]
+      "level": "checked"
     }
   }
 }

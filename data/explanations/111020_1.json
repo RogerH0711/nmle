@@ -35,13 +35,7 @@
     },
     "9": {
       "text": "**答案：A**\n\n**關鍵觀念**\n鼓索神經（chorda tympani nerve）是面神經（facial nerve）的分支。該神經在中耳（middle ear）內走行。它會穿過岩鼓裂（petrotympanic fissure）離開顳骨（temporal bone）。此裂縫位於顳骨鱗部（squamous part）與岩部（petrous part）之間。穿過後神經進入顳下窩（infratemporal fossa）。此路徑為臨床解剖學的重要考點。\n\n**選項解析**\n- (A) 正確。岩鼓裂是鼓索神經離開中耳的通道。\n- (B) 錯誤。莖乳突孔（stylomastoid foramen）是面神經離開顳骨的主通道。鼓索神經在此孔上方已分出。\n- (C) 錯誤。乳突孔（mastoid foramen）主要讓乳突靜脈（mastoid emissary vein）通過。與腦神經走行無關。\n- (D) 錯誤。咽鼓室管（pharyngotympanic tube）連接中耳與鼻咽部（nasopharynx）。主要功能是平衡中耳壓力。神經不會由此離開。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "mastoid emissary vein",
-          "correct": "乳突導靜脈"
-        }
-      ]
+      "level": "checked"
     },
     "10": {
       "text": "**答案：B**\n\n**關鍵觀念**\n頸動脈鞘（carotid sheath）為頸部深筋膜形成的管狀結構。其內主要包含頸總動脈（common carotid artery）、內頸動脈（internal carotid artery）與迷走神經（vagus nerve）。迷走神經走行於動脈與頸內靜脈（internal jugular vein）之間。舌咽神經（glossopharyngeal nerve）獨立走行於頸部其他筋膜層。\n\n**選項解析**\n- (A) 頸總動脈位於頸動脈鞘內。此選項描述正確。\n- (B) 舌咽神經自頸靜脈孔（jugular foramen）穿出後獨立走行。它不包覆於頸動脈鞘內。此為正確答案。\n- (C) 內頸動脈為頸總動脈的延續。它同樣位於頸動脈鞘內。此選項描述正確。\n- (D) 迷走神經走行於鞘內動脈與靜脈之間。它確實包覆於頸動脈鞘內。此選項描述正確。",
@@ -61,13 +55,7 @@
     },
     "14": {
       "text": "**答案：D**\n\n**關鍵觀念**\n三叉神經（Trigeminal nerve）負責頭面部的一般感覺。其第三分支為下頜神經（Mandibular nerve）。此神經主要支配下頜區與口腔下部。頰神經（Buccal nerve）負責口腔內頰（Buccal mucosa）的黏膜感覺。\n\n**選項解析**\n- (A) 硬顎（Hard palate）的感覺由上頜神經（Maxillary nerve）支配。故選項錯誤。\n- (B) 鼻腔內（Nasal cavity）的感覺主要由眼神經（Ophthalmic nerve）與上頜神經負責。故選項錯誤。\n- (C) 下眼瞼（Lower eyelid）的感覺由上頜神經的眶下神經（Infraorbital nerve）支配。故選項錯誤。\n- (D) 口腔內頰的感覺由下頜神經的頰神經負責。此為正確答案。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Buccal mucosa",
-          "correct": "頰黏膜"
-        }
-      ]
+      "level": "checked"
     },
     "15": {
       "text": "**答案：C**\n\n**關鍵觀念**\n心臟缺血（cardiac ischemia）引發的內臟痛（visceral pain）屬不隨意傳導。痛覺訊號沿交感神經系統（sympathetic system）傳入纖維上行。纖維進入胸髓（thoracic spinal cord）第一至第五節段。中樞神經系統（central nervous system）會將訊號誤判為來自同節段皮膚。此現象稱為牽涉痛（referred pain）。\n\n**選項解析**\n- (A) 膈神經（phrenic nerve）傳導橫膈膜（diaphragm）與心包膜（pericardium）感覺。不負責心肌缺血（myocardial ischemia）痛覺。\n- (B) 迷走神經（vagus nerve）負責內臟反射與自主調節。不傳遞意識可感知的心臟痛覺。\n- (C) 交感神經系統傳入纖維伴隨傳出纖維行走。將心肌缺血痛覺傳入脊髓（spinal cord）。此為正確答案。\n- (D) 左側喉返神經（left recurrent laryngeal nerve）為迷走神經分支。支配喉部肌肉（laryngeal muscles）與黏膜感覺。與心臟痛覺傳導無關。",
@@ -75,13 +63,7 @@
     },
     "16": {
       "text": "**答案：C**\n\n**關鍵觀念**\n胸部交感神經節（thoracic sympathetic ganglion）排列於胸椎（thoracic vertebrae）兩側。上段神經節主要支配胸腔臟器（thoracic viscera）。下段神經節主要發出節前纖維（preganglionic fibers）前往腹腔（abdominal cavity）。各節皆同時連接白交通支（white rami communicantes）與灰交通支（gray rami communicantes）。\n\n**選項解析**\n- (A) 錯誤。交感神經節除支配臟器外，亦支配胸腹壁血管（blood vessels）與汗腺（sweat glands）。\n- (B) 錯誤。胸部交感神經節同時以白交通支與灰交通支連接脊神經（spinal nerve）。\n- (C) 正確。上五個交感神經節（T1至T5）會發出節後神經纖維（postganglionic sympathetic fibers）。這些纖維主要組成心叢（cardiac plexus）與肺叢（pulmonary plexus）。它們直接支配心臟（heart）與肺臟（lungs）。\n- (D) 錯誤。下七個交感神經節（T6至T12）主要發出節前纖維。這些纖維組成內臟神經（splanchnic nerves）。纖維進入腹腔後，才於椎前神經節（prevertebral ganglia）換元。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "preganglionic fibers",
-          "correct": "結前纖維"
-        }
-      ]
+      "level": "checked"
     },
     "17": {
       "text": "**答案：C**\n\n**關鍵觀念**\n冠狀動脈優勢型（coronary dominance）的定義取決於後室間支動脈（posterior interventricular artery）的起源。若該動脈源自左冠狀動脈（left coronary artery），即稱為左側優勢冠狀動脈（left dominant coronary artery）。此分型在臨床血管攝影中具重要意義。\n\n**選項解析**\n- (A) 前室間支動脈（anterior interventricular artery）恆由左冠狀動脈分出。此為正常解剖位置，與優勢型定義無關。\n- (B) 前室間支動脈不會源自右冠狀動脈（right coronary artery）。此描述不符合解剖學事實。\n- (C) 後室間支動脈源自左冠狀動脈。此即左側優勢冠狀動脈的正確定義。\n- (D) 後室間支動脈源自右冠狀動脈。此為右側優勢冠狀動脈（right dominant coronary artery）的定義。",
@@ -117,7 +99,13 @@
     },
     "25": {
       "text": "**答案：C**\n\n**關鍵觀念**\n骨盆內臟神經（pelvic splanchnic nerves）源自第二至第四骶髓（sacral spinal cord）。此神經主要傳導副交感神經（parasympathetic nerves）纖維。同時亦攜帶骨盆臟器（pelvic viscera）的內臟感覺（visceral sensation）傳導纖維。陰道（vagina）上部與子宮頸（cervix of uterus）的痛覺即由此路徑傳入中樞。臨床常以此解釋子宮收縮痛的神經傳導路徑。\n\n**選項解析**\n- (A) 陰部神經（pudendal nerves）主要傳導會陰部（perineum）與外生殖器（external genitalia）的體感覺（somatic sensation）。不負責骨盆臟器的痛覺傳導。\n- (B) 下腹神經（hypogastric nerves）主要傳導交感神經（sympathetic nerves）纖維。其感覺傳導功能非此題核心。\n- (C) 骨盆內臟神經確實攜帶陰道上部與子宮頸的痛覺傳導纖維。此為正確選項。\n- (D) 腰內臟神經（lumbar splanchnic nerves）主要傳導腹部臟器（abdominal viscera）的交感神經纖維。與骨盆臟器痛覺無關。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "sacral spinal cord",
+          "correct": "薦脊髓"
+        }
+      ]
     },
     "26": {
       "text": "**答案：A**\n\n**關鍵觀念**\n女性會陰深隙（deep perineal pouch）位於會陰淺隙（superficial perineal pouch）深層。此隙由會陰膜（perineal membrane）與尿生殖膈下筋膜（inferior fascia of urogenital diaphragm）圍成。內容物主要包含泌尿生殖道（urogenital tract）中段與相關橫紋肌（skeletal muscle）。前庭球（bulb of vestibule）實際位於會陰淺隙內。\n\n**選項解析**\n- (A) 前庭球位於會陰淺隙。此構造不屬於會陰深隙內容物。故為正確答案。\n- (B) 部分陰道（vagina）穿過會陰深隙。其下段周圍有環狀肌纖維（circular muscle fibers）包繞。此為正常解剖位置。\n- (C) 部分尿道（urethra）穿過會陰深隙。其周圍有橫紋肌環繞。此為正常解剖位置。\n- (D) 外尿道括約肌（external urethral sphincter muscle）位於會陰深隙內。它負責控制尿液排出。此為正常解剖位置。",
@@ -153,13 +141,7 @@
     },
     "35": {
       "text": "**答案：A**\n\n**關鍵觀念**\n胚胎期動脈弓（aortic arch）共有六對。它們會分化為成人體內的特定血管。左側第六動脈弓近端會形成肺動脈（pulmonary artery）。其遠端會保留並發育為動脈導管（ductus arteriosus）。此構造在出生後會閉鎖成為動脈韌帶（ligamentum arteriosum）。\n\n**選項解析**\n- (A) 正確。左側第六動脈弓遠端直接發育為動脈導管。\n- (B) 錯誤。第五動脈弓在人類胚胎發育中極早退化。它不會形成任何成人血管。\n- (C) 錯誤。右側第五動脈弓同樣會完全退化。它與動脈導管無關。\n- (D) 錯誤。左側第四動脈弓會發育為主動脈弓。它不參與動脈導管的形成。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "aortic arch",
-          "correct": "主動脈弓"
-        }
-      ]
+      "level": "checked"
     },
     "36": {
       "text": "**答案：D**\n\n**關鍵觀念**\n四肢（limbs）發育包含肢芽（limb buds）形成與軸向旋轉。頂外胚層嵴（apical ectodermal ridge）驅動肢體延伸。上肢（upper limbs）與下肢（lower limbs）旋轉方向相反。此機制決定關節最終解剖朝向。\n\n**選項解析**\n- (A) 肢芽確實於胚胎第四週末出現於體壁腹外側。此敘述正確。\n- (B) 頂外胚層嵴分泌纖維母細胞生長因子（fibroblast growth factors）。它負責誘導肢芽由近端向遠端生長。此敘述正確。\n- (C) 下肢芽（lower limb buds）發育時間較上肢芽（upper limb buds）晚一至二天。此敘述正確。\n- (D) 發育中的上肢縱軸朝外側旋轉九十度。下肢縱軸則朝內側旋轉九十度。選項稱兩者均朝外側旋轉屬錯誤。",
@@ -281,13 +263,7 @@
     },
     "59": {
       "text": "**答案：D**\n\n**關鍵觀念**\n自主神經（autonomic nervous system）調節心跳（heart rate）依賴受體（receptor）。副交感神經（parasympathetic nerve）釋放乙醯膽鹼（acetylcholine）。乙醯膽鹼結合毒蕈鹼型受體（muscarinic receptor）。此結合會增加鉀離子外流（potassium efflux）。最終使心跳減緩。\n\n**選項解析**\n- (A) 錯誤。交感神經（sympathetic nerve）釋放去甲腎上腺素（norepinephrine）。去甲腎上腺素作用於β1受體（beta-1 receptor）。alpha 1受體（alpha-1 receptor）分布於血管（blood vessel）。\n- (B) 錯誤。alpha 2受體（alpha-2 receptor）位於突觸前膜（presynaptic membrane）。此受體不調節心跳。\n- (C) 錯誤。乙醯膽鹼不作用於菸鹼型受體（nicotinic receptor）。菸鹼型受體存在於神經節（ganglion）與骨骼肌（skeletal muscle）。\n- (D) 正確。乙醯膽鹼結合毒蕈鹼型受體。此機轉降低節律細胞（pacemaker cell）自律性（automaticity）。心跳因此減慢。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "heart rate",
-          "correct": "心跳率"
-        }
-      ]
+      "level": "checked"
     },
     "60": {
       "text": "**答案：A**\n\n**關鍵觀念**\n等容收縮期（isovolumic contraction phase）發生於心室（ventricle）收縮初期。此時二尖瓣（mitral valve）已關閉。主動脈瓣（aortic valve）尚未開啟。左心室（left ventricle）壓力快速上升。但壓力仍低於主動脈（aorta）壓力。左心房（left atrium）壓力維持最低。因此壓力順序為主動脈大於左心室，左心室大於左心房。\n\n**選項解析**\n- (A) 正確。此階段主動脈瓣尚未開啟，主動脈壓力最高。左心室壓力持續上升但尚未超過主動脈。左心房壓力最低。符合生理學壓力變化。\n- (B) 錯誤。左心室壓力在此階段已超過左心房壓力。否則二尖瓣無法關閉。此選項順序不符合實際。\n- (C) 錯誤。若左心室壓力高於主動脈壓力，主動脈瓣會開啟。此時將進入射血期（ejection phase）。不符合等容收縮期定義。\n- (D) 錯誤。主動脈壓力在此階段絕對高於左心室壓力。此選項將主動脈壓力排最後，與生理機轉相反。",
@@ -343,13 +319,7 @@
     },
     "73": {
       "text": "**答案：C**\n\n**關鍵觀念**\n胰島素（insulin）主要促進合成代謝並抑制分解代謝。當胰島素分泌或作用不足時，體內會轉向分解代謝狀態。脂肪組織（adipose tissue）的脂解作用會顯著增強。游離脂肪酸（free fatty acid）大量進入肝臟（liver）並進行β-氧化（beta-oxidation）。此代謝途徑會促使酮體（ketone body）合成增加。\n\n**選項解析**\n- (A) 胰島素缺乏會抑制肝醣（glycogen）合成酵素（enzyme）活性。肝臟儲存肝醣的量會減少。此選項錯誤。\n- (B) 胰島素缺乏會使葡萄糖（glucose）轉運蛋白移位受阻。骨骼肌（skeletal muscle）細胞吸收葡萄糖的速率會下降。此選項錯誤。\n- (C) 胰島素不足會解除對脂解的抑制。肝臟接收大量脂肪酸（fatty acid）後會加速生成酮體。此選項正確。\n- (D) 胰島素缺乏會抑制脂肪（lipid）合成相關酵素活性。脂肪組織儲存脂肪的速率會降低。此選項錯誤。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "lipid",
-          "correct": "脂質"
-        }
-      ]
+      "level": "checked"
     },
     "74": {
       "text": "**答案：A**\n\n**關鍵觀念**\n酵素動力學（enzyme kinetics）以Michaelis-Menten方程式描述反應速率。當受質（substrate）濃度遠大於Michaelis常數（Michaelis constant）時，酵素（enzyme）活性位點會完全飽和。此時反應速率不再隨受質濃度增加而改變。系統會呈現恆定的最大反應速率（maximum reaction velocity）。\n\n**選項解析**\n- (A) 正確。受質濃度極高時，反應速率恆定且不受濃度影響，符合零級反應（zero-order reaction）定義。\n- (B) 錯誤。一級反應（first-order reaction）發生於受質濃度遠小於Michaelis常數時。此時速率與受質濃度成正比。\n- (C) 錯誤。二級反應（second-order reaction）速率與兩種反應物濃度乘積相關。此情境不符合酵素飽和機轉。\n- (D) 錯誤。三級反應（third-order reaction）涉及三種分子碰撞。生物體內極少見且與本題無關。",
@@ -385,13 +355,7 @@
     },
     "82": {
       "text": "**答案：B**\n\n**關鍵觀念**\n菸鹼酸（niacin）缺乏會導致糙皮病（pellagra）。此疾病以典型三項症狀為特徵。患者會出現腹瀉（diarrhea）、皮膚炎（dermatitis）與癡呆（dementia）。菸鹼酸是菸鹼腺嘌呤二核苷酸（NAD）與菸鹼腺嘌呤二核苷酸磷酸（NADP）的前驅物。這些輔酶參與細胞內的氧化還原反應。缺乏時會造成能量代謝障礙與組織損傷。\n\n**選項解析**\n- (A) 硫胺素（thiamine）缺乏會引起腳氣病（beriberi）。主要影響周邊神經與心臟功能。不會造成糙皮病。\n- (B) 菸鹼酸缺乏會引發糙皮病。典型表現包含腹瀉、皮膚發炎及癡呆。此為正確選項。\n- (C) 核黃素（riboflavin）缺乏會導致口角炎（angular stomatitis）與舌炎（glossitis）。與本題症狀不符。\n- (D) 泛酸（pantothenic acid）缺乏極少見。可能引起疲勞與輕微神經症狀。不會造成三項典型症狀。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "dementia",
-          "correct": "失智症"
-        }
-      ]
+      "level": "unchecked"
     },
     "83": {
       "text": "**答案：A**\n\n**關鍵觀念**\n輔酶A（Coenzyme A）由泛酸（pantothenic acid）、腺嘌呤（adenine）、核糖（ribose）與磷酸（phosphate）組成。其活性部位為磷酸泛醯乙胺（phosphopantetheine）上的巰基（thiol group）。該巰基可與醯基（acyl group）形成高能硫酯鍵（thioester bond）。此結構使輔酶A（Coenzyme A）成為代謝載體。\n\n**選項解析**\n- (A) 輔酶A（Coenzyme A）含泛酸與腺苷二磷酸（adenosine diphosphate）殘基。其末端為半胱胺酸（cysteine）衍生的巰基。並非直接與半胱胺酸結合。此敘述錯誤。\n- (B) 輔酶A（Coenzyme A）末端的硫原子（sulfur atom）具親核性。該硫原子可與醯基結合。此敘述正確。\n- (C) 丙酮酸去氫酶複合體（pyruvate dehydrogenase complex）催化丙酮酸（pyruvate）氧化脫羧。反應產物為乙醯輔酶A（acetyl-CoA）。此敘述正確。\n- (D) α-酮戊二酸去氫酶複合體（α-ketoglutarate dehydrogenase complex）催化α-酮戊二酸（α-ketoglutarate）氧化脫羧。反應產物為琥珀醯輔酶A（succinyl-CoA）。此敘述正確。",

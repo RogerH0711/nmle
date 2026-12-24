@@ -42,7 +42,7 @@ export function ExplanationPanel({ questionId, number, order }: { questionId: st
             <ul className="explanation-terms">
               {item.terms.map((t) => (
                 <li key={t.en}>
-                  {t.en} 的中文應為「{t.correct}」
+                  {t.correct ? `${t.en} 的中文應為「${t.correct}」` : `${t.en} 的中文譯名有誤，以英文為準`}
                 </li>
               ))}
             </ul>

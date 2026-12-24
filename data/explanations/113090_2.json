@@ -7,17 +7,17 @@
     },
     "2": {
       "text": "**答案：C**\n\n**關鍵觀念**\n嬰兒肉毒桿菌中毒症（Infant botulism）好發於一歲以下嬰幼兒。蜂蜜常帶有肉毒桿菌（Clostridium botulinum）芽孢（Spore）。嬰兒腸道菌群未成熟，芽孢會定植並分泌肉毒桿菌毒素（Botulinum toxin）。此毒素阻斷乙醯膽鹼（Acetylcholine）釋放，造成弛緩性麻痺（Flaccid paralysis）並引發呼吸衰竭。\n\n**選項解析**\n- (A) 艱難梭菌（Clostridium difficile）主要引發抗生素相關性腹瀉（Antibiotic-associated diarrhea）。其毒素破壞腸黏膜，不引起神經麻痺。\n- (B) 破傷風梭菌（Clostridium tetani）經創傷傷口感染。其毒素阻斷抑制性神經傳導，導致痙攣性麻痺（Spastic paralysis）。\n- (C) 肉毒桿菌芽孢污染蜂蜜為嬰兒中毒主因。毒素作用於神經肌肉接頭（Neuromuscular junction），符合題述症狀。\n- (D) 產氣莢膜梭菌（Clostridium perfringens）主要引起食物中毒或氣性壞疽（Gas gangrene）。其毒素破壞組織，不致弛緩性麻痺。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Spore",
-          "correct": "孢子"
-        }
-      ]
+      "level": "checked"
     },
     "3": {
       "text": "**答案：D**\n\n**關鍵觀念**\n青黴素結合蛋白質（Penicillin-binding proteins）參與細胞壁（cell wall）合成。β-內醯胺類抗生素（β-lactam antibiotics）會結合此酵素（enzyme）並抑制活性。細菌發生青黴素結合蛋白質突變會改變結構。此改變會降低β-內醯胺類藥物（β-lactam drugs）親和力。\n\n**選項解析**\n- (A) 頭孢菌素（cephalosporins）屬於β-內醯胺類抗生素。其靶點為青黴素結合蛋白質。突變會直接造成抗藥性。\n- (B) 碳青黴烯類（carbapenems）同屬β-內醯胺類抗生素。其機轉依賴結合青黴素結合蛋白質。結構改變會導致失效。\n- (C) 單酰胺菌素（monobactams）亦為β-內醯胺類抗生素。其作用需透過青黴素結合蛋白質介導。靶點改變會引發抗藥性。\n- (D) 磺胺類藥物（sulfonamides）機轉與細胞壁無關。此類藥物會競爭抑制二氫葉酸合成酶（dihydropteroate synthase）。其抗藥性來自酵素突變或外排機制（efflux mechanism）。青黴素結合蛋白質突變對此無影響。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "dihydropteroate synthase",
+          "correct": "二氫蝶酸合成酶"
+        }
+      ]
     },
     "4": {
       "text": "**答案：B**\n\n**關鍵觀念**\n退伍軍人菌屬（Legionella）為革蘭氏陰性桿菌（Gram-negative bacillus）。該菌屬屬於兼性細胞內寄生菌（facultative intracellular parasite）。感染後可引發重症的退伍軍人病（Legionnaires' disease）。亦可導致輕症的龐提亞克熱（Pontiac fever）。\n\n**選項解析**\n- (A) 正確。該菌屬營養需求特殊。實驗室常使用BCYE agar（Buffered Charcoal Yeast Extract agar）進行分離培養。\n- (B) 錯誤。該菌屬染色特性為革蘭氏陰性桿菌。選項誤寫為陽性，故最不適當。\n- (C) 正確。該菌屬偏好溫水環境。感染好發於夏末至秋季。此時氣溫溫暖且濕度較高。\n- (D) 正確。該菌屬感染可呈現非肺炎型症狀。此輕症表現即為龐提亞克熱。",
@@ -33,13 +33,7 @@
     },
     "7": {
       "text": "**答案：B**\n\n**關鍵觀念**\n綠膿桿菌（Pseudomonas aeruginosa）在肺纖維性囊腫（cystic fibrosis）患者呼吸道（respiratory tract）中會轉為黏液型（mucoid type）。此菌會大量合成海藻酸鹽（alginate）並分泌至細胞外。海藻酸鹽能形成保護性的生物被膜（biofilm）。此結構可阻擋吞噬細胞（phagocyte）與抗生素（antibiotic）的攻擊。因此該因子最能促進細菌在宿主的長期聚落（colonization）。\n\n**選項解析**\n- (A) 絲氨酸蛋白酶（serine protease）主要負責分解宿主組織蛋白。此酵素會破壞上皮細胞（epithelial cell）並引發炎症反應（inflammatory response）。其功能偏向組織破壞而非協助聚落。\n- (B) 海藻酸鹽是綠膿桿菌在慢性感染時大量產生的胞外多糖（exopolysaccharide）。它能構成生物被膜的骨架。此結構可保護細菌免受免疫系統（immune system）清除。故為促進聚落的最重要因子。\n- (C) 綠膿桿菌素（pyocyanin）是一種具有氧化還原活性的次級代謝產物（secondary metabolite）。此物質主要產生細胞毒性（cytotoxicity）並干擾宿主細胞呼吸鏈（respiratory chain）。其作用偏向直接殺傷宿主細胞。\n- (D) 鋅金屬基質蛋白酶（zinc metalloprotease）能分解細胞外基質（extracellular matrix）與免疫球蛋白（immunoglobulin）。此酵素主要協助細菌在組織間擴散。其功能不直接促進呼吸道表面的定植。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "inflammatory response",
-          "correct": "發炎反應"
-        }
-      ]
+      "level": "checked"
     },
     "8": {
       "text": "**答案：B**\n\n**關鍵觀念**\n化膿性鏈球菌（Streptococcus pyogenes）的毒力因子（virulence factors）包含多種蛋白質與酵素。這些因子主要協助細菌黏附、逃避宿主免疫反應，並促進組織入侵。猩紅熱（scarlet fever）的臨床表現與特定外毒素（exotoxin）直接相關。正確辨識各因子功能，是解答此題的關鍵。\n\n**選項解析**\n- (A) M蛋白質（M protein）位於菌體表面。它能抑制補體系統（complement system）活化。此機制確實可協助細菌躲避吞噬作用（phagocytosis）。敘述正確。\n- (B) 猩紅熱的皮膚紅疹（rash）主要由鏈球菌致紅疹毒素（streptococcal pyrogenic exotoxin）引起。鏈球菌激酶（streptokinase）的功能是溶解纖維蛋白（fibrin）。該酵素主要促進細菌在組織間散播。敘述最不適當。\n- (C) 鏈球菌溶血素O（Streptolysin O）是一種氧敏感型溶血毒素。它會破壞紅血球（erythrocyte）細胞膜。此毒素具強烈抗原性（antigenicity）。敘述正確。\n- (D) 去氧核糖核酸酶（deoxyribonuclease, DNase）可降解中性球（neutrophil）釋放之網狀去氧核糖核酸（DNA）。此作用能降低組織黏稠度。該酵素確實可助長細菌在宿主組織內散播。敘述正確。",
@@ -75,13 +69,7 @@
     },
     "16": {
       "text": "**答案：C**\n\n**關鍵觀念**\n氟康唑（fluconazole）屬於三唑類抗黴菌藥物（triazole antifungal）。此藥物會抑制羊毛固醇14α-脫甲基酶（lanosterol 14α-demethylase）。該酵素（enzyme）負責合成細胞膜（cell membrane）上的麥角固醇（ergosterol）。克柔氏念珠菌（Candida krusei）對此藥物具有高度的先天抗藥性。\n\n**選項解析**\n- (A) 白色念珠菌（Candida albicans）對氟康唑通常具敏感性。\n- (B) 熱帶念珠菌（Candida tropicalis）對此藥物亦多具敏感性。\n- (C) 克柔氏念珠菌具有先天抗藥性，臨床治療需改用棘白菌素類（echinocandin）。\n- (D) 副白念珠菌（Candida parapsilosis）雖可能因生物膜（biofilm）形成而降低藥效，但先天抗藥性仍低於克柔氏念珠菌。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Candida parapsilosis",
-          "correct": "近平滑念珠菌"
-        }
-      ]
+      "level": "checked"
     },
     "17": {
       "text": "**答案：D**\n\n**關鍵觀念**\n真菌（fungus）在人體組織中會呈現特定形態。粗球黴菌（Coccidioides immitis）進入組織後會轉化為酵母團（spherule）。酵母團內部會產生大量內孢子（endospore）。內孢子成熟後會釋放並引發發炎反應。此形態特徵為臨床診斷關鍵。\n\n**選項解析**\n- (A) 莢膜組織胞漿菌（Histoplasma capsulatum）在組織中呈現小型酵母細胞（yeast cell）。該細胞主要寄生於巨噬細胞（macrophage）內。\n- (B) 皮炎芽生黴菌（Blastomyces dermatitidis）在組織中呈現寬基底出芽酵母（broad-based budding yeast）。其細胞壁較厚。\n- (C) 巴西副球黴菌（Paracoccidioides brasiliensis）在組織中呈現多芽生酵母（multiple budding yeast）。其形態類似船舵。\n- (D) 粗球黴菌在組織中會形成大型酵母團。酵母團內含有多數內孢子。此為正確選項。",
@@ -109,7 +97,13 @@
     },
     "23": {
       "text": "**答案：B**\n\n**關鍵觀念**\n肺炎鏈球菌多醣體疫苗（Pneumococcal polysaccharide vaccine）現多採用結合型設計。該製劑將莢膜多醣體（Capsular polysaccharide）與載體蛋白質（Carrier protein）共價連結。此設計使抗原轉為胸腺依賴性抗原（Thymus-dependent antigen）。活化B細胞（B cell）時必須依賴輔助T細胞（Helper T cell）提供共刺激訊號。此機轉可誘導抗體（Antibody）類別轉換並生成記憶B細胞（Memory B cell）。純多醣體（Pure polysaccharide）抗原僅能引發短暫免疫反應。\n\n**選項解析**\n- (A) 正確。疫苗確實由多醣體與蛋白質連結而成，此結構可提升免疫原性。載體蛋白質能活化輔助T細胞。\n- (B) 錯誤。連結蛋白質後轉為胸腺依賴性活化，需T細胞協助，非胸腺非依賴性（Thymus-independent）途徑。純多醣體才屬此類。\n- (C) 正確。誘發之抗體可特異性結合病原體莢膜，促進吞噬作用（Phagocytosis）並降低感染機率。此為體液免疫（Humoral immunity）之主要效應。\n- (D) 正確。胸腺依賴性活化能有效誘導記憶B細胞生成，提供長期免疫保護。再次暴露時反應較快。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "Thymus-independent",
+          "correct": "非胸腺依賴性"
+        }
+      ]
     },
     "24": {
       "text": "**答案：B**\n\n**關鍵觀念**\n先天性免疫不全（congenital immunodeficiency）患者缺乏正常免疫防禦。減毒活疫苗（live attenuated vaccine）含有具複製能力的病原體。此類疫苗在體內可能過度增殖。增殖會引發嚴重感染。因此臨床禁止對此族群接種活疫苗。\n\n**選項解析**\n- (A) 乙型肝炎（hepatitis B）疫苗為基因重組製劑。此為不活化疫苗（inactivated vaccine），無複製力，接種安全。\n- (B) 沙賓（Sabin）小兒麻痺（poliomyelitis）疫苗為口服減毒活疫苗。病毒可在腸道複製。免疫不全者接種易引發嚴重感染，故最不適合。\n- (C) 白喉（diphtheria）、破傷風（tetanus）、百日咳（pertussis）三合一疫苗皆為類毒素（toxoid）或不活化成分。無複製能力，接種安全。\n- (D) 注射型流行性感冒（influenza）疫苗為不活化製劑。病毒已失去活性，不會造成感染風險。",
@@ -127,13 +121,7 @@
     },
     "26": {
       "text": "**答案：B**\n\n**關鍵觀念**\n自體免疫疾病（autoimmune disease）發生需突破多重免疫耐受（immune tolerance）機制。調節型T細胞（regulatory T cell）主要透過分泌抑制性細胞激素（cytokine）來維持耐受。其作用並非直接殺死自體反應性細胞。\n\n**選項解析**\n- (A) 免疫豁免部位（immune privileged site）如眼睛（eye）與子宮（uterus）缺乏正常淋巴引流。創傷會使隔離抗原暴露於周邊免疫系統（peripheral immune system）。此機制可能引發自體免疫反應。敘述正確。\n- (B) 調節型T細胞主要分泌轉化生長因子β（transforming growth factor beta）與白介素十（interleukin 10）。這些分子會抑制效應T細胞（effector T cell）活化。該細胞並非以細胞毒殺（cytotoxicity）方式移除自體細胞。敘述最不適當。\n- (C) 周邊免疫失能（peripheral anergy）發生於T細胞（T cell）僅接收抗原訊號。缺乏共同刺激（costimulation）訊號會導致細胞進入失能狀態。此為周邊耐受的重要機制。敘述正確。\n- (D) 中樞免疫耐受（central immune tolerance）建立於初級淋巴器官（primary lymphoid organ）。T細胞於胸腺（thymus）進行陰性選擇（negative selection）。B細胞（B cell）於骨髓（bone marrow）清除高親和力自體反應細胞。敘述正確。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "cytotoxicity",
-          "correct": "細胞毒性"
-        }
-      ]
+      "level": "checked"
     },
     "27": {
       "text": "**答案：B**\n\n**關鍵觀念**\n癌症免疫治療（cancer immunotherapy）依賴免疫細胞（immune cell）識別惡性細胞（malignant cell）。細胞激素激活殺手細胞（cytokine-induced killer, CIK）具備非主要組織相容性複合體（major histocompatibility complex, MHC）限制特性。此細胞族群主要表現廣泛細胞毒性。該細胞對腫瘤（tumor）缺乏高度特異性。\n\n**選項解析**\n- (A) 敘述正確。mRNA癌症疫苗（mRNA cancer vaccine）需預測新生抗原（neoantigen）。脂質奈米粒（lipid nanoparticle, LNP）負責遞送核酸（nucleic acid）。注射後可活化腫瘤特異性免疫反應。\n- (B) 敘述錯誤。CIK細胞在含促發炎細胞激素（pro-inflammatory cytokines）環境中培養。其殺傷機制不受MHC限制。該細胞對腫瘤缺乏高度特異性。此為最不適當選項。\n- (C) 敘述正確。單核球衍生樹突細胞（monocyte-derived dendritic cell, MoDC）屬抗原呈獻細胞（antigen-presenting cell, APC）。它能捕捉腫瘤抗原（tumor antigen）。此細胞可活化特異性T細胞（T cell）。\n- (D) 敘述正確。嵌合抗原受體T細胞（chimeric antigen receptor-T, CAR-T）經病毒載體（viral vector）轉染基因。CAR分子（chimeric antigen receptor molecule）結合腫瘤抗原。此結合動作直接啟動活化訊號（activation signal）。",
@@ -169,13 +157,7 @@
     },
     "35": {
       "text": "**答案：C**\n\n**關鍵觀念**\n體蝨（body louse）是多種病原體的重要傳播媒介。體蝨主要透過糞便污染皮膚傷口進行傳播。地方性斑疹傷寒（endemic typhus）的傳播媒介為鼠蚤（rat flea），與體蝨無關。此題考查不同斑疹傷寒類疾病的病媒差異。\n\n**選項解析**\n- (A) 流行性斑疹傷寒（epidemic typhus）由普氏立克次體（Rickettsia prowazekii）引起。其主要病媒為體蝨。\n- (B) 回歸熱（relapsing fever）由回歸熱螺旋體（Borrelia recurrentis）引起。其主要病媒為體蝨。\n- (C) 地方性斑疹傷寒由莫氏立克次體（Rickettsia typhi）引起。其主要病媒為鼠蚤。此選項符合題意。\n- (D) 戰壕熱（trench fever）由五日桿菌（Bartonella quintana）引起。其主要病媒為體蝨。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Rickettsia typhi",
-          "correct": "傷寒立克次體"
-        }
-      ]
+      "level": "checked"
     },
     "36": {
       "text": "**答案：B**\n\n**關鍵觀念**\n信賴區間（confidence interval）是用來估計母體參數（population parameter）的範圍。其百分比代表重複抽樣時，區間涵蓋真實母體數值的機率。信賴區間的寬度與信賴水準（confidence level）成正比。該區間亦能與假說檢定（hypothesis testing）相互轉換。\n\n**選項解析**\n- (A) 正確。信賴區間屬於區間估計（interval estimation）的統計方法。\n- (B) 錯誤。百分之九十五的信賴區間代表重複抽樣時，有百分之九十五的區間會涵蓋真實母體參數。此敘述誤將機率歸於樣本（sample）落點。\n- (C) 正確。信賴水準越低，臨界值越小。因此百分之九十的區間寬度確實較窄。\n- (D) 正確。若區間不包含虛無假說（null hypothesis）的數值，即可拒絕該假說。此為區間估計與假說檢定的對稱關係。",
@@ -203,13 +185,7 @@
     },
     "42": {
       "text": "**答案：B**\n\n**關鍵觀念**\n持久性有機污染物（Persistent Organic Pollutants, POPs）具有難降解與脂溶性高的特性。斯德哥爾摩公約（Stockholm Convention）列管多項經典污染物。環境荷爾蒙（Environmental hormones）泛指干擾內分泌系統（Endocrine system）的外來化學物質。部分環境荷爾蒙符合持久性有機污染物定義，但並非全部。\n\n**選項解析**\n- (A) 滴滴涕（DDT）屬於有機氯殺蟲劑（Organochlorine insecticides）。其化學結構穩定且半衰期極長。該物質已被列管為持久性有機污染物。\n- (B) 鄰苯二甲酸酯類（Phthalates）主要作為塑膠增塑劑（Plasticizers）使用。該物質在環境中較易降解。其半衰期短且不易長距離遷移。該物質不符合持久性有機污染物定義。\n- (C) 戴奧辛（Dioxins）為工業燃燒副產物。其具有極高毒性與環境持久性。該物質屬於斯德哥爾摩公約列管項目。\n- (D) 多氯聯苯（PCBs）曾廣泛用於電氣設備。其極難分解且易在食物鏈（Food chain）累積。該物質已被列管為持久性有機污染物。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Plasticizers",
-          "correct": "塑化劑"
-        }
-      ]
+      "level": "checked"
     },
     "43": {
       "text": "**答案：D**\n\n**關鍵觀念**\n環境毒物學（environmental toxicology）的劑量反應評估（dose-response assessment）依賴閾值（threshold）概念。具有閾值的物質在低於特定劑量時不會產生不良效應。此特性可用於推估安全暴露限值。無閾值物質則假設任何劑量皆具風險。\n\n**選項解析**\n- (A) 正確。具有閾值的毒物可推估參考劑量（reference dose, RfD）。\n- (B) 正確。閾值效應可透過動物實驗（animal experiment）或流行病學（epidemiology）資料確認。\n- (C) 正確。無閾值物質可查詢斜率因子（slope factor）進行風險計算。\n- (D) 錯誤。危害指數（hazard index）為暴露劑量與參考劑量的比值。該指數大於1表示已超過安全閾值。預期將造成健康危害。",
@@ -268,10 +244,6 @@
       "level": "terms",
       "terms": [
         {
-          "en": "activated lymphocyte",
-          "correct": "活化淋巴球"
-        },
-        {
           "en": "atopic diathesis",
           "correct": "異位性體質"
         }
@@ -283,7 +255,15 @@
     },
     "58": {
       "text": "**答案：A**\n\n**關鍵觀念**\n微體管甘油三酯轉移蛋白（microsomal triglyceride transfer protein）負責脂質轉運。此酵素參與極低密度脂蛋白（very low density lipoprotein）裝配。抑制該蛋白可阻斷肝臟合成與釋放極低密度脂蛋白。此機轉能降低血中膽固醇濃度。\n\n**選項解析**\n- (A) 洛米他匹（lomitapide）為微體管甘油三酯轉移蛋白抑制劑。該藥直接阻斷極低密度脂蛋白生成。此選項正確。\n- (B) 膽固醇結腸脂（cholestyramine）為膽酸結紮劑。此藥在腸道結合膽鹽（bile salts）並促進排泄。機轉與肝臟脂蛋白裝配無關。\n- (C) 非諾貝特（fenofibrate）為過氧化物酶體增殖物活化受體α（peroxisome proliferator-activated receptor alpha）活化劑。此藥促進脂蛋白脂酶（lipoprotein lipase）活性。功能為加速三酸甘油酯清除。\n- (D) 米泊莫森（mipomersen）為反義寡核苷酸藥物。此藥抑制肝臟載脂蛋白B（apolipoprotein B）轉譯。作用位點在核糖體而非內質網（endoplasmic reticulum）。",
-      "level": "conflict"
+      "level": "conflict",
+      "terms": [
+        {
+          "en": "microsomal triglyceride transfer protein"
+        },
+        {
+          "en": "cholestyramine"
+        }
+      ]
     },
     "59": {
       "text": "**答案：C**\n\n**關鍵觀念**\n放射性碘（radioactive iodine）會選擇性濃縮於甲狀腺（thyroid gland）。其釋放之β射線（beta radiation）可局部破壞濾泡細胞（follicular cells）。此治療具明確禁忌症與藥物交互作用。\n\n**選項解析**\n- (A) 正確。該藥物主要釋放β射線。射線射程短，可局部破壞甲狀腺組織（thyroid tissue）。\n- (B) 正確。放射性碘可透過胎盤（placenta）。會破壞胎兒甲狀腺（fetal thyroid）。孕婦屬絕對禁忌。\n- (C) 錯誤。放射性碘會分泌至乳汁（breast milk）。會導致嬰兒甲狀腺（infant thyroid）受損。哺餵母乳婦女應完全停用，不可減量使用。\n- (D) 正確。碘化鉀（potassium iodide）會競爭性抑制甲狀腺對碘之攝取。併用會降低放射性碘之濃縮與療效。",
@@ -295,7 +275,13 @@
     },
     "61": {
       "text": "**答案：D**\n\n**關鍵觀念**\n降血糖藥物（antidiabetic drugs）的作用機轉需精確掌握。多數藥物透過活化受體或酵素來改善胰島素阻抗。部分藥物則透過抑制特定轉運蛋白來促進尿糖排泄。錯誤配對通常出現在活化與抑制的詞彙混淆。\n\n**選項解析**\n- (A) 吡格列酮（pioglitazone）為過氧化物酶體增殖物活化受體γ（peroxisome proliferator-activated receptor gamma）活化劑。此選項正確。\n- (B) 二甲雙胍（metformin）可活化單磷酸腺苷活化蛋白激酶（AMP-activated protein kinase）。此選項正確。\n- (C) 艾塞那肽（exenatide）為胰高血糖素樣胜肽一型（glucagon-like peptide-1）受體活化劑。此選項正確。\n- (D) 恩格列淨（empagliflozin）為鈉葡萄糖共轉運蛋白二（sodium-glucose co-transporter 2）抑制劑。題目誤寫為活化劑。此選項錯誤。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "glucagon-like peptide-1",
+          "correct": "類升糖素胜肽-1"
+        }
+      ]
     },
     "62": {
       "text": "**答案：A**\n\n**關鍵觀念**\n保鉀利尿劑（potassium-sparing diuretics）會減少腎臟排鉀。此類藥物主要作用於集合管（collecting duct）。使用後易引發高血鉀（hyperkalemia）。因此高血鉀病患絕對禁用。\n\n**選項解析**\n- (A) 正確。阿米洛利（amiloride）屬於保鉀利尿劑。它阻斷上皮鈉通道（epithelial sodium channel）。腎臟排鉀量下降。血鉀濃度上升。高血鉀病患使用會加重病情。\n- (B) 錯誤。美托拉宗（metolazone）屬於類噻嗪類利尿劑（thiazide-like diuretics）。它作用於遠曲小管（distal convoluted tubule）。此藥促進鉀離子排出。不會導致高血鉀。\n- (C) 錯誤。吲達帕胺（indapamide）同樣屬於類噻嗪類利尿劑。其機轉與美托拉宗相似。臨床會引起低血鉀（hypokalemia）。高血鉀病患可安全使用。\n- (D) 錯誤。布美他尼（bumetanide）屬於袢利尿劑（loop diuretics）。它抑制鈉鉀氯共運子（Na-K-2Cl cotransporter）。此藥增加鉀離子排泄。不會加重高血鉀。",
@@ -351,13 +337,7 @@
     },
     "75": {
       "text": "**答案：B**\n\n**關鍵觀念**\n甲醇（Methanol）於肝臟代謝時，需經乙醇去氫酶（Alcohol dehydrogenase）催化生成甲酸（Formic acid）。甲酸會抑制細胞色素c氧化酶（Cytochrome c oxidase）並引發代謝性酸中毒（Metabolic acidosis）。臨床治療必須使用競爭性抑制劑阻斷該酵素活性。\n\n**選項解析**\n- (A) 氟馬澤尼（Flumazenil）為苯二氮平類（Benzodiazepines）受體拮抗劑。此藥用於逆轉鎮靜作用。它不影響醇類代謝。\n- (B) 福美匹唑（Fomepizole）為乙醇去氫酶競爭性抑制劑。它能阻斷甲醇轉化為毒性代謝物。此藥為甲醇中毒（Methanol poisoning）首選解毒劑。\n- (C) 派拉碘胺（Pralidoxime）可再生化乙醯膽鹼酯酶（Acetylcholinesterase）。此藥專用於有機磷中毒（Organophosphate poisoning）。它與醇類代謝無關。\n- (D) 菲斯提明（Physostigmine）為可穿透血腦障壁（Blood-brain barrier）的乙醯膽鹼酯酶抑制劑。此藥用於抗膽鹼藥物過量（Anticholinergic toxicity）。它無抑制醇去氫酶作用。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Physostigmine",
-          "correct": "毒扁豆鹼"
-        }
-      ]
+      "level": "checked"
     },
     "76": {
       "text": "**答案：D**\n\n**關鍵觀念**\n皮下出血會引發紅血球（erythrocyte）破壞。巨噬細胞（macrophage）會吞噬破裂的紅血球。血紅素（hemoglobin）分解後會釋放鐵質。鐵質會與轉鐵蛋白（transferrin）結合形成血鐵素（hemosiderin）。此色素會沉積於局部組織。\n\n**選項解析**\n- (A) 脂褐素（lipofuscin）屬於細胞老化產物。它常見於心肌細胞（cardiomyocyte）或肝臟細胞（hepatocyte）。它與外傷性出血無關。\n- (B) 膽紅素（bilirubin）是血紅素分解的代謝產物。它主要隨膽汁排泄。它不會在皮下瘀青處形成黃棕色沉積。\n- (C) 黑色素（melanin）由黑色素細胞（melanocyte）合成。它主要分佈於表皮層（epidermis）。它與紅血球破壞機轉無關。\n- (D) 血鐵素為含鐵色素。巨噬細胞吞噬紅血球後會將其儲存。切片呈現黃棕色顆粒。這符合瘀青兩週後的病理變化。",
@@ -393,7 +373,12 @@
     },
     "84": {
       "text": "**答案：C**\n\n**關鍵觀念**\n馬凡氏症候群（Marfan syndrome）屬纖維連接蛋白（fibrillin-1）基因缺陷。此缺陷使結締組織（connective tissue）強度下降。心臟瓣膜（heart valve）因而發生黏液性變性（myxomatous degeneration）。此變化最常累及二尖瓣（mitral valve）。\n\n**選項解析**\n- (A) 主動脈瓣連合處融合（commissural fusion of aortic valve）屬風濕性心臟病（rheumatic heart disease）表現。\n- (B) 主動脈瓣鈣化（aortic valve calcification）多為高齡退化性變化所致。\n- (C) 二尖瓣出現黏液性變性為正確選項。細胞外基質（extracellular matrix）異常堆積會使瓣膜變薄。\n- (D) 二尖瓣連合處融合（commissural fusion of mitral valve）為風濕性心臟病典型病變。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "fibrillin-1"
+        }
+      ]
     },
     "85": {
       "text": "**答案：B**\n\n**關鍵觀念**\n次發性骨髓化生不良症候群（secondary myelodysplastic syndrome）主要源於外源性細胞毒性（cytotoxicity）物質。抗癌化學治療（anticancer chemotherapy）藥物會直接損傷骨髓（bone marrow）內的造血幹細胞（hematopoietic stem cells）。這些細胞發生突變（mutation）後，會引發克隆性增生異常。患者後續極易發展為急性骨髓性白血病（acute myeloid leukemia）。\n\n**選項解析**\n- (A) 長期缺乏鈣質（calcium deficiency）主要影響骨骼礦化。此狀況不會直接損傷造血幹細胞。\n- (B) 接受抗癌化學治療會造成骨髓細胞染色體斷裂。此為最常見的次發性骨髓化生不良症候群致病因子。\n- (C) 接受骨質疏鬆藥物治療（osteoporosis medication）主要調節骨重塑。此類藥物缺乏明確的骨髓毒性。\n- (D) 服用抗結核藥物（antitubercular drugs）可能引起肝臟毒性（hepatotoxicity）。此類藥物並非骨髓化生不良症候群（myelodysplastic syndrome）的危險因子。",
@@ -409,17 +394,7 @@
     },
     "88": {
       "text": "**答案：A**\n\n**關鍵觀念**\n病毒性肺炎（viral pneumonia）主要由呼吸道病毒（respiratory virus）引起。這些病原偏好感染氣道上皮細胞（respiratory epithelial cells）。臨床常見致病原包含流感病毒（influenza virus）、副流感病毒（parainfluenza virus）與腺病毒（adenovirus）。腸道病毒（enteric virus）主要感染消化道。\n\n**選項解析**\n- (A) 輪狀病毒（rotavirus）主要侵犯小腸黏膜細胞（small intestinal mucosal cells）。其典型表現為急性胃腸炎（acute gastroenteritis）。該病原極少引起下呼吸道感染（lower respiratory tract infection）。故為最不常見的病毒性肺炎病原。\n- (B) 副流感病毒是兒童常見呼吸道病原。病毒可蔓延至支氣管與肺泡。常導致細支氣管炎（bronchiolitis）與病毒性肺炎。\n- (C) 流感病毒會破壞呼吸道纖毛上皮（respiratory ciliated epithelium）。病毒可侵入肺實質（lung parenchyma）造成原發性肺炎。亦常合併細菌性肺炎（bacterial pneumonia）。\n- (D) 腺病毒可感染呼吸道與淋巴組織（lymphoid tissue）。該病原易在群聚環境造成感染。常引發重症病毒性肺炎與支氣管周圍炎（peribronchitis）。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "enteric virus",
-          "correct": "腸病毒"
-        },
-        {
-          "en": "acute gastroenteritis",
-          "correct": "急性腸胃炎"
-        }
-      ]
+      "level": "checked"
     },
     "89": {
       "text": "**答案：B**\n\n**關鍵觀念**\n慢性支氣管炎（Chronic bronchitis）屬於慢性阻塞性肺病（Chronic obstructive pulmonary disease）的亞型。其病理核心為氣道慢性發炎與黏液腺增生。主要發炎細胞為嗜中性白血球（Neutrophil）與巨噬細胞（Macrophage）。疾病發展會導致黏液分泌異常與上皮結構改變。\n\n**選項解析**\n- (A) 黏液分泌過多（Hypersecretion of mucus）為典型臨床表現。患者常因痰液堆積而產生慢性咳嗽。\n- (B) 嗜酸性白血球增加（Eosinophilia）並非本病特徵。此現象常見於氣喘（Asthma）或過敏性氣道疾病。慢性支氣管炎以嗜中性白血球浸潤為主。\n- (C) 支氣管上皮杯狀細胞化生（Goblet cell metaplasia）為重要組織學改變。正常假復層柱狀上皮（Pseudostratified columnar epithelium）會轉化為分泌黏液的杯狀細胞（Goblet cell）。\n- (D) 抽菸（Cigarette smoking）為最重要危險因子。菸草煙霧會直接刺激氣道上皮並誘發氧化壓力。",

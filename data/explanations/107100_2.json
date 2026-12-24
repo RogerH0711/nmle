@@ -259,7 +259,16 @@
     },
     "65": {
       "text": "**答案：(C)**\n\n**關鍵觀念**\n依折麥布（ezetimibe）是選擇性抑制腸道固醇轉運蛋白（NPC1L1 sterol transporter）。此作用發生在小腸（small intestine）刷狀緣（brush border）細胞膜（cell membrane）上。從而降低膽固醇（cholesterol）吸收進入血液循環（blood circulation）。\n\n**選項解析**\n- (A) 膽酸樹脂（cholestyramine）屬於膽酸結合樹脂（bile acid sequestrant）。它在腸道內與膽酸（bile acid）結合形成複合物。它阻斷膽酸的肝腸迴圈（enterohepatic circulation），間接增加膽固醇代謝。\n- (B) 非諾貝特類（gemfibrozil）是 PPAR-alpha 受體（PPAR-alpha receptor）活化劑。它增加脂蛋白脂肪酵素（lipoprotein lipase）活性，促進三酸甘油酯（triglyceride）分解。\n- (C) 依折麥布直接抑制固醇轉運蛋白功能。這減少膳食與膽汁膽固醇在小腸的吸收。因此為正確選項。\n- (D) 辛伐他汀（simvastatin）屬於 HMG-CoA reductase 抑制劑（HMG-CoA reductase inhibitor）。它阻斷肝臟（liver）內膽固醇合成途徑，而非抑制吸收。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "enterohepatic circulation",
+          "correct": "腸肝循環"
+        },
+        {
+          "en": "gemfibrozil"
+        }
+      ]
     },
     "66": {
       "text": "**答案：A**\n\n**關鍵觀念**\n伊伐布雷定（Ivabradine）是選擇性抑制竇房結（sinoatrial node）自律性的藥物。它透過阻斷起搏電流（funny current），降低心跳速率而不影響心肌收縮力（myocardial contractility）。此藥不作用於鈣離子通道（calcium channel）或β受體（beta receptor），故無負性肌力作用，亦不影響傳導。\n\n**選項解析**\n- (A) 正確。伊伐布雷定專一阻斷竇房結細胞（cell）的起搏電流。此作用降低自律性以減慢心率，維持血流動力學（hemodynamics）穩定。\n- (B) 錯誤。L-型鈣離子通道阻斷劑（L-Type calcium channel blocker）主要作用於心室肌，會降低收縮力，不符合題目描述。\n- (C) 錯誤。T-型鈣離子通道阻斷劑（T-Type calcium channel blocker）非此藥主要機制，且可能影響其他生理功能。\n- (D) 錯誤。β受體阻斷劑（beta blocker）會降低心肌收縮力並影響傳導，與題目描述之特性不符。",
@@ -291,7 +300,13 @@
     },
     "73": {
       "text": "**答案：（C）**\n\n**關鍵觀念**\n美金剛 (Memantine) 是一種非競爭性 NMDA 受體拮抗劑。阿茲海默症 (Alzheimer's disease) 患者存在神經毒性現象。谷氨酸 (glutamate) 會過度釋放導致此狀況。這會造成細胞死亡與興奮性毒性。抑制 NMDA 受體可減少鈣離子 (calcium ion) 內流。此機轉有助於保護神經元並改善認知功能。\n\n**選項解析**\n- (A) 美金剛 不作用於 muscarinic 受體 (muscarinic receptor)。抗膽鹼藥物通常具有抑制 muscarinic 受體 的作用。此類藥物常導致口乾或視力模糊等副作用。\n- (B) 美金剛 並非多巴胺 (dopamine) 受體抑制劑。抗精神病藥物常具有阻斷多巴胺 受體的機轉。這可能引起錐體外症候群等神經系統副作用。\n- (C) 美金剛 主要作用於 NMDA 受體 (N-methyl-D-aspartate receptor)。它能阻斷過度活躍的谷氨酸 訊號傳導。這符合治療阿茲海默症 的藥理原則。臨床證據顯示其能延緩病情惡化。\n- (D) GABA_A 受體 (GABA_A receptor) 與安眠藥或抗焦慮藥有關。苯二氮平類藥物 (benzodiazepines) 常作用於 GABA_A 受體 (GABA_A receptor)。美金剛 不影響此類受體功能，故非正確選項。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "glutamate",
+          "correct": "麩胺酸"
+        }
+      ]
     },
     "74": {
       "text": "**答案：D**\n\n**關鍵觀念**\n抗癲癇藥物 (antiepileptic drugs) 多透過穩定神經元 (neuron) 細胞膜 (cell membrane) 來抑制異常放電。多數經典藥物如苯妥英 (phenytoin)、卡馬西平 (carbamazepine) 皆作用於鈉離子通道 (sodium channels)。左乙拉西坦 (levetiracetam) 則結合突觸前膜 (presynaptic membrane) 蛋白，機制不同。阻斷鈉離子通道可防止動作電位 (action potential) 重複發射。\n\n**選項解析**\n- (A) 苯妥英 主要阻斷電壓依賴性鈉離子通道 (voltage-gated sodium channels)，減少神經 (nerve) 傳導。此藥為治療癲癇大發作之常用藥物。\n- (B) 卡馬西平 作用機轉與苯妥英 相似，亦抑制鈉離子通道活性。常用於三叉神經痛 (trigeminal neuralgia) 及部分性發作。\n- (C) 拉莫三嗪 (lamotrigine) 透過阻斷鈉離子通道來穩定神經元膜電位。亦可用於雙極性情緒障礙 (bipolar disorder) 之治療。\n- (D) 左乙拉西坦 結合 SV2A 蛋白 (SV2A protein)，不直接作用於鈉離子通道。此藥副作用較少且藥物交互作用低。",
@@ -299,7 +314,12 @@
     },
     "75": {
       "text": "**答案：B**\n\n**關鍵觀念**\n本題考點在於口服鐵螯合劑（iron chelator）之藥物選擇。\n治療鐵中毒（iron poisoning）需使用特定螯合劑結合過量鐵離子排出體外。\n不同螯合劑之給藥途徑與適應症為考試重點區分項目。\n口服吸收率與臨床應用時機是判斷正確選項的關鍵依據。\n藥物分子結構決定其是否適合經消化道吸收進入血液循環。\n\n**選項解析**\n- (A) 去鐵胺（deferoxamine）：主要用於急性重症中毒，通常以靜脈注射或肌肉注射給藥，非首選口服藥物。\n- (B) 地拉羅司（deferasirox）：為新型口服鐵螯合劑，可用於治療慢性鐵過載或特定中毒情況之口服療法。\n- (C) D-二甲基半胱氨酸（D-dimethylcysteine）：常用於鉛、汞等重金屬（heavy metals）中毒之口服螯合療法，非鐵中毒藥物。\n- (D) 普魯士藍（Prussian blue）：用於銣或放射性銫（radioactive cesium）中毒，非鐵中毒治療藥物，作用機轉不同。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "D-dimethylcysteine"
+        }
+      ]
     },
     "76": {
       "text": "**答案：D**\n\n**關鍵觀念**\n表皮細胞生長因子（epidermal growth factor）屬於酪胺酸激酶（tyrosine kinase）受器配體。\n它結合細胞表面受器（receptor）後，啟動 RAS 蛋白（RAS protein）活化信號傳導途徑。\n此級聯反應最終導致轉錄因子（transcription factor）活化，促進上皮細胞分裂與生長。\n\n**選項解析**\n- (A) 環狀腺苷酸（Cyclic AMP）：主要介質為 G 蛋白（G protein）偶聯受器，非 EGF 主要途徑。\n- (B) 細胞週期素依賴性激酶（cyclin-dependent kinases）：參與細胞週期調控，位於下游效應分子，非信號傳導主幹名稱。\n- (C) JAK/STAT 系統（JAK/STAT system）：常見於細胞激素（cytokine）如干擾素（interferon）之傳導機制。\n- (D) 絲裂原活化蛋白激酶（mitogen-activated protein kinase）：EGF 結合受器後，經 RAS 蛋白活化 MAPK 級聯反應，符合題目描述。",

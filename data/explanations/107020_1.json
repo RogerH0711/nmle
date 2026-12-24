@@ -159,7 +159,13 @@
     },
     "40": {
       "text": "**答案：D**\n\n**關鍵觀念**\n心臟瓣膜 (heart valves) 與腱索主要由緻密結締組織 (connective tissue) 構成。其富含膠原蛋白 (collagen)。蒲金氏纖維屬於特化之心肌細胞 (cardiac muscle cells)，主要功能是傳導電位。此題考的是不同心臟構造 (cardiac structures) 之組織學成分差異。\n\n**選項解析**\n- (A) 動脈瓣 (aortic valves) 主成分為緻密結締組織，富含膠原纖維 (collagen fibers)。故屬於膠原組織 (collagenous tissues) 組成。\n- (B) 靜脈瓣膜 (valves of medium-sized vein) 亦由內皮 (endothelium) 覆蓋之結締組織構成，核心為膠原蛋白。故屬於膠原組織組成。\n- (C) 腱索 (chordae tendineae) 連接心室乳頭肌 (papillary muscles) 與房室瓣 (atrioventricular valves)，主成分為緻密膠原纖維。故屬於膠原組織組成。\n- (D) 蒲金氏纖維 (Purkinje fibers) 是特化之心肌細胞，含有豐富糖原 (glycogen) 與肌原纖維 (myofibrils)。其主成分非膠原組織，而是肌肉細胞構造。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "glycogen",
+          "correct": "肝醣"
+        }
+      ]
     },
     "41": {
       "text": "**答案：D**\n\n**關鍵觀念**\n血液中白蛋白（albumin）是一種重要的血漿蛋白（plasma protein）。\n這種蛋白質主要由肝臟（liver）內的肝細胞（hepatocyte）合成。\n白蛋白是血漿（plasma）中含量最豐富的蛋白質。\n它對維持滲透壓至關重要。\n它負責運輸多種物質，如荷爾蒙（hormone）與藥物（drug）。\n肝臟是體內代謝最活躍的器官。\n它承擔大量合成任務。\n若肝功能受損，血中白蛋白濃度會下降導致水腫（edema）。\n\n**選項解析**\n- (A) 小腸（small intestine）主要負責營養物質的吸收，並非白蛋白的主要合成場所。\n- (B) 脾臟（spleen）主要參與免疫反應與血液過濾，不製造血漿蛋白。\n- (C) 胰臟（pancreas）分泌消化酵素（enzyme）與激素，如胰島素（insulin），但不合成白蛋白。\n- (D) 肝臟是代謝中心，其肝細胞負責製造大部分的血漿蛋白，包含白蛋白。",
@@ -211,7 +217,16 @@
     },
     "53": {
       "text": "**答案：A**\n\n**關鍵觀念**\n基底核（Basal Ganglia）的神經傳導物質主要為伽馬氨基丁酸（GABA）與穀氨酸（Glutamate）。其中只有下視丘底核（Subthalamic nucleus）是興奮性神經元（Neuron），釋放穀氨酸。其他基底核內的神經節（Ganglion）細胞多為抑制性，釋放伽馬氨基丁酸。\n\n**選項解析**\n- (A) 下視丘底核投射至內側蒼白球（Globus pallidus internal segment），此路徑使用穀氨酸作為興奮性傳遞物質，故正確。\n- (B) 內側蒼白球投射至丘腦（Thalamus），此路徑為抑制性，釋放 GABA，故錯誤。\n- (C) 外側蒼白球（Globus pallidus external segment）投射至內側蒼白球，此路徑亦為抑制性，釋放 GABA，故錯誤。\n- (D) 殼核（Putamen）投射至外側蒼白球，此路徑為抑制性，釋放 GABA，故錯誤。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Glutamate",
+          "correct": "麩胺酸"
+        },
+        {
+          "en": "Subthalamic nucleus"
+        }
+      ]
     },
     "54": {
       "text": "**答案：A**\n\n**關鍵觀念**\n肌肉（muscle）收縮的興奮收縮耦聯（excitation-contraction coupling）機制中，鈣離子（calcium ion）釋放至細胞質（cytosol）是關鍵步驟。肌漿網（sarcoplasmic reticulum）上的蘭尼丁受體（ryanodine receptor）是所有肌細胞共有的鈣離子釋放通道。無論骨骼肌（skeletal muscle）、心肌（cardiac muscle）或平滑肌，收縮啟動皆需此通道釋出鈣離子與肌動蛋白（actin）結合。\n\n**選項解析**\n- (A) 正確。蘭尼丁受體位於肌漿網膜上，負責儲存並釋放出鈣離子至細胞質內。它是所有肌肉類型啟動收縮的共同鈣源。\n- (B) 錯誤。配體門控鈣離子通道（ligand-gated Ca²⁺ channel）主要存在於神經（nerve）或突觸後膜，非肌肉收縮主通道。\n- (C) 錯誤。二氫吡啶受體（dihydropyridine receptor）主要為電壓感受器（voltage sensor），在骨骼肌中不直接負責鈣離子內流。\n- (D) 錯誤。L型鈣離子通道（L-type Ca²⁺ channel）雖參與心肌與平滑肌興奮收縮耦聯，但非所有肌肉細胞啟動收縮的共同鈣源。",
@@ -307,11 +322,22 @@
     },
     "77": {
       "text": "**答案：（B）**\n\n**關鍵觀念**\n葉酸（folic acid）主要參與一碳單位（one-carbon unit）代謝，協助核苷酸（nucleotide）合成。四氫葉酸（H₄ folate）是葉酸的活性形式，攜帶一碳基團。輔酶 A（coenzyme A）則由泛酸（pantothenic acid）構成，與葉酸無關。此題測試維生素代謝途徑的區別。\n\n**選項解析**\n- (A) 正確。葉酸衍生物參與脫氧胸苷單磷酸（deoxythymidine 5'-monophosphate，dTMP）的合成反應。此為去氧核糖核酸（DNA）合成必要步驟。\n- (B) 錯誤。輔酶 A（coenzyme A）的基本結構包含泛酸，而非葉酸。此為維生素 B5（Vitamin B5）的功能。\n- (C) 正確。四氫葉酸（H₄ folate）為體內具有生物活性的葉酸型式，可攜帶一碳單位參與轉甲基（transmethylation）反應。\n- (D) 正確。四氫葉酸（H₄ folate）分子結構由 6-甲基蝶呤（6-methylpterin）、對氨基苯甲酸（p-aminobenzoate）與谷氨酸（glutamate）組成。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "glutamate",
+          "correct": "麩胺酸"
+        }
+      ]
     },
     "78": {
       "text": "**答案：A**\n\n**關鍵觀念**\n鋅離子（zinc ion）是許多酵素（enzyme）的重要輔助因子。\n它參與蛋白質結構穩定，如轉錄因子（transcription factor）結合去氧核糖核酸（DNA）。\n亮氨酸拉鍊（Leucine zipper）屬於去氧核糖核酸結合域，非 RNA 聚合酶（RNA polymerase）輔助因子。\n\n**選項解析**\n- (A) 此敘述錯誤。亮氨酸拉鍊是轉錄因子的結構域，用於結合去氧核糖核酸。它並非 RNA 聚合酶的主要輔助因子，鋅指蛋白（zinc finger protein）較常與此功能相關。\n- (B) 此敘述正確。味覺素（gustin）為含鋅離子的唾液蛋白質，缺乏時會抑制味蕾（taste bud）發育。\n- (C) 此敘述正確。鋅離子參與 T 細胞（T cell）與單核球（monocyte）分泌細胞素（cytokines），缺乏時動物免疫力下降。\n- (D) 此敘述正確。鉛中毒（lead poisoning）中，鉛會取代δ-氨基乙酰丙酸脫水酶（δ-aminolevulinate dehydratase）中的鋅離子，抑制血基質（heme）合成。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Leucine zipper"
+        }
+      ]
     },
     "79": {
       "text": "**答案：A**\n\n**關鍵觀念**\n遺傳性的乳清酸尿症（orotic aciduria）是嘧啶合成酵素缺陷。\n病患缺乏尿苷酸合成酶（UMP synthase），導致嘧啶核苷酸合成受阻。\n代謝中間產物乳清酸（orotic acid）會大量堆積，造成貧血及生長障礙。\n補充尿苷（uridine）可透過救濟途徑（salvage pathway）恢復嘧啶合成。\n去氧核糖核酸（DNA）與核糖核酸（RNA）合成需要尿苷酸單磷酸（UMP）。\n缺乏時影響細胞分裂，導致巨幼貧血（megaloblastic anemia）及發育遲緩。\n\n**選項解析**\n- (A) 尿苷正確，口服後進入細胞生成尿苷酸單磷酸，繞過酵素缺陷改善症狀。\n- (B) 胸腺嘧啶（thymine）為嘧啶鹼基，無法直接修復嘧啶核苷酸合成路徑的缺陷。\n- (C) 腺苷（adenosine）屬於嘌呤代謝物質，與此嘧啶合成障礙無關。\n- (D) 別嘌醇（allopurinol）用於痛風（gout）治療，抑制黃嘌呤氧化酶（xanthine oxidase），無助於本病。",
@@ -355,7 +381,12 @@
     },
     "89": {
       "text": "**答案：（C）**\n\n**關鍵觀念**\nD-葡萄糖 (D-Glucose) 屬於還原糖 (reducing sugar)。\n其異頭碳 (anomeric carbon) 具有半縮醛結構 (hemiacetal structure)。\n此結構在溶液中可開環，暴露出醛基 (aldehyde group)。\n當醛基被弱氧化劑 (oxidizing agent) 作用時，會轉變為羧酸 (carboxylic acid) 基團。\n特指異頭碳 氧化時，產物為 D-葡萄糖酸 (D-Gluconic acid)。\n若 C6 位伯醇基 (primary alcohol group) 氧化則生成 D-葡萄糖醛酸 (D-Glucuronic acid)。\n\n**選項解析**\n- (A) 右旋糖 (Dextrose) 即為 D-葡萄糖，分子結構未改變。\n- (B) D-山梨醇 (D-Sorbitol) 為醛基還原形成的多元醇 (polyol)，非氧化產物。\n- (C) 正確。異頭碳 位於 C1 位，其醛基氧化後形成羧酸基團。\n- (D) D-葡萄糖醛酸 是 C6 位伯醇基氧化產物，非異頭碳變化。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "primary alcohol group"
+        }
+      ]
     },
     "90": {
       "text": "**答案：C**\n\n**關鍵觀念**\n脂肪酸（fatty acid）生合成（biosynthesis）主要發生在細胞質（cytosol）。此過程的速率決定步驟（rate-limiting step）是乙醯輔酶 A（acetyl-CoA）轉化為丙二醯輔酶 A（malonyl-CoA）。此反應由乙醯輔酶 A 羧化酵素（acetyl-CoA carboxylase）催化。該酵素受檸檬酸（citrate）活化，並受棕櫚醯輔酶 A（palmitoyl-CoA）抑制。此步驟消耗 ATP（ATP）並需要生物素（biotin）作為輔因子。\n\n**選項解析**\n- (A) 從醋酸（acetate）合成乙醯輔酶 A（acetyl-CoA）是活化步驟，並非脂肪酸生合成的起始控制點。\n- (B) 縮合反應（condensation）屬於脂肪酸合酶複合體（Fatty Acid Synthase Complex）循環中的一步，非速率決定步驟。\n- (C) 正確。乙醯輔酶 A 羧化酵素催化此不可逆反應，是代謝流的主要調控點。\n- (D) 丙二酸（malonate）是該酵素的競爭性抑制劑，並非生理狀態下的正常代謝物。",
@@ -379,15 +410,38 @@
     },
     "95": {
       "text": "**答案：B**\n\n**關鍵觀念**\n粒線體（mitochondria）進行氧化磷酸化（oxidative phosphorylation）。\n電子傳遞鏈（electron transport chain）會產生活性氧（reactive oxygen species）。\n超氧化物陰離子（superoxide anion）經酵素（enzyme）轉化為過氧化氫（H₂O₂）。\n過氧化氫具有毒性。\n需由特定酵素將其還原為水（water）以維持細胞（cell）平衡。\n谷胱甘肽過氧化酶（glutathione peroxidase）利用還原型谷胱甘肽（glutathione）作為電子供體去除過氧化氫。\n\n**選項解析**\n- (A) 谷胱甘肽還原酶（glutathione reductase）負責將氧化型谷胱甘肽還原，維持酵素活性，不直接分解過氧化氫。\n- (B) 谷胱甘肽過氧化酶正確，此酵素催化過氧化氫與谷胱甘肽反應生成水及氧化型谷胱甘肽。\n- (C) 超氧化物歧化酶（superoxide dismutase）負責將超氧化物陰離子轉化為過氧化氫，是上游步驟而非去除過氧化氫。\n- (D) 丙酮酸去氫酶複合體（pyruvate dehydrogenase complex）參與丙酮酸進入三羧酸循環（tricarboxylic acid cycle）之反應，與活性氧清除無關。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "glutathione peroxidase"
+        },
+        {
+          "en": "glutathione",
+          "correct": "穀胱甘肽"
+        },
+        {
+          "en": "glutathione reductase"
+        }
+      ]
     },
     "96": {
       "text": "**答案：D**\n\n**關鍵觀念**\n腫瘤（tumor）缺氧時，缺氧性誘導轉錄因子（hypoxia inducible transcription factor-1, HIF-1）會穩定並活化。HIF-1 主要調控細胞（cell）代謝與血管新生相關基因表現。它透過抑制氧化磷酸化來降低活性氧化物（reactive oxygen species, ROS）的產生，保護細胞免受氧化壓力傷害。\n\n**選項解析**\n- (A) 延胡索酸（fumarate）會抑制脯胺酸羥化酶（prolyl hydroxylase），使 HIF-1 不被降解而活化，敘述正確。\n- (B) HIF-1 上調糖解反應（glycolysis）酵素，讓細胞在缺氧時仍能產生能量存活，敘述正確。\n- (C) HIF-1 促進血管內皮細胞（endothelial cell）生長素（vascular endothelial growth factor, VEGF）表達，誘導腫瘤血管新生，敘述正確。\n- (D) HIF-1 活化會促使代謝轉向糖解，減少線粒體電子傳遞鏈（mitochondrial electron transport chain）運作，進而降低活性氧化物形成，故此敘述錯誤。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "mitochondrial electron transport chain"
+        }
+      ]
     },
     "97": {
       "text": "**答案：（B）**\n\n**關鍵觀念**\n動物緊張時，腎上腺素（epinephrine）與正腎上腺素（norepinephrine）會啟動細胞內訊息傳遞。此路徑屬於 G protein-coupled receptor（G 蛋白偶聯受體）機制。主要目的是活化糖解作用（glycogenolysis）以提供能量。Ras 蛋白質（ras protein）通常參與生長因子訊號路徑，而非急性壓力反應。\n\n**選項解析**\n- (A) 正腎上腺素及腎上腺素確實作用於細胞膜上受體（receptor）。這是正確的敘述。\n- (B) 此類受體為 G 蛋白偶聯受體，並非直接活化 Ras 蛋白質。Ras 通常與受體酪氨酸激酶（receptor tyrosine kinase）相關。因此本選項錯誤，為正確答案。\n- (C) 配體結合後會活化 G protein（G 蛋白），進而活化腺苷酸環化酶（adenylyl cyclase）。這是標準的訊息傳遞過程。\n- (D) 腺苷酸環化酶產生 cAMP，進而活化 protein kinase A（PKA）。PKA 再磷酸化酵素（enzyme）以活化糖解作用。此敘述符合生理機轉。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "glycogenolysis",
+          "correct": "肝醣分解"
+        }
+      ]
     },
     "98": {
       "text": "**答案：（A）**\n\n**關鍵觀念**\n胰島素（Insulin）結合酪氨酸激酶受體（Tyrosine kinase receptor）後啟動訊號。\nMAP kinase cascade（MAPK 級聯反應）路徑主要調控細胞（Cell）生長與基因（Gene）表現。\n分子依序活化，最終 ERK（Extracellular signal-regulated kinase）進入細胞核（Nucleus）啟動轉錄作用。\n\n**選項解析**\n- (A) 胰島素先結合受體（Receptor），使其磷酸化。\n- 接著招募 IRS-1（Insulin receptor substrate-1）作為接點蛋白。\n- IRS-1 再結合 Grb2-Sos（Grb2-Sos complex），活化小分子 GTPase Ras（Ras protein）。\n- Ras 啟動 Raf-1（Raf-1 kinase），進而磷酸化 MEK（MAPK/ERK kinase）。\n- MEK 最後磷酸化 ERK，完成訊號傳遞序列正確。\n- (B) 順序錯誤，Ras-Raf-1 應在 Grb2-Sos 之後，且 IRS-1 較早參與。\n- (C) 順序錯誤，IRS-1 應在 Grb2-Sos 之前，MEK 在 ERK 之前。\n- (D) 順序錯誤，MEK 應在 ERK 之前，兩者順序不可顛倒。",

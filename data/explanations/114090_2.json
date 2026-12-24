@@ -18,10 +18,6 @@
       "level": "terms",
       "terms": [
         {
-          "en": "aminoglycosides",
-          "correct": "胺基醣苷類"
-        },
-        {
           "en": "Mycoplasma",
           "correct": "黴漿菌"
         }
@@ -44,8 +40,7 @@
       "level": "terms",
       "terms": [
         {
-          "en": "Borrelia",
-          "correct": "疏螺旋體屬"
+          "en": "Orientia tsutsugamushi"
         }
       ]
     },
@@ -63,7 +58,12 @@
     },
     "12": {
       "text": "**答案：C**\n\n**關鍵觀念**\n丙型肝炎病毒（Hepatitis C virus）基因變異極高。免疫系統難以產生持久保護力。目前尚無疫苗（Vaccine）可預防。臨床已開發直接作用抗病毒藥物（Direct-acting antivirals）。此藥可抑制病毒複製酵素。多數患者可達成持續病毒學反應（Sustained virologic response）並痊癒。\n\n**選項解析**\n- (A) 甲型肝炎病毒（Hepatitis A virus）已有滅活疫苗（Inactivated vaccine）可預防。\n- (B) 乙型肝炎病毒（Hepatitis B virus）已有重組疫苗（Recombinant vaccine）可用。藥物僅能抑制複製，難以清除。\n- (C) 丙型肝炎病毒符合題目描述。無疫苗可用，但直接作用抗病毒藥物治療成功率極高。\n- (D) 丁型肝炎病毒（Hepatitis D virus）為缺陷病毒（Defective virus）。需依賴乙型肝炎病毒表面抗原（Surface antigen）複製。接種乙型肝炎疫苗（Hepatitis B vaccine）即可預防。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "Inactivated vaccine"
+        }
+      ]
     },
     "13": {
       "text": "**答案：C**\n\n**關鍵觀念**\n神經氨酸酶（neuraminidase）是流行性感冒病毒（Influenza virus）表面的糖蛋白。此酵素（enzyme）可切割宿主細胞（host cell）表面的唾液酸（sialic acid）。此作用能防止新生病毒顆粒凝集。病毒因此得以脫離細胞並擴散。\n\n**選項解析**\n- (A) 敘述正確。神經氨酸酶屬於酵素。它能幫助病毒離開宿主細胞。\n- (B) 敘述正確。A 型流感病毒（Influenza A virus）的神經氨酸酶抗原變異性高。目前已確認九種亞型。\n- (C) 敘述錯誤。金剛烷胺類（amantadine）的作用標的為 M2 離子通道（M2 ion channel）。此藥物會阻斷病毒基因體（genome）進入細胞質（cytoplasm）。神經氨酸酶的抑制劑為奧司他韋（oseltamivir）。\n- (D) 敘述正確。神經氨酸酶在病毒外套膜（viral envelope）上會聚合成四聚體（tetramer）。此結構具酵素活性。",
@@ -71,13 +71,7 @@
     },
     "14": {
       "text": "**答案：B**\n\n**關鍵觀念**\n輪狀病毒（Rotavirus）屬於呼腸孤病毒科（Reoviridae）。其基因體（genome）為分段（segmented）的雙股 RNA（double-stranded RNA）。病毒外層蛋白必須經腸胃道（gastrointestinal tract）內的蛋白酶（protease）切割，才能啟動感染程序。此結構特性使其對胃酸與膽鹽具備高度耐受性。\n\n**選項解析**\n- (A) 正確。該病毒基因體確實由雙股 RNA（double-stranded RNA）構成。\n- (B) 錯誤。病毒外層蛋白經蛋白酶切割後，反而會活化病毒並增強感染性（infectivity）。因此該敘述最不適當。\n- (C) 正確。其基因體由十一段 RNA 組成，屬於分段型病毒。\n- (D) 正確。病毒具有三層衣殼（triple-layered capsid）結構，能抵抗胃酸與消化酶，對腸胃道環境耐受性極高。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "gastrointestinal tract",
-          "correct": "胃腸道"
-        }
-      ]
+      "level": "checked"
     },
     "15": {
       "text": "**答案：D**\n\n**關鍵觀念**\n麻疹（Measles）的臨床皮疹屬於免疫病變。病原體主要感染呼吸道上皮細胞（Epithelial cell）。感染後會引發細胞免疫反應。活化之細胞毒性 T 細胞（Cytotoxic T cell）會辨識受感染細胞。這些 T 細胞（T cell）會釋放穿孔素（Perforin）與顆粒酶（Granzyme）。受感染細胞因此發生凋亡。此免疫病理反應會導致特徵性斑丘疹（Maculopapular rash）。皮疹通常從頭部開始蔓延。\n\n**選項解析**\n- (A) 麻疹病毒（Measles virus）屬於副黏液病毒科（Paramyxoviridae）。黏液病毒（Myxovirus）為歷史舊稱。現代分類已不再使用此名稱。此選項分類錯誤。\n- (B) 該病毒基因體（Genome）為單股負鏈 RNA（Single-stranded negative-sense RNA）。其結構為單片段連續序列。八段 RNA 為流感病毒（Influenza virus）特徵。此選項敘述錯誤。\n- (C) 麻疹病毒僅有一種血清型（Serotype）。自然感染可產生持久免疫。此選項敘述錯誤。\n- (D) 病毒感染會引發強烈細胞免疫。活化之 T 細胞會攻擊受感染的上皮細胞。此反應會造成皮膚大塊紅斑。此為麻疹皮疹之主要成因。",
@@ -109,7 +103,13 @@
     },
     "22": {
       "text": "**答案：D**\n\n**關鍵觀念**\n調節性 T 細胞（Regulatory T cell）主要負責維持免疫耐受（Immune tolerance）。此類細胞會高度表現特定抑制性受體。這些分子能直接抑制其他免疫細胞活化。題目考查此細胞的特異性標記。\n\n**選項解析**\n- (A) CD25（Cluster of differentiation 25）為白介素 2（Interleukin-2）受體亞基。調節性 T 細胞會高度表現此受體。此選項符合特性。\n- (B) 白介素 10（Interleukin-10）為抑制性細胞因子（Cytokine）。調節性 T 細胞活化後會大量分泌。此選項符合特性。\n- (C) 細胞毒性 T 淋巴球相關蛋白 4（Cytotoxic T-lymphocyte-associated protein 4）為抑制性共調節分子。調節性 T 細胞表面會高度表現。此選項符合特性。\n- (D) B7（B7 molecule）為共刺激分子（Costimulatory molecule）。此分子主要表現於抗原呈現細胞（Antigen-presenting cell）。調節性 T 細胞不會表現此分子。此選項為正確答案。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "Cytokine",
+          "correct": "細胞激素"
+        }
+      ]
     },
     "23": {
       "text": "**答案：C**\n\n**關鍵觀念**\n腸道免疫需維持對共生菌的耐受性。無感染時，腸道樹突細胞（dendritic cell）不活化。局部轉化生長因子β（transforming growth factor-beta）與白細胞介素10（interleukin-10）調節其功能。此機制避免過度發炎。\n\n**選項解析**\n- (A) 錯誤。白細胞介素12（interleukin-12）主要於感染時分泌。此分子促進輔助性T細胞1（T helper 1 cell）分化。無感染時分泌量極低。\n- (B) 錯誤。未活化樹突細胞表面的B7-1（B7-1）表現量低。此狀態無法活化T細胞。高效能抗原呈獻細胞（antigen-presenting cell）需經病原刺激後成熟。\n- (C) 正確。腸道富含轉化生長因子β（transforming growth factor-beta）與白細胞介素10（interleukin-10）。此分子抑制樹突細胞活化。此調節作用可增進對共生菌（commensal bacteria）的耐受性。\n- (D) 錯誤。腸道樹突細胞可製造A酸（retinoic acid）。但A酸主要促進調節性T細胞（regulatory T cell）分化。此機制維持耐受，而非增進T毒殺細胞（cytotoxic T cell）功能。",
@@ -137,23 +137,11 @@
     },
     "29": {
       "text": "**答案：B**\n\n**關鍵觀念**\n線蟲（Nematode）具有完整的消化系統（Digestive system）。其消化道由口部（Mouth）、咽管（Pharynx）、食道（Esophagus）、腸道（Intestine）與肛門（Anus）組成。食物單向通過消化道進行吸收。絛蟲（Cestode）則完全缺乏消化器官。絛蟲主要依靠體被（Tegument）直接吸收營養。此為線蟲與絛蟲的重要形態學差異。\n\n**選項解析**\n- (A) ①縮小包膜絛蟲（Hymenolepis diminuta）屬絛蟲。該蟲無消化系統。故錯誤。\n- (B) ②蛔蟲（Ascaris lumbricoides）、③美洲鉤蟲（Necator americanus）與④糞小桿線蟲（Strongyloides stercoralis）皆屬線蟲。三者均具備完整的消化道結構。故正確。\n- (C) ⑤亞洲絛蟲（Taenia asiatica）屬絛蟲。該蟲無消化系統。故錯誤。\n- (D) ①與⑤皆為絛蟲。兩者均無消化系統。故錯誤。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Pharynx",
-          "correct": "咽"
-        }
-      ]
+      "level": "checked"
     },
     "30": {
       "text": "**答案：D**\n\n**關鍵觀念**\n犬蛔蟲（Toxocara canis）幼蟲進入人體後無法發育為成蟲。幼蟲會在體內各臟器間移行（migration）。此過程會引發嗜伊紅性白血球（eosinophil）增多。幼蟲最常滯留於肝臟（liver）與肺臟（lung）。臨床表現為肝臟腫大（hepatomegaly）。此症候群稱為臟器幼蟲移行症（visceral larva migrans）。\n\n**選項解析**\n- (A) 旋毛蟲（Trichinella spiralis）主要寄生於橫紋肌（skeletal muscle）。感染後會引起肌肉痠痛。肝臟腫大並非典型表現。\n- (B) 蟯蟲（Enterobius vermicularis）寄生於大腸（large intestine）。主要症狀為肛門周圍搔癢。不會引起嗜伊紅性白血球顯著上升。\n- (C) 廣東住血線蟲（Angiostrongylus cantonensis）主要侵犯中樞神經系統（central nervous system）。典型表現為嗜酸性腦膜炎（eosinophilic meningitis）。肝臟受累極少見。\n- (D) 犬蛔蟲幼蟲在肝臟大量聚集。會造成肝臟實質損傷。合併周邊血液（peripheral blood）嗜伊紅性白血球異常升高。符合題幹描述。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "skeletal muscle",
-          "correct": "骨骼肌"
-        }
-      ]
+      "level": "checked"
     },
     "31": {
       "text": "**答案：（D）**\n\n**關鍵觀念**\n人類包生囊蟲病（hydatid disease）由棘球絛蟲屬（Echinococcus spp.）引起，人類為意外中間宿主。肺泡包生囊症（alveolar echinococcosis）具腫瘤樣侵襲性，臨床危害最大。囊體破裂會釋放高抗原性囊液，可引發嚴重過敏反應。\n\n**選項解析**\n- (A) ①錯誤。人類並非因食入污染肉類感染。食入污染肉類會感染豬帶絛蟲（Taenia solium）。本病是食入蟲卵所致。\n- (B) ③錯誤。歐洲地區人類感染源並非豬。豬僅為中間宿主。人類主要因接觸感染犬（Canis lupus familiaris）的糞便而感染。\n- (C) ①錯誤。理由同(A)。③錯誤。理由同(B)。\n- (D) ②正確。肺泡包生囊症由多房棘球絛蟲（Echinococcus multilocularis）引起。病灶呈浸潤性生長。易侵犯血管與膽道。致死率最高。④正確。包蟲囊（hydatid cyst）破裂會釋放原頭節（protoscolex）與囊液（cyst fluid）。囊液具強烈抗原性。可導致過敏性休克（anaphylactic shock）。",
@@ -173,17 +161,16 @@
     },
     "35": {
       "text": "**答案：B**\n\n**關鍵觀念**\n本題考查病媒與疾病的對應關係。日本斑疹熱（Japanese spotted fever）的實際病媒為硬蜱（hard tick）。軟蜱（soft tick）主要媒介回歸熱（relapsing fever）。考生需熟記各類節肢動物所傳播的特定疾病。\n\n**選項解析**\n- (A) 體蝨（body louse）可傳播五日熱立克次體（Bartonella quintana）。該病原體確實會引起戰壕熱（trench fever）。此選項正確。\n- (B) 軟蜱並非日本斑疹熱的病媒。該疾病由硬蜱叮咬傳播。軟蜱主要媒介回歸熱。此選項錯誤。\n- (C) 采采蠅（tsetse fly）叮咬會注入布氏錐蟲（Trypanosoma brucei）。此寄生蟲會導致非洲睡眠病（African sleeping sickness）。此選項正確。\n- (D) 虻（Chrysops spp.）叮咬會傳播羅阿絲蟲（Loa loa）。此寄生蟲感染會造成羅阿絲蟲病（loaiasis）。此選項正確。",
-      "level": "checked"
-    },
-    "36": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n配對（matching）是控制混淆因子（confounding factor）的設計技巧。此方法主要用於病例對照研究（case-control study）與世代研究（cohort study）。配對能確保組間變數具可比性。病例交叉研究（case-crossover design）以自身為對照，不適用傳統配對。\n\n**選項解析**\n- (A) 將病例與對照的年齡（age）與性別（sex）配對，能控制混淆並提升效率。此敘述正確。\n- (B) 密度配對（density matching）確實在傳統配對外加入時間（time）維度。此敘述正確。\n- (C) 配對適用於世代研究，可控制基線差異。選項稱不適用於世代研究屬錯誤。故本項為正確答案。\n- (D) 配對後該變數變異減少，無法直接評估主效果（main effect）。此敘述正確。",
       "level": "terms",
       "terms": [
         {
-          "en": "main effect",
-          "correct": "主效應"
+          "en": "Bartonella quintana"
         }
       ]
+    },
+    "36": {
+      "text": "**答案：C**\n\n**關鍵觀念**\n配對（matching）是控制混淆因子（confounding factor）的設計技巧。此方法主要用於病例對照研究（case-control study）與世代研究（cohort study）。配對能確保組間變數具可比性。病例交叉研究（case-crossover design）以自身為對照，不適用傳統配對。\n\n**選項解析**\n- (A) 將病例與對照的年齡（age）與性別（sex）配對，能控制混淆並提升效率。此敘述正確。\n- (B) 密度配對（density matching）確實在傳統配對外加入時間（time）維度。此敘述正確。\n- (C) 配對適用於世代研究，可控制基線差異。選項稱不適用於世代研究屬錯誤。故本項為正確答案。\n- (D) 配對後該變數變異減少，無法直接評估主效果（main effect）。此敘述正確。",
+      "level": "checked"
     },
     "37": {
       "text": "**答案：B**\n\n**關鍵觀念**\n統計檢定需設定虛無假說（Null hypothesis）與對立假說（Alternative hypothesis）。當對立假說實際上為真時，檢定結果卻未達顯著水準（Significance level）。此時研究者會決定不拒絕虛無假說。此決策結果稱為型二錯誤（Type Ⅱ error）。型二錯誤代表檢定未能偵測出真實存在的效應。此錯誤機率在教科書中以希臘字母β表示。\n\n**選項解析**\n- (A) 型一錯誤（Type Ⅰ error）指虛無假說為真時卻拒絕虛無假說。本題已知抽菸確實影響肺活量，虛無假說本為假，故不正確。\n- (B) 型二錯誤（Type Ⅱ error）指虛無假說為假時卻未拒絕虛無假說。本題真實存在因果關係，但檢定結果未達顯著，符合此定義。\n- (C) 真陰性（True Negative）指虛無假說為真時正確未拒絕虛無假說。本題虛無假說實際上為假，故不正確。\n- (D) 真陽性（True Positive）指虛無假說為假時正確拒絕虛無假說。本題並未拒絕虛無假說，故不正確。",
@@ -207,13 +194,7 @@
     },
     "43": {
       "text": "**答案：C**\n\n**關鍵觀念**\n疫苗（Vaccine）接種策略需考量疾病流行力學（Epidemiology）與成本效益（Cost-effectiveness）。並非所有疫苗都適合全民接種。部分疫苗僅針對高風險族群或特定年齡層施打。此舉可最大化醫療資源效益。\n\n**選項解析**\n- (A) 正確。部分疫苗完成基礎劑量後可提供長期保護。\n- (B) 正確。B型肝炎（Hepatitis B）疫苗可預防該病毒感染。此病毒是肝細胞癌（Hepatocellular carcinoma）的主要致病因子。預防感染即可降低肝癌發生率。\n- (C) 最不適當。疫苗接種需依據疾病傳播模式與族群風險評估。例如人類乳突病毒（Human papillomavirus）疫苗主要針對青少年與高風險族群。全民接種可能浪費資源且不符合成本效益原則。\n- (D) 正確。經核准上市的疫苗需通過嚴格臨床試驗（Clinical trial）。其安全性與過敏反應（Allergic reaction）發生率已獲充分評估。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Epidemiology",
-          "correct": "流行病學"
-        }
-      ]
+      "level": "checked"
     },
     "44": {
       "text": "**答案：A**\n\n**關鍵觀念**\n家庭生命週期（Family Life Cycle）理論將家庭發展劃分為八個階段。每個階段皆伴隨特定的發展任務（Developmental Tasks）。角色轉換與照顧需求會直接影響家庭壓力與成員健康。初為父母階段因睡眠剝奪（Sleep Deprivation）與角色適應，實際屬於高壓力時期。\n\n**選項解析**\n- (A) 此敘述錯誤。新生兒出生雖帶來喜悅，但父母需面對睡眠不足與角色轉換。此階段家庭壓力顯著升高，並非壓力最小時期。\n- (B) 此敘述正確。學齡期家庭需拓展社會支持網絡。家長需兼顧教養與職業發展。維持工作與家庭平衡有助於心理健康。\n- (C) 此敘述正確。青少年期子女追求自主性。父母需加強溝通與監督。預防菸酒或危險行為是此階段的重要健康任務。\n- (D) 此敘述正確。老齡期家庭面臨慢性退化性疾病（Chronic Degenerative Diseases）增加。掌握疾病知識與醫療資源能提升照護品質。",
@@ -249,13 +230,7 @@
     },
     "52": {
       "text": "**答案：C**\n\n**關鍵觀念**\n五氟尿嘧啶（5-Fluorouracil）屬抗代謝藥物（antimetabolite）。此藥轉為活性代謝物後與葉酸（folate）結合。複合體直接抑制胸苷酸合成酶（thymidylate synthase）並阻斷脫氧核糖核酸（DNA）複製。\n\n**選項解析**\n- (A) 錯誤。烷化劑（alkylating agent）會與脫氧核糖核酸共價結合。此非本藥機轉。\n- (B) 錯誤。拓撲異構酶二型抑制劑（topoisomerase II inhibitor）干擾染色體（chromosome）解旋。代表藥為依托泊苷（etoposide）。\n- (C) 正確。本藥代謝物緊密結合胸苷酸合成酶。此作用阻斷胸腺嘧啶核苷酸（thymidine nucleotide）生成。\n- (D) 錯誤。二氫葉酸還原酶抑制劑（dihydrofolate reductase inhibitor）代表藥為甲氨蝶呤（methotrexate）。該藥阻斷葉酸循環。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "methotrexate",
-          "correct": "胺甲葉酸"
-        }
-      ]
+      "level": "checked"
     },
     "53": {
       "text": "**答案：A**\n\n**關鍵觀念**\n鉑類藥物（Platinum-based drugs）易在腎臟（Kidney）近端小管（Proximal tubule）蓄積。藥物與細胞內蛋白質（Protein）結合後會引發氧化壓力（Oxidative stress）。此機轉會導致腎小管上皮細胞（Renal tubular epithelial cells）壞死。臨床表現為急性腎損傷（Acute kidney injury）。\n\n**選項解析**\n- (A) 卡鉑（Carboplatin）屬於鉑類抗腫瘤藥物（Antineoplastic drugs）。該類藥物具有明確的腎毒性（Nephrotoxicity）特徵。雖毒性低於順鉑（Cisplatin），但於本題選項中仍最強。\n- (B) 達卡巴嗪（Dacarbazine）為烷化劑（Alkylating agent）。其主要劑量限制性毒性為骨髓抑制（Myelosuppression）。腎毒性並非其主要副作用。\n- (C) 替莫唑胺（Temozolomide）為口服烷化劑。其主要不良反應為骨髓抑制與噁心。腎臟蓄積與損傷風險極低。\n- (D) 機氯乙胺（Mechlorethamine）為氮芥類（Nitrogen mustard）。其主要毒性為骨髓抑制與局部組織壞死（Local tissue necrosis）。腎毒性顯著低於鉑類藥物。",
@@ -263,13 +238,7 @@
     },
     "54": {
       "text": "**答案：B**\n\n**關鍵觀念**\n本題考查抗黴菌藥物（antifungal drugs）的作用標的。特比萘芬（terbinafine）屬於烯丙胺類（allylamine）藥物。其主要機轉為抑制角鯊烯環氧化酶（squalene epoxidase）。此酵素受抑會導致角鯊烯（squalene）累積。同時會耗竭麥角固醇（ergosterol）。麥角固醇為真菌細胞膜關鍵成分。細胞膜受損後真菌即死亡。該藥對皮膚絲狀黴菌（dermatophytes）效果最佳。臨床主要用於治療指甲癬（onychomycosis）。\n\n**選項解析**\n- (A) 制黴素（nystatin）為多烯類（polyene）藥物。其機轉為結合麥角固醇形成孔道。主要用於黏膜念珠菌病（candidiasis）。藥物無法穿透甲板。\n- (B) 特比萘芬正確。其專一抑制角鯊烯環氧化酶。該藥為指甲癬首選口服藥。\n- (C) 伏立康唑（voriconazole）為三唑類（triazole）藥物。其機轉為抑制羊毛固醇14α-去甲基酶（lanosterol 14α-demethylase）。主要用於侵襲性曲黴菌病（invasive aspergillosis）。\n- (D) 伊曲康唑（itraconazole）亦為三唑類藥物。其作用標的為羊毛固醇14α-去甲基酶（lanosterol 14α-demethylase）。雖可治療指甲癬，但機轉不符。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "dermatophytes",
-          "correct": "皮癬菌"
-        }
-      ]
+      "level": "checked"
     },
     "55": {
       "text": "**答案：C**\n\n**關鍵觀念**\n頭孢菌素（cephalosporins）的抗菌譜與抗藥機轉是藥理學重點。碳青黴烯酶（carbapenemase）能水解多數β-內醯胺類抗生素（beta-lactam antibiotics）。單一賽夫他啶（ceftazidime）無法抵禦此類酵素。臨床需搭配β-內醯胺酶抑制劑（beta-lactamase inhibitors）或改用其他藥物。\n\n**選項解析**\n- (A) 賽夫匹美（cefepime）屬第四代頭孢菌素。其對革蘭氏陽性菌具良好活性。可單獨用於對青黴素G（penicillin G）抗藥的鏈球菌（streptococci）感染。此敘述正確。\n- (B) 賽夫托洛烷-他唑巴坦（ceftolozane-tazobactam）為新型複方製劑。他唑巴坦可抑制多種β-內醯胺酶（beta-lactamases）。此藥專為抗藥性革蘭氏陰性菌（Gram-negative bacteria）設計。此敘述正確。\n- (C) 賽夫他啶屬第三代頭孢菌素。碳青黴烯酶會迅速水解該藥。單獨使用無法控制產酶菌種感染。此敘述錯誤。\n- (D) 賽夫他啶-阿維巴坦（ceftazidime-avibactam）缺乏對厭氧菌（anaerobes）的覆蓋力。治療複雜性腹腔內感染（complicated intra-abdominal infections）時需合併甲硝唑（metronidazole）。此敘述正確。",
@@ -289,11 +258,23 @@
     },
     "59": {
       "text": "**答案：C**\n\n**關鍵觀念**\n降血糖藥物卡格列淨（canagliflozin）屬於鈉葡萄糖共運蛋白 2（sodium-glucose co-transporter 2）抑制劑。此藥物主要作用於腎臟（kidney）的近端腎小管（proximal tubule）。藥物會阻斷鈉葡萄糖共運蛋白 2（sodium-glucose co-transporter 2）的活性。腎臟因此無法重新吸收葡萄糖（glucose）。過多的葡萄糖會隨尿液（urine）排出體外。此機轉可降低血糖（blood glucose）濃度。\n\n**選項解析**\n- (A) 二肽基肽酶 4（dipeptidyl peptidase 4）抑制劑會延長腸促胰島素（incretin）作用，並非卡格列淨的機轉。\n- (B) 胰島素泌素（glucagon-like peptide-1）受體致效劑主要促進胰島素（insulin）分泌，與本藥無關。\n- (C) 鈉葡萄糖共運蛋白 2（sodium-glucose co-transporter 2）抑制劑可阻斷腎臟葡萄糖再吸收，為卡格列淨的正確作用機轉。\n- (D) α-葡萄糖苷酶（α-glucosidase）抑制劑主要作用於腸道（intestine）以延緩碳水化合物（carbohydrate）分解，非本藥機轉。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "glucagon-like peptide-1",
+          "correct": "類升糖素胜肽-1"
+        }
+      ]
     },
     "60": {
       "text": "**答案：C**\n\n**關鍵觀念**\n硫胺類藥物（thioamides）治療甲狀腺機能亢進症（hyperthyroidism）。核心機轉為抑制甲狀腺過氧化酶（thyroid peroxidase）。此酵素負責碘的有機化過程（iodine organification）與碘酪胺酸（iodotyrosines）偶合。抑制該酵素可阻斷甲狀腺素（thyroid hormone）合成。\n\n**選項解析**\n- (A) 正確。此類藥物確實抑制甲狀腺過氧化酶。該作用會阻斷碘的有機化過程。\n- (B) 正確。丙硫氧嘧啶（propylthiouracil）具額外機轉。它能抑制周邊第五型去碘酶（type 5 deiodinase）。此作用減少四甲狀腺素（thyroxine）轉為三碘甲狀腺素（triiodothyronine）。\n- (C) 錯誤。硫胺類藥物僅抑制甲狀腺素合成。它們不阻斷已合成甲狀腺素釋放。阻斷釋放屬碘劑（iodides）作用。\n- (D) 正確。甲狀腺過氧化酶亦催化碘酪胺酸偶合。抑制此酵素後，偶合反應隨之降低。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "thioamides",
+          "correct": "硫醯胺"
+        }
+      ]
     },
     "61": {
       "text": "**答案：D**\n\n**關鍵觀念**\n維生素 D（Vitamin D）的活性代謝物為骨化三醇（Calcitriol）。此物質會促進腸道吸收鈣離子與磷酸鹽（Phosphate）。因此補充後會使血鈣與血磷濃度同時上升。臨床主要用於維持骨骼礦化與調節礦物質代謝。\n\n**選項解析**\n- (A) 維生素 D（Vitamin D）會促進腸道鈣離子吸收。過量使用確實可能引發高血鈣症（Hypercalcemia）。此敘述正確。\n- (B) 維生素 D（Vitamin D）能增加鈣質吸收並促進骨形成。臨床上常用於預防與改善骨質疏鬆症（Osteoporosis）。此敘述正確。\n- (C) 帕立卡鈣醇（Paricalcitol）為維生素 D（Vitamin D）類衍生物。它能抑制副甲狀腺激素（Parathyroid hormone）分泌而不顯著升高血鈣。可用於治療慢性腎臟疾病（Chronic kidney disease）引起的副甲狀腺機能亢進（Hyperparathyroidism）。此敘述正確。\n- (D) 維生素 D（Vitamin D）會促進腸道與腎臟對磷酸鹽的重吸收。其作用會使血液中的磷濃度上升而非下降。此敘述錯誤。",
@@ -309,7 +290,12 @@
     },
     "64": {
       "text": "**答案：C**\n\n**關鍵觀念**\n硝酸鹽類藥物主要透過釋放一氧化氮（nitric oxide）活化鳥苷酸環化酶（guanylyl cyclase）。此酵素反應會提升細胞內環磷酸鳥苷（cyclic GMP）濃度。環磷酸鳥苷能促進肌球蛋白輕鏈去磷酸化。最終導致血管平滑肌（vascular smooth muscle）舒張。硝酸甘油（nitroglycerin）對靜脈（vein）的舒張作用明顯大於動脈（artery）。靜脈擴張可有效降低心臟前負荷（preload）。此特性使其成為治療心絞痛（angina pectoris）的重要藥物。\n\n**選項解析**\n- (A) 蘭諾拉辛（ranolazine）主要抑制晚期鈉電流（late sodium current）。此作用可減少心肌細胞（cardiomyocyte）內鈣離子（calcium ion）堆積。它並非直接阻斷鈣離子通道（calcium channel）來舒張血管。\n- (B) 亞硝基普魯士藍（nitroprusside）會直接釋放一氧化氮。它並不抑制磷酸二酯酶（phosphodiesterase）。其作用與環磷酸鳥苷生成增加有關。\n- (C) 硝酸甘油在體內轉化為一氧化氮。此分子主要舒張靜脈。靜脈擴張能減少回心血量。此機制確實可降低心臟前負荷。臨床常用於緩解心絞痛發作。\n- (D) 尼卡地平（nicardipine）屬於二氫吡啶類鈣離子通道阻斷劑（dihydropyridine calcium channel blocker）。它會阻撓鈣離子內流。此藥物不會增加鉀離子（potassium ion）傳導。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "nitroprusside"
+        }
+      ]
     },
     "65": {
       "text": "**答案：C**\n\n**關鍵觀念**\n新斯的明（Neostigmine）為可逆性乙醯膽鹼酯酶抑制劑（acetylcholinesterase inhibitor）。此藥會增加突觸間隙（synaptic cleft）的乙醯膽鹼（acetylcholine）濃度。乙醯膽鹼會同時作用於副交感神經節（parasympathetic ganglion）與骨骼肌接頭（neuromuscular junction）。臨床主要用於增強副交感神經（parasympathetic nerve）活性與改善神經肌肉傳導。\n\n**選項解析**\n- (A) 重症肌無力（myasthenia gravis）患者骨骼肌接頭傳導不良。此藥可提升乙醯膽鹼濃度以改善肌力。故適合使用。\n- (B) 術後癱瘓性腸阻塞（paralytic ileus）因腸道平滑肌（intestinal smooth muscle）蠕動減弱所致。此藥能刺激平滑肌收縮。故適合使用。\n- (C) 心搏過緩（bradycardia）患者心跳已低於正常範圍。此藥會活化心臟的毒蕈鹼型受體（muscarinic receptor）。此作用會進一步抑制房室結（atrioventricular node）傳導並降低心率。故最不適合使用。\n- (D) 術後之尿液滯留（urinary retention）因膀胱逼尿肌（detrusor muscle）無力引起。此藥可促進逼尿肌收縮以利排尿。故適合使用。",
@@ -325,27 +311,11 @@
     },
     "68": {
       "text": "**答案：D**\n\n**關鍵觀念**\n此題考查支氣管擴張劑（Bronchodilator）的臨床選擇原則。高齡患者合併心臟病（Heart disease）與慢性阻塞肺部疾病（Chronic obstructive pulmonary disease），用藥必須避開心臟（Heart）毒性。抗膽鹼藥物（Anticholinergic drug）主要阻斷副交感神經（Parasympathetic nervous system）訊號。此類藥物對呼吸道平滑肌（Respiratory smooth muscle）具高度選擇性。因此能有效擴張氣道且不易引發心律不整（Arrhythmia）。\n\n**選項解析**\n- (A) prednisone（Prednisone）屬糖皮質類固醇（Glucocorticoid）。此藥進入細胞後與受體結合。它主要用於控制慢性氣道發炎。無法快速緩解急性氣管痙攣（Bronchospasm）。\n- (B) salmeterol（Salmeterol）為長效乙型腎上腺素受體（Beta-adrenergic receptor）激動劑。此藥會同時活化心臟與支氣管（Bronchus）受體。因此較易誘發心悸與心律不整。\n- (C) zafirlukast（Zafirlukast）為白三烯受體拮抗劑（Leukotriene receptor antagonist）。此藥用於抑制過敏介質引發的發炎反應。它不具備即時解除氣管痙攣的效力。\n- (D) ipratropium（Ipratropium）為短效抗膽鹼藥物。此藥阻斷支氣管上的毒蕈鹼受體（Muscarinic receptor）。它能直接放鬆平滑肌（Smooth muscle）並解除痙攣。且對心臟電生理影響極微，最符合題目需求。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Bronchospasm",
-          "correct": "支氣管痙攣"
-        }
-      ]
+      "level": "checked"
     },
     "69": {
       "text": "**答案：B**\n\n**關鍵觀念**\n人類白血球抗原（Human Leukocyte Antigen）B*5801 基因變異與特定藥物引發的嚴重皮膚不良反應高度相關。痛風（Gout）患者若帶有此基因型，使用特定降尿酸藥物會大幅增加史蒂芬斯強森症候群（Stevens-Johnson Syndrome）或中毒性表皮溶解症（Toxic Epidermal Necrolysis）的風險。臨床指引建議用藥前應先進行基因篩檢。此為藥理遺傳學（Pharmacogenomics）的重要臨床應用原則。\n\n**選項解析**\n- (A) 錯誤。秋水仙鹼（Colchicine）主要抑制微管蛋白（Microtubule Protein）聚合。該藥用於急性發作期。其代謝與該基因變異無直接關聯。\n- (B) 正確。別嘌醇（Allopurinol）為黃嘌呤氧化脢（Xanthine Oxidase）抑制劑。帶有該基因變異者使用後極易引發嚴重皮膚反應。故應絕對避免。\n- (C) 錯誤。甲氯芬胺酸（Meclofenamate）屬非類固醇抗發炎藥（Nonsteroidal Anti-inflammatory Drugs）。該藥主要用於緩解疼痛與發炎。其安全性不受此基因型影響。\n- (D) 錯誤。非布司他（Febuxostat）為另一種黃嘌呤氧化脢抑制劑。目前文獻顯示其與該基因變異的相關風險較低。可作為替代用藥。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Pharmacogenomics",
-          "correct": "藥物基因體學"
-        },
-        {
-          "en": "Xanthine Oxidase",
-          "correct": "黃嘌呤氧化酶"
-        }
-      ]
+      "level": "checked"
     },
     "70": {
       "text": "**答案：C**\n\n**關鍵觀念**\n組織胺（histamine）受體（histamine receptor）主要分為 H₁ 與 H₂ 亞型。第一代組織胺 H₁ 受體拮抗劑（first-generation histamine H₁ receptor antagonist）具高脂溶性。此類藥物易通過血腦屏障（blood-brain barrier）。藥物進入中樞神經系統（central nervous system）後會阻斷該受體。此作用會引發明顯的鎮靜與嗜睡反應。臨床常利用此特性協助失眠患者入眠。\n\n**選項解析**\n- (A) 錯誤。腎上腺素（epinephrine）主要作用於腎上腺素受體（adrenergic receptor）。腎上腺素並非組織胺 H₁ 受體（histamine H₁ receptor）拮抗劑。急性過敏反應（anaphylaxis）的首選治療藥物為腎上腺素。\n- (B) 錯誤。組織胺 H₁ 受體拮抗劑（histamine H₁ receptor antagonist）對氣喘（asthma）無治療效果。氣喘治療主要依賴支氣管擴張劑（bronchodilator）與抗發炎藥物。\n- (C) 正確。第一代組織胺 H₁ 受體拮抗劑（first-generation histamine H₁ receptor antagonist）能穿透血腦屏障。藥物阻斷中樞組織胺受體後會產生嗜睡。此副作用可用於短期協助入眠。\n- (D) 錯誤。組織胺 H₂ 受體拮抗劑（histamine H₂ receptor antagonist）主要抑制胃壁細胞（gastric parietal cell）分泌胃酸（gastric acid）。過敏性鼻炎（allergic rhinitis）應使用組織胺 H₁ 受體拮抗劑（histamine H₁ receptor antagonist）治療。",
@@ -441,7 +411,7 @@
       "terms": [
         {
           "en": "Glycogen",
-          "correct": "醣原"
+          "correct": "肝醣"
         }
       ]
     },
@@ -455,23 +425,11 @@
     },
     "93": {
       "text": "**答案：C**\n\n**關鍵觀念**\n黃瘤肉芽腫性腎盂腎炎（Xanthogranulomatous pyelonephritis）屬慢性腎臟發炎疾病。此病常伴隨尿路阻塞與反覆感染。病原菌多具尿素酶（urease）活性。該酵素會分解尿素產生氨。氨使尿液鹼化並促進磷酸鎂銨結石（struvite stone）形成。結石加重阻塞並維持慢性發炎。組織學可見大量泡沫狀巨噬細胞（foam macrophage）浸潤。\n\n**選項解析**\n- (A) 肺炎鏈球菌（Streptococcus pneumoniae）主要引起社區型肺炎（community-acquired pneumonia）。它不具尿素酶活性。故與本病無關。\n- (B) 結核分枝桿菌（Mycobacterium tuberculosis）會引起腎結核（renal tuberculosis）。其特徵為乾酪性壞死肉芽腫（caseating granuloma）。組織學無特徵性泡沫狀巨噬細胞。\n- (C) 變形桿菌（Proteus mirabilis）為泌尿道常見致病菌。它能分泌大量尿素酶。此酵素導致尿液鹼化與結石生成。長期感染與阻塞正是本病核心成因。\n- (D) 沙門氏菌（Salmonella enterica）主要引起腸胃炎（gastroenteritis）。它極少侵犯腎臟實質。與本病病變無直接關聯。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "gastroenteritis",
-          "correct": "胃腸炎"
-        }
-      ]
+      "level": "checked"
     },
     "94": {
       "text": "**答案：A**\n\n**關鍵觀念**\n腎細胞癌（Renal cell carcinoma）的發生與環境暴露密切相關。抽菸（Smoking）是教科書公認最顯著的危險因子。菸草中的化學物質會直接作用於腎臟組織（Renal tissue）。長期累積會導致細胞去氧核糖核酸（Deoxyribonucleic acid）損傷。\n\n**選項解析**\n- (A) 抽菸會直接提升患病風險。此為正確選項。\n- (B) 高血壓（Hypertension）確實會增加發生機率。但其相對危險度明顯低於抽菸。\n- (C) 石綿（Asbestos）暴露主要與間皮瘤（Mesothelioma）相關。此物質不會直接誘發腎臟腫瘤。\n- (D) 肥胖（Obesity）會透過代謝異常促進腫瘤生長。其危險因子地位仍不及抽菸顯著。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Deoxyribonucleic acid",
-          "correct": "去氧核醣核酸"
-        }
-      ]
+      "level": "checked"
     },
     "95": {
       "text": "**答案：A**\n\n**關鍵觀念**\n放射線治療（radiotherapy）是引發乳房（breast）二次腫瘤（secondary tumor）的重要危險因子。高劑量輻射會造成內皮細胞（endothelial cell）的基因損傷。長期累積的突變會促使細胞惡性轉化。此類腫瘤好發於接受過乳房保留手術合併照光的患者。\n\n**選項解析**\n- (A) 正確。血管肉瘤（angiosarcoma）與既往放射線治療高度相關。臨床常於照光後數年出現。腫瘤源自異常增殖的血管內皮細胞（vascular endothelial cell）。\n- (B) 錯誤。惡性葉狀瘤（malignant phyllodes tumor）源自乳腺（mammary gland）間質（stroma）與上皮（epithelium）交互作用。並無放射線治療的明確關聯。\n- (C) 錯誤。肌纖維母細胞瘤（myofibroblastoma）屬於良性間質腫瘤。文獻未記載與照光治療有因果關係。\n- (D) 錯誤。平滑肌肉瘤（leiomyosarcoma）起源於平滑肌細胞（smooth muscle cell）。其致病機轉與輻射暴露無關。",
@@ -491,13 +449,7 @@
     },
     "100": {
       "text": "**答案：A**\n\n**關鍵觀念**\n感染性關節炎（infectious arthritis）的病原體分佈與患者年齡密切相關。金黃色葡萄球菌（Staphylococcus aureus）是各年齡層最常見的致病菌。特殊病原體感染通常伴隨特定基礎疾病或免疫缺陷。臨床診斷需依據流行病學與實驗室檢查綜合判斷。\n\n**選項解析**\n- (A) 兩歲以下幼兒最常見的化膿性關節炎（pyogenic arthritis）病原體是金黃色葡萄球菌。沙門氏桿菌（Salmonella）主要與鐮刀型貧血（sickle cell disease）患者的骨髓炎（osteomyelitis）相關。此選項敘述錯誤。\n- (B) 成年人發生化膿性關節炎時，金黃色葡萄球菌確實為最常見病原體。此選項敘述正確。\n- (C) 結核病關節炎（mycobacterial arthritis）好發於承重關節。髖關節（hip joint）與膝關節（knee joint）是最常受累的解剖部位。此選項敘述正確。\n- (D) 淋病關節炎（gonococcal arthritis）好發於補體（complement）C5-C9 功能缺損的患者。末端補體缺損會顯著增加奈瑟氏菌（Neisseria）感染風險。此選項敘述正確。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "sickle cell disease",
-          "correct": "鐮刀型紅血球疾病"
-        }
-      ]
+      "level": "checked"
     }
   }
 }

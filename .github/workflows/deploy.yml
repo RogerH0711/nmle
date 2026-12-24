@@ -85,6 +85,39 @@ jobs:
         with:
           path: web/dist
 
+  # 用 Safari 的引擎（WebKit）再跑一次端對端測試：iPhone 上的瀏覽器都是這個引擎，返回鍵、快取的行為和 Chromium 不完全一樣。
+  # 獨立一個工作、不擋部署：同一份網站已經用 Chromium 測過，這裡失敗會收到通知，再回頭修
+  webkit:
+    needs: build
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .node-version
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - run: npm ci
+        working-directory: web
+
+      # 直接測 build 上傳的那一份網站，不重新建置
+      - uses: actions/download-artifact@v8
+        with:
+          name: github-pages
+
+      - run: mkdir -p web/dist && tar -xf artifact.tar -C web/dist
+
+      - name: 端對端測試（WebKit）
+        working-directory: web
+        env:
+          E2E_BROWSER: webkit
+        run: |
+          npx playwright install --with-deps webkit
+          npm run e2e
+
   deploy:
     needs: build
     if: github.event_name != 'pull_request'

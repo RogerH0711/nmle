@@ -205,11 +205,13 @@ button.small:disabled {
 }
 
 .qhead {
+  position: relative; /* 星號固定在右上角 */
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 6px;
   margin-bottom: 8px;
+  padding-right: 34px;
 }
 
 .qnum {
@@ -933,19 +935,21 @@ button.link:hover {
   }
 
   /* 標題列兩行：第一行標題、模擬考、排行榜、聲音、說明；第二行角色模式、題庫、登入狀態。
-     第一行在 375 px 寬剛好放得下，按鈕間距和左右留白都縮小一點 */
+     第一行在 360 px 寬要放得下（e2e 有檢查），所以字、間距和左右留白都縮小一點 */
   .bar {
-    column-gap: 8px;
+    column-gap: 6px;
     margin-bottom: 8px;
   }
 
   .bar > .bar-right > button.small,
   .bar .sound > button.small {
-    padding: 0 9px;
+    padding: 0 7px;
+    font-size: 0.875rem;
   }
 
   .bar h1 {
     flex: 1;
+    font-size: 1.05rem;
     white-space: nowrap;
   }
 
@@ -1000,6 +1004,12 @@ button.link:hover {
   .controls {
     gap: 6px;
     margin-bottom: 8px;
+  }
+
+  /* 只有一個選單時（和學姊讀書、複習、清單），和「回地圖」「打亂選項」排在同一行 */
+  .controls select:only-of-type {
+    flex: 1 1 120px;
+    min-width: 0;
   }
 
   .card {
@@ -1168,6 +1178,8 @@ button.link:hover {
   font-weight: 700;
 }
 
+/* 裡面的對話框用百分比限制高度，不要用 100vh：手機瀏覽器的 100vh 是工具列收起來時的高度，
+   比看得到的範圍高，長的對話框會被切掉上下緣（關閉按鈕在最上面） */
 .modal-backdrop {
   position: fixed;
   inset: 0;
@@ -1181,7 +1193,7 @@ button.link:hover {
 
 .modal {
   width: min(420px, 100%);
-  max-height: calc(100vh - 32px);
+  max-height: 100%;
   overflow: auto;
   padding: 16px;
   border-radius: var(--r-l);
@@ -1784,10 +1796,6 @@ button.danger {
   background: rgb(255 255 255 / 0.06);
 }
 
-.back-to-map {
-  margin-bottom: 10px;
-}
-
 /* 手機：兩欄直式的地點，學姊站在中間 */
 @media (max-width: 599px) {
   .campus {
@@ -2052,7 +2060,7 @@ button.danger {
 /* 遊戲畫面：和校園地圖一樣是深色 */
 .status {
   width: min(760px, 100%);
-  max-height: calc(100vh - 32px);
+  max-height: 100%;
   overflow: auto;
   padding: 16px;
   border-radius: var(--r-l);
@@ -2684,7 +2692,7 @@ button.danger {
   display: flex;
   flex-direction: column;
   width: min(760px, 100%);
-  height: min(600px, calc(100vh - 32px));
+  height: min(600px, 100%);
   border-radius: var(--r-l);
   background: var(--card);
   overflow: hidden;
@@ -2916,7 +2924,7 @@ button.danger {
 /* 和能力值一樣是深色的遊戲畫面 */
 .shop {
   width: min(760px, 100%);
-  max-height: calc(100vh - 32px);
+  max-height: 100%;
   overflow: auto;
   padding: 16px;
   border-radius: var(--r-l);
@@ -3366,6 +3374,11 @@ button.danger {
   background: linear-gradient(180deg, #ffffff 0%, #ffc2d4 100%);
 }
 
+/* 一打開就有焦點（按 Enter 開始）。Safari 預設的焦點框是方的，改成貼著按鈕的形狀 */
+.title-start:focus-visible {
+  outline: 2px solid #1b2244;
+}
+
 @keyframes title-pulse {
   50% {
     box-shadow: 0 4px 0 #1b2244, 0 0 28px rgb(255 143 177 / 0.95);
@@ -3678,9 +3691,11 @@ ul.login-note {
   gap: 6px;
 }
 
-/* 題目右上角的星號：推到題號列的最右邊 */
+/* 題目右上角的星號：固定位置，標籤太長換行時不會被擠到下一行 */
 .mark-star {
-  margin-left: auto;
+  position: absolute;
+  top: -5px;
+  right: -6px;
   min-width: 36px;
   min-height: 36px;
   padding: 0 6px;
@@ -4121,4 +4136,19 @@ ul.login-note {
   color: #fff;
   font-size: 0.9rem;
   text-decoration: none;
+}
+
+/* ---------- 觸控裝置的輸入框 ---------- */
+
+/* iPhone 的 Safari 點到字小於 16 px 的輸入框，會自動放大整頁，而且不會自己縮回來。
+   放在最後面，蓋過前面各處的字級（名稱、登入、回報、筆記、確認對話框） */
+@media (pointer: coarse) {
+  .name-input,
+  .login-form input,
+  .report-form textarea,
+  .confirm-input input,
+  .mark-note textarea,
+  .goal-field input {
+    font-size: 16px;
+  }
 }

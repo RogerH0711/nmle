@@ -4,6 +4,9 @@
 // 執行：npm run build && npm run e2e（CI 在 build 之後跑）
 // 瀏覽器：CI 用 Playwright 下載的 Chromium（npx playwright install chromium）；
 // 本機沒有下載的話可以用系統的 Edge 或 Chrome：E2E_CHANNEL=msedge npm run e2e（PowerShell：$env:E2E_CHANNEL='msedge'; npm run e2e）
+// Safari 的引擎：npx playwright install webkit 之後 E2E_BROWSER=webkit npm run e2e，手機版的測試會模擬 iPhone。
+// 和 iPhone 上的 Safari 不完全一樣（聲音、分享選單、加到主畫面測不到），那些還是要用實機看。
+// 同時跑兩份要錯開連接埠：E2E_PORT=4175
 //
 // Supabase 和 Turnstile 的請求全部擋掉：測的是沒登入的使用情境，不碰線上資料庫。
 import { after, before, test } from 'node:test'
@@ -14,10 +17,11 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { preview, type PreviewServer } from 'vite'
-import { chromium, type Browser, type BrowserContext, type Page } from 'playwright'
+import { chromium, devices, webkit, type Browser, type BrowserContext, type Page } from 'playwright'
 import { contentHash } from '../scripts/data-versions.ts'
 
-const PORT = 4174
+const WEBKIT = process.env.E2E_BROWSER === 'webkit'
+const PORT = Number(process.env.E2E_PORT ?? 4174)
 const SITE = `http://localhost:${PORT}/`
 let server: PreviewServer
 let browser: Browser
@@ -26,7 +30,7 @@ const dataRequests = new Set<string>() // 所有頁面讀過的資料檔網址�
 
 before(async () => {
   server = await preview({ root: fileURLToPath(new URL('..', import.meta.url)), preview: { port: PORT, strictPort: true }, logLevel: 'warn' })
-  browser = await chromium.launch(process.env.E2E_CHANNEL ? { channel: process.env.E2E_CHANNEL } : {})
+  browser = WEBKIT ? await webkit.launch() : await chromium.launch(process.env.E2E_CHANNEL ? { channel: process.env.E2E_CHANNEL } : {})
 })
 
 after(async () => {
@@ -37,7 +41,7 @@ after(async () => {
 /** 新的瀏覽器環境（乾淨的 localStorage、沒有 service worker）。characterMode：角色模式；預設關掉，直接是題目畫面 */
 async function newContext({ characterMode = false, mobile = false, serviceWorkers = true } = {}): Promise<BrowserContext> {
   const ctx = await browser.newContext({
-    ...(mobile ? { viewport: { width: 390, height: 844 } } : {}),
+    ...(mobile ? (WEBKIT ? devices['iPhone 15'] : { viewport: { width: 390, height: 844 } }) : {}),
     serviceWorkers: serviceWorkers ? 'allow' : 'block', // 要攔截資料檔的測試關掉：service worker 發的請求攔不到
   })
   await ctx.route(/supabase\.co|challenges\.cloudflare\.com/, (r) => r.abort())
@@ -60,7 +64,11 @@ async function open(ctx: BrowserContext, path = ''): Promise<Page> {
     const url = r.url()
     if (url.startsWith(SITE) && /\.(json|webp|png|jpe?g|mp3)(\?|$)/.test(url) && !url.includes('/icons/')) dataRequests.add(url)
   })
-  page.on('pageerror', (e) => problems.push(`例外：${e.message}`))
+  page.on('pageerror', (e) => {
+    // WebKit 會把 newContext 故意擋掉的連線也算成例外，不是網站的問題
+    if (/(supabase\.co|challenges\.cloudflare\.com)\S* due to access control checks/.test(e.message)) return
+    problems.push(`例外：${e.message}`)
+  })
   // 原生的 confirm／alert／prompt 在 App 內建的瀏覽器可能被擋，網站一律用 ConfirmDialog.tsx
   page.on('dialog', (d) => {
     problems.push(`原生對話框：${d.message()}`)
@@ -127,6 +135,54 @@ test('角色模式：劇情、題目畫面按返回都回到上一層', async ()
   await page.goBack()
   await page.locator('.pin, .spot-main').first().waitFor()
   assert.ok(page.url().startsWith(SITE))
+  await ctx.close()
+})
+
+test('手機標題列：360 px 寬時第一行放得下，畫面不會橫向捲動', async () => {
+  const ctx = await newContext({ mobile: true })
+  const page = await open(ctx)
+  await page.setViewportSize({ width: 360, height: 640 })
+  await page.locator('button.option').first().waitFor()
+  const top = async (name: string) => (await page.getByRole('button', { name, exact: true }).boundingBox())!.y
+  assert.equal(await top('說明'), await top('模擬考'), '「說明」被擠到下一行')
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), 0)
+  await ctx.close()
+})
+
+test('手機輸入框的字至少 16 px：再小的話 iPhone 點下去會放大整頁', async () => {
+  const ctx = await browser.newContext({ ...devices['iPhone 15'], serviceWorkers: 'block' })
+  await ctx.route(/supabase\.co|challenges\.cloudflare\.com/, (r) => r.abort())
+  await ctx.addInitScript(() => {
+    if (location.protocol === 'about:') return
+    sessionStorage.setItem('nmle.title.seen.v1', '1')
+    localStorage.setItem('nmle.guide.seen.v1', '1')
+    localStorage.setItem('nmle.player.v1', '學弟')
+    localStorage.setItem('nmle.characterMode', '0')
+  })
+  const page = await open(ctx)
+  const sizes = new Map<string, number>()
+  const measure = async () => {
+    const found = await page.locator('input:visible, select:visible, textarea:visible').evaluateAll((els) =>
+      els
+        .filter((e) => !['checkbox', 'radio', 'range', 'file'].includes((e as HTMLInputElement).type))
+        .map((e) => [`${e.closest('[class]')?.className} ${e.getAttribute('aria-label') ?? (e as HTMLInputElement).placeholder}`, parseFloat(getComputedStyle(e).fontSize)] as const),
+    )
+    for (const [k, v] of found) sizes.set(k, v)
+  }
+  await page.locator('button.option').first().click()
+  await page.getByRole('button', { name: '寫筆記' }).click()
+  await page.getByRole('button', { name: '回報疑義' }).click()
+  await page.locator('.report-form textarea').waitFor()
+  await measure()
+  await page.locator('.goal-status').click()
+  await page.getByRole('dialog').waitFor()
+  await measure()
+  await page.keyboard.press('Escape')
+  await page.getByRole('button', { name: '登入', exact: true }).first().click()
+  await page.locator('.login-form input').first().waitFor()
+  await measure()
+  assert.ok(sizes.size >= 7, `只量到 ${[...sizes.keys()].join('、')}`)
+  assert.deepEqual([...sizes].filter(([, px]) => px < 16), [])
   await ctx.close()
 })
 
@@ -241,6 +297,19 @@ test('收藏、筆記；圖書館的不確定清單再答一次就移出', async
   assert.equal((await marks(map))[id].unsure, false)
   await map.getByRole('button', { name: /加入不確定清單/ }).or(map.locator('.feedback.bad')).first().waitFor()
   await ctx2.close()
+})
+
+test('手機寫完筆記直接按「下一題」：按一次就換題，筆記有存', async () => {
+  const ctx = await newContext({ mobile: true })
+  const page = await open(ctx)
+  const first = await page.locator('.stem').textContent()
+  await page.locator('button.option').first().click()
+  await page.getByRole('button', { name: '寫筆記' }).click()
+  await page.getByRole('textbox', { name: '這題的筆記' }).fill('陷阱在第二個選項')
+  await page.getByRole('button', { name: '下一題 →' }).click()
+  await page.waitForFunction((t) => document.querySelector('.stem')?.textContent !== t, first, { timeout: 5000 })
+  assert.match(await page.evaluate(() => localStorage.getItem('nmle.marks.v1.anon') ?? ''), /陷阱在第二個選項/)
+  await ctx.close()
 })
 
 test('陪讀時先預載她的全部表情：第一次換表情不會空白一下', async () => {

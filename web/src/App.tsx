@@ -928,12 +928,6 @@ export default function App() {
         />
       ) : (
         <>
-      {characterMode && characters.length > 0 && (
-        <button className="ghost small back-to-map" onClick={() => setOnMap(true)}>
-          ← 回地圖
-        </button>
-      )}
-
       {/* 角色模式的錯題複習在地圖的圖書館 */}
       {!characterMode && goalStatus}
       {!characterMode && (
@@ -958,6 +952,11 @@ export default function App() {
       )}
 
       <div className="controls">
+        {characterMode && characters.length > 0 && (
+          <button className="ghost small" onClick={() => setOnMap(true)}>
+            ← 回地圖
+          </button>
+        )}
         <select
           aria-label="考卷"
           value={run.kind === 'paper' ? (run.paperId ?? '') : ''}

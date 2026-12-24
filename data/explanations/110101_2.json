@@ -27,7 +27,12 @@
     },
     "7": {
       "text": "**答案：D**\n\n**關鍵觀念**\n本題考查食源性腸胃炎（foodborne gastroenteritis）的病原菌特徵。患者食用室溫雞蛋料理後出現發燒、腹痛與水樣腹瀉。此表現符合沙門氏桿菌屬（Salmonella species）引起的食物中毒。該菌常污染禽蛋。細菌在室溫繁殖並產生腸毒素（enterotoxin）。感染會引發腸道發炎與分泌性腹瀉。糞便通常無血。\n\n**選項解析**\n- (A) 痢疾志賀桿菌（Shigella dysenteriae）主要引起細菌性痢疾（bacillary dysentery）。患者會排出膿血便。與本題無血性腹瀉不符。\n- (B) 產生志賀毒素的大腸桿菌（Shiga toxin-producing Escherichia coli）常導致出血性腸胃炎（hemorrhagic gastroenteritis）。典型症狀包含血便。本題糞便無血。\n- (C) 霍亂弧菌（Vibrio cholerae）主要污染貝類。感染後會引發米蕈水樣腹瀉（rice-water diarrhea）。通常不伴隨發燒與腹痛。\n- (D) 傷寒沙門氏桿菌（Salmonella Typhi）屬於沙門氏桿菌屬。此菌可透過污染食物引發腸道感染。臨床表現包含發燒、腹痛、嘔吐與非血性腹瀉。符合本題描述。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "rice-water diarrhea"
+        }
+      ]
     },
     "8": {
       "text": "**答案：B**\n\n**關鍵觀念**\n本題考查陰道菌群失衡的致病微生物。細菌性陰道症（Bacterial vaginosis）主要由厭氧菌過度增生引起。動彎桿菌（Mobiluncus curtisii）為絕對厭氧菌。此菌會取代陰道正常乳酸桿菌（Lactobacillus）。患者會出現稀薄灰白色分泌物。分泌物常帶有特殊魚腥味。\n\n**選項解析**\n- (A) 無乳鏈球菌（Streptococcus agalactiae）為革蘭氏陽性兼性厭氧菌。此菌主要引起新生兒敗血症（Neonatal sepsis）。此菌非陰道感染的主要病原。\n- (B) 動彎桿菌為絕對厭氧菌。此菌與細菌性陰道症高度相關。顯微鏡塗片可見典型魚群狀排列。符合題幹描述。\n- (C) 鬆脆類桿菌（Bacteroides fragilis）為革蘭氏陰性絕對厭氧菌。此菌主要寄生於大腸。常引起腹腔感染（Intra-abdominal infection）。不常見於陰道感染。\n- (D) 白色念珠菌（Candida albicans）為真菌。此菌引起念珠菌性陰道炎（Candidal vaginitis）。此菌非細菌性病原。不符合題幹分類。",
@@ -51,13 +56,7 @@
     },
     "13": {
       "text": "**答案：D**\n\n**關鍵觀念**\n愛滋病（Acquired Immunodeficiency Syndrome）的治療依賴人類免疫缺乏病毒（Human Immunodeficiency Virus）特異性酵素（Enzyme）的阻斷。抗愛滋病藥物（Antiretroviral Drugs）主要針對病毒生命週期的關鍵步驟進行作用。臨床標準治療結合不同機轉的藥物，以延緩抗藥性產生。\n\n**選項解析**\n- (A) 反向轉錄酶抑制劑（Reverse Transcriptase Inhibitor）可阻斷病毒核糖核酸（Ribonucleic Acid）轉錄為去氧核糖核酸（Deoxyribonucleic Acid）的過程，屬於標準用藥。\n- (B) 蛋白酶抑制劑（Protease Inhibitor）能抑制病毒結構蛋白的切割與成熟，屬於標準用藥。\n- (C) 整合酶抑制劑（Integrase Inhibitor）可阻止病毒基因組整合至宿主細胞（Cell）染色體（Chromosome），屬於標準用藥。\n- (D) 神經氨酸酶抑制劑（Neuraminidase Inhibitor）主要用於抑制流感病毒（Influenza Virus）的釋放，對愛滋病病毒無效。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Deoxyribonucleic Acid",
-          "correct": "去氧核醣核酸"
-        }
-      ]
+      "level": "checked"
     },
     "14": {
       "text": "**答案：C**\n\n**關鍵觀念**\n副黏液病毒（paramyxovirus）為單股負鏈RNA病毒。病毒顆粒內必須攜帶RNA依賴性RNA聚合酶（RNA-dependent RNA polymerase）。病毒表面的融合蛋白（fusion protein）可介導細胞膜合併。此機轉會促使感染細胞形成多核巨細胞（multinucleated giant cell）。\n\n**選項解析**\n- (A) 錯誤。副黏液病毒的基因體（genome）為負鏈RNA。負鏈RNA無法直接作為mRNA。必須先轉錄成正鏈mRNA才能轉譯。\n- (B) 錯誤。負鏈RNA病毒無法直接轉譯。病毒顆粒內必然包裹RNA聚合酶（RNA polymerase）。此酵素負責合成早期mRNA。\n- (C) 正確。病毒表面的融合蛋白會活化。活化蛋白促使相鄰細胞膜合併。此現象稱為細胞融合（syncytium）。\n- (D) 錯誤。副黏液病毒採用梯度轉錄機制（gradient transcription mechanism）。靠近啟動子的基因轉錄效率較高。遠離啟動子的基因產量較低。各病毒蛋白（viral protein）產量因此不一致。",
@@ -129,17 +128,7 @@
     },
     "31": {
       "text": "**答案：A**\n\n**關鍵觀念**\n短小包膜絛蟲（Hymenolepis nana）的幼蟲（cysticercoid）會鑽入小腸絨毛（intestinal villi）內發育。該寄生蟲（parasite）可直接在人體內完成生活史（life cycle）。此特性使其成為唯一不需中間宿主（intermediate host）即可感染的絛蟲（tapeworm）。\n\n**選項解析**\n- (A) 正確。短小包膜絛蟲的六鉤蚴（oncosphere）會侵入小腸絨毛。幼蟲在絨毛內完成發育。成熟幼蟲會脫落回腸腔（intestinal lumen）。成蟲（adult worm）隨後在腸道（intestinal tract）內寄生。\n- (B) 錯誤。豬肉絛蟲（Taenia solium）的幼蟲（cysticercus）主要寄生於骨骼肌（skeletal muscle）。該幼蟲也會侵犯中樞神經系統（central nervous system）。幼蟲不會在小腸絨毛內發育。\n- (C) 錯誤。多房性包生絛蟲（Echinococcus multilocularis）的幼蟲（protoscolices）主要侵犯肝臟（liver）。該寄生蟲會引起多房性包蟲病（alveolar hydatid disease）。生活史需依賴嚙齒類動物（rodents）。\n- (D) 錯誤。曼森裂頭絛蟲（Spirometra mansonoides）的幼蟲（sparganum）會游移至皮下組織（subcutaneous tissue）。該幼蟲也可能寄生於眼部（eye）。幼蟲無法在腸道內完成發育。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "cysticercoid",
-          "correct": "擬囊尾蚴"
-        },
-        {
-          "en": "cysticercus",
-          "correct": "囊尾蚴"
-        }
-      ]
+      "level": "checked"
     },
     "32": {
       "text": "**答案：A**\n\n**關鍵觀念**\n瘧原蟲（Plasmodium）在紅血球（erythrocyte）內進行裂殖生殖（schizogony）。裂殖子（merozoite）釋放後，多數會侵入新紅血球繼續增殖。少數裂殖子會分化為大配子母細胞（macrogametocyte）或小配子母細胞（microgametocyte）。此為無性世代轉為有性世代的關鍵。\n\n**選項解析**\n- (A) 正確。人體血液中的裂殖子確實會分化為大配子母細胞或小配子母細胞，準備進入蚊蟲體內。\n- (B) 錯誤。配子母細胞受精後形成合子（zygote）。合子會發育為卵動子（ookinete）。減數分裂發生於合子發育為卵囊（oocyst）時。孢子體（sporozoite）由卵囊釋放。\n- (C) 錯誤。造成復發的主因是休眠子（hypnozoite）。休眠子是孢子體進入肝細胞（hepatocyte）後形成的休眠階段。裂殖生殖期為無性增殖階段。\n- (D) 錯誤。瘧色素（hemozoin）是瘧原蟲代謝血紅素（heme）產生的含鐵結晶。其原料源自血紅素，而非乳鐵蛋白（lactoferrin）。",
@@ -155,13 +144,7 @@
     },
     "35": {
       "text": "**答案：B**\n\n**關鍵觀念**\n人巴貝氏原蟲症（human babesiosis）是由巴貝氏蟲（Babesia spp.）感染紅血球（red blood cells）所引起。該病原體主要透過硬蜱屬（Ixodes spp.）叮咬傳播。硬蜱屬是萊姆病（Lyme disease）與巴貝氏原蟲症（babesiosis）的共同病媒。掌握病媒與病原的對應關係為考試重點。\n\n**選項解析**\n- (A) 革蜱屬（Dermacentor spp.）主要傳播落基山斑疹熱（Rocky mountain spotted fever）。該屬並非巴貝氏原蟲症的病媒。\n- (B) 硬蜱屬為正確答案。該屬蜱蟲（tick）是微小巴貝氏蟲（Babesia microti）的主要傳播媒介。\n- (C) 花蜱屬（Amblyomma spp.）主要傳播非洲豬瘟（African swine fever）。該屬與人巴貝氏原蟲症無關。\n- (D) 血蜱屬（Haemaphysalis spp.）主要寄生於哺乳動物。該屬並非人類巴貝氏原蟲症的主要傳播者。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Rocky mountain spotted fever",
-          "correct": "洛磯山斑疹熱"
-        }
-      ]
+      "level": "checked"
     },
     "36": {
       "text": "**答案：D**\n\n**關鍵觀念**\n本題考查分類資料的統計檢定選擇原則。研究設計為兩獨立群組的二分變數比較。此類資料應使用列聯表進行分析。若樣本數過小或期望值小於五，卡方檢定（Chi-square test）將失去準確性。此時必須改用費雪精確檢定（Fisher exact test）計算精確機率。\n\n**選項解析**\n- (A) 簡單線性迴歸（Simple linear regression）適用於連續型變數的關聯分析。本題變數為分類資料，故不適用。\n- (B) 對數等級檢定（Log rank test）用於比較存活曲線差異。本題未涉及時間到事件資料，故不適用。\n- (C) 卡方檢定適用於大樣本的分類資料比較。本題總樣本僅二十二例，期望值小於五，違反使用前提。\n- (D) 費雪精確檢定專為小樣本之二乘二列聯表設計。本題符合小樣本條件，為最恰當方法。",
@@ -225,7 +208,12 @@
     },
     "52": {
       "text": "**答案：B**\n\n**關鍵觀念**\n阿昔洛韋（acyclovir）屬於前驅藥物（prodrug）。它必須先經過病毒特異性胸苷激酶（virus-specified thymidine kinase）磷酸化。接著再由細胞內激酶（cellular kinase）完成三磷酸化。最終產物會抑制病毒脫氧核糖核酸聚合酶（viral DNA polymerase）。此機轉使藥物僅在感染細胞中活化。\n\n**選項解析**\n- (A) 錯誤。潛伏期（latent phase）病毒缺乏該激酶。藥物無法活化而無效。\n- (B) 正確。阿昔洛韋需依賴病毒特異性胸苷激酶進行初始磷酸化。此步驟是藥物活化與選擇性毒性的關鍵。\n- (C) 錯誤。抗藥性（drug resistance）常見於免疫功能低下（immunocompromised）患者。長期用藥會增加病毒脫氧核糖核酸聚合酶突變機率。\n- (D) 錯誤。伐昔洛韋（valacyclovir）是阿昔洛韋的前驅藥物。兩者具交叉抗藥性（cross-resistance）。三氟尿苷（trifluridine）作用機轉不同，較適合局部替代。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "viral DNA polymerase"
+        }
+      ]
     },
     "53": {
       "text": "**答案：C**\n\n**關鍵觀念**\n抗巨細胞病毒（cytomegalovirus, CMV）藥物需依活化機轉區分。更昔洛韋（ganciclovir）為核苷類前藥（nucleoside prodrug）。該藥必須先經病毒激酶（viral kinase）磷酸化才能活化。西多福韋（cidofovir）與膦甲酸（foscarnet）結構已含磷酸基團。兩者無需病毒激酶磷酸化即可直接抑制病毒DNA聚合酶（DNA polymerase）。\n\n**選項解析**\n- (A) 正確。更昔洛韋對巨細胞病毒的抑制活性確實遠高於阿昔洛韋（acyclovir）。\n- (B) 正確。膦甲酸可直接抑制疱疹病毒（herpesvirus）DNA聚合酶與人類免疫缺乏病毒（HIV）反轉錄酶（reverse transcriptase）。\n- (C) 錯誤。西多福韋與膦甲酸皆不需經磷酸化活化。僅更昔洛韋需要病毒激酶進行初始磷酸化。\n- (D) 正確。西多福韋具顯著腎毒性（nephrotoxicity）。非類固醇抗發炎藥（NSAIDs）同樣會損害腎臟。兩者併用會大幅增加急性腎損傷風險。",
@@ -237,13 +225,7 @@
     },
     "55": {
       "text": "**答案：A**\n\n**關鍵觀念**\n抗代謝藥物（antimetabolites）會模擬正常代謝物，干擾核酸合成。臨床用藥需注意藥物交互作用與代謝途徑。正確掌握各藥物之作用標的與毒性預防機制，是解題關鍵。\n\n**選項解析**\n- (A) 錯誤。非類固醇消炎藥物（nonsteroidal anti-inflammatory drugs）會競爭腎小管分泌通道。此機制會降低甲氨蝶呤（methotrexate）的腎臟排泄。藥物蓄積會引發嚴重毒性，而非影響腸胃道吸收。\n- (B) 正確。培美曲塞（pemetrexed）主要抑制胸苷酸合成酶（thymidylate synthase）。補充維生素B₁₂（vitamin B₁₂）可減輕骨髓抑制等毒性。\n- (C) 正確。胞嘧啶阿糖胞苷（cytarabine）主要抑制DNA聚合酶（DNA polymerase）。該藥物對白血病（leukemia）效果佳。對實質固態瘤（solid tumor）療效有限。\n- (D) 正確。別嘌醇（allopurinol）會抑制黃嘌呤氧化酶（xanthine oxidase）。此機制會減少巰嘌呤（6-mercaptopurine）代謝。改用硫鳥嘌呤（6-thioguanine）可避開此交互作用。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "methotrexate",
-          "correct": "胺甲葉酸"
-        }
-      ]
+      "level": "checked"
     },
     "56": {
       "text": "**答案：C**\n\n**關鍵觀念**\n布洛芬（ibuprofen）屬於非類固醇抗發炎藥（nonsteroidal anti-inflammatory drugs）。此藥物可抑制環氧酶（cyclooxygenase）活性。環氧酶催化花生四烯酸（arachidonic acid）。催化產物為前列腺素（prostaglandins）。下視丘（hypothalamus）負責調節體溫。下視丘受前列腺素E2（prostaglandin E2）刺激會引發發燒。抑制前列腺素E2（prostaglandin E2）生成即可退燒。\n\n**選項解析**\n- (A) 前列腺素D2（prostaglandin D2）主要調節睡眠與過敏反應。此物質非退燒主要標的。\n- (B) 前列腺素F2（prostaglandin F2）主要促進子宮收縮。此物質與體溫調節無關。\n- (C) 前列腺素E2（prostaglandin E2）為發燒關鍵介質。布洛芬可減少其合成。\n- (D) 前列腺素I2（prostaglandin I2）主要抑制血小板凝聚。此物質功能為擴張血管。",
@@ -267,7 +249,12 @@
     },
     "61": {
       "text": "**答案：D**\n\n**關鍵觀念**\n雙磷酸鹽類藥物（bisphosphonates）主要作用於蝕骨細胞（osteoclast）。此類藥物會誘導細胞凋亡。細胞活性下降會減少骨質分解。血鈣（serum calcium）隨之降低。骨密度（bone mineral density）因此增加。\n\n**選項解析**\n- (A) 硫酸鋁鉍（sucralfate）為胃潰瘍（peptic ulcer）用藥。它在胃酸環境下形成保護膜。此藥不影響骨骼代謝。\n- (B) 乙醯胺酚（acetaminophen）為解熱鎮痛藥。它主要抑制中樞前列腺素（prostaglandin）合成。此藥無降血鈣作用。\n- (C) 華法林（warfarin）為抗凝血劑。它抑制維生素K環氧化物還原酵素（vitamin K epoxide reductase）。此藥用於預防血栓。\n- (D) 阿倫磷酸鹽（alendronate）屬雙磷酸鹽類藥物。它特異性結合骨頭鈣磷礦物。蝕骨細胞吞噬後會發生細胞凋亡。骨質分解受抑制。血鈣下降且骨密度上升。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "sucralfate"
+        }
+      ]
     },
     "62": {
       "text": "**答案：C**\n\n**關鍵觀念**\n此題考查乳癌（Breast cancer）的內分泌治療。腫瘤若表現雌激素受體（Estrogen receptor）或黃體素受體（Progesterone receptor），表示生長依賴女性荷爾蒙。臨床首選選擇性雌激素受體調節劑（Selective estrogen receptor modulator）。此類藥物可競爭性結合受體並抑制細胞增殖。\n\n**選項解析**\n- (A) 錯誤。氟他胺（Flutamide）為雄激素受體拮抗劑（Androgen receptor antagonist）。主要用於前列腺癌（Prostate cancer）。對本病無效。\n- (B) 錯誤。米非司酮（Mifepristone）為黃體素受體拮抗劑（Progesterone receptor antagonist）。多用於藥物流產或庫欣氏症（Cushing syndrome）。非標準用藥。\n- (C) 正確。他莫昔芬（Tamoxifen）為選擇性雌激素受體調節劑。可在乳房組織表現抗雌激素作用。能有效阻斷受體並抑制腫瘤生長。\n- (D) 錯誤。達那唑（Danazol）為合成雄激素（Synthetic androgen）。主要用於子宮內膜異位症（Endometriosis）。會促進腫瘤生長。",
@@ -299,7 +286,12 @@
     },
     "69": {
       "text": "**答案：D**\n\n**關鍵觀念**\n偏頭痛（Migraine）急性發作時，首選藥物為三唑膦（Sumatriptan）。此藥為血清素（Serotonin）受體5-HT1B與5-HT1D之促效劑。它能收縮腦部血管。它也能抑制痛覺神經傳導。因具血管收縮作用，冠狀動脈疾病（Coronary artery disease）患者使用可能引發心肌缺血（Myocardial ischemia）。故屬絕對禁忌。\n\n**選項解析**\n- (A) 洛卡色林（Lorcaserin）為食欲抑制劑。它作用於血清素受體5-HT2C。此藥已撤市。不用於偏頭痛治療。\n- (B) 阿斯匹靈（Aspirin）為非類固醇抗發炎藥（Nonsteroidal anti-inflammatory drug）。它可緩解輕度頭痛。它非嚴重偏頭痛第一線用藥。冠狀動脈疾病患者常需低劑量使用以抗血小板（Platelet）。\n- (C) 芬特明（Phentermine）為交感神經（Sympathetic nervous system）刺激劑。它主要用於減重。它無治療偏頭痛之適應症。\n- (D) 三唑膦為偏頭痛急性期第一線藥物。它透過收縮腦血管發揮療效。它會收縮全身血管。故冠狀動脈疾病患者禁用。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "Sumatriptan"
+        }
+      ]
     },
     "70": {
       "text": "**答案：C**\n\n**關鍵觀念**\n肺動脈高壓症（pulmonary arterial hypertension）的病機包含肺血管收縮與血管重塑。前列環素類似物（prostacyclin analogs）可活化腺苷酸環化酶（adenylate cyclase）。細胞內環磷酸腺苷（cyclic AMP）濃度隨之上升。肺血管平滑肌細胞（pulmonary vascular smooth muscle cells）因而鬆弛。此類藥物同時能抑制血小板聚集（platelet aggregation）。前列環素受體（prostacyclin receptor）屬於G蛋白偶聯受體。臨床常用於改善肺循環阻力。\n\n**選項解析**\n- (A) 拉坦前列素（latanoprost）為前列腺素F2α（prostaglandin F2α）類似物。主要用於降低青光眼（glaucoma）患者的眼內壓。對肺血管無治療效益。\n- (B) 齊留通（zileuton）為5-脂氧合酶（5-lipoxygenase）抑制劑。用於控制氣喘（asthma）的發炎反應。不具備肺血管擴張作用。\n- (C) 伊洛前列素（iloprost）為前列環素（prostacyclin）類似物。可靜脈注射或吸入給藥。吸入劑型可減少全身性低血壓副作用。能有效擴張肺血管並改善血流動力學。為肺動脈高壓症的標準用藥。\n- (D) 地諾前列酮（dinoprostone）為前列腺素E2（prostaglandin E2）。主要用於促進子宮頸成熟（cervical ripening）或引產。不適用於肺高壓治療。",
@@ -319,7 +311,12 @@
     },
     "74": {
       "text": "**答案：A**\n\n**關鍵觀念**\n本題考查抗憂鬱劑（antidepressant）結構與機轉。該藥物骨架類似安非他命（amphetamine）。機轉為抑制正腎上腺素（norepinephrine）與多巴胺（dopamine）再回收。可治療重度憂鬱症（major depressive disorder）。可減輕尼古丁（nicotine）戒斷反應，作為戒菸輔助用藥。\n\n**選項解析**\n- (A) 布普羅酮（bupropion）具安非他命類似結構。抑制正腎上腺素與多巴胺再回收。用於憂鬱症（depression）與戒菸。符合題意。\n- (B) 去甲丙咪嗪（imipramine）屬三環類抗憂鬱劑（tricyclic antidepressant）。抑制正腎上腺素與血清素（serotonin）再回收。無戒菸適應症。\n- (C) 曲唑酮（trazodone）主要阻斷血清素受體。用於改善失眠（insomnia）。不影響多巴胺。\n- (D) 氟西汀（fluoxetine）屬選擇性血清素再回收抑制劑（selective serotonin reuptake inhibitor）。僅抑制血清素再回收。結構與機轉皆不符。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "imipramine"
+        }
+      ]
     },
     "75": {
       "text": "**答案：B**\n\n**關鍵觀念**\n普魯士藍（Prussian blue）主要用於銻（thallium）與銫（cesium）中毒。此藥物在腸道內進行離子交換。它能特異性結合單價陽離子。複合物會隨糞便排出體外。此機制可有效中斷腸肝循環（enterohepatic circulation）。\n\n**選項解析**\n- (A) 青黴胺（penicillamine）主要螯合雙價金屬離子。它會促進銅（copper）與鉛（lead）由尿液排出。此藥不具腸道排泄特性。\n- (B) 普魯士藍專一性結合單價重金屬離子。藥物與離子形成複合物後不經腸道吸收。複合物直接由腸道隨糞便排出。此為正確選項。\n- (C) 二巰基丁二酸（succimer）為口服金屬螯合劑。它主要用於鉛中毒治療。螯合產物主要由腎臟排泄。此藥不針對單價離子。\n- (D) 去鐵胺（deferoxamine）專一性結合游離鐵（iron）。它會形成去鐵胺鐵複合物。該複合物最終由尿液排出。此藥用於急性鐵中毒。",
@@ -337,13 +334,7 @@
     },
     "77": {
       "text": "**答案：B**\n\n**關鍵觀念**\n細胞（cell）損傷可分為可逆性與不可逆性。不可逆性損傷會進展為細胞壞死（necrosis）。其形態學標誌主要包含細胞器嚴重破壞與細胞核變化。細胞核碎裂（karyorrhexis）代表染色質（chromatin）崩解，是判定不可逆損傷的關鍵指標。\n\n**選項解析**\n- (A) 細胞內鈉（sodium）增加屬於可逆性損傷。此現象源於三磷酸腺苷（adenosine triphosphate）耗竭。鈉鉀泵（sodium-potassium pump）功能下降導致離子失衡。細胞可經代謝恢復而復原。\n- (B) 細胞核碎裂屬於不可逆性損傷。此變化表示細胞核膜破裂且染色質崩解。此過程無法逆轉。細胞將走向細胞壞死或細胞凋亡（apoptosis）。\n- (C) 細胞內pH值降低屬於可逆性損傷。此現象由無氧糖解（anaerobic glycolysis）產生乳酸引起。細胞內酸中毒（acidosis）會暫時抑制酵素（enzyme）活性。代謝恢復後酸鹼值可正常化。\n- (D) 細胞膜出現水泡（bleb）屬於可逆性損傷。此變化源於細胞骨架（cytoskeleton）解離與膜脂質流動性改變。輕度損傷修復後水泡會消失。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "anaerobic glycolysis",
-          "correct": "厭氧醣解"
-        }
-      ]
+      "level": "checked"
     },
     "78": {
       "text": "**答案：A**\n\n**關鍵觀念**\n丙型干擾素釋放試驗（interferon-gamma release assay）利用結核分枝桿菌（Mycobacterium tuberculosis）特異性抗原刺激外周血。活化後的記憶T淋巴細胞（memory T lymphocyte）會分泌大量丙型干擾素（interferon-gamma）。此反應屬於第四型過敏反應（type IV hypersensitivity）的細胞免疫機轉。檢測該細胞激素濃度即可判斷潛伏感染。\n\n**選項解析**\n- (A) 正確。T淋巴細胞（T lymphocyte）接受抗原呈遞細胞（antigen-presenting cell）活化後，會大量分泌丙型干擾素。此為該檢驗的核心原理。\n- (B) 錯誤。B淋巴細胞（B lymphocyte）主要負責體液免疫。活化後會分化為漿細胞（plasma cell）。它們不會分泌丙型干擾素。\n- (C) 錯誤。單核球（monocyte）進入組織後會分化為巨噬細胞（macrophage）。它們主要負責吞噬作用與抗原呈遞。其活化後主要分泌腫瘤壞死因子（tumor necrosis factor）與白介素（interleukin）。\n- (D) 錯誤。嗜中性白血球（neutrophil）主要負責急性發炎反應。它們透過吞噬作用清除病原。它們不參與特異性細胞免疫。",
@@ -363,13 +354,7 @@
     },
     "82": {
       "text": "**答案：A**\n\n**關鍵觀念**\n心臟猝死（Sudden cardiac death）指自然且不可預期的突然死亡。此類死亡多由致命性心律不整（Fatal arrhythmia）引發。冠狀動脈疾病（Coronary artery disease）是造成心臟猝死最常見的原因。患者常因冠狀動脈粥狀硬化（Atherosclerosis）引發急性心肌梗塞（Acute myocardial infarction）。\n\n**選項解析**\n- (A) 冠狀動脈疾病為正確答案。抽菸與代謝性疾病（Metabolic disease）會損傷血管內皮（Vascular endothelium）。這會促使血栓（Thrombus）形成。法醫解剖最常發現此病變。\n- (B) 心室壁破裂（Ventricular wall rupture）屬急性心肌梗塞併發症。此併發症多發生於發病後數天。它不會在半小時內致死。\n- (C) 心肌炎（Myocarditis）多由病毒感染（Viral infection）引起。此病較常見於年輕人。它非老年人猝死主因。\n- (D) 肺動脈高壓（Pulmonary hypertension）主要影響右心室（Right ventricle）。此病會導致慢性心衰竭（Chronic heart failure）。它極少引發心臟驟停（Cardiac arrest）。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Cardiac arrest",
-          "correct": "心跳停止"
-        }
-      ]
+      "level": "checked"
     },
     "83": {
       "text": "**答案：D**\n\n**關鍵觀念**\n細動脈玻璃樣增厚（Hyaline arteriolosclerosis）主要因長期血壓升高或血糖異常引起。內皮細胞（Endothelial cells）受損會導致血漿蛋白（Plasma proteins）滲漏至血管壁。基底膜（Basement membrane）增生與細胞外基質（Extracellular matrix）沉積會使管壁增厚。此病變常見於良性高血壓（Benign hypertension）與糖尿病（Diabetes mellitus）患者。\n\n**選項解析**\n- (A) 老年人常伴隨血管老化與輕度高血壓（Hypertension）。血管壁會自然出現玻璃樣變性。此選項符合常見情形。\n- (B) 長期高血壓（Chronic hypertension）會持續增加血管內壓。內皮細胞受損後會引發玻璃樣沉積。此為典型致病原因。\n- (C) 糖尿病會造成非酵素性糖基化反應（Non-enzymatic glycation）。血管基底膜增厚並促進玻璃樣物質堆積。此選項亦屬常見。\n- (D) 腎上腺嗜鉻細胞瘤（Pheochromocytoma）會分泌大量兒茶酚胺（Catecholamines）。患者多呈現惡性高血壓（Malignant hypertension）。其特徵性病變為纖維蛋白樣壞死（Fibrinoid necrosis）而非玻璃樣增厚。故為最不常見選項。",
@@ -401,13 +386,7 @@
     },
     "90": {
       "text": "**答案：C**\n\n**關鍵觀念**\n遺傳性血鐵沉著症（hereditary hemochromatosis）為常染色體隱性遺傳疾病。患者腸道鐵吸收異常增加。過量鐵質會沉積於實質器官。長期沉積會造成細胞毒性與器官衰竭。臨床症狀多於中年後才出現。\n\n**選項解析**\n- (A) 正確。鐵質大量沉積於肝臟（liver）會誘發纖維化。病程進展可導致肝硬化（cirrhosis）。肝硬化會顯著增加肝細胞癌（hepatocellular carcinoma）的發生率。\n- (B) 正確。鐵質沉積於胰臟（pancreas）會破壞島細胞（islet cells）。此病變會引發糖尿病（diabetes mellitus）。鐵質沉積於心肌（myocardium）則會導致擴張型心肌病變（dilated cardiomyopathy）。\n- (C) 錯誤。此疾病發病年齡較晚。典型症狀多於四十至六十歲之間顯現。兒童時期發病極為罕見。\n- (D) 正確。最常見的致病基因為HFE基因（HFE gene）。其中C282Y突變（C282Y mutation）佔絕大多數病例。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "islet cells",
-          "correct": "胰島細胞"
-        }
-      ]
+      "level": "checked"
     },
     "91": {
       "text": "**答案：A**\n\n**關鍵觀念**\n本題考查原發性膽汁肝硬化（Primary biliary cholangitis）的病理特徵。此病為自體免疫疾病，主要破壞肝內小膽管。典型病理變化為非化膿性破壞性膽管炎與肉芽腫形成。洋蔥皮樣纖維化（onion-skin fibrosis）並非此病特徵。\n\n**選項解析**\n- (A) 錯誤。洋蔥皮樣纖維化是原發性硬化性膽管炎（Primary sclerosing cholangitis）的特徵。本病實際病理特徵為膽管周圍肉芽腫。\n- (B) 正確。病理切片可見膽小管增生（ductular reaction）與膽管消失（loss of small bile ducts）。\n- (C) 正確。此病好發於中年婦女，女性患者遠多於男性。\n- (D) 正確。常合併其他自體免疫疾病，如乾燥症（Sjögren syndrome）、甲狀腺炎（thyroiditis）及硬皮病（scleroderma）。",

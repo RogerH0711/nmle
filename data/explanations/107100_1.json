@@ -63,7 +63,12 @@
     },
     "16": {
       "text": "**答案：A**\n\n**關鍵觀念**\n海馬迴（hippocampus）屬於邊緣系統（limbic system）的核心構造。\n其最主要的傳出纖維（efferent fiber）首先匯集形成穹窿（fimbria）。\n這些纖維隨後共同組成穹束（fornix），主要投射至下視丘（hypothalamus）的乳頭體（mammillary body）。\n此路徑參與記憶處理與情緒調節功能。\n\n**選項解析**\n- (A) 正確。海馬迴的輸出纖維主要透過穹束傳遞訊息至下視丘。\n- (B) 錯誤。胼胝體（corpus callosum）負責連接左右大腦半球（cerebral hemisphere）的新皮質（neocortex），並非海馬系統傳出路徑。\n- (C) 錯誤。終紋（stria terminalis）主要是杏仁核（amygdala）的主要傳出纖維路徑，而非海馬迴。\n- (D) 錯誤。丘腦髓紋（stria medullaris thalami）連接隔區（septal area）與背內側丘腦核（medial dorsal nucleus of thalamus），此為邊緣系統其他部分之連結，與海馬無直接輸出關係。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "fimbria"
+        }
+      ]
     },
     "17": {
       "text": "**答案：A**\n\n**關鍵觀念**\n上頸神經節（superior cervical ganglion）是交感神經幹（sympathetic trunk）最上方的神經節。\n它位於第一、二頸椎（cervical vertebrae）水平高度。\n此處負責支配頭頸部的交感神經功能。\n\n**選項解析**\n- (A) 正確。解剖學定位顯示，上頸神經節確實位於第一、二頸椎橫突前方。\n- (B) 錯誤。第四頸椎高度較低，非此神經節位置。\n- (C) 錯誤。第六頸椎附近常見頸動脈分叉處，與本題無關。\n- (D) 錯誤。第一胸椎（thoracic vertebrae）高度對應的是星狀神經節（stellate ganglion）。\n星狀神經節由下頸神經節（inferior cervical ganglion）與第一胸神經節（first thoracic ganglion）融合而成。",
@@ -267,7 +272,13 @@
     },
     "68": {
       "text": "**答案：C**\n\n**關鍵觀念**\n酮體（ketone body）是肝臟（liver）線粒體（mitochondria）中脂肪酸（fatty acid）氧化產生的代謝產物。\n主要成分包含三種物質。\n它們在飢餓或糖尿病（diabetes mellitus）時，提供能量給腦部（brain）與肌肉（muscle）。\n這三種物質分別是乙醯乙酸（acetoacetate）、β-羥丁酸（β-hydroxybutyrate）與丙酮（acetone）。\n\n**選項解析**\n- (A) 此選項錯誤，因為α-酮戊二酸（α-ketoglutarate）是三羧酸循環的中間產物，並非酮體成分。\n- (B) 此選項錯誤，同樣包含了不屬於酮體的α-酮戊二酸（α-ketoglutarate）。\n- (C) 此選項正確，乙醯乙酸、β-羥丁酸（β-hydroxybutyrate）與丙酮均為酮體的主要構成物質。\n- (D) 此選項錯誤，遺漏了主要的酮體成分乙醯乙酸與β-羥丁酸（β-hydroxybutyrate），且包含了不相關的α-酮戊二酸（α-ketoglutarate）。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "mitochondria",
+          "correct": "粒線體"
+        }
+      ]
     },
     "69": {
       "text": "**答案：C**\n\n**關鍵觀念**\n維生素 D₃（Vitamin D₃）在體內需經兩次羥化作用才能活化。第一次羥化發生在肝臟（liver），生成 25-羥基膽鈣醇（25-hydroxycholecalciferol）。第二次羥化發生在腎臟（kidney），生成活性形式 1,25-二羥基膽鈣醇（1,25-dihydroxycholecalciferol）。此過程受副甲狀腺素（parathyroid hormone）調節。\n\n**選項解析**\n- (A) 皮膚（skin）負責將 7-脫氫膽固醇（7-dehydrocholesterol）在紫外線照射下轉為維生素 D₃（Vitamin D₃）。\n- (B) 腎臟含有 1-α-羥化酵素（1-alpha-hydroxylase），負責將 25-羥基膽鈣醇（25-hydroxycholecalciferol）轉為活性形式。\n- (C) 肝臟含有 25-羥化酵素（25-hydroxylase），負責將維生素 D₃（Vitamin D₃）羥化為 25-羥基膽鈣醇（25-hydroxycholecalciferol）。\n- (D) 副甲狀腺（parathyroid gland）主要分泌副甲狀腺素，不參與此代謝步驟。",
@@ -391,7 +402,13 @@
     },
     "100": {
       "text": "**答案：（D）**\n\n**關鍵觀念**\n基因選殖載體 (cloning vector) 的選擇取決於插入片段的大小。質體 (plasmid) 通常只能攜帶小於十個千鹼基對的 DNA (Deoxyribonucleic acid)。酵母人工染色體 (Yeast artificial chromosome, YAC) 則模擬真核生物染色體結構。YAC 結構包含著絲點 (Centromere) 與端粒序列 (Telomere sequence)。它能穩定維持較大的外源基因片段。\n\n**選項解析**\n- (A) 質體在宿主細胞 (host cell) 內的複製速率快，拷貝數多。YAC 的放大效果不如質體顯著。\n- (B) 轉化效率受實驗條件影響大，並非 YAC 相對於質體的明確優勢。\n- (C) 蛋白質合成效率取決於啟動子 (Promoter) 與調控序列 (Regulatory sequence) 的設計。這與載體能否選殖大片段無直接關聯。\n- (D) YAC 可容納一百至一千個千鹼基對的 DNA 片段。此容量遠超過一般質體載體的負荷極限。這是利用 YAC 作為選殖基因載體的主要優點。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Centromere",
+          "correct": "著絲粒"
+        }
+      ]
     }
   }
 }

@@ -161,7 +161,8 @@ test('data/explanations/ 的題號都對得到可出題的題目，詳解寫的�
   for (const f of files) {
     const paper = f.replace(/\.json$/, '')
     assert.ok(papers.has(paper), `${f} 不在 index.json 的考卷裡`)
-    const file = readJson<{ questions: Record<string, { text: string; level: string }> }>(`explanations/${f}`)
+    type Item = { text: string; level: string; terms?: { en: string; correct?: string }[] }
+    const file = readJson<{ questions: Record<string, Item> }>(`explanations/${f}`)
     for (const [num, e] of Object.entries(file.questions)) {
       assert.match(num, /^[1-9]\d*$/, `${f} 的題號 ${num}`)
       const q: Question | undefined = byId.get(`${paper}_${num.padStart(3, '0')}`)
@@ -169,6 +170,12 @@ test('data/explanations/ 的題號都對得到可出題的題目，詳解寫的�
       assert.ok(q.valid, `${q.id} 沒出題卻有詳解`)
       assert.ok(levels.has(e.level), `${q.id} 詳解的分級 ${e.level}`)
       assert.ok(e.text.trim().length > 0, `${q.id} 詳解是空的`)
+      // 名詞提示：「名詞可能有誤」一定有提示、「已比對」一定沒有；同一題同一個英文只列一次（畫面上拿 en 當 key）
+      const terms = e.terms ?? []
+      if (e.level === 'terms') assert.ok(terms.length > 0, `${q.id} 標成名詞可能有誤，卻沒有列出名詞`)
+      if (e.level === 'checked') assert.equal(terms.length, 0, `${q.id} 標成已比對，卻有名詞提示`)
+      assert.equal(new Set(terms.map((t) => t.en.toLowerCase())).size, terms.length, `${q.id} 的名詞提示重複`)
+      for (const t of terms) assert.ok(t.en && t.correct !== '', `${q.id} 的名詞提示有空的欄位`)
       // 第一行是「**答案：D**」或「**答案：（D）**」，一題多解會列好幾個
       const head = /^\*\*答案：([^*\n]+)\*\*/.exec(e.text)
       assert.ok(head, `${q.id} 詳解沒有答案那行`)

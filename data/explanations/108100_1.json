@@ -47,7 +47,17 @@
     },
     "12": {
       "text": "**答案：B**\n\n**關鍵觀念**\n脊髓白質（spinal cord white matter）分為前、外、後三束。\n外側束（lateral funiculus）位於脊髓白質外側，介於前束與後束之間。\n此區域包含下行運動徑路與上行感覺徑路。\n其中最重要的下行運動徑路為外側皮質脊髓徑（lateral corticospinal tract），負責肢體精細動作。\n\n**選項解析**\n- (A) 背柱內側蹄系（dorsal column-medial lemniscus system）位於後束（posterior funiculus），負責觸覺與本體感覺傳導。\n- (B) 外側皮質脊髓徑位於外側束，控制肢體遠端肌肉（muscle）的隨意運動。\n- (C) 前庭脊髓徑（vestibulospinal tract）主要位於前束（anterior funiculus），參與姿勢平衡與肌張力調節。\n- (D) 四疊體脊髓徑（tectospinal tract）位於前束，負責頭部對視覺與聽覺刺激的反射手動反應。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "posterior funiculus",
+          "correct": "後索"
+        },
+        {
+          "en": "anterior funiculus",
+          "correct": "前索"
+        }
+      ]
     },
     "13": {
       "text": "**答案：C**\n\n**關鍵觀念**\n人體感覺傳導徑路分為不同系統以處理特定訊息。精細觸覺、震動覺與本體感覺主要由背柱內側蹄系（dorsal column-medial lemniscus system）負責。此徑路包含第一級神經元（neuron）胞體位於脊神經節（dorsal root ganglion）。第二級神經元在延髓（medulla oblongata）的薄束核（gracile nucleus）與楔束核（cuneate nucleus）換元。訊號在此處交叉至對側後上行，經丘腦腹外側核（ventral posterolateral nucleus）傳至大腦皮質（cerebral cortex）。\n\n**選項解析**\n- (A) 脊髓網狀徑（spinoreticular tract）主要參與痛覺傳導與意識清醒度調節，非精細觸覺主徑路。\n- (B) 背側脊髓小腦徑（dorsal spinocerebellar tract）負責將下肢本體感覺傳送至小腦（cerebellum），屬於不自主運動協調。\n- (C) 背柱內側蹄系確實傳導軀幹與四肢的精細觸覺、震動覺及位置覺。\n- (D) 前外側系統（anterolateral system）主要負責痛覺、溫度覺與粗略觸覺的傳導，其神經元在脊髓（spinal cord）內交叉。",
@@ -115,7 +125,13 @@
     },
     "29": {
       "text": "**答案：A**\n\n**關鍵觀念**\n大腿內側肌群（medial compartment of thigh）負責下肢內收。此區肌肉由閉孔神經（obturator nerve）支配。內收長肌（adductor longus）與股薄肌（gracilis）均位於此區域。因此兩者接受相同的神經來源。\n\n**選項解析**\n- (A) 正確。股薄肌位於大腿內側，由閉孔神經支配。這與內收長肌的神經支配一致。\n- (B) 錯誤。股方肌（quadratus femoris）位於臀部深層，屬外旋肌群。其接受坐骨神經（sciatic nerve）分支支配，非閉孔神經。\n- (C) 錯誤。恥骨肌（pectineus muscle）主要接受股神經（femoral nerve）支配。雖偶有閉孔神經參與，但非主要共同點。\n- (D) 錯誤。閉孔內肌（obturator internus）位於骨盆內側。其由閉孔內肌神經（nerve to obturator internus）支配。源自骶叢（sacral plexus）。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "sacral plexus",
+          "correct": "薦神經叢"
+        }
+      ]
     },
     "30": {
       "text": "**答案：B**\n\n**關鍵觀念**\n腕隧道（carpal tunnel）是由腕骨（carpal bones）與屈肌支持帶（flexor retinaculum）構成的通道。此處通過多條屈肌腱（flexor tendons）與正中神經（median nerve）。當發生腕隧道症候群（carpal tunnel syndrome）時，這些結構會因腫脹而受壓迫。拇指的屈拇指長肌（flexor pollicis longus）肌腱即穿行於此隧道內。因此最易受損。\n\n**選項解析**\n- (A) 伸拇指長肌（extensor pollicis longus）位於手腕背側，不經過腕隧道。\n- (B) 屈拇指長肌肌腱確實穿過腕隧道，與正中神經一同受壓。\n- (C) 外展拇指長肌（abductor pollicis longus）位於橈側，從伸肌支持帶（extensor retinaculum）下方通過，不進入腕隧道。\n- (D) 內收拇指肌（adductor pollicis）為手部內在肌，其肌腹位於手掌深層，非經腕隧道的肌腱。",
@@ -143,7 +159,12 @@
     },
     "36": {
       "text": "**答案：（B）**\n\n**關鍵觀念**\n胚胎發育時，玻璃體血管（hyaloid vessels）系統會逐漸退化。視網膜中央動脈和靜脈（central artery and vein of retina）源自中胚層（mesoderm）血管侵入視柄（optic stalk）。\n\n**選項解析**\n- (A) 眼裂（optic fissure）位於眼杯（optic cup）腹側，並沿著視柄發育，此敘述正確。\n- (B) 視網膜中央動脈和靜脈源自中胚層血管侵入視柄，而非玻璃體血管的衍生物。玻璃體血管主要退化形成維氏管（Cloquet canal），不直接成為永久血管，故此敘述錯誤。\n- (C) 視網膜色素上皮（retinal pigment epithelium）源自眼杯外層，內層則發育為神經視網膜（neural retina），此敘述正確。\n- (D) 視神經（optic nerve）主要由視網膜神經節細胞軸突（axons of ganglion cells）組成，向後延伸至腦部，此敘述正確。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Cloquet canal"
+        }
+      ]
     },
     "37": {
       "text": "**答案：B**\n\n**關鍵觀念**\n平滑肌細胞（smooth muscle cell）屬於單核細胞，其細胞表面覆蓋一層基底膜（basement membrane）結構。這層結構在組織學上被稱為外板（external lamina），提供機械支撐並分隔鄰近細胞。此特徵有助於維持組織完整性與物質交換調節。\n\n**選項解析**\n- (A) 緻密體（dense body）主要供肌動蛋白絲（actin filament）附著，而非肌球蛋白絲（myosin filament）。肌球蛋白絲位於細胞質（cytoplasm）內，透過橫橋（cross-bridge）與緻密體間接作用產生收縮力。\n- (B) 平滑肌細胞周圍確實包圍有外板，這是基底膜的一種形式，提供結構支撐並分隔細胞。此敘述符合組織學事實，故為正確選項。\n- (C) 平滑肌細胞缺乏 T 小管（T tubule）系統，鈣離子（calcium ion）主要透過穴狀凹（caveolae）或細胞外液進入細胞質參與調控。\n- (D) 細胞之間主要藉由縫隙連接（gap junction）傳遞電訊號以協調收縮，橋粒（desmosome）雖存在但非主要功能連接方式。",
@@ -191,11 +212,22 @@
     },
     "48": {
       "text": "**答案：B**\n\n**關鍵觀念**\n神經膠質細胞（neuroglia）提供神經元（neuron）支持與保護。星狀膠質細胞（astrocyte）主要負責維持內環境穩定性。形成髓鞘（myelin）的功能則屬於少突膠質細胞（oligodendrocyte）。\n\n**選項解析**\n- (A) 星狀膠質細胞的腳突包圍腦部血管，參與血腦障壁（blood-brain barrier）的形成。此為正確功能。\n- (B) 在中樞神經系統中，髓鞘是由少突膠質細胞形成。周邊神經系統則由施旺細胞（Schwann cell）負責。星狀膠質細胞不具此功能，故選 B。\n- (C) 星狀膠質細胞可攝取細胞外過多的鉀離子（potassium ion），調節離子濃度以維持神經傳導穩定性。此為正確功能。\n- (D) 星狀膠質細胞儲存糖原（glycogen）並透過乳酸穿梭協助提供葡萄糖（glucose）給神經元。此為正確功能。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "glycogen",
+          "correct": "肝醣"
+        }
+      ]
     },
     "49": {
       "text": "**答案：D**\n\n**關鍵觀念**\n瞳孔對光反射（pupillary light reflex）的傳入路徑由視神經（optic nerve）負責。中腦（midbrain）內的視丘前核（pretectal nucleus）與動眼神經副核（Edinger-Westphal nucleus）為反射弧的中樞部分。副交感神經纖維經動眼神經（oculomotor nerve）傳至睫狀神經節（ciliary ganglion）。最終支配瞳孔括約肌（sphincter pupillae muscle）收縮使瞳孔變小。三叉神經（trigeminal nerve）主要參與角膜反射，不參與此路徑。此反射涉及視覺訊號轉為自主神經反應，與感覺傳入及運動控制有關。\n\n**選項解析**\n- (A) midbrain：中腦包含視丘前核與動眼神經副核，為反射弧中樞，故參與。\n- (B) ciliary ganglion：睫狀神經節為副交感神經節，在此處進行突觸傳遞，故參與。\n- (C) Edinger-Westphal nucleus：動眼神經副核，發出節前纖維控制瞳孔收縮，故參與。\n- (D) trigeminal nerve：三叉神經主要負責面部感覺與咀嚼肌運動，不參與瞳孔對光反射路徑。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "pretectal nucleus"
+        }
+      ]
     },
     "50": {
       "text": "**答案：A**\n\n**關鍵觀念**\n腦神經（cranial nerves）依功能分類可分為感覺、運動或混合神經（mixed nerves）。\n感覺纖維（sensory fibers）負責將外周感知訊號傳導至中樞神經系統（central nervous system）。\n第 II 腦神經（optic nerve）屬於特殊感覺神經，僅傳遞視覺訊息不含運動成分。\n其餘選項皆為混合神經，同時包含感覺與運動功能。\n\n**選項解析**\n- (A) 第 II 腦神經只傳遞視網膜（retina）的視覺訊號，不含運動纖維（motor fibers）。\n- (B) 第 V 腦神經（trigeminal nerve）為混合神經，含三叉神經節（trigeminal ganglion）的感覺與咀嚼肌（muscles of mastication）運動纖維。\n- (C) 第 VII 腦神經（facial nerve）亦為混合神經，支配面部表情肌（facial muscles）並傳遞舌前三分之二味蕾（taste buds）訊號。\n- (D) 第 X 腦神經（vagus nerve）是混合神經，廣泛支配胸腹腔內臟器官（viscera）與喉部肌肉（laryngeal muscles）。",
@@ -251,11 +283,21 @@
     },
     "63": {
       "text": "**答案：（D）**\n\n**關鍵觀念**\n排便反射 (Defecation reflex) 主要依賴副交感神經系統 (Parasympathetic nervous system) 啟動。此過程涉及直腸平滑肌 (Rectal smooth muscle) 收縮。\n副交感神經節後纖維釋放乙醯膽鹼 (Acetylcholine)。它調節腸道運動與內肛括約肌 (Internal anal sphincter) 功能。\n此反射路徑源自骶髓 (Sacral cord)。而非腰椎或外周交感神經系統 (Sympathetic nervous system)。\n\n**選項解析**\n- (A) 直腸壓力感覺受器主要將訊號傳至脊髓 (Spinal cord)。而非僅限於黏膜下神經叢 (Submucosal plexus)。\n- (B) 排便反射由副交感神經主導，腰椎神經 (Lumbar nerves) 釋放的是去甲腎上腺素 (Norepinephrine) 而非乙醯膽鹼。\n- (C) 外肛括約肌 (External anal sphincter) 為骨骼肌 (Skeletal muscle)，受陰部神經 (Pudendal nerve) 控制，不受腸神經 (Enteric nervous system) 直接調節。\n- (D) 內肛括約肌受副交感神經支配，其反射路徑涉及乙醯膽鹼的釋放與作用。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Sacral cord"
+        }
+      ]
     },
     "64": {
       "text": "**答案：D**\n\n**關鍵觀念**\n胰臟分泌的消化酵素（enzymes）多為無活性的前驅物（zymogen）。\n胰蛋白酶（trypsin）是啟動這些酵素活化階段的關鍵酵素。\n它會切割特定蛋白質（protein）鍵結，將其他前驅物轉為活性形式。\n此過程發生在小腸（small intestine）內，由腸激酶（enterokinase）先活化胰蛋白酶原（trypsinogen）。\n\n**選項解析**\n- (A) 膽汁輔因子（colipase）的前驅物（procolipase）會被胰蛋白酶切割活化。這有助於脂肪酶（lipase）結合於脂滴表面，促進脂肪消化。\n- (B) 羧基肽酵素 B（carboxypeptidase B）以無活性前驅物形式分泌。胰蛋白酶會將其轉為活性酵素，參與蛋白質分解。\n- (C) 彈性蛋白酵素（elastase）也是由胰蛋白酶活化。它負責分解彈性纖維與特定蛋白質結構，協助消化過程。\n- (D) 脫氧核糖核酸酶（deoxyribonuclease）通常以活性形式分泌，或活化機轉不依賴胰蛋白酶。因此本題選 D。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "colipase"
+        }
+      ]
     },
     "65": {
       "text": "**答案：C**\n\n**關鍵觀念**\n腎臟（kidney）逆流機制（countercurrent mechanism）主要建立髓質（medulla）滲透壓梯度（osmotic gradient）。亨氏管（loop of Henle）上升段粗枝（thick ascending limb）主動將離子移出，而非分泌至管腔。直管（vasa recta）透過逆流交換（countercurrent exchange）防止梯度被血流沖散。\n\n**選項解析**\n- (A) 此機制確實為了形成並維持腎臟髓質垂直性的滲透壓梯度。這是尿液濃縮的必要條件。\n- (B) 亨氏管上升段粗枝的鈉-鉀腺苷三磷酸酶（Na⁺-K⁺ATPase）提供所需能量。此酵素位於基底側細胞膜，驅動離子逆濃度梯度移動。\n- (C) 亨氏管上升段粗枝利用鈉-氯協同運輸蛋白（Na⁺-Cl⁻ cotransporter）將離子移出至間質（interstitium），而非分泌至腎小管管腔（renal tubule lumen）。此處為重吸收作用，故敘述錯誤。\n- (D) 直管利用逆流交換的作用維持腎臟髓質垂直性的滲透壓梯度。避免溶質被血流帶走，維持高滲透壓環境。",
@@ -343,7 +385,13 @@
     },
     "86": {
       "text": "**答案：（D）**\n\n**關鍵觀念**\n胰島素（insulin）是體內主要的合成代謝激素，促進葡萄糖進入細胞（cell）內利用。它與升糖激素如胰高血糖素（glucagon）作用相反。此激素主要針對肝臟（liver）、骨骼肌（skeletal muscle）和脂肪組織（adipose tissue）發揮生理功能。其核心在於降低血液中的葡萄糖濃度。\n\n**選項解析**\n- (A) 錯誤。胰島素降低細胞內環磷酸腺苷（cAMP）濃度，而非抑制磷酸二酯酶（phosphodiesterase）。升糖激素通常透過增加 cAMP 來調節代謝途徑。\n- (B) 錯誤。胰島素增加肝臟之果糖 -2,6-二磷酸（fructose-2,6-bisphosphate）濃度。此分子（molecule）活化磷酸果糖激酶 -1（PFK-1），促進糖解作用（glycolysis）進行。\n- (C) 錯誤。胰島素刺激肝臟之糖解作用，而非抑制。它促進葡萄糖代謝為能量或轉化為脂肪儲存。\n- (D) 正確。胰島素刺激骨骼肌細胞攝取葡萄糖，透過轉位葡萄糖轉運蛋白（GLUT4）。這是降血糖的主要機制之一，需依賴受體結合後發生。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "glucagon",
+          "correct": "升糖素"
+        }
+      ]
     },
     "87": {
       "text": "**答案：B**\n\n**關鍵觀念**\n紅血球（red blood cell）內的醣解作用（glycolysis）會產生 2,3-二磷酸甘油酸（2,3-bisphosphoglycerate）。此分子能與去氧血紅蛋白（deoxyhemoglobin）結合。它穩定其低親和力構型（conformation）。這使得氧分子（oxygen）容易從血紅蛋白（hemoglobin）釋放至組織中。\n\n**選項解析**\n- (A) 1,3-二磷酸甘油酸（1,3-bisphosphoglycerate）是醣解作用中的中間產物。它會轉變成 2,3-二磷酸甘油酸。但本身不直接調節血紅蛋白。\n- (B) 2,3-二磷酸甘油酸能結合於血紅蛋白中央腔隙。它降低氧分子親和力。這促進氧氣釋放。\n- (C) 果糖 1,6-二磷酸（fructose 1,6-bisphosphate）是醣解作用的調控點產物。它主要活化磷酸果糖激酶（phosphofructokinase）。不影響血紅蛋白。\n- (D) 果糖 2,6-二磷酸（fructose 2,6-bisphosphate）調節肝臟酵素（enzyme）活性。它控制醣解作用與糖質新生（gluconeogenesis）。與氧氣運輸無關。",
@@ -399,7 +447,12 @@
     },
     "100": {
       "text": "**答案：D**\n\n**關鍵觀念**\n限制性片段長度多型性（Restriction fragment length polymorphism）分析是利用限制性內切酵素（restriction enzyme）切割基因組 DNA（genomic DNA）的長度多型性。此技術依賴特定核苷酸序列變異導致酶切位點改變，進而產生不同長度的片段。建立互補脫氧核醣核酸（cDNA）library 是基於成熟信使核糖核酸（mRNA）經逆轉錄製成互補脫氧核醣核酸，不涉及基因組限制性內切酵素切割。\n\n**選項解析**\n- (A) DNA 指紋鑑定利用 RFLP 分析重複序列長度差異，可用於個體識別，適合此技術。\n- (B) 疾病基因之定位常透過連鎖分析（linkage analysis），利用 RFLP 作為分子（molecule）標記追蹤致病基因位置，適合此技術。\n- (C) 可能遺傳缺陷的產前篩選可檢測特定突變是否改變限制性內切酵素切割位點，適合此技術。\n- (D) 建立 cDNA library 是將細胞（cell）內的信使核糖核酸逆轉錄為 DNA，不含基因組中的非編碼區與限制酶切位點多型性資訊，不適合 RFLP 分析。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "cDNA"
+        }
+      ]
     }
   }
 }

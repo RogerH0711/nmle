@@ -3,7 +3,12 @@
   "questions": {
     "1": {
       "text": "**答案：C**\n\n**關鍵觀念**\n外側注視（lateral gaze）啟動依賴腦幹中樞。中線旁橋腦網狀結構（paramedian pontine reticular formation）接收皮質指令。該結構興奮同側外旋神經核（abducens nucleus）。其運動神經元支配同側外直肌（lateral rectus muscle）。互換神經元（internuclear neuron）經內側縱束（medial longitudinal fasciculus）連接對側動眼神經核（oculomotor nucleus）。此路徑確保雙眼同步轉動。\n\n**選項解析**\n- (A) 動眼神經核支配內直肌（medial rectus muscle）。它執行指令，非啟動中樞。\n- (B) 外旋神經核驅動眼球外轉。它需接受上游指令。\n- (C) 中線旁橋腦網狀結構為水平注視啟動中樞。它整合指令並同步活化雙側神經元。\n- (D) E-W神經核（Edinger-Westphal nucleus）屬副交感神經核（parasympathetic nucleus）。它調節瞳孔（pupil）與晶狀體（lens），與眼球轉動無關。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "internuclear neuron"
+        }
+      ]
     },
     "2": {
       "text": "**答案：A**\n\n**關鍵觀念**\n基底核（basal ganglia）包含多個深部灰質核團。紋狀體（striatum）是基底核的主要輸入結構。紋狀體由尾核（caudate nucleus）與殼核（putamen）組成。這兩者神經組織結構相似，且均接受大腦皮質（cerebral cortex）的神經支配。\n\n**選項解析**\n- (A) 尾核與殼核神經組織相似，兩者合併構成紋狀體，符合題意。\n- (B) 蒼白球（globus pallidus）屬於舊紋狀體（paleostriatum），神經組織與尾核不同。\n- (C) 殼核屬於新紋狀體（neostriatum），蒼白球神經組織與之不同。\n- (D) 豆狀核（lentiform nucleus）由殼核與蒼白球組成，兩者神經組織並不相同。",
@@ -21,10 +26,6 @@
       "text": "**答案：B**\n\n**關鍵觀念**\n丘腦（thalamus）為感覺傳導中繼站。各核群處理特定訊號。嗅覺（olfaction）路徑獨特，主要繞過丘腦直達皮質。前核（anterior nucleus）主要參與邊緣系統（limbic system）迴路。\n\n**選項解析**\n- (A) 外膝狀體（lateral geniculate body）接收視神經（optic nerve）訊號，投射至視皮質（visual cortex）。此敘述正確。\n- (B) 前核主司記憶與情緒調節。嗅覺訊號主要投射至嗅球（olfactory bulb）與嗅皮質（olfactory cortex）。此敘述錯誤。\n- (C) 腹外側核（ventrolateral nucleus）接收小腦（cerebellum）訊號，參與錐體外運動系統（extrapyramidal system）協調。此敘述正確。\n- (D) 腹後外側核（ventral posterolateral nucleus）接收脊髓丘腦束（spinothalamic tract）與內側丘腦束（medial lemniscus）訊號，負責體感覺（somatic sensation）。此敘述正確。",
       "level": "terms",
       "terms": [
-        {
-          "en": "spinothalamic tract",
-          "correct": "脊髓丘腦徑"
-        },
         {
           "en": "medial lemniscus",
           "correct": "內側蹄系"
@@ -59,13 +60,7 @@
     },
     "11": {
       "text": "**答案：C**\n\n**關鍵觀念**\n第七對腦神經（Facial nerve）主要負責臉部表情肌（Facial expression muscles）運動與部分副交感神經（Parasympathetic nerve）支配。其副交感纖維經顳下神經節（Submandibular ganglion）與蝶腭神經節（Pterygopalatine ganglion）轉接。這些纖維主要調節唾液腺（Salivary glands）與鼻黏膜（Nasal mucosa）腺體的分泌。臉部汗腺（Sweat gland）分泌則由交感神經（Sympathetic nerve）控制。\n\n**選項解析**\n- (A) 正確。該神經副交感纖維支配唾液腺，促進口水分泌。\n- (B) 正確。該神經副交感纖維經蝶腭神經節轉接，調節鼻黏膜腺體分泌。\n- (C) 錯誤。臉部汗腺分泌受交感神經支配，與第七對腦神經無關。\n- (D) 正確。該神經運動纖維支配頰肌（Buccinator muscle），負責咀嚼時維持食物位置。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Pterygopalatine ganglion",
-          "correct": "翼腭神經節"
-        }
-      ]
+      "level": "checked"
     },
     "12": {
       "text": "**答案：C**\n\n**關鍵觀念**\n咽縮肌（pharyngeal constrictor muscles）負責吞咽動作。這三塊肌肉皆由迷走神經（vagus nerve）支配。迷走神經分支會匯聚成咽叢（pharyngeal plexus）。咽叢發出運動纖維至各咽縮肌。此為頭頸部神經支配的重要考點。\n\n**選項解析**\n- (A) 舌咽神經（glossopharyngeal nerve）主要負責咽部感覺。它僅支配莖突咽肌（stylopharyngeus muscle）。因此本選項錯誤。\n- (B) 三叉神經（trigeminal nerve）主要支配咀嚼肌群（masticatory muscles）。它不參與咽部肌肉的運動支配。因此本選項錯誤。\n- (C) 迷走神經透過咽叢提供運動支配。它同時控制上、中、下咽縮肌。因此本選項正確。\n- (D) 舌下神經（hypoglossal nerve）專司舌肌（tongue muscles）的運動。它與咽縮肌無關。因此本選項錯誤。",
@@ -81,13 +76,7 @@
     },
     "15": {
       "text": "**答案：C**\n\n**關鍵觀念**\n心臟基部（base of the heart）主要由左心房（left atrium）構成。左心房接收四條肺靜脈（pulmonary veins）。左心房位於胸腔內最靠後的位置。其正後方緊鄰食道（esophagus）。\n\n**選項解析**\n- (A) 氣管（trachea）位於上縱隔腔（superior mediastinum）。其位置偏前且偏右。氣管分叉處約平對胸骨角（sternal angle）。氣管不直接貼附左心房後方。\n- (B) 降主動脈（descending aorta）位於後縱隔腔（posterior mediastinum）。其位置偏左且緊貼胸椎（thoracic vertebrae）。降主動脈與左心房後方無直接相鄰關係。\n- (C) 食道穿行於後縱隔腔。食道正前方緊貼左心房後壁。此為正確選項。\n- (D) 右主支氣管（right main bronchus）由氣管分叉而來。其位置偏右且管徑較寬。右主支氣管不位於左心房正後方。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "superior mediastinum",
-          "correct": "上縱膈"
-        }
-      ]
+      "level": "checked"
     },
     "16": {
       "text": "**答案：A**\n\n**關鍵觀念**\n肺動脈幹（pulmonary trunk）自右心室（right ventricle）發出後向上行走。其分支位置與胸骨角（sternal angle）高度一致。該解剖標誌對應第四胸椎（fourth thoracic vertebra）與第五胸椎（fifth thoracic vertebra）之間。此高度為縱隔（mediastinum）內大血管的重要分界參考點。\n\n**選項解析**\n- (A) 正確。肺動脈幹於第四胸椎至第五胸椎高度分支。此位置與胸骨角平齊。\n- (B) 錯誤。第六胸椎（sixth thoracic vertebra）至第七胸椎（seventh thoracic vertebra）高度過低。該區域主要為降主動脈（descending aorta）經過。\n- (C) 錯誤。第一胸椎（first thoracic vertebra）至第二胸椎（second thoracic vertebra）高度過高。該區域位於頸根（root of neck）附近。\n- (D) 錯誤。第二胸椎至第三胸椎（third thoracic vertebra）高度仍偏高。肺動脈幹尚未到達分支平面。",
@@ -166,10 +155,6 @@
       "level": "terms",
       "terms": [
         {
-          "en": "Ligamentum teres hepatis",
-          "correct": "肝圓韌帶"
-        },
-        {
           "en": "Ductus venosus",
           "correct": "靜脈導管"
         }
@@ -229,13 +214,7 @@
     },
     "48": {
       "text": "**答案：C**\n\n**關鍵觀念**\nHorner 症候群（Horner syndrome）源於臉部交感神經（sympathetic nerve）中斷。交感神經負責支配瞳孔開大肌（pupillary dilator muscle）、上瞼平滑肌（Müller muscle）與汗腺（sweat gland）。神經受損會導致瞳孔縮小（miosis）、輕度眼皮下垂（ptosis）與局部排汗減少（anhidrosis）。\n\n**選項解析**\n- (A) 交感神經中斷會使汗腺失去興奮訊號，因此額頭排汗減少符合臨床表現。\n- (B) 上瞼平滑肌受交感神經支配，受損後收縮力下降，會造成輕度眼皮下垂。\n- (C) 交感神經負責瞳孔開大，受損後瞳孔開大肌無法收縮，瞳孔會呈現縮小而非放大，故本選項最不可能出現。\n- (D) 因眼皮下垂與眼部肌肉張力改變，患者外觀常呈現眼球下陷（enophthalmos）的假性現象。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "anhidrosis",
-          "correct": "無汗症"
-        }
-      ]
+      "level": "checked"
     },
     "49": {
       "text": "**答案：B**\n\n**關鍵觀念**\n大腦皮質（cerebral cortex）功能具有半球特化現象。多數人的語言優勢腦半球（language dominant hemisphere）位於左側。右腦半球（right cerebral hemisphere）則專司空間認知與人臉辨識（face recognition）。兩側半球功能互補，共同維持複雜認知運作。\n\n**選項解析**\n- (A) 錯誤。多數人的語言優勢腦半球位於左側，而非右側。\n- (B) 正確。語言功能多由左側主導。人臉辨識與負向表情辨識（negative emotion recognition）則主要由右側負責。兩者確實位於不同半球。\n- (C) 錯誤。左側擅長處理時間序列與語法結構。右側才負責視空間化表徵（visuospatial representation）。選項描述顛倒。\n- (D) 錯誤。韋尼克氏失語症（Wernicke's aphasia）是韋尼克氏區（Wernicke's area）受損所致。患者語言理解（language comprehension）能力嚴重受損。語言製造（language production）則流暢但缺乏意義。",
@@ -267,13 +246,7 @@
     },
     "56": {
       "text": "**答案：D**\n\n**關鍵觀念**\n自發性去極化（spontaneous depolarization）指細胞不需外部刺激即可產生動作電位（action potential）。此特性主要存在於具節律性收縮的組織。特化心肌（specialized cardiac muscle）含起搏細胞（pacemaker cell），能自動產生節律電位。單元平滑肌（single-unit smooth muscle）細胞間具縫隙連接（gap junction），可同步產生自發電位。\n\n**選項解析**\n- (A) 骨骼肌（skeletal muscle）需運動神經元（motor neuron）刺激，無自發去極化能力。\n- (B) 多單元平滑肌（multi-unit smooth muscle）受自律神經（autonomic nervous system）支配，細胞獨立運作，不具自發電位。\n- (C) 多單元平滑肌依賴神經或荷爾蒙（hormone）刺激，無法自發去極化。\n- (D) 單元平滑肌與特化心肌皆含起搏細胞，具備自發性去極化能力。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "gap junction",
-          "correct": "間隙接合"
-        }
-      ]
+      "level": "checked"
     },
     "57": {
       "text": "**答案：A**\n\n**關鍵觀念**\n血比容（hematocrit）代表紅血球（erythrocyte）佔全血體積的百分比。正常成人血比容約為百分之四十至四十五。半年前患者血漿（plasma）佔百分之六十，推算血比容為百分之四十，屬正常範圍。貧血（anemia）代表紅血球數量或濃度不足，因此血比容會明顯下降。\n\n**選項解析**\n- (A) 正確。患者目前確診貧血，血比容應低於正常值。百分之三十符合紅血球比例下降的臨床表現。\n- (B) 錯誤。百分之四十屬於正常成人血比容範圍。此數值無法解釋患者目前的貧血診斷。\n- (C) 錯誤。百分之五十高於正常上限。此數值常見於紅血球增多症（polycythemia）或嚴重脫水。\n- (D) 錯誤。百分之七十五為極端偏高數值。此情況僅見於重度脫水或真性紅血球增多症，與貧血相反。",
@@ -295,13 +268,7 @@
     },
     "60": {
       "text": "**答案：A**\n\n**關鍵觀念**\n循環系統依賴前負荷（Preload）調節心輸出量（Cardiac output）。血液體積增加會提升平均體循環充盈壓（Mean systemic filling pressure）。靜脈回流（Venous return）隨之增加並擴張心室。根據佛蘭克－史達林機制（Frank-Starling mechanism），心室舒張末期容積（End-diastolic volume）增大將提升心搏量（Stroke volume）。心臟收縮末期容積（End-systolic volume）通常維持穩定或略微下降。\n\n**選項解析**\n- (A) 血液體積上升確實會提高周邊靜脈壓。靜脈回流增加會使心室舒張末期容積增大。心肌收縮增強會將更多血液泵出。心臟收縮末期容積不會增加，反而可能減少。此敘述違反心臟泵血生理。\n- (B) 周邊靜脈壓上升會促進靜脈回流。心室前負荷增加會提升心搏量。心輸出量上升會直接推升動脈壓（Arterial pressure）。此敘述符合血流動力學原理。\n- (C) 周邊靜脈壓上升代表靜脈系統壓力梯度增大。靜脈回流因此增加。心輸出量會隨靜脈回流同步上升。此敘述正確。\n- (D) 血液體積上升會刺激心房納尿肽（Atrial natriuretic peptide）分泌。腎臟（Kidney）會增加鈉離子與水分的排泄。此機制稱為壓力性利鈉作用（Pressure natriuresis）。此敘述符合體液恆定調節。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "End-systolic volume",
-          "correct": "心室收縮末期容積"
-        }
-      ]
+      "level": "checked"
     },
     "61": {
       "text": "**答案：B**\n\n**關鍵觀念**\n吸氣（Inspiration）時胸腔內壓（Intrathoracic pressure）下降。靜脈回流（Venous return）至右心室（Right ventricle）的血液量增加。右心室射血時間延長，導致肺動脈瓣膜（Pulmonary valve）關閉延遲。主動脈瓣膜（Aortic valve）與肺動脈瓣膜關閉的時間差變大，形成第二心音（Second heart sound）的生理性分裂。\n\n**選項解析**\n- (A) 第一心音（First heart sound）主要由房室瓣膜（Atrioventricular valve）關閉產生。吸氣不會顯著改變其分裂現象。\n- (B) 第二心音由主動脈瓣膜與肺動脈瓣膜關閉產生。吸氣延長兩者關閉間距，造成典型分裂。\n- (C) 第三心音（Third heart sound）發生於快速充盈期（Rapid filling phase）。與瓣膜關閉時間差無關。\n- (D) 第四心音（Fourth heart sound）發生於心房收縮期（Atrial systole）。亦不影響瓣膜關閉的同步性。",
@@ -411,13 +378,7 @@
     },
     "86": {
       "text": "**答案：B**\n\n**關鍵觀念**\n異位調控蛋白（allosteric protein）會因小分子（small molecule）結合而改變立體構造（three-dimensional structure）。此構造變化會影響蛋白質（protein）的生物活性（biological activity）。原核生物（prokaryote）基因調控（gene regulation）中，抑制子（repressor）屬於此類蛋白質。它能結合誘導子（inducer）或共抑制子（corepressor）以調節轉錄（transcription）。\n\n**選項解析**\n- (A) 操縱子（operator）為去氧核糖核酸（deoxyribonucleic acid）序列，非蛋白質結構。\n- (B) 抑制子為蛋白質，具異位調控特性。結合配體（ligand）後會改變構象（conformation），進而影響與去氧核糖核酸的結合能力。\n- (C) 啟動子（promoter）為核糖核酸聚合酶（RNA polymerase）結合的去氧核糖核酸區段，非蛋白質。\n- (D) 誘導子為小分子配體，本身不具蛋白質結構與異位調控特性。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "deoxyribonucleic acid",
-          "correct": "去氧核醣核酸"
-        }
-      ]
+      "level": "checked"
     },
     "87": {
       "text": "**答案：A**\n\n**關鍵觀念**\n反轉錄酶（reverse transcriptase）能以核糖核酸（RNA）為模板合成去氧核糖核酸（DNA）。端粒酶（telomerase）即屬此類酵素。它內含核糖核酸序列作為模板。該酵素可延長端粒（telomere）末端的去氧核糖核酸重複序列。此機制維持染色體（chromosome）穩定。\n\n**選項解析**\n- (A) 端粒酶具反轉錄酶活性。它以自身核糖核酸為模板合成去氧核糖核酸。此選項正確。\n- (B) 錘頭狀核醣酶（hammerhead ribozyme）具核酸內切酶（endonuclease）活性。它僅切割核糖核酸。無反轉錄功能。\n- (C) 核糖核酸酶P（RNase P）屬核糖核蛋白（ribonucleoprotein）。它切割前驅轉運核糖核酸（pre-tRNA）。不具反轉錄活性。\n- (D) 核糖核酸聚合酶三型（RNA polymerase Ⅲ）轉錄轉運核糖核酸（tRNA）與五S核糖體核糖核酸（5S rRNA）。它僅以去氧核糖核酸為模板合成核糖核酸。不具反轉錄活性。",
@@ -437,13 +398,7 @@
     },
     "91": {
       "text": "**答案：C**\n\n**關鍵觀念**\n第一型糖尿病（type 1 diabetes mellitus）缺乏胰島素（insulin）。細胞無法利用葡萄糖（glucose）。身體轉而分解脂肪組織。游離脂肪酸（free fatty acids）大量進入肝臟。脂肪酸（fatty acids）氧化產生過多乙醯輔酶A（acetyl-CoA）。該分子轉化為酮體（ketone bodies）。同時草醯乙酸（oxaloacetate）被轉用於糖質新生（gluconeogenesis）。檸檬酸循環（TCA cycle）因此減緩。\n\n**選項解析**\n- (A) 正確。草醯乙酸被大量用於糖質新生。細胞內濃度確實降低。\n- (B) 正確。乙醯輔酶A無法進入檸檬酸循環。大量轉化為酮體。導致酮酸血症（ketoacidosis）。\n- (C) 錯誤。草醯乙酸不足會限制循環運作。檸檬酸循環實際上是減緩而非加速。此為正確選項。\n- (D) 正確。胰島素缺乏會解除對脂肪分解的抑制。解脂作用（lipolysis）顯著升高。提供大量脂肪酸原料。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "ketoacidosis",
-          "correct": "酮酸中毒"
-        }
-      ]
+      "level": "checked"
     },
     "92": {
       "text": "**答案：C**\n\n**關鍵觀念**\n細胞膜（plasma membrane）主要由磷脂質（phospholipid）雙層與蛋白質（protein）構成。膽固醇（cholesterol）為動物（animal）細胞（cell）膜的重要脂質（lipid）成分。它能嵌入磷脂質疏水尾部之間。此結構可調節膜流動性（membrane fluidity）並維持機械穩定性。細菌（bacteria）與植物（plant）細胞膜通常缺乏此分子。\n\n**選項解析**\n- (A) 錯誤。細胞膜蛋白質比例約佔百分之四十至五十。大多數細胞膜並未超過百分之七十。\n- (B) 錯誤。細菌細胞膜不含膽固醇。其膜穩定性多由其他脂質或細胞壁（cell wall）維持。\n- (C) 正確。人類（human）等動物細胞膜普遍含有膽固醇。此成分能防止磷脂質過度凝結。\n- (D) 錯誤。植物細胞膜通常不含膽固醇。植物多以植物固醇（phytosterol）取代其調節功能。",

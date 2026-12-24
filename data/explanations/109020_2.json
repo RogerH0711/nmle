@@ -31,7 +31,12 @@
     },
     "8": {
       "text": "**答案：B**\n\n**關鍵觀念**\n本題考點在於細菌的傳播途徑與細胞內寄生特性。致病菌（pathogen）需同時符合節肢動物（arthropod）叮咬傳染，以及能在人類細胞（human cell）內繁殖這兩個條件。志賀氏菌屬（Shigella）主要經糞口途徑傳播，而布魯氏菌（Brucella）多為接觸感染或攝食未消毒乳製品。\n\n**選項解析**\n- (A) ①宋內志賀氏菌（Shigella sonnei）主要透過糞口途徑傳染，非節肢動物傳播，故不選。\n- (B) ③土拉弗朗西斯菌（Francisella tularensis）可由蜱蟲叮咬傳播，且為細胞內寄生菌。④嗜吞噬細胞無形體（Anaplasma phagocytophilum）經壁蝽（Ixodes tick）傳播，感染粒細胞（granulocyte）並在胞內繁殖。兩者皆符合題目描述，故選此項。\n- (C) ②馬爾他布魯氏菌（Brucella melitensis）雖為細胞內寄生，但人類主要透過接觸病畜或攝食污染乳製品感染，非主要經節肢動物叮咬，故不選。\n- (D) ①宋內志賀氏菌不符合傳播途徑，故此組合錯誤，排除。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Ixodes tick"
+        }
+      ]
     },
     "9": {
       "text": "**答案：C**\n\n**關鍵觀念**\n金黃色葡萄球菌（Staphylococcus aureus）是常見的革蘭氏陽性菌（Gram-positive bacteria）。其致病因子包含多種酵素（enzyme）與表面蛋白質（surface protein），用於逃避宿主免疫系統（host immune system）。水腫因子（edema factor）主要與炭疽桿菌（Bacillus anthracis）相關，而非本題細菌。\n\n**選項解析**\n- (A) 凝固酶（coagulase）能將纖維蛋白原（fibrinogen）轉化為纖維蛋白（fibrin）。這有助於形成保護膜，是該菌的重要特徵。\n- (B) 毒性休克症候毒素 -1（toxic shock syndrome toxin-1）屬於超抗原（superantigen）。它會引發中毒性休克症候群（toxic shock syndrome），為已知致病因子。\n- (C) 水腫因子通常是炭疽桿菌的產物。此選項並非金黃色葡萄球菌常見因子，故為正確答案。\n- (D) 蛋白質 A（protein A）能結合抗體（antibody）的 Fc 區（Fc region）。這可抑制吞噬作用（phagocytosis），是該菌常見的免疫逃避機制。",
@@ -211,7 +216,13 @@
     },
     "53": {
       "text": "**答案：C**\n\n**關鍵觀念**\n佩吉特氏病（Paget's disease）是一種骨質代謝（bone metabolism）異常疾病。\n此病特徵為破骨細胞（osteoclast）過度活化，導致骨吸收（bone resorption）增加。\n降鈣素（calcitonin）能抑制破骨細胞活性，降低骨轉換率（bone turnover）。\n藥物治療目標在於減少骨痛並防止骨骼變形。\n其作用機制與甲狀旁腺激素（parathyroid hormone）相反。\n降鈣素由甲狀腺濾泡旁細胞分泌。\n\n**選項解析**\n- (A) 甲狀腺素（thyroxine）主要調節新陳代謝（metabolism），無法治療此骨病變。\n- (B) 艾塞那肽（exenatide）為胰島素促泌劑，用於第二型糖尿病（type 2 diabetes）治療。\n- (C) 降鈣素可抑制破骨細胞，減輕骨痛並控制病情。\n- (D) 羅格列酮（rosiglitazone）是過氧化酶增殖物活化受體γ（PPAR-γ）促效劑，用於糖尿病。此藥作用於脂肪細胞（adipocyte），不影響骨代謝。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "parathyroid hormone",
+          "correct": "副甲狀腺激素"
+        }
+      ]
     },
     "54": {
       "text": "**答案：C**\n\n**關鍵觀念**\nβ受體阻斷劑（Beta-blockers）可降低心肌梗塞後患者之死亡率（Mortality rate）。這類藥物能抑制交感神經（Sympathetic nerve）興奮性，並減少心肌耗氧量（Myocardial oxygen consumption）。它也能穩定心電圖（Electrocardiogram）。對於心房心律不整（Atrial arrhythmia）及預防突發性死亡（Sudden death），β受體阻斷劑是首選藥物之一。\n\n**選項解析**\n- (A) 維拉帕米（Verapamil）為鈣離子通道阻斷劑（Calcium channel blockers），主要用於控制心室率，無降低心肌梗塞後死亡率之證據。\n- (B) 奎尼丁（Quinidine）屬於第一類抗心律不整藥（Class I antiarrhythmic drugs），易引發尖端扭轉性心室頻波（Torsades de Pointes），臨床已少用。\n- (C) 普萘洛爾（Propranolol）為非選擇性β受體阻斷劑（Non-selective Beta-blockers），可抑制交感神經系統活性，降低心肌梗塞後之突發性死亡風險。\n- (D) 氟卡尼（Flecainide）屬於第一類抗心律不整藥，CAST 試驗顯示其增加結構性心臟病（Structural heart disease）患者之死亡率，禁忌用於缺血性心臟病（Ischemic heart disease）。",
@@ -231,11 +242,24 @@
     },
     "58": {
       "text": "**答案：C**\n\n**關鍵觀念**\n抗癲癇藥物（antiepileptic drugs）透過不同機轉抑制異常放電。托吡酯（Topiramate）作用複雜，但非阻斷穀氨酸轉運子（glutamate transporter）。此題測試對藥物分子標的之精確記憶。\n\n**選項解析**\n- (A) 乙琥胺（Ethosuximide）主要阻斷丘腦神經元之 T 型鈣離子通道（T-type calcium channels）。這能減少低頻放電，治療失神發作。敘述正確。\n- (B) 替加賓（Tiagabine）抑制突觸前γ-氨基丁酸轉運子（GABA transporter）。此作用增加突觸間γ-氨基丁酸濃度，增強抑制性傳導。敘述正確。\n- (C) 托吡酯具多重機轉，包含阻斷鈉離子通道及調節穀氨酸受體（glutamate receptor）。它並非主要透過阻斷穀氨酸轉運子產生作用。此敘述錯誤。\n- (D) 丙戊酸（Valproic acid）延長鈉離子通道（sodium channels）之失活狀態。這降低神經元興奮性，廣泛用於癲癇治療。敘述正確。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "glutamate transporter"
+        },
+        {
+          "en": "glutamate receptor"
+        }
+      ]
     },
     "59": {
       "text": "**答案：A**\n\n**關鍵觀念**\n阿片類止痛藥（opioid analgesics）主要透過活化 μ 受體（μ receptor）產生鎮痛效果。納洛芬（nalbuphine）屬於混合性激動劑（agonist）拮抗劑（antagonist）。其作用機制與其他純激動劑（pure agonist）不同。它對 μ 受體具有拮抗活性，同時活化 κ 受體（κ receptor）。因此本題選出非活化 μ 受體的藥物。此類藥物通常用於阿片類成癮治療或術後鎮痛。\n\n**選項解析**\n- (A) 納洛芬是混合性阿片類激動劑拮抗劑，對 μ 受體呈現拮抗作用，不活化 μ 受體。符合題目要求。\n- (B) 嗎啡（morphine）是經典的純 μ 受體激動劑，直接活化 μ 受體產生強效止痛。不符合題目描述。\n- (C) 美沙酮（methadone）為長效阿片類藥物，主要作用於 μ 受體並使其活化。不符合題目描述。\n- (D) 芬太尼（fentanyl）為合成阿片類藥物，對 μ 受體具有高度親和力，能強效活化 μ 受體。不符合題目描述。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "nalbuphine"
+        }
+      ]
     },
     "60": {
       "text": "**答案：A**\n\n**關鍵觀念**\n細胞內第二傳訊分子主要有環狀腺苷酸（cyclic AMP）與環狀鳥苷酸（cyclic GMP）。\n一氧化氮（nitric oxide）或心房鈉尿胜肽（atrial natriuretic peptide）可活化鳥苷酸環化酶（guanylyl cyclase），提升 cGMP。\n磷酸二酯酶抑制劑（phosphodiesterase inhibitor）阻止 cGMP 分解，使含量上升。\n本題考藥物對第二傳訊分子路徑的影響差異。\n\n**選項解析**\n- (A) 異丙腎上腺素（isoproterenol）為乙型交感神經受體促效劑，活化腺苷酸環化酶（adenylate cyclase），增加 cAMP 而非 cGMP。\n- (B) 硝普鈉（sodium nitroprusside）在體內釋放一氧化氮，活化鳥苷酸環化酶，提升細胞內 cGMP。\n- (C) 西地那非（sildenafil）為磷酸二酯酶 5 型抑制劑（PDE5 inhibitor），阻斷 cGMP 降解，導致含量增加。\n- (D) 心房鈉尿胜肽結合受體後活化鳥苷酸環化酶，使 cGMP 合成增加。",
@@ -291,7 +315,13 @@
     },
     "74": {
       "text": "**答案：A**\n\n**關鍵觀念**\n治療重金屬中毒需使用螫合劑（chelating agent）結合離子（ion）排出體外。無機砷（inorganic arsenic）中毒時，藥物（drug）分子上的硫醇基（sulfhydryl group）會與砷原子形成穩定複合物。unithiol 是常用於急性與慢性砷中毒的螫合劑之一，能降低組織毒性並恢復酵素（enzyme）功能。此類藥物透過雙硫鍵結合重金屬離子，避免其抑制細胞（cell）代謝。螫合劑能將金屬離子包裹，減少其與生物分子（biomolecule）結合。\n\n**選項解析**\n- (A) unithiol（二巰基丙醇）含有兩個硫醇基，能與砷離子結合並促進其從尿液排出，故為正確治療藥物。此藥可口服或注射，視中毒嚴重程度而定。\n- (B) penicillamine（青黴胺）主要用於威爾森氏症（Wilson's disease）的銅（copper）中毒或鉛（lead）中毒，非砷中毒首選。\n- (C) deferoxamine（去鐵胺）是鐵（iron）離子的螫合劑，用於急性鐵中毒，對砷無效。\n- (D) prussian blue（普魯士藍）可用於銣（thallium）或銫（cesium）中毒，不適用於砷中毒治療。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "thallium",
+          "correct": "鉈"
+        }
+      ]
     },
     "75": {
       "text": "**答案：B、C**\n\n**關鍵觀念**\n抗癌藥物分為細胞週期專一性（cell cycle-specific）與非專一性。抗代謝物（antimetabolite）與拓撲異構酶抑制劑（topoisomerase inhibitor）主要作用於 DNA 合成（DNA synthesis）的 S 期（S phase）。微管蛋白穩定劑（microtubule stabilizer）或抑制劑則阻斷有絲分裂（mitosis）的 M 期（M phase）。\n\n**選項解析**\n- (A) 卡培他濱（capecitabine）是前驅藥物（prodrug），體內轉化為 5-氟尿嘧啶（5-FU），屬於抗代謝物，主要抑制 S 期而非 M 期。\n- (B) 伊立替康（irinotecan）為拓撲異構酶 I 抑制劑，阻斷 DNA 複製（DNA replication）過程，正確作用於 DNA 合成（S）期。\n- (C) 依沙培隆（ixabepilone）屬於微管蛋白穩定劑，使微管（microtubule）過度穩定而無法解離，導致細胞（cell）停滯於 M 期。\n- (D) 長春新鹼（vincristine）為微管抑制劑，破壞紡錘體（spindle）形成，作用於 M 期而非 S 期。",
@@ -315,7 +345,13 @@
     },
     "80": {
       "text": "**答案：B**\n\n**關鍵觀念**\n鉛中毒主要侵犯造血系統、神經系統與腎臟。鉛會抑制血紅素（heme）合成途徑中的酵素，導致貧血與周邊神經病變。痛風也是慢性鉛中毒的常見併發症。心臟病變並非其典型臨床表現。\n\n**選項解析**\n- (A) 鉛抑制ALA脫水酶（ALA dehydratase）與亞鐵螫合酶（ferrochelatase）。這干擾血紅素合成。易造成溶血性貧血（hemolytic anemia）。紅血球（red blood cell）可見嗜鹼性點彩（basophilic stippling）。此為常見症狀。\n- (B) 擴張性心肌病變（dilated cardiomyopathy）並非鉛中毒的典型臨床表現。鉛主要影響造血與神經，故較不常見。\n- (C) 慢性鉛中毒會導致周邊神經脫髓鞘性病變（peripheral demyelinating neuropathy），嚴重時出現腕下垂。此為常見神經症狀。\n- (D) 鉛損害近端腎小管（proximal tubule），造成尿酸排泄減少，引發痛風（gout），俗稱土星性痛風。此為常見代謝併發症。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "ferrochelatase",
+          "correct": "亞鐵螯合酶"
+        }
+      ]
     },
     "81": {
       "text": "**答案：A**\n\n**關鍵觀念**\nBRAF V600E 突變（BRAF V600E mutation）是細胞內信號傳導途徑中常見的驅動突變。此基因突變會活化下游的 MAPK 信號通路。活化後會導致細胞異常增生。不同惡性腫瘤中，此突變的發生頻率存在顯著差異。惡性黑色素瘤（Malignant melanoma）與乳頭狀甲狀腺癌（Papillary thyroid carcinoma）的發生率最高。相對而言，乳癌（Breast cancer）中此突變較少見。\n\n**選項解析**\n- (A) 乳癌中 BRAF V600E 突變發生率僅約百分之二至五，頻率最低，故為正確答案。\n- (B) 大腸直腸癌（Colon cancer）中此突變發生率約百分之十至十五，高於乳癌，故不選。\n- (C) 惡性黑色素瘤是 BRAF V600E 突變最常見的腫瘤之一，發生率可達百分之五十。\n- (D) 乳頭狀甲狀腺癌中此突變發生率約百分之四十至五十，亦高於乳癌。",

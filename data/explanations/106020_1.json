@@ -7,7 +7,13 @@
     },
     "2": {
       "text": "**答案：B**\n\n**關鍵觀念**\n三叉神經（trigeminal nerve）主要負責頭面部感覺與咀嚼運動。部分分支會攜帶其他顱神經（cranial nerves）的副交感神經纖維（parasympathetic nerve fibers）。這些纖維經特定神經節（ganglia）交換後，沿著三叉神經分支到達目標腺體。\n\n**選項解析**\n- (A) 瞳孔括約肌（sphincter pupillae）受第三顱神經（oculomotor nerve）控制。第七顱神經（facial nerve）不支配此肌肉，且與三叉神經無此伴行關係。\n- (B) 舌咽神經（glossopharyngeal nerve）發出副交感纖維至耳聳節（otic ganglion）。交換後纖維加入三叉神經下頜枝（mandibular branch）的耳顳神經（auriculotemporal nerve），最終控制耳下腺（parotid gland）分泌。\n- (C) 淚腺（lacrimal gland）受第七顱神經副交感纖維支配。路徑經三叉神經眼枝（ophthalmic branch）的鼻睫神經（nasociliary nerve），非第三顱神經直接控制。\n- (D) 舌下腺（sublingual gland）由第七顱神經透過鼓索神經（chorda tympani）支配。舌下神經（hypoglossal nerve）僅為運動神經，不負責分泌功能，亦無副交感纖維伴行。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "otic ganglion",
+          "correct": "耳神經節"
+        }
+      ]
     },
     "3": {
       "text": "**答案：A**\n\n**關鍵觀念**\n胸膜（pleura）分為壁層（parietal layer）與臟層（visceral layer），兩者的淋巴回流（lymphatic drainage）路徑有顯著差異。\n臟層胸膜（visceral pleura）的淋巴主要沿著肺血管（pulmonary vessels）走向，回流至支氣管肺淋巴結（bronchopulmonary lymph nodes）。\n壁層胸膜（parietal pleura）則沿著肋間血管（intercostal vessels）或膈肌血管（phrenic vessels），回流至胸壁（chest wall）或縱隔內的系統性淋巴結。\n\n**選項解析**\n- (A) 壁層胸膜的肋間部分可經前肋間靜脈引流至腋淋巴結（axillary lymph nodes），此為胸壁相關路徑的常見考點。\n- (B) 支氣管肺淋巴結主要接收臟層胸膜與肺組織（lung tissue）的淋巴回流，非壁層主要路徑。\n- (C) 氣管支氣管淋巴結（tracheobronchial lymph nodes）位於氣管分叉處（carina），主要收集來自肺部及縱隔（mediastinum）的淋巴液。\n- (D) 支氣管縱隔淋巴幹（bronchomediastinal trunks）匯集後注入靜脈角（venous angle），屬於下游總匯結構而非壁層直接回流點。",
@@ -79,7 +85,12 @@
     },
     "20": {
       "text": "**答案：B**\n\n**關鍵觀念**\n乳房（breast）淋巴液主要引流至腋淋巴結（axillary lymph nodes）。右側上半身淋巴最終匯入右淋巴管（right lymphatic duct）。不經胸管（thoracic duct）。鎖骨下淋巴幹（subclavian trunk）是下游通道，最後注入靜脈角（venous angle）。通常以右鎖骨關節（right sternoclavicular joint）為界，右側淋巴不經胸管。\n\n**選項解析**\n- (A) 鎖骨下淋巴幹收集腋窩淋巴，右側乳房淋巴會經此處匯入靜脈角。\n- (B) 胸管主要收集左側上半身及下半身淋巴，右側乳房不直接匯入此處。\n- (C) 腋淋巴結是乳房外側及大部分區域的主要引流站。\n- (D) 胸骨旁淋巴結（parasternal lymph nodes）接收內側乳房的淋巴回流至縱隔腔（mediastinum），再進入靜脈角。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "right sternoclavicular joint"
+        }
+      ]
     },
     "21": {
       "text": "**答案：B**\n\n**關鍵觀念**\n橫膈膜 (Diaphragm) 上有三個重要開口，分別對應不同脊椎平面。下腔靜脈裂孔 (Caval opening) 位於第八胸椎。食道裂孔 (Esophageal hiatus) 位於第十胸椎。主動脈裂孔 (Aortic hiatus) 位於第十二胸椎高度。主要容納大血管與淋巴管結構。奇靜脈 (Azygos vein) 常經此處進入胸腔，故與主動脈 (Aorta) 同列。\n\n**選項解析**\n- (A) 胸管 (Thoracic duct) 確實通過主動脈裂孔，而非食道裂孔。\n- (B) 奇靜脈 與主動脈 同經主動脈裂孔，此敘述正確。\n- (C) 迷走神經 (Vagus nerve) 伴隨食道通過食道裂孔，非下腔靜脈裂孔。\n- (D) 交感神經幹 (Sympathetic trunk) 經內側弓狀韌帶 (Medial arcuate ligament) 下方通過，不經過主動脈裂孔。",
@@ -111,7 +122,15 @@
     },
     "28": {
       "text": "**答案：A**\n\n**關鍵觀念**\n肩胛骨（scapula）背面有一條明顯骨性隆起稱為肩胛棘（spine of scapula）。此構造主要作為肌肉附著點，將背部分為岡上窩（supraspinous fossa）與岡下窩（infraspinous fossa）。斜方肌（trapezius muscle）與三角肌（deltoid muscle）均在此處連接。本題測試考生對背部肌肉骨骼附著關係的記憶。\n\n**選項解析**\n- (A) 斜方肌上束纖維確實附著於肩胛棘頂端及外側緣，此為正確敘述。\n- (B) 提肩胛肌（levator scapulae muscle）主要附著於肩胛骨內側角（medial angle）與上緣（superior border），並非肩胛棘。\n- (C) 後上鋸肌（serratus posterior superior muscle）起自頸椎（cervical vertebrae）與胸椎（thoracic vertebrae）棘突（spinous processes），止於第二至第五肋骨（ribs），不連接肩胛骨。\n- (D) 後下鋸肌（serratus posterior inferior muscle）主要附著於第九至第十二肋骨，與肩胛骨無直接附著關係。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "supraspinous fossa"
+        },
+        {
+          "en": "infraspinous fossa"
+        }
+      ]
     },
     "29": {
       "text": "**答案：C**\n\n**關鍵觀念**\n肝臟（liver）在胚胎早期主要負責造血（hematopoiesis）功能。\n肝細胞（hepatocyte）分化成熟後才具備代謝與分泌能力。\n膽汁（bile）合成是胎兒肝臟成熟的重要生理指標之一。\n此功能通常在胚胎期（embryonic period）結束進入胎兒期（fetal period）時開始出現。\n這段時期標誌著器官功能從造血轉向代謝作用。\n因此第12週是臨床上評估肝臟成熟度的關鍵時間點。\n\n**選項解析**\n- (A) 第4週：此時肝芽（liver bud）剛從腸管突出，尚未分化出功能性肝細胞。\n- (B) 第8週：肝臟主要進行造血活動，膽汁分泌機制尚未啟動運作。\n- (C) 第12週：肝細胞開始合成並分泌膽汁，符合教科書記載。\n- (D) 第16週：此時間點過晚，膽汁分泌功能已在之前建立完成。",
@@ -159,7 +178,12 @@
     },
     "40": {
       "text": "**答案：D**\n\n**關鍵觀念**\n腦砂（Brain sand）是組織學（Histology）中松果腺（Pineal gland）的特徵性構造。\n它又稱為神經結晶體（Corpora arenacea），由鈣鹽與磷酸鹽沉積形成。\n隨著年齡增長，其數量會逐漸增加，可用於判斷骨齡或屍檢參考。\n此現象在成人中極為常見，屬於生理性鈣化過程。\n松果腺位於中腦（Midbrain）背側，主要分泌褪黑激素（Melatonin）。\n\n**選項解析**\n- (A) 腎上腺（Adrenal gland）主要分為皮質與髓質，無腦砂構造。\n- (B) 甲狀腺（Thyroid gland）由濾泡構成，內含膠狀物，不產生腦砂。\n- (C) 腦下垂體（Pituitary gland）分前葉與後葉，組織結構不同於松果腺。\n- (D) 松果腺含有神經膠質細胞（Neuroglia cells）與松果體細胞（Pinealocytes），常見鈣化顆粒即為腦砂。此鈣化現象在顯微鏡下清晰可見。這是診斷該腺體的重要依據。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Corpora arenacea"
+        }
+      ]
     },
     "41": {
       "text": "**答案：A**\n\n**關鍵觀念**\n男性生殖系統（male reproductive system）包含三類主要附屬腺體（accessory glands）。這些腺體負責分泌液體以形成精液（semen），並提供精子（spermatozoa）營養。在實體器官（organ）的質量與體積比較上，前列腺（prostate gland）被定義為最大者。\n\n**選項解析**\n- (A) 前列腺位於膀胱（bladder）下方，包繞尿道（urethra）起始部。它是主要附屬腺體中質量與體積最大的單一器官。因此本題正確答案為 A。\n- (B) 精囊（seminal vesicles）是成對的結構（structure），位於膀胱後方。它們分泌大量果糖（fructose）液體，但整體組織（tissue）體積小於前列腺。\n- (C) 尿道球腺（bulbourethral glands）又稱庫珀氏腺（Cowper's glands），體積非常微小。它們主要分泌黏液潤滑尿道。\n- (D) 尿道腺（urethral glands）分散在尿道黏膜（mucosa）下，屬於小型腺體。其總體積遠小於前列腺與精囊。",
@@ -231,7 +255,13 @@
     },
     "58": {
       "text": "**答案：B**\n\n**關鍵觀念**\n球黴菌（Coccidioides）屬於雙相性黴菌（dimorphic fungus）。在攝氏二十五度培養時，菌絲（hyphae）會斷裂形成桶狀關節孢子（barrel-shaped arthroconidia）。此形態特徵是鑑別診斷的關鍵依據。體溫下則轉為孢子囊（spherule）型態。\n\n**選項解析**\n- (A) 芽生黴菌症（Blastomycosis）的病原體在組織（tissue）中呈現寬基出芽酵母（broad-based budding yeast），不會形成桶狀關節孢子。\n- (B) 球黴菌症（Coccidioidomycosis）的病原體在室溫培養時，菌絲斷裂形成桶狀關節孢子，符合題目描述。\n- (C) 莢膜組織胞漿菌症（Histoplasmosis capsulati）在室溫下產生結節狀大分生孢子（tuberculate macroconidia），其酵母型態為細胞內寄生。\n- (D) 副球黴菌症（Paracoccidioidomycosis）在組織中呈現船錨狀出芽酵母（pilot wheel budding yeast），與題目特徵不符。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "spherule",
+          "correct": "球形體"
+        }
+      ]
     },
     "59": {
       "text": "**答案：A**\n\n**關鍵觀念**\n抗黴菌藥物（antifungal drugs）作用機轉多樣，需區分靶點差異。\n主要目標包含細胞膜（cell membrane）、細胞壁（cell wall）、核酸（nucleic acid）或蛋白質合成（protein synthesis）途徑。\n氟胞嘧啶（Flucytosine）屬代謝抑制劑，最終干擾遺傳物質複製與轉錄。\n不同藥物針對黴菌特有結構，如麥角固醇或幾丁質進行作用。\n\n**選項解析**\n- (A) 氟胞嘧啶進入黴菌（fungi）後，經胞嘧啶脫氨酶（cytosine deaminase）轉化為 5-氟尿嘧啶，抑制去氧核糖核酸（DNA）與核糖核酸（RNA）合成，故正確。\n- (B) 糞殼菌素（Sordarins）作用於延伸因子 2（elongation factor 2），阻斷蛋白質合成過程，並非抑制細胞壁合成，故錯誤。\n- (C) 華光黴素（Nikkomycin）競爭性抑制幾丁質合成酶（chitin synthase），干擾細胞壁中幾丁質形成，非影響細胞膜結構，故錯誤。\n- (D) 聚乙烯（Polyenes）如製黴菌素，與細胞膜中的麥角固醇（ergosterol）結合，造成細胞膜通透性改變，不直接抑制蛋白質合成，故錯誤。",

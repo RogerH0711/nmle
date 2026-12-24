@@ -7,17 +7,7 @@
     },
     "2": {
       "text": "**答案：D**\n\n**關鍵觀念**\n視覺皮質（primary visual cortex）位於枕葉（occipital lobe）距狀裂（calcarine sulcus）周圍。該區域血液供應主要來自後大腦動脈（posterior cerebral artery）。此動脈分出距狀裂支（calcarine branches）供應視路（visual pathway）終端。掌握腦部動脈（cerebral arteries）供應範圍是解剖學重點。\n\n**選項解析**\n- (A) 上小腦動脈（superior cerebellar artery）供應小腦（cerebellum）上半部與中腦（midbrain），不負責大腦皮質血供。\n- (B) 前大腦動脈（anterior cerebral artery）供應大腦半球（cerebral hemisphere）內側面前部與額葉（frontal lobe），未延伸至枕葉。\n- (C) 中大腦動脈（middle cerebral artery）供應大腦半球外側面與基底核（basal ganglia），與枕葉血供無關。\n- (D) 後大腦動脈繞行大腦腳（cerebral peduncle）後方，其皮質支直接供應枕葉與顳葉（temporal lobe）內側面，為正確答案。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "calcarine sulcus",
-          "correct": "距狀溝"
-        },
-        {
-          "en": "cerebral arteries",
-          "correct": "大腦動脈"
-        }
-      ]
+      "level": "checked"
     },
     "3": {
       "text": "**答案：A**\n\n**關鍵觀念**\n基底核（basal ganglia）的傳出路徑主要調節運動計畫。最終輸出訊號由內側蒼白球（globus pallidus internus）發出。這些神經元會投射至丘腦（thalamus）的腹前側核（ventral anterior nuclei）。丘腦接收訊號後，會將資訊傳回大腦皮質（cerebral cortex）。此迴路負責啟動隨意運動。\n\n**選項解析**\n- (A) 正確。基底核傳出纖維主要終止於此核區。此路徑負責整合運動指令。\n- (B) 錯誤。前側核（anterior nuclei）主要與邊緣系統（limbic system）相關。此核區參與記憶處理。\n- (C) 錯誤。腹後外側核（ventral posterior lateral nuclei）主要接收軀幹感覺傳入。此核區處理本體感覺。\n- (D) 錯誤。腹後內側核（ventral posterior medial nuclei）主要接收面部感覺傳入。此核區處理三叉神經（trigeminal nerve）訊號。",
@@ -81,13 +71,7 @@
     },
     "18": {
       "text": "**答案：C**\n\n**關鍵觀念**\n冠狀動脈（coronary artery）分支具有明確的心肌支配範圍。左心房（left atrium）、左心室（left ventricle）前壁與側壁、心尖（apex）及心室中隔（interventricular septum）主要依賴左側冠狀動脈供血。右邊緣支（right marginal branch）的血液供應範圍僅限於右心室（right ventricle）側壁。血管栓塞造成的缺血區域必須與該血管的解剖支配區一致。判斷缺血範圍需對照冠狀動脈分佈。此為解剖學基礎重點。\n\n**選項解析**\n- (A) 前室間支（anterior interventricular branch）位於心臟前面。此支供應左心室前壁與心室中隔前三分之二。栓塞會直接導致題述區域缺氧。\n- (B) 後室間支（posterior interventricular branch）位於心臟後面。此支主要供應中隔後部與心室後壁。部分解剖變異會參與左心室後側壁供血。\n- (C) 右邊緣支沿右心室邊緣行走。此支僅供應右心室側壁心肌。栓塞不會影響左心系統與中隔結構。\n- (D) 左迴旋支（left circumflex branch）位於心臟左側。此支供應左心房與左心室側壁。栓塞會造成題述區域缺血。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "interventricular septum",
-          "correct": "室間隔"
-        }
-      ]
+      "level": "checked"
     },
     "19": {
       "text": "**答案：A**\n\n**關鍵觀念**\n腸繫膜（mesentery）是雙層腹膜（peritoneum）構造。此構造將腸管懸吊於腹後壁。具備腸繫膜的器官屬於腹腔內臟器（intraperitoneal organ）。十二指腸（duodenum）大部分屬於腹膜後臟器（retroperitoneal organ）。腹膜後臟器直接貼附後腹壁。此類器官不具備腸繫膜。\n\n**選項解析**\n- (A) 十二指腸下降段（descending part of duodenum）位於腹膜後腔。該段腸管無腸繫膜附著。此為正確選項。\n- (B) 闌尾（appendix）由闌尾繫膜（mesoappendix）懸吊。該構造屬於腸繫膜的變異。此選項錯誤。\n- (C) 乙狀結腸（sigmoid colon）由乙狀結腸繫膜（mesosigmoid）固定。該構造屬於腸繫膜的延伸。此選項錯誤。\n- (D) 橫結腸（transverse colon）由橫結腸繫膜（transverse mesocolon）連接。該構造屬於腸繫膜的一部分。此選項錯誤。",
@@ -99,13 +83,7 @@
     },
     "21": {
       "text": "**答案：B**\n\n**關鍵觀念**\n前腹壁（anterior abdominal wall）內面的腹膜（peritoneum）會因深層結構隆起而產生皺襞。臍內側韌帶（medial umbilical fold）位於臍中線（linea alba）外側。此結構由閉鎖的臍動脈（umbilical artery）殘跡形成。胚胎期臍動脈負責將胎兒靜脈血輸送至胎盤。出生後該血管萎縮閉合，成為纖維性索條。\n\n**選項解析**\n- (A) 輸精管（vas deferens）走行於精索（spermatic cord）內，與前腹壁皺襞無關。\n- (B) 臍動脈殘跡被腹膜包覆，即形成臍內側韌帶。\n- (C) 上腹壁動脈（superior epigastric artery）為胸廓內動脈（internal thoracic artery）的終支，不形成此皺襞。\n- (D) 肝靜脈（hepatic vein）引流肝臟（liver）血液至下腔靜脈（inferior vena cava），位於腹腔後側，與前腹壁皺襞無關。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "linea alba",
-          "correct": "白線"
-        }
-      ]
+      "level": "checked"
     },
     "22": {
       "text": "**答案：A**\n\n**關鍵觀念**\n前下腹壁（lower anterior abdominal wall）的淺筋膜（superficial fascia）明確分為兩層。表層為卡佩筋膜（Camper's fascia），主要成分為脂肪與鬆結締組織（loose connective tissue）。深層為斯卡帕筋膜（Scarpa's fascia），屬於緻密膜狀構造。皮下脂肪主要堆積於表層。\n\n**選項解析**\n- (A) 卡佩筋膜為淺筋膜表層。此層含有大量脂肪細胞（adipocyte）。符合題幹所述之皮下脂肪主要位置。\n- (B) 斯卡帕筋膜為淺筋膜深層。此層呈連續膜狀。脂肪含量極少。\n- (C) 腹橫筋膜（transversalis fascia）位於腹橫肌（transversus abdominis muscle）深面。此層屬於深筋膜（deep fascia）。不屬於皮下組織（subcutaneous tissue）。\n- (D) 闊筋膜（fascia lata）為大腿（thigh）的深筋膜。此構造位於下肢。與前下腹壁解剖無關。",
@@ -113,13 +91,7 @@
     },
     "23": {
       "text": "**答案：C**\n\n**關鍵觀念**\n本題考查前列腺（prostate）的組織構造、解剖位置與血管供應。前列腺由腺體組織（glandular tissue）與纖維肌肉組織（fibromuscular tissue）構成。其後方緊鄰直腸（rectum），可供直腸指診使用。前列腺主要血供來自下膀胱動脈（inferior vesical artery）。\n\n**選項解析**\n- (A) 敘述正確。前列腺確實含有腺體組織與纖維肌肉組織。\n- (B) 敘述正確。前列腺後表面緊貼直腸前壁，中間僅隔直膀胱隔（rectovesical septum）。\n- (C) 敘述錯誤。前列腺主要血供來自下膀胱動脈。上膀胱動脈（superior vesical artery）主要供應膀胱（bladder）上部。\n- (D) 敘述正確。前列腺靜脈叢（prostatic venous plexus）與膀胱靜脈叢（vesical venous plexus）相互交通，最終匯入內髂靜脈（internal iliac vein）。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "internal iliac vein",
-          "correct": "髂內靜脈"
-        }
-      ]
+      "level": "checked"
     },
     "24": {
       "text": "**答案：D**\n\n**關鍵觀念**\n陰莖深背靜脈（deep dorsal vein of penis）主要負責引流陰莖海綿體（corpora cavernosa）的靜脈血。該靜脈走行於陰莖背面正中線。其解剖位置位於巴克氏筋膜（Buck's fascia）深面。靜脈向上延伸會進入骨盆腔（pelvic cavity）。最終血液會匯入前列腺靜脈叢（prostatic venous plexus）。此靜脈與陰莖動脈（artery of penis）及陰莖背神經（dorsal nerve of penis）伴行。\n\n**選項解析**\n- (A) 錯誤。陰莖皮膚的靜脈血主要由陰莖淺背靜脈（superficial dorsal vein of penis）負責收集。\n- (B) 錯誤。該靜脈實際位於巴克氏筋膜深層，並非淺層。\n- (C) 錯誤。靜脈是經過陰莖懸韌帶（suspensory ligament of penis）深面進入骨盆腔，而非陰莖襻狀韌帶（fundiform ligament of penis）。\n- (D) 正確。靜脈進入骨盆腔後，確實會將血液注入前列腺靜脈叢。此為標準解剖學描述。",
@@ -303,27 +275,11 @@
     },
     "67": {
       "text": "**答案：B**\n\n**關鍵觀念**\n亨氏管（loop of Henle）上升段粗枝（thick ascending limb of loop of Henle）對水分完全不具通透性。該段僅主動再吸收離子。水分無法隨之透出。管腔內液滲透壓因此下降。\n\n**選項解析**\n- (A) 亨氏管下降枝（descending limb of loop of Henle）富含第一型水通道（aquaporin-1）。水分可順梯度自由透出。此敘述正確。\n- (B) 該段管壁缺乏水通道（aquaporin）。水分絕對無法再吸收。鈉－氯協同運輸蛋白（Na⁺-Cl⁻ cotransporter）僅運輸離子。此敘述錯誤。\n- (C) 基底外側膜（basolateral membrane）具鈉－鉀腺苷三磷酸酶（Na⁺-K⁺ ATPase）。此酵素維持細胞內低鈉。離子再吸收會建立滲透梯度。但水分仍無法進入。此敘述正確。\n- (D) 內液離開該段時滲透壓已降低。進入遠端小管（distal tubule）時呈低張（hypotonic）狀態。此敘述正確。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "distal tubule",
-          "correct": "遠側小管"
-        }
-      ]
+      "level": "checked"
     },
     "68": {
       "text": "**答案：C**\n\n**關鍵觀念**\n胰島素（insulin）是體內主要的合成代謝荷爾蒙。它會降低血液葡萄糖（blood glucose）濃度並促進能量儲存。胰島素能活化脂肪組織（adipose tissue）中的脂蛋白脂肪酶（lipoprotein lipase）。此酵素會加速游離脂肪酸進入細胞並轉化為三酸甘油酯（triglyceride）。\n\n**選項解析**\n- (A) 錯誤。血鉀（potassium）升高才會促進胰島素分泌。低血鉀會抑制β細胞（beta cell）去極化並減少分泌。\n- (B) 錯誤。胰島素會抑制肝臟的糖質新生（gluconeogenesis）與肝糖分解（glycogenolysis）。因此會降低葡萄糖（glucose）產生速率。\n- (C) 正確。胰島素會促進脂肪組織的脂肪合成（lipogenesis）速率。此選項符合生理學原則。\n- (D) 錯誤。胰島素會抑制肝臟的酮體生成（ketogenesis）作用。缺乏胰島素時才會促進酮體（ketone bodies）產生。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "blood glucose",
-          "correct": "血糖"
-        },
-        {
-          "en": "lipoprotein lipase",
-          "correct": "脂蛋白脂酶"
-        }
-      ]
+      "level": "checked"
     },
     "69": {
       "text": "**答案：D**\n\n**關鍵觀念**\n甲促素（thyroid-stimulating hormone）屬於糖蛋白激素（glycoprotein hormone）家族。此家族成員皆由共同的α次單元（alpha subunit）與特異性的β次單元（beta subunit）組成。β次單元負責決定激素的受體（receptor）結合特異性。黃體生成素（luteinizing hormone）與人類絨毛性腺刺激素（human chorionic gonadotropin）皆與甲促素共享相同的α次單元。\n\n**選項解析**\n- (A) 生長激素（growth hormone）與泌乳素（prolactin）屬於單鏈多肽激素。兩者結構獨立，且不含α次單元。\n- (B) 腎皮促素（adrenocorticotropic hormone）為單鏈多肽。濾泡刺激素（follicle-stimulating hormone）雖含共同α次單元，但與腎皮促素配對錯誤。\n- (C) 抗利尿激素（antidiuretic hormone）與催產素（oxytocin）為九肽激素。兩者由下視丘（hypothalamus）合成，結構與糖蛋白激素無關。\n- (D) 黃體生成素與人類絨毛性腺刺激素皆屬糖蛋白激素。兩者皆與甲促素具有相同的α次單元。",
@@ -339,13 +295,7 @@
     },
     "72": {
       "text": "**答案：B**\n\n**關鍵觀念**\n副甲狀腺（Parathyroid gland）分泌副甲狀腺素（Parathyroid hormone）以調節血漿（Plasma）鈣離子（Calcium ion）與磷離子（Phosphate ion）。切除兩側副甲狀腺後，體內缺乏副甲狀腺素會導致血鈣下降與血磷上升。低血鈣狀態會使神經肌肉興奮性（Neuromuscular excitability）顯著升高。\n\n**選項解析**\n- (A) 符合生理。副甲狀腺素缺乏會減少腎臟（Kidney）排磷。血磷濃度因此升高。\n- (B) 不符合生理。低血鈣會降低神經細胞（Neuron）膜閾值。神經肌肉興奮性會顯著上升。此選項與事實相反。\n- (C) 符合生理。副甲狀腺素促進腎臟活化維生素D（Vitamin D）。缺乏時腸道（Intestine）鈣離子吸收減少。\n- (D) 符合生理。副甲狀腺素維持血鈣。切除後血漿鈣離子濃度下降。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Phosphate ion",
-          "correct": "磷酸離子"
-        }
-      ]
+      "level": "checked"
     },
     "73": {
       "text": "**答案：A**\n\n**關鍵觀念**\n卵巢濾泡（ovarian follicle）的發育始於胎兒期。原始濾泡（primordial follicle）在出生前已大量形成。這些濾泡會持續且隨機地啟動發育。此過程並非依賴青春期荷爾蒙。月經週期（menstrual cycle）的濾泡選擇與成熟，則受腦下垂體（pituitary gland）分泌的促濾泡激素（follicle-stimulating hormone）調節。\n\n**選項解析**\n- (A) 敘述錯誤。原始濾泡在胎兒期已形成。它們會持續進入初級濾泡（primary follicle）階段。此過程在兒童期即已發生。並非等到青春期才開始。\n- (B) 敘述正確。初級濾泡發育時，卵母細胞（oocyte）與顆粒細胞（granulosa cell）之間會分泌糖蛋白。此結構即為透明帶（zona pellucida）。\n- (C) 敘述正確。月經週期濾泡期（follicular phase）初期會有一批濾泡同步生長。後續僅有一個會成為優勢濾泡（dominant follicle）。該濾泡會最終成熟並排卵。\n- (D) 敘述正確。濾泡凋零萎縮（follicular atresia）是自然淘汰機制。此現象在各發育階段皆可能發生。",
@@ -361,13 +311,7 @@
     },
     "76": {
       "text": "**答案：B**\n\n**關鍵觀念**\n血紅蛋白（hemoglobin）具別構調節特性。2,3-二磷酸甘油酸（2,3-bisphosphoglycerate）結合於脫氧血紅蛋白（deoxyhemoglobin）中央空腔。此結合穩定低親和力構造。該構造稱為 T 狀態（T state）。此機轉促進氧氣（oxygen）於周邊組織釋放。\n\n**選項解析**\n- (A) 錯誤。R 狀態（R state）為高親和力構造。氧氣結合時才會轉變。2,3-二磷酸甘油酸（2,3-bisphosphoglycerate）會抑制此狀態。\n- (B) 正確。2,3-二磷酸甘油酸（2,3-bisphosphoglycerate）帶負電。它與脫氧血紅蛋白正電胺基酸（amino acid）交互作用。此作用強化鹽橋（salt bridge）鍵結。血紅蛋白因此穩定於 T 狀態。\n- (C) 錯誤。A 形態（A form）為核酸（nucleic acid）構型。此選項與血紅蛋白無關。\n- (D) 錯誤。Z 形態（Z form）為去氧核糖核酸（deoxyribonucleic acid）構型。此選項與血紅蛋白無關。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "deoxyribonucleic acid",
-          "correct": "去氧核醣核酸"
-        }
-      ]
+      "level": "checked"
     },
     "77": {
       "text": "**答案：A**\n\n**關鍵觀念**\n脂溶性維生素（Fat-soluble vitamins）必須依賴膽汁（Bile）乳化膳食脂肪。膽汁酸（Bile acids）會與脂肪形成混合微膠粒（Mixed micelles）。此結構能促進脂溶性營養素跨過腸黏膜（Intestinal mucosa）。維生素A（Vitamin A）屬於脂溶性維生素。水溶性維生素（Water-soluble vitamins）則可直接溶解於水相中吸收。脂溶性維生素包含維生素A、D、E與K。臨床常見膽道阻塞患者出現脂溶性維生素缺乏症。\n\n**選項解析**\n- (A) 維生素A（Vitamin A）為脂溶性維生素。其腸道吸收確實需要膽汁協助。此選項正確。\n- (B) 維生素B₆（Vitamin B₆）為水溶性維生素。它不依賴膽汁即可吸收。此選項錯誤。\n- (C) 維生素B₁₂（Vitamin B₁₂）為水溶性維生素。它需要內因子（Intrinsic factor）結合才能吸收。此選項錯誤。\n- (D) 維生素C（Vitamin C）為水溶性維生素。它透過主動運輸進入腸細胞（Intestinal cells）。此選項錯誤。",
@@ -379,13 +323,7 @@
     },
     "79": {
       "text": "**答案：D**\n\n**關鍵觀念**\n氟尿嘧啶（5-fluorouracil）為臨床上常用的抗代謝化療藥物。該藥物進入細胞後，會經酵素作用轉化為氟去氧尿苷單磷酸（5-fluoro-2'-deoxyuridine 5'-monophosphate）。此活性代謝物會與胸苷酸合成酶（thymidylate synthase）緊密結合。酵素活性受阻後，脫氧胸苷酸（deoxythymidylic acid）便無法生成。細胞因此缺乏合成去氧核糖核酸（deoxyribonucleic acid）的關鍵原料。\n\n**選項解析**\n- (A) 黃嘌呤氧化酶（xanthine oxidase）參與嘌呤（purine）分解代謝。該酵素與氟尿嘧啶（5-fluorouracil）的作用機轉無關。\n- (B) 胺基甲醯磷酸合成酶Ⅱ（carbamoyl phosphate synthase Ⅱ）負責嘧啶（pyrimidine）合成路徑的起始步驟。此酵素並非氟尿嘧啶（5-fluorouracil）的抑制標的。\n- (C) 腺苷脫胺酶（adenosine deaminase）主要催化腺苷（adenosine）轉化為肌苷（inosine）。該酵素缺陷會導致嚴重聯合免疫缺陷症（severe combined immunodeficiency），與本題無關。\n- (D) 胸苷酸合成酶催化脫氧尿苷酸（deoxyuridylic acid）甲基化。氟去氧尿苷單磷酸（5-fluoro-2'-deoxyuridine 5'-monophosphate）會與此酵素形成穩定複合物。酵素功能被抑制後，去氧核糖核酸合成中斷。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "deoxyribonucleic acid",
-          "correct": "去氧核醣核酸"
-        }
-      ]
+      "level": "checked"
     },
     "80": {
       "text": "**答案：B**\n\n**關鍵觀念**\n抗體輕鏈（antibody light chain）的基因表現涉及兩個獨立層面。V 區（variable region）與 J 區（joining region）的結合發生在 DNA（deoxyribonucleic acid）層面。此步驟稱為 VJ 重組（VJ recombination）。該過程由 RAG 酵素（RAG enzyme）催化完成。J 區與 C 區（constant region）的結合發生在 RNA（ribonucleic acid）層面。此步驟依賴轉錄後之剪接（splicing）機制。細胞可透過選擇不同 C 區外顯子（exon）來決定抗體類型。\n\n**選項解析**\n- (A) J 區與 C 區之間存在多個外顯子。兩者不會在 DNA 層面直接刪除或重組。\n- (B) V 區與 J 區於 DNA 層面完成重組。J 區與 C 區於 RNA 層面完成剪接。此描述完全符合免疫學教科書標準。\n- (C) 基因重組與剪接均發生於核酸層面。蛋白質層面僅負責後續的摺疊與糖基化。\n- (D) V 區與 J 區的重組屬於體細胞重組（somatic recombination）。該過程明確發生於 DNA 層面。",
@@ -467,11 +405,21 @@
     },
     "98": {
       "text": "**答案：B**\n\n**關鍵觀念**\n載體（cloning vector）容量取決於複製機轉。酵母菌人工染色體（yeast artificial chromosome, YAC）模擬真核染色體結構。它含有端粒（telomere）、著絲粒（centromere）與自主複製序列（autonomously replicating sequence, ARS）。此設計能穩定維持極大片段的外源脫氧核糖核酸（deoxyribonucleic acid, DNA）。\n\n**選項解析**\n- (A) 質體（plasmid）為環狀雙股核酸分子。承載上限約十千鹼基對（kilobase pair, kb）。容量較小，不適合大片段選殖。\n- (B) 酵母菌人工染色體可承載一百至兩百萬鹼基對。它是常規實驗中承載容量最大的載體。此選項正確。\n- (C) 噬菌體載體（phage vector）利用病毒顆粒進行轉導。承載範圍約二十至二十五千鹼基對。容量介於質體與人工染色體之間。\n- (D) 細菌人工染色體（bacterial artificial chromosome, BAC）源自細菌質體。承載上限約三百千鹼基對。容量雖大，仍小於酵母菌人工染色體。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "deoxyribonucleic acid, DNA"
+        }
+      ]
     },
     "99": {
       "text": "**答案：B**\n\n**關鍵觀念**\nRNA 干擾作用（RNA interference, RNAi）是一種轉譯後基因沉默（post-transcriptional gene silencing）機制。長雙股 RNA（double-stranded RNA, dsRNA）會被 Dicer 酵素（Dicer enzyme）切割成小干擾 RNA（small interfering RNA, siRNA）。siRNA 通常由二十一至二十三個核苷酸（nucleotide）組成。此分子會與 RNA 誘導沉默複合體（RNA-induced silencing complex, RISC）結合，並引導其降解互補的訊息 RNA（messenger RNA, mRNA）。\n\n**選項解析**\n- (A) 錯誤。十一至十三個核苷酸過短，無法穩定結合 RISC 並發揮特異性沉默功能。\n- (B) 正確。siRNA 的標準長度為二十一至二十三個核苷酸，此尺寸最適合被 Dicer 酵素切割並載入 RISC。\n- (C) 錯誤。三十一至三十三個核苷酸已超出 siRNA 的生理範圍，接近微小 RNA（microRNA）前驅物或其他長片段 RNA 的長度。\n- (D) 錯誤。四十一至四十三個核苷酸過長，屬於未完全切割的雙股 RNA 片段，無法直接參與 RNAi 途徑。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "post-transcriptional gene silencing"
+        }
+      ]
     }
   }
 }

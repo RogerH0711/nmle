@@ -25,13 +25,7 @@
     },
     "5": {
       "text": "**答案：A**\n\n**關鍵觀念**\n退伍軍人菌屬（Legionella）為苛養菌。其生長必須依賴L-半胱胺酸（L-cysteine）與鐵（iron）。緩衝木炭酵母萃取瓊脂（Buffered charcoal yeast extract agar）提供上述營養素並吸附毒素。此配方維持弱鹼性環境，故為分離此菌之標準選擇。\n\n**選項解析**\n- (A) 正確。此培養基提供必要營養素。符合退伍軍人菌屬需求。\n- (B) 錯誤。咖啡酸瓊脂（Caffeic acid agar）用於檢測隱球菌屬（Cryptococcus）酵素。不適用此菌。\n- (C) 錯誤。雷根-洛瓊脂（Regan-Lowe agar）含血液與抗生素。專用於百日咳博德特氏菌（Bordetella pertussis）。\n- (D) 錯誤。胱胺酸-碲瓊脂（Cystine-tellurite agar）含碲鹽。專用於白喉桿菌（Corynebacterium diphtheriae）。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Bordetella pertussis",
-          "correct": "博德氏百日咳桿菌"
-        }
-      ]
+      "level": "checked"
     },
     "6": {
       "text": "**答案：C**\n\n**關鍵觀念**\n金黃色葡萄球菌（Staphylococcus aureus）腸毒素（enterotoxin）屬預先形成之毒素（preformed toxin）。患者攝入後毒素直接刺激嘔吐中樞（vomiting center）。此類食物中毒（food poisoning）發病迅速且病程短暫。\n\n**選項解析**\n- (A) 腸毒素具高度耐熱性（heat resistance）。一般加熱無法使其失活。\n- (B) 本病由外毒素（exotoxin）直接致病。抗生素（antibiotic）無法中和毒素（toxin）。治療以補充水分與電解質為主。\n- (C) 潛伏期（incubation period）極短。平均約一至六小時。四小時為典型數值。\n- (D) 症狀通常於二十四小時內緩解。病程屬自限性（self-limiting）。不會持續數日。",
@@ -73,13 +67,7 @@
     },
     "14": {
       "text": "**答案：A**\n\n**關鍵觀念**\n反轉錄病毒（retrovirus）的基因體（genome）為正股單股核糖核酸（positive-sense single-stranded RNA）。病毒進入細胞後會進行反轉錄（reverse transcription）。生成的雙股去氧核糖核酸（double-stranded DNA）會整合至宿主細胞染色體（host chromosome）中。此整合過程具隨機性，並非固定於特定位置。\n\n**選項解析**\n- (A) 原病毒（provirus）整合位置具隨機性。該選項稱固定於特定位置，故最不適當。\n- (B) 反轉錄過程需要引子（primer）。病毒會利用宿主細胞的轉移核糖核酸（transfer RNA）作為起始引子。此敘述正確。\n- (C) 病毒顆粒（virion）內含有兩份相同的正股單股核糖核酸。此設計可增加複製穩定性。此敘述正確。\n- (D) 病毒顆粒內部包裝有反轉錄病毒酶（reverse transcriptase）。該酵素（enzyme）負責將核糖核酸（RNA）轉錄為去氧核糖核酸（DNA）。此敘述正確。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "reverse transcriptase",
-          "correct": "反轉錄酶"
-        }
-      ]
+      "level": "checked"
     },
     "15": {
       "text": "**答案：B**\n\n**關鍵觀念**\n新型冠狀病毒（SARS-CoV-2）的鑑定依賴分子生物學技術。研究人員會從病人檢體中提取病毒核酸（nucleic acid）。接著使用次世代定序（next-generation sequencing）技術解讀病毒基因體（genome）。將測得的病毒序列（viral sequence）與已知病毒資料庫進行比對。序列相似度越高，代表親緣關係越近。此方法能精確追溯病毒來源。\n\n**選項解析**\n- (A) 電子顯微鏡（electron microscope）僅能觀察病毒形態。它無法提供基因層級的親緣資訊。\n- (B) 病人檢體中的病毒序列與蝙蝠冠狀病毒（bat coronavirus）序列有極高的相似度。此為分子流行病學的核心鑑定方法。序列比對結果直接證實兩者親緣關係。\n- (C) 臨床症狀（clinical symptoms）僅反映疾病表現。不同病原可能引起相似症狀。症狀無法作為病毒分類依據。\n- (D) 抗體（antibody）交叉反應（cross reaction）受多種因素影響。它無法精確判定病毒基因來源。初期疫情亦缺乏相關抗體數據。",
@@ -87,7 +75,13 @@
     },
     "16": {
       "text": "**答案：B**\n\n**關鍵觀念**\n抗黴菌藥物（antifungal drugs）主要針對真菌（fungi）細胞膜或細胞壁的特殊成分發揮作用。三唑類（triazoles）與烯丙胺類（allylamines）會抑制麥角固醇（ergosterol）的生物合成途徑。多烯類（polyenes）則直接與已生成的麥角固醇結合。此結合會造成細胞膜（cell membrane）通透性改變。棘白菌素類（echinocandins）的作用部位為細胞壁（cell wall）。該類藥物會抑制β-（1,3）-D-葡聚糖（β-（1,3）-D-glucan）的合成。因此棘白菌素類的標的與其他選項不同。此分類為藥理學與微生物學的重要考點。\n\n**選項解析**\n- (A) 三唑（triazole）會抑制細胞色素P450（cytochrome P450）酵素。此作用會阻斷麥角固醇的前驅物合成。細胞膜完整性因此受損。\n- (B) 棘白菌素（echinocandin）作用於細胞壁。該藥抑制β-（1,3）-D-葡聚糖合成酶（β-（1,3）-D-glucan synthase）。其機制與其他選項不同。細胞壁結構因而崩解。\n- (C) 烯丙胺（allylamine）會抑制角鯊烯環化酶（squalene epoxidase）。此酵素阻斷後會減少麥角固醇生成。角鯊烯（squalene）會在細胞內累積。\n- (D) 多烯會直接嵌入細胞膜中的麥角固醇。此結合會形成孔洞並導致細胞內容物外洩。真菌細胞最終會死亡。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "squalene epoxidase",
+          "correct": "鯊烯環氧酶"
+        }
+      ]
     },
     "17": {
       "text": "**答案：B**\n\n**關鍵觀念**\n紅酵母屬（Rhodotorula spp.）屬於酵母菌（yeast）。該菌種能合成類胡蘿蔔素色素（carotenoid pigments）。此色素會使菌落（colonies）呈現粉紅色至紅色。此特徵可用於臨床微生物學初步鑑定。\n\n**選項解析**\n- (A) 毛孢子菌屬（Trichosporon spp.）菌落通常為白色或奶油色。該菌不合成類胡蘿蔔素色素。\n- (B) 紅酵母屬能合成類胡蘿蔔素色素。菌落因此呈現粉紅至紅色。此為正確選項。\n- (C) 隱球菌屬（Cryptococcus spp.）菌落多為奶油色或淡黃色。該菌不產生紅色色素。\n- (D) 馬拉色菌屬（Malassezia spp.）菌落通常為白色或灰白色。該菌不合成類胡蘿蔔素色素。",
@@ -130,8 +124,10 @@
       "level": "terms",
       "terms": [
         {
-          "en": "lipopolysaccharide, LPS",
-          "correct": "脂多醣"
+          "en": "CpG motif"
+        },
+        {
+          "en": "unmethylated CpG motif"
         }
       ]
     },
@@ -149,13 +145,7 @@
     },
     "30": {
       "text": "**答案：C**\n\n**關鍵觀念**\n本題考查寄生蟲（parasite）感染皮膚（skin）的臨床表現。農地作業接觸污泥易感染動物鉤蟲（hookworm）幼蟲。幼蟲鑽入人體會引發過敏反應（allergic reaction）。典型症狀為蜿蜒型紅斑與搔癢（pruritus）。\n\n**選項解析**\n- (A) 寄生蟲代謝物可刺激免疫系統（immune system）。此選項正確。\n- (B) 搔抓易破壞表皮屏障。繼發細菌性感染（bacterial infection）屬常見併發症。此選項正確。\n- (C) 東方毛線蟲（Trichostrongylus orientalis）主要寄生於腸道（intestine）。該蟲種不會引起皮膚病變。此選項最不適當。\n- (D) 動物鉤蟲幼蟲無法在人體發育。幼蟲在真皮層（dermis）移行會形成鉤蟲爬行疹（cutaneous larva migrans）。此選項正確。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "cutaneous larva migrans",
-          "correct": "皮膚幼蟲移行症"
-        }
-      ]
+      "level": "checked"
     },
     "31": {
       "text": "**答案：C**\n\n**關鍵觀念**\n埃及血吸蟲（Schistosoma haematobium）成蟲寄生於膀胱靜脈叢（vesical venous plexus）。蟲卵隨尿液排出。蟲卵沉積膀胱壁會引發慢性發炎。長期發炎會顯著增加膀胱鱗狀細胞癌（squamous cell carcinoma of the bladder）風險。\n\n**選項解析**\n- (A) 錯誤。該蟲卵具頂端棘（terminal spine）。側棘（lateral spine）屬曼氏血吸蟲（Schistosoma mansoni）。\n- (B) 錯誤。該成蟲寄生於膀胱靜脈叢。下腸繫膜靜脈叢（inferior mesenteric venous plexus）為曼氏血吸蟲寄生處。\n- (C) 正確。該蟲感染造成膀胱慢性發炎。此病變為埃及與非洲地區膀胱鱗狀細胞癌的主要成因。\n- (D) 錯誤。血吸蟲病（schistosomiasis）首選藥物為吡喹酮（praziquantel）。甲硝唑（metronidazole）僅用於原蟲（protozoa）與厭氧菌（anaerobic bacteria）感染。",
@@ -178,8 +168,8 @@
       "level": "terms",
       "terms": [
         {
-          "en": "Bartonella",
-          "correct": "巴東體屬"
+          "en": "morulae",
+          "correct": "桑椹體"
         }
       ]
     },
@@ -225,13 +215,7 @@
     },
     "46": {
       "text": "**答案：B**\n\n**關鍵觀念**\n此題考查藥物成癮（Drug addiction）的臨床特徵。長期反覆使用安非他命（Amphetamine）會引發神經適應性改變。中樞神經系統（Central nervous system）對藥物的反應會逐漸降低。患者必須增加劑量才能維持原有效果。此現象在藥理學上稱為耐受性（Tolerance）。\n\n**選項解析**\n- (A) 錯誤。重覆性並非成癮的標準藥理學定義。強迫性使用屬於行為特徵，不解釋劑量需求上升。\n- (B) 正確。耐受性指反覆用藥後效應減弱。需提高劑量方能達標，完全符合題幹描述。\n- (C) 錯誤。戒斷現象（Withdrawal syndrome）發生於停藥或減量時。會出現生理或心理不適，與劑量調整無關。\n- (D) 錯誤。強化現象（Reinforcement）指藥物帶來的愉悅感促使再次使用。此為成癮的動力機轉，不說明劑量增加原因。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Reinforcement",
-          "correct": "強化"
-        }
-      ]
+      "level": "checked"
     },
     "47": {
       "text": "**答案：D**\n\n**關鍵觀念**\n醫藥分業 (separation of prescribing and dispensing) 的核心在於專業分工。醫師專責診斷與開立處方箋 (prescription)。藥師專責審核與調劑 (dispensing) 藥品。此制度能落實雙重把關。此設計可有效降低用藥錯誤。\n\n**選項解析**\n- (A) 正確。醫療急迫或偏鄉無藥師時，醫師得依法自行調劑。\n- (B) 正確。醫藥分業要求醫師專職診斷與處方。醫師原則上不兼營調劑業務。\n- (C) 正確。藥師調劑須遵循優良藥品調劑作業規範 (Good Dispensing Practice)。此規範確保調劑品質與安全。\n- (D) 錯誤。醫師法 (Physicians Act) 之交付藥劑僅限急診或偏鄉。藥事法 (Pharmacists Act) 之調劑屬藥師專屬業務。兩者法律定義與適用範圍不同。醫師並無一般性調劑權。",
@@ -251,13 +235,7 @@
     },
     "51": {
       "text": "**答案：D**\n\n**關鍵觀念**\n生體可用率（bioavailability）指藥物（drug）進入全身循環（systemic circulation）的比例。靜脈注射（intravenous）將藥物直接注入血管（blood vessel）內。藥物可完全避開吸收過程與首過效應（first-pass effect）。因此其生體可用率定義為百分之百。\n\n**選項解析**\n- (A) 口服（oral）藥物需經腸胃道（gastrointestinal tract）吸收。部分藥物會在肝臟（liver）被代謝分解。生體可用率通常低於百分之百。\n- (B) 直腸給藥（rectal）可部分避開肝臟代謝。但吸收面積有限且受糞便（feces）影響。生體可用率仍低於靜脈注射。\n- (C) 吸入型給藥（inhalation）藥物需透過肺泡（alveoli）進入血液。部分藥物會殘留於呼吸道（respiratory tract）或遭代謝。生體可用率無法達到百分之百。\n- (D) 靜脈注射藥物直接進入循環系統（circulatory system）。無吸收障礙與代謝損失。生體可用率最高且為定值。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "gastrointestinal tract",
-          "correct": "胃腸道"
-        }
-      ]
+      "level": "checked"
     },
     "52": {
       "text": "**答案：C**\n\n**關鍵觀念**\n頭孢菌素類（cephalosporins）依世代不同，抗菌光譜有所差異。第三代頭孢菌素（third-generation cephalosporins）可分為抗綠膿桿菌（Pseudomonas aeruginosa）與非抗綠膿桿菌兩類。具抗綠膿桿菌活性的代表藥物為頭孢他啶（ceftazidime）與頭孢哌酮（cefoperazone）。腸桿菌屬（Enterobacter sp.）易受第三代藥物誘導產生安培酶（AmpC β-lactamase）。\n\n**選項解析**\n- (A) 頭孢氨苄（cephalexin）屬第一代頭孢菌素（first-generation cephalosporins）。該藥對革蘭氏陽性菌（Gram-positive bacteria）效果佳。對綠膿桿菌無效。敘述正確。\n- (B) 頭孢呋辛（cefuroxime）屬第二代頭孢菌素（second-generation cephalosporins）。該藥可覆蓋流感嗜血桿菌（Haemophilus influenzae）。敘述正確。\n- (C) 頭孢哌酮與頭孢他啶皆具抗綠膿桿菌活性。臨床上常用於治療該菌感染。敘述錯誤。\n- (D) 頭孢三嗪（ceftriaxone）屬第三代頭孢菌素。腸桿菌屬易因此藥誘導產生抗藥酵素。故應避免使用。敘述正確。",
@@ -265,21 +243,25 @@
     },
     "53": {
       "text": "**答案：B**\n\n**關鍵觀念**\n道諾黴素（doxorubicin）屬於蒽環類（anthracycline）抗癌藥物。其主要機轉為嵌入DNA雙螺旋結構。該藥物會抑制拓樸異構酶II（topoisomerase II）。此作用會阻斷DNA複製與轉錄。最終可誘導癌細胞凋亡。\n\n**選項解析**\n- (A) 正確。道諾黴素源自鏈黴菌發酵產物。其結構屬於天然抗生素衍生物。\n- (B) 錯誤。道諾黴素的作用標的是拓樸異構酶II（topoisomerase II）。抑制拓樸異構酶I（topoisomerase I）的藥物為喜樹鹼（camptothecin）類。\n- (C) 正確。道諾黴素在心肌細胞（cardiomyocyte）內易形成游離基（free radicals）。游離基會造成脂質過氧化。此機制會引發劑量依賴性的心臟毒性（cardiotoxicity）。\n- (D) 正確。道諾黴素可作用於細胞週期（cell cycle）各階段。該藥物被歸類為細胞週期非專一性藥物（cell cycle-nonspecific agent）。",
-      "level": "checked"
-    },
-    "54": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n博黴素（bleomycin）屬於抗腫瘤抗生素（antitumor antibiotics）。此藥能與金屬離子（metal ions）結合並產生自由基（free radicals）。自由基會攻擊脫氧核糖核酸（DNA）鏈。此作用會導致雙股斷裂。細胞週期（cell cycle）因此停滯在G2期（G2 phase）與M期（M phase）。臨床上主要用於治療睪丸癌（testicular cancer）與霍奇金氏淋巴瘤（Hodgkin lymphoma）。\n\n**選項解析**\n- (A) 博黴素正確。此藥引發脫氧核糖核酸斷裂以抑制細胞分裂。其臨床定位為抗癌藥物。\n- (B) 慶大黴素（gentamicin）錯誤。此藥為胺基糖苷類（aminoglycosides）。作用標的為細菌核糖體（bacterial ribosome）。僅具抗菌活性。\n- (C) 泰利黴素（telithromycin）錯誤。此藥為酮醯類（ketolides）。作用標的為細菌核糖體。僅具抗菌活性。\n- (D) 達普黴素（daptomycin）錯誤。此藥為脂肽類（lipopeptides）。作用機制為破壞細菌細胞膜（bacterial cell membrane）。僅具抗菌活性。",
-      "level": "checked"
-    },
-    "55": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n本題考查抗癌藥物（anticancer drugs）之代謝活化與作用機轉。前驅藥物（prodrug）需經肝臟酵素（hepatic enzymes）轉化才能發揮療效。細胞毒藥物（cytotoxic drugs）多透過干擾核酸（nucleic acid）合成或破壞去氧核糖核酸（DNA）結構來抑制腫瘤細胞（tumor cells）增殖。正確掌握各類藥物之活化路徑與標靶酵素，是解答此類題目的核心。\n\n**選項解析**\n- (A) 錯誤。硫唑嘌呤（azathioprine）才是6-硫嘌呤（6-mercaptopurine）的前驅藥物。此類藥物屬於免疫抑制劑（immunosuppressant），並非免疫增強劑。\n- (B) 錯誤。CHOP為治療淋巴瘤（lymphoma）的標準化療方案。其中C代表環磷醯胺（cyclophosphamide），而非順鉑（cisplatin）。\n- (C) 正確。環磷醯胺本身無活性。必須經細胞色素P450氧化酶（cytochrome P450 oxidase）代謝活化，才能轉化為具去氧核糖核酸烷基化（alkylating）作用的活性代謝物。\n- (D) 錯誤。甲氨蝶呤（methotrexate）的作用機轉為抑制二氫葉酸還原酶（dihydrofolate reductase）。它並不抑制拓撲異構酶II（topoisomerase II）之活性。",
       "level": "terms",
       "terms": [
         {
-          "en": "methotrexate",
-          "correct": "胺甲葉酸"
+          "en": "doxorubicin"
         }
       ]
+    },
+    "54": {
+      "text": "**答案：A**\n\n**關鍵觀念**\n博黴素（bleomycin）屬於抗腫瘤抗生素（antitumor antibiotics）。此藥能與金屬離子（metal ions）結合並產生自由基（free radicals）。自由基會攻擊脫氧核糖核酸（DNA）鏈。此作用會導致雙股斷裂。細胞週期（cell cycle）因此停滯在G2期（G2 phase）與M期（M phase）。臨床上主要用於治療睪丸癌（testicular cancer）與霍奇金氏淋巴瘤（Hodgkin lymphoma）。\n\n**選項解析**\n- (A) 博黴素正確。此藥引發脫氧核糖核酸斷裂以抑制細胞分裂。其臨床定位為抗癌藥物。\n- (B) 慶大黴素（gentamicin）錯誤。此藥為胺基糖苷類（aminoglycosides）。作用標的為細菌核糖體（bacterial ribosome）。僅具抗菌活性。\n- (C) 泰利黴素（telithromycin）錯誤。此藥為酮醯類（ketolides）。作用標的為細菌核糖體。僅具抗菌活性。\n- (D) 達普黴素（daptomycin）錯誤。此藥為脂肽類（lipopeptides）。作用機制為破壞細菌細胞膜（bacterial cell membrane）。僅具抗菌活性。",
+      "level": "terms",
+      "terms": [
+        {
+          "en": "ketolides"
+        }
+      ]
+    },
+    "55": {
+      "text": "**答案：C**\n\n**關鍵觀念**\n本題考查抗癌藥物（anticancer drugs）之代謝活化與作用機轉。前驅藥物（prodrug）需經肝臟酵素（hepatic enzymes）轉化才能發揮療效。細胞毒藥物（cytotoxic drugs）多透過干擾核酸（nucleic acid）合成或破壞去氧核糖核酸（DNA）結構來抑制腫瘤細胞（tumor cells）增殖。正確掌握各類藥物之活化路徑與標靶酵素，是解答此類題目的核心。\n\n**選項解析**\n- (A) 錯誤。硫唑嘌呤（azathioprine）才是6-硫嘌呤（6-mercaptopurine）的前驅藥物。此類藥物屬於免疫抑制劑（immunosuppressant），並非免疫增強劑。\n- (B) 錯誤。CHOP為治療淋巴瘤（lymphoma）的標準化療方案。其中C代表環磷醯胺（cyclophosphamide），而非順鉑（cisplatin）。\n- (C) 正確。環磷醯胺本身無活性。必須經細胞色素P450氧化酶（cytochrome P450 oxidase）代謝活化，才能轉化為具去氧核糖核酸烷基化（alkylating）作用的活性代謝物。\n- (D) 錯誤。甲氨蝶呤（methotrexate）的作用機轉為抑制二氫葉酸還原酶（dihydrofolate reductase）。它並不抑制拓撲異構酶II（topoisomerase II）之活性。",
+      "level": "checked"
     },
     "56": {
       "text": "**答案：C**\n\n**關鍵觀念**\n環孢素（Cyclosporine）主要抑制T淋巴細胞（T lymphocyte）活化。藥物會與親環素（Cyclophilin）結合。該複合物會阻斷鈣調磷酸酶（Calcineurin）活性。此機轉會阻止活化T細胞核因子（NF-AT）去磷酸化。最終會減少白細胞介素二（Interleukin-2）的基因轉錄。\n\n**選項解析**\n- (A) 正確。藥物複合物會直接抑制鈣調磷酸酶活性。\n- (B) 正確。酵素受抑會降低活化T細胞核因子轉錄因子作用。\n- (C) 錯誤。此藥主要減少白細胞介素二產生。它不會顯著影響白細胞介素一（Interleukin-1）合成。\n- (D) 正確。常見副作用包含腎毒性（Nephrotoxicity）與高血壓（Hypertension）。",
@@ -291,13 +273,7 @@
     },
     "58": {
       "text": "**答案：C**\n\n**關鍵觀念**\n奧普瑞維金（Oprelvekin）為重組型白細胞介素-11（Interleukin-11）。此藥物主要作用於巨核細胞（Megakaryocyte）前驅細胞。它能促進巨核細胞增殖與分化。最終可提升周邊血小板（Platelet）生成量。臨床用於化學治療引發的血小板缺乏症（Thrombocytopenia）。\n\n**選項解析**\n- (A) 正確。該藥物能直接刺激巨核細胞增殖。此作用可有效提高周邊血小板數量。\n- (B) 正確。白細胞介素-11（Interleukin-11）在體外實驗顯示可刺激多種淋巴細胞（Lymphocyte）及骨髓細胞（Myeloid cell）增殖。\n- (C) 錯誤。此藥物主要針對巨核細胞系。它不會直接減少周邊嗜中性白血球（Neutrophil）數量。嗜中性白血球變化非其主要藥理作用。\n- (D) 正確。常見副作用包含疲憊（Fatigue）與頭痛（Headache）。此外亦易引發心房心律不整（Atrial arrhythmia）與水腫。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Fatigue",
-          "correct": "疲勞"
-        }
-      ]
+      "level": "checked"
     },
     "59": {
       "text": "**答案：C**\n\n**關鍵觀念**\n本題考查選擇性雌激素受體調節劑（selective estrogen receptor modulators）的應用。他莫昔芬（tamoxifen）主要作用標的為雌激素受體（estrogen receptor）。該藥物會競爭性阻斷受體與內源性雌激素結合，進而抑制激素依賴型乳癌（hormone-dependent breast cancer）增殖。\n\n**選項解析**\n- (A) 黃體素（progesterone）作用於黃體素受體（progesterone receptor），用於避孕或荷爾蒙補充，非乳癌用藥。\n- (B) 酮康唑（ketoconazole）可抑制細胞色素P450酵素（cytochrome P450 enzymes）降低類固醇合成，非作用於雌激素受體。\n- (C) 他莫昔芬為正確答案，其結合雌激素受體發揮抗雌激素作用，為乳癌標準輔助用藥。\n- (D) 達那唑（danazol）用於子宮內膜異位症（endometriosis）治療，作用標的為雄激素受體（androgen receptor）。",
@@ -305,7 +281,13 @@
     },
     "60": {
       "text": "**答案：C**\n\n**關鍵觀念**\n胰高血糖素樣胜肽一（Glucagon-like peptide-1）受體促效劑屬於胜肽（peptide）類藥物。此類藥物口服後會於腸胃道（gastrointestinal tract）被消化酵素（digestive enzymes）分解。因此必須透過皮下注射方式給與。注射可避開腸道降解並維持療效。\n\n**選項解析**\n- (A) 阿卡波糖（acarbose）為α-葡萄糖苷酶（α-glucosidase）抑制劑。此藥口服後作用於腸黏膜。可延緩碳水化合物（carbohydrates）吸收。\n- (B) 沙格列汀（saxagliptin）為二肽基肽酶四（Dipeptidyl peptidase-4）抑制劑。此藥為小分子化合物。口服吸收良好。\n- (C) 利拉魯肽（liraglutide）為胰高血糖素樣胜肽一受體促效劑。此藥具胜肽結構。口服會遭腸胃道酵素分解。臨床上僅提供皮下注射劑型。\n- (D) 羅格列酮（rosiglitazone）為過氧化物酶體增殖物活化受體γ（Peroxisome proliferator-activated receptor gamma）促效劑。此藥為脂溶性小分子。口服即可達標的組織。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "Glucagon-like peptide-1",
+          "correct": "類升糖素胜肽-1"
+        }
+      ]
     },
     "61": {
       "text": "**答案：D**\n\n**關鍵觀念**\n庫欣氏症候群（Cushing's syndrome）源於過多的糖皮質激素（glucocorticoid）。治療需抑制腎上腺的類固醇生成（steroidogenesis）。酮康唑（ketoconazole）能阻斷細胞色素P450（cytochrome P450）酵素。此機制可減少皮質醇合成並緩解症狀。\n\n**選項解析**\n- (A) 曲安西龍（triamcinolone）為糖皮質激素。此藥會加重庫欣氏症候群。\n- (B) 倍他米松（betamethasone）為糖皮質激素。此藥會惡化原發病理狀態。\n- (C) 氟氫可的松（fludrocortisone）為鹽皮質激素（mineralocorticoid）。此藥用於腎上腺機能不全（adrenal insufficiency），無助於本病。\n- (D) 酮康唑可抑制類固醇生成。此藥阻斷細胞色素P450（cytochrome P450）酵素。因此能降低皮質醇濃度並改善症狀。",
@@ -377,13 +359,7 @@
     },
     "79": {
       "text": "**答案：D**\n\n**關鍵觀念**\n象腿症（elephantiasis）為慢性淋巴水腫（chronic lymphedema）的表現。核心病因為寄生蟲阻塞淋巴管（lymphatic vessels）。蟲體棲息會引發慢性發炎。管壁增厚並形成纖維化（fibrosis）。淋巴液（lymph）滯留導致組織間質（interstitial space）水腫。皮下組織（subcutaneous tissue）因而肥厚。\n\n**選項解析**\n- (A) 猩紅熱（scarlet fever）由A群鏈球菌（group A streptococcus）引起。主要病變為咽峽炎（pharyngitis）與發疹。不影響淋巴管結構。\n- (B) 弓漿蟲病（toxoplasmosis）由弓形蟲（Toxoplasma gondii）感染所致。病變好發於中樞神經系統（central nervous system）。與肢體水腫無關。\n- (C) 膿痂疹（impetigo）屬於表淺皮膚細菌感染。常見致病菌為金黃色葡萄球菌（Staphylococcus aureus）。病變僅限於表皮層（epidermis）。不影響深層淋巴回流。\n- (D) 絲蟲病（filariasis）由班氏絲蟲（Wuchereria bancrofti）感染引起。成蟲寄生於淋巴管內。蟲體代謝物引發慢性發炎。淋巴管壁增厚形成阻塞。最終導致下肢嚴重淋巴水腫。此為象腿症最常見病因。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "pharyngitis",
-          "correct": "咽炎"
-        }
-      ]
+      "level": "checked"
     },
     "80": {
       "text": "**答案：A**\n\n**關鍵觀念**\n惡性腫瘤（Malignant tumor）的細胞（Cell）形態改變反映基因不穩定。異常有絲分裂（Atypical mitosis）代表染色體（Chromosome）分離機制缺陷。此現象僅見於高度惡性細胞。良性腫瘤（Benign tumor）細胞分裂相皆屬正常。\n\n**選項解析**\n- (A) 異常有絲分裂為正確答案。此特徵表示紡錘體（Spindle）功能異常。良性細胞絕不會出現此病態分裂相。\n- (B) 核質比（Nuclear/cytoplasmic ratio）升高常見於惡性細胞。但良性增生細胞也會出現輕度上升。\n- (C) 核深染（Hyperchromasia）指細胞核（Nucleus）染色質（Chromatin）濃縮。反應性增生的良性細胞偶爾可見。\n- (D) 細胞多形性（Pleomorphism）指細胞大小與形狀不一致。某些良性腫瘤亦可能呈現輕微多形性。",
@@ -399,13 +375,7 @@
     },
     "83": {
       "text": "**答案：B**\n\n**關鍵觀念**\n胸腺（thymus）的淋巴濾泡增生（thymic follicular hyperplasia）是重症肌無力（myasthenia gravis）的典型病理特徵。此疾病屬於自體免疫疾病（autoimmune disease）。患者血清會產生抗乙醯膽鹼受體抗體（anti-acetylcholine receptor antibody）。胸腺組織因此出現生發中心（germinal center）形成。此現象反映局部免疫細胞異常活化。手術切除胸腺（thymectomy）可改善部分患者症狀。\n\n**選項解析**\n- (A) 類風濕性關節炎（rheumatoid arthritis）主要侵犯滑膜關節（synovial joint）。胸腺病變非其典型表現。\n- (B) 重症肌無力患者多數伴隨胸腺淋巴濾泡增生。此為正確選項。\n- (C) 葛瑞夫茲病（Graves disease）主要影響甲狀腺（thyroid gland）。胸腺通常無此特徵性改變。\n- (D) 硬皮症（scleroderma）以皮膚與內臟纖維化（fibrosis）為主。胸腺病變非其診斷關鍵。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "thymectomy",
-          "correct": "胸腺切除術"
-        }
-      ]
+      "level": "checked"
     },
     "84": {
       "text": "**答案：B**\n\n**關鍵觀念**\n純紅血球再生不良（pure red cell aplasia）是一種選擇性破壞紅系前驅細胞（erythroid progenitor cells）的骨髓（bone marrow）造血障礙疾病。此症常與自體免疫異常有關，周邊血液（peripheral blood）會呈現正球型正色素性貧血（normocytic normochromic anemia）。胸腺瘤（thymoma）是最常併發此症的腫瘤，其機轉為腫瘤誘發異常T淋巴細胞（T lymphocytes）攻擊紅系前驅細胞。\n\n**選項解析**\n- (A) 錯誤。畸胎瘤（teratoma）屬於生殖細胞腫瘤，不常引起紅系造血抑制。\n- (B) 正確。胸腺瘤位於前縱隔，最常併發此症，機轉為自體免疫介導的紅系前驅細胞破壞。\n- (C) 錯誤。腦膜瘤（meningioma）屬於中樞神經系統腫瘤，與血液學異常無關。\n- (D) 錯誤。生殖細胞瘤（germinoma）好發於松果體區，不引起純紅血球再生不良。",

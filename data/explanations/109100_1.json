@@ -7,7 +7,12 @@
     },
     "2": {
       "text": "**答案：D**\n\n**關鍵觀念**\n內耳解剖結構分為骨迷路（bony labyrinth）與膜性迷路（membranous labyrinth）。外淋巴（perilymph）充滿於兩迷宮之間的腔隙，成分類似細胞外液。內淋巴（endolymph）則封閉存於膜性迷路內部，富含鉀離子。此區隔對於聽覺傳導至關重要，兩者不可混淆。\n\n**選項解析**\n- (A) 外淋巴存在於骨迷路的管道中。連接圓窗（round window）與卵圓窗（oval window）的區域充滿此液體。敘述正確。\n- (B) 耳蝸（cochlea）的前庭階（scala vestibuli）位於膜性迷路內側。其內充滿外淋巴。敘述正確。\n- (C) 外淋巴透過耳蝸導管（cochlear aqueduct）與蛛網膜下腔（subarachnoid space）相交通。壓力可由此平衡。敘述正確。\n- (D) 膜性迷路內部包含柯蒂氏器（Organ of Corti）。其內充滿的是內淋巴，而非外淋巴。故本選項錯誤。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "cochlear aqueduct"
+        }
+      ]
     },
     "3": {
       "text": "**答案：（C）**\n\n**關鍵觀念**\n內頸動脈（internal carotid artery）是供應大腦（brain）血液的重要血管。它由總頸動脈（common carotid artery）分叉處向上延伸進入顱腔（cranial cavity）。在頸部，它位於內頸靜脈（internal jugular vein）的內側。\n\n**選項解析**\n- (A) 此敘述正確。內頸動脈確實起源於總頸動脈分叉處。\n- (B) 此敘述正確。在頸部區域，它走於內頸靜脈的內側。\n- (C) 此敘述錯誤。內頸動脈並非經破裂孔（foramen lacerum）進入顱腔，而是通過頸動脈管（carotid canal）。且其進入顱腔後是向前方而非後方行進。破裂孔充滿軟骨，血液無法通過。\n- (D) 此敘述正確。內頸動脈穿過海綿竇（cavernous sinus）時，與外旋神經（abducent nerve）共同走行。外旋神經位於動脈下方。",
@@ -39,11 +44,23 @@
     },
     "10": {
       "text": "**答案：A**\n\n**關鍵觀念**\n腹膜 (peritoneum) 是覆蓋腹腔臟器的漿膜。其衍生物包含韌帶與腸繫膜。\n鞘膜 (tunica vaginalis) 源自腹膜的陰道突 (processus vaginalis)。\n闊韌帶 (broad ligament) 與懸韌帶 (suspensory ligament) 皆為腹膜形成的雙層結構。\n白膜 (tunica albuginea) 則為實質器官的纖維性被膜，非腹膜衍生物。\n\n**選項解析**\n- (A) 白膜是睪丸 (testis) 與卵巢 (ovary) 外層的緻密結締組織。它屬於器官本身的被膜，並非由腹膜演化而來。故本題正確答案為 (A) 選項。\n- (B) 鞘膜是腹膜陰道突閉鎖後殘留的部分。它覆蓋於睪丸表面，屬於腹膜衍生物。\n- (C) 闊韌帶是連接子宮與骨盆側壁的雙層腹膜皺襞。它支撐子宮附件，屬於腹膜衍生物。\n- (D) 懸韌帶是卵巢上方的腹膜皺襞。其內包含卵巢血管，屬於腹膜衍生物。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "processus vaginalis",
+          "correct": "鞘狀突"
+        }
+      ]
     },
     "11": {
       "text": "**答案：B**\n\n**關鍵觀念**\n骨盆內臟的韌帶（ligament）具有固定器官位置的功能。卵巢韌帶（ovarian ligament）是連接子宮（uterus）與卵巢（ovary）的直接支持構造。此韌帶位於子宮闊韌帶（broad ligament of uterus）下緣內側。它由胚胎時期的固韌帶（gubernaculum）演化而來，主要提供機械性支撐。\n\n**選項解析**\n- (A) 卵巢繫膜（ovarian mesovarium）連接卵巢與子宮闊韌帶，並非直接連接到子宮體。此處包含血管（vessel）與神經（nerve）進入卵巢的通道。\n- (B) 卵巢韌帶起自卵巢下端，止於子宮角下方，為纖維性韌帶結構。它將卵巢固定於骨盆側壁與子宮之間。\n- (C) 子宮圓韌帶（round ligament of the uterus）連接子宮與腹股溝管（inguinal canal）及大陰唇（labia majora），主要維持子宮前傾位置。此構造在妊娠時會變粗大。\n- (D) 輸卵管繫膜（mesosalpinx）是子宮闊韌帶的一部分，主要支持輸卵管（fallopian tube）結構而非卵巢與子宮間接。它懸吊著輸卵管的遠端部分。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "gubernaculum",
+          "correct": "引帶"
+        }
+      ]
     },
     "12": {
       "text": "**答案：(D)**\n\n**關鍵觀念**\n前臂（forearm）屈肌群（flexor group）主要負責手腕屈曲與手指活動。尺側屈腕肌（flexor carpi ulnaris）是前臂深層肌肉（muscle）之一，其肌腱（tendon）直接附著於豆狀骨（pisiform bone），負責手腕尺側屈曲。此肌肉由肱骨內上髁（medial epicondyle of humerus）和尺骨鷹嘴（olecranon of ulna）兩處起源。\n\n**選項解析**\n- (A) 旋前圓肌（pronator teres）主要附著於橈骨粗隆（radial tuberosity），負責前臂旋前動作，不連接豆狀骨。\n- (B) 橈側屈腕肌（flexor carpi radialis）止點位於第二、三掌骨底（base of second and third metacarpals），負責手腕橈側屈曲。\n- (C) 掌長肌（palmaris longus）肌腱較細，終止於手掌筋膜（palmar aponeurosis），並非直接連接腕骨豆狀骨。\n- (D) 尺側屈腕肌起點包含肱骨內上髁與尺骨鷹嘴，其肌腱明確附著於豆狀骨。",
@@ -143,7 +160,13 @@
     },
     "36": {
       "text": "**答案：C**\n\n**關鍵觀念**\n鼓膜（tympanic membrane）由三層組織構成。外層源自第一咽溝（pharyngeal groove）之外胚層（ectoderm）。內層源自第一咽囊（pharyngeal pouch）之內胚層（endoderm）。中間層則為第一與第二咽弓（pharyngeal arch）之間的葉組織（mesenchyme）。鼓膜位於外耳道（external auditory canal）與中耳（middle ear）之間。\n\n**選項解析**\n- (A) 參與形成。鼓膜的中間纖維層來自第一與第二咽弓之間的葉組織。\n- (B) 參與形成。鼓膜的內側上皮層源自第一咽囊之內胚層。\n- (C) 不參與形成。神經外胚層（neuroectoderm）主要參與神經管（neural tube）形成，不構成鼓膜結構。\n- (D) 參與形成。鼓膜的外側上皮層源自第一咽溝之外胚層。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "mesenchyme",
+          "correct": "間葉"
+        }
+      ]
     },
     "37": {
       "text": "**答案：B**\n\n**關鍵觀念**\n骨骼肌（skeletal muscle）的構造（structure）層次包含肌肉（muscle）與細胞（cell）。\n在組織學中，單一的肌肉細胞（muscle cell）特稱為肌纖維（muscle fiber）。\n此名稱源於其細長如纖維的外觀形態，且為多核。\n\n**選項解析**\n- (A) 肌原纖維（myofibril）是細胞內的構造，負責收縮功能。\n  它位於肌漿內，並非整個肌肉細胞本身。\n- (B) 肌纖維即為骨骼肌的單一細胞單位。\n  因此此選項正確描述題目所問的名稱與定義。\n- (C) 肌絲（myofilament）是構成肌原纖維的蛋白質細絲。\n  包含肌動蛋白（actin）與肌球蛋白（myosin）。\n  此兩者屬於分子（molecule）層次結構。\n- (D) 肌束（muscle fascicle）是由多條肌纖維集合而成。\n  外部包裹著結締組織（connective tissue）中的肌束膜（perimysium）。",
@@ -211,7 +234,13 @@
     },
     "53": {
       "text": "**答案：（B）**\n\n**關鍵觀念**\n前庭系統 (vestibular system) 包含耳石器與半規管，負責維持身體平衡。\n耳石器 (otolith organs) 由橢圓囊 (utricle) 與耳囊 (saccule) 組成。\n耳囊 內的毛細胞 (hair cells) 主要感知垂直方向的線性加速度。\n升降梯的加速與減速屬於垂直位移，因此由耳囊 負責偵測。\n此機制依賴耳石膜 (otolith membrane) 對重力的反應來啟動神經 (nerve) 傳導。\n\n**選項解析**\n- (A) 橢圓囊 位於前庭上方，主要對水平方向的線性加速度產生反應。\n- (B) 耳囊 位於前庭下方，其毛細胞排列方向適合偵測垂直位移與重力變化。\n- (C) 半規管 (semicircular ducts) 負責偵測頭部旋轉動作，無法感知直線升降運動。\n- (D) 耳蝸 (cochlea) 屬於聽覺器官，主要功能是將聲波轉換為神經訊號。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "saccule",
+          "correct": "球囊"
+        }
+      ]
     },
     "54": {
       "text": "**答案：（A）**\n\n**關鍵觀念**\n平滑肌 (smooth muscle) 分為單一單位 (single-unit) 與多單位 (multi-unit) 兩種類型。\n單一單位平滑肌細胞 (cells) 間有縫隙連接 (gap junctions)。\n這形成合胞體 (syncytium) 結構。\n這使得單一位能產生自發性動作電位 (spontaneous action potential) 並維持基礎張力 (tone)。\n多單位平滑肌則需神經 (nerves) 或激素 (hormones) 直接刺激才會收縮。\n缺乏自發性張力。\n\n**選項解析**\n- (A) 正確。單一單位平滑肌具有內在節律性，無需外在刺激即可維持低程度張力。多單位平滑肌則需外部輸入才能產生收縮。\n- (B) 錯誤。單一單位平滑肌會產生自發性動作電位，這是其自動節律性的基礎。多單位平滑肌通常不產生此類電位。\n- (C) 錯誤。單一單位平滑肌被拉長時，會透過肌源性反應產生收縮，而非不會收縮。多單位平滑肌同樣可對機械刺激做出反應。\n- (D) 錯誤。兩種平滑肌收縮強度皆受激素調節。例如子宮平滑肌即為單一單位，受其影響顯著。",
@@ -295,7 +324,21 @@
     },
     "74": {
       "text": "**答案：C**\n\n**關鍵觀念**\n血紅素（hemoglobin）S 的致病機轉，源於β鏈（beta chain）第六位胺基酸（amino acid）由親水的穀氨酸（glutamic acid）變為疏水的纈氨酸（valine）。\n此突變使去氧狀態的血紅素表面產生疏水斑塊（hydrophobic patch），導致分子（molecule）間聚集。\n這種聚集主要依賴非共價的疏水性交互作用（hydrophobic interactions），而非共價鍵或離子鍵。\n\n**選項解析**\n- (A) 血紅素 S 間形成共價鍵（covalent bond）：錯誤，聚合過程不涉及肽鍵（peptide bond）或二硫鍵等共價結合力。\n- (B) 血紅素 S 間形成雙硫鍵（disulfide bond）：錯誤，此突變未涉及半胱氨酸（cysteine），故無雙硫鍵形成。\n- (C) 血紅素 S 間的疏水性交互作用增加：正確，纈氨酸引入疏水基團，促進分子間疏水結合。\n- (D) 血紅素 S 間的離子交互作用（ionic interactions）增加：錯誤，帶電的穀氨酸被移除，反而減少表面負電荷排斥，但主因是疏水效應。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "glutamic acid",
+          "correct": "麩胺酸"
+        },
+        {
+          "en": "valine",
+          "correct": "纈胺酸"
+        },
+        {
+          "en": "cysteine",
+          "correct": "半胱胺酸"
+        }
+      ]
     },
     "75": {
       "text": "**答案：B**\n\n**關鍵觀念**\n同向異位性作用（homotropic allosteric interaction）指同一種配體（Ligand）分子（molecule）對蛋白質（Protein）的調節現象。\n當配體與結合位點（binding site）結合後，引發結構（structure）變化（conformational change），影響其他相同位點的親和力（affinity）。\n\n**選項解析**\n- (A) 錯誤。此描述僅提及同一位點，未涉及影響其他位點，不符合異位性作用定義。\n- (B) 正確。配體結合改變蛋白質構象（conformation），影響其他相同位點的結合能力，符合同向異位性作用定義。\n- (C) 錯誤。此描述涉及不同配體競爭同一位點，屬競爭性抑制，非異位性調節機制。\n- (D) 錯誤。異位性作用必伴隨結構變化，否則無法傳遞訊號影響蛋白質活性。",
@@ -307,7 +350,15 @@
     },
     "77": {
       "text": "**答案：（C）**\n\n**關鍵觀念**\n輔酶硫胺素焦磷酸（thiamine pyrophosphate, TPP）是參與α-酮酸（alpha-keto acid）脫羧反應的重要共酵素（coenzyme）。它透過穩定去羧基後形成的碳負離子（carbanion）中間物來促進反應進行。此中間物本質上代表活化的醛基（aldehyde group）結構，最終生成乙醛（acetaldehyde）。\n\n**選項解析**\n- (A) 甲基（methyl group）通常由 S-腺苷甲硫氨酸（S-adenosylmethionine）負責轉移，與 TPP 無關。\n- (B) 醯基（acyl group）主要在丙酮酸去氫酶複合體（pyruvate dehydrogenase complex）中轉移至硫辛酸（lipoamide），非此脫羧酶主要功能。\n- (C) 醛基正確。TPP 協助移除羧基（carboxyl group）後，留下活化的乙醯基結構，即對應 aldehyde group。\n- (D) 羧基在此反應中以二氧化碳（carbon dioxide）形式釋放，並非由 TPP 轉移的基團。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "S-adenosylmethionine"
+        },
+        {
+          "en": "lipoamide"
+        }
+      ]
     },
     "78": {
       "text": "**答案：C**\n\n**關鍵觀念**\n維生素（Vitamin）B₁₂（cobalamin）是一種含鈷的複雜大分子（Macromolecule）。其生物合成路徑極度繁複，涉及多步驟酵素（Enzyme）反應。此能力僅存在於特定原核生物（Prokaryotes）體內，如細菌（Bacteria）與古菌（Archaea）。脊椎動物（Vertebrates）與植物（Plants）缺乏相關代謝路徑，無法自行製造。必須依賴微生物（Microorganisms）共生或飲食攝取來獲得。\n\n**選項解析**\n- (A) 脊椎動物缺乏合成維生素 B₁₂ 的完整酵素系統。必須從食物中獲取，屬於營養必需因子。\n- (B) 昆蟲（Insects）本身無法進行生物合成。部分依賴腸道（Intestine）微生物提供，但非自身能力。\n- (C) 微生物包含細菌與古菌。這是唯一能獨立合成 cobalamin 的生物類群。\n- (D) 植物無法合成維生素 B₁₂。它們缺乏相關細胞器（Organelle）與酵素系統，需從土壤吸收礦物質。",
@@ -339,7 +390,19 @@
     },
     "85": {
       "text": "**答案：A**\n\n**關鍵觀念**\n酪胺酸（Tyrosine）為芳香族氨基酸。它是合成神經傳導物質與色素的重要前驅物。\nS-腺苷甲硫氨酸（S-adenosylmethionine）則源自甲硫氨酸（Methionine）與三磷酸腺苷（ATP）。\n此分子主要作為甲基供體，參與甲基化反應。\n此題考的是代謝路徑的來源區別，需分辨何者不屬於酪胺酸下游產物。\n\n**選項解析**\n- (A) S-腺苷甲硫氨酸是由甲硫氨酸與 ATP 反應生成。此分子與酪胺酸代謝路徑完全無關。\n- (B) 腎上腺素（Epinephrine）屬於兒茶酚胺類（Catecholamines）。它由酪胺酸經酪胺酸羥化酶（Tyrosine hydroxylase）轉化為多巴，再進一步合成。\n- (C) 黑色素（Melanin）是皮膚色素。它由酪胺酸經酪胺酸酶（Tyrosinase）氧化聚合生成，與紫外線防護有關。\n- (D) 多巴胺（Dopamine）為中樞神經系統傳導物質。它是合成腎上腺素的必經中間產物，源自酪胺酸。\n- (B)、(C)、(D) 皆為酪胺酸代謝路徑之終產物或中間物。\n- (A) 則屬於甲硫氨酸循環（Methionine cycle）的一部分，功能不同。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "S-adenosylmethionine"
+        },
+        {
+          "en": "Methionine",
+          "correct": "甲硫胺酸"
+        },
+        {
+          "en": "Methionine cycle"
+        }
+      ]
     },
     "86": {
       "text": "**答案：C**\n\n**關鍵觀念**\n蛋白質（Protein）降解的泛素 - 蛋白酶體（Ubiquitin-Proteasome）路徑需要三種酵素（Enzyme）協同作用。\n首先，活化酵素（E1）消耗 ATP（Adenosine Triphosphate）活化泛素（Ubiquitin），形成高能硫酯鍵。\n接著，載體酵素（E2）接受活化的泛素並轉移至待降解蛋白質附近。\n最後，連接酵素（E3）負責辨識特定蛋白質，催化泛素直接結合至目標分子（Molecule）上。\n此過程確保細胞（Cell）內異常或過量蛋白質能被精準清除與回收。\n\n**選項解析**\n- (A) E1 酵素主要功能是活化泛素，形成高能鍵，並非直接結合目標蛋白質。\n- (B) E2 酵素作為載體攜帶泛素，但缺乏辨識特定底物的能力，無法單獨完成結合。\n- (C) E3 連接酵素（Ligase）能辨識特定蛋白質序列，催化泛素從 E2 轉移至目標蛋白質的胺基酸（Amino Acid）殘基。\n- (D) E4 酵素主要參與多聚泛素鏈的延伸，並非初始結合步驟的主要催化者。",
@@ -347,7 +410,13 @@
     },
     "87": {
       "text": "**答案：（C）**\n\n**關鍵觀念**\n五碳糖磷酸途徑（pentose phosphate pathway）主要發生在細胞質（cytoplasm）。\n此途徑有兩個主要功能，分別是產生還原力與提供合成原料。\n它會生成還原型輔酶 II（NADPH）作為生物合成反應的還原劑。\n同時它也能產生核糖 -5- 磷酸（ribose-5-phosphate）供核酸（nucleic acid）合成使用。\n\n**選項解析**\n- (A) 葡萄糖（glucose）完全氧化產生三磷酸腺苷（ATP）是糖解作用（glycolysis）、三羧酸循環（tricarboxylic acid cycle）與電子傳遞鏈（electron transport chain）的功能，發生於線粒體（mitochondria），非五碳糖磷酸途徑。\n- (B) 雖然此途徑會釋放二氧化碳（carbon dioxide），但每莫耳葡萄糖產生五莫耳 CO₂並非其主要定義功能，且通常指完全氧化過程。\n- (C) 正確。五碳糖磷酸途徑產生的核糖（ribose）是合成核苷酸（nucleotide）與核酸的必要前驅物。\n- (D) 此途徑產生的是還原型輔酶 II（NADPH），而非進入呼吸鏈的還原型輔酶 I（NADH）或黃素腺嘌呤二核苷酸（FADH₂）。這些分子不直接進入氧化磷酸化產生大量能量，其主要目的非為直接產生能量三磷酸腺苷。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "mitochondria",
+          "correct": "粒線體"
+        }
+      ]
     },
     "88": {
       "text": "**答案：B**\n\n**關鍵觀念**\n本題考的是黏多醣類（mucopolysaccharide）的結構與臨床用途。\n肝素（heparin）是臨床上常用的抗凝血劑（anticoagulant）。\n其分子（molecule）結構含有特殊的 alpha 1→4 糖苷鍵（glycosidic bond）。\n其他選項多為細胞外基質的結構成分，無此藥物（drug）功能。\n\n**選項解析**\n- (A) 軟骨素硫酸鹽 A（chondroitin sulfate A）主要存在於軟骨組織（cartilage tissue）。\n  它屬於結構性黏多醣類，沒有抗凝血劑作用。\n- (B) 肝素能結合並增強抗凝血酶 III（antithrombin III）活性。\n  它是唯一具有臨床抗凝血劑用途的選項。\n  其結構特徵符合題目描述的 alpha 1→4 糖苷鍵。\n- (C) 玻尿酸（hyaluronic acid）不含硫酸基，主要存在於關節液。\n  它沒有抗凝血劑功能，且連接鍵不同。\n- (D) 軟骨素硫酸鹽 D（dermatan sulfate）類似軟骨素硫酸鹽 A。\n  它主要參與結締組織（connective tissue）結構，不作為抗凝血劑使用。",
@@ -355,7 +424,16 @@
     },
     "89": {
       "text": "**答案：B**\n\n**關鍵觀念**\n糖解作用（glycolysis）發生在細胞質，產生的丙酮酸（pyruvate）需進入線粒體（mitochondria）。\n丙酮酸必須經丙酮酸去氫酶複合體（pyruvate dehydrogenase complex）催化，脫羧生成乙醯輔酶 A（acetyl-CoA）。\n此反應為不可逆反應，並同時產生還原型菸鹼醯胺腺嘌呤二核苷酸（NADH）。\n此步驟為連接糖解作用與克式循環（Krebs cycle）。\n該循環亦稱檸檬酸循環（citric acid cycle）或三羧酸循環（TCA cycle）。\n\n**選項解析**\n- (A) 乳酸（lactic acid）是無氧條件下丙酮酸還原的產物，無法進入克式循環進行氧化。\n- (B) 乙醯輔酶 A（acetyl-CoA）是正確答案，其與草醯乙酸（oxaloacetate）結合後方能啟動克式循環。\n- (C) S-腺苷甲硫胺素（S-adenosylmethionine）主要參與甲基轉移反應，與能量代謝無關。\n- (D) 磷酸烯醇丙酮酸（phosphoenolpyruvate）是糖解作用中生成丙酮酸之前的中間產物。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "mitochondria",
+          "correct": "粒線體"
+        },
+        {
+          "en": "S-adenosylmethionine"
+        }
+      ]
     },
     "90": {
       "text": "**答案：C**\n\n**關鍵觀念**\n膽固醇（cholesterol）生合成途徑始於乙醯輔酶 A（acetyl-CoA），主要發生於肝臟（liver）。\n重要中間產物包含 3-羥基 -3-甲基戊二醯輔酶 A（HMG-CoA）。\n另含甲羥戊酸（mevalonate）與異戊二烯焦磷酸鹽（isopentenyl pyrophosphate）。\n多聚體縮合形成鯊烯（squalene），再經環化生成膽固醇。\n鞘氨醇類物質屬於鞘脂類（sphingolipids），與膽固醇合成路徑完全無關。\n兩類脂質在代謝路徑上各自獨立，不可混淆。\n此題重點在於區分甾醇類與鞘脂類的生合成前驅物差異。\n學生需熟記主要代謝途徑的起始物質與中間產物名稱。\n此過程需要消耗大量能量與還原力。\n\n**選項解析**\n- (A) 乙酸（acetate）進入細胞後，會先活化形成乙醯輔酶 A（acetyl-CoA）。\n- (B) 異戊二烯（isoprene）衍生物經縮合反應，逐步延長碳鏈長度。\n- (C) 此物質主要用於構建細胞膜中的鞘磷脂（sphingomyelin）結構，與固醇無關。\n- (D) 其分子結構經氧化環化後，即轉變為羊毛甾醇（lanosterol），最終生成膽固醇。",
@@ -395,7 +473,13 @@
     },
     "99": {
       "text": "**答案：A**\n\n**關鍵觀念**\n此題考激素 (hormone) 對脂肪細胞 (adipocyte) 代謝的調控作用。\n升糖素 (glucagon)、腎上腺素 (epinephrine) 與皮質醇 (glucocorticoids) 皆為分解代謝激素。\n它們能促進脂肪分解，釋放脂肪酸以產生三磷酸腺苷 (ATP)。\n胰島素 (insulin) 則是合成代謝激素，主要促進脂肪儲存而非分解。\n\n**選項解析**\n- (A) 胰島素會抑制脂肪分解酵素 (enzyme) 活性，並促進脂肪酸合成。\n  因此它無法促進脂肪細胞內脂肪代謝以產生三磷酸腺苷。\n  此為正確答案。\n- (B) 升糖素透過環磷酸腺苷 (cAMP) 路徑活化蛋白激酶 A (PKA)。\n  PKA 磷酸化激素敏感性脂解酵素，促進脂肪分解。\n- (C) 腎上腺素結合β受體 (receptor) 後亦活化 cAMP-PKA 路徑。\n  結果同樣是加速脂肪分解，提供能量來源。\n- (D) 皮質醇具有允許作用，增強其他激素的脂解效果。\n  它促進脂肪組織中脂肪酸的釋放與氧化。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "glucocorticoids",
+          "correct": "糖皮質素"
+        }
+      ]
     },
     "100": {
       "text": "**答案：A**\n\n**關鍵觀念**\n基因定點突變（site-directed mutagenesis）是用來改變特定 去氧核糖核酸（deoxyribonucleic acid）序列的技術。此過程通常利用聚合酶連鎖反應（polymerase chain reaction）進行 DNA 合成。核心在於使用帶有突變序列的引子，並依賴 DNA 聚合酶延伸新鏈。\n\n**選項解析**\n- (A) 反轉錄酶（reverse transcriptase）是用來將 RNA 轉換為去氧核糖核酸的酵素（enzyme）。基因定點突變的模板是 DNA，不需要從 RNA 進行逆轉錄作用。因此此步驟不需要使用該酵素。\n- (B) DNA 聚合酶（DNA polymerase）負責延伸引子並合成新的 DNA 鏈段。這是複製過程中不可或缺的關鍵酵素。\n- (C) 去氧核糖核苷三磷酸（deoxyribonucleoside triphosphate）是合成新 DNA 的原料。缺乏此物質則無法進行核酸鏈的聚合反應。\n- (D) 突變的引子（mutated primers）攜帶預期的基因突變序列。它們與模板結合後，引導突變位點進入目標 DNA 分子中。",

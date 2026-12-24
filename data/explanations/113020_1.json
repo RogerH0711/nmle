@@ -15,13 +15,7 @@
     },
     "5": {
       "text": "**答案：B**\n\n**關鍵觀念**\n脊髓灰質（spinal cord gray matter）依位置分為背角、前角與中間帶。背核（nucleus dorsalis of Clarke）實際位於中間帶（intermediate zone）。此核團主要接收後索（posterior funiculus）感覺輸入。其軸突組成背側脊髓小腦路徑（dorsal spinocerebellar tract）。此路徑負責傳遞無意識的本體感覺。\n\n**選項解析**\n- (A) 膠狀質（substantia gelatinosa）確實位於背角（dorsal horn）淺層。此區域富含神經肽（neuropeptide）與痛覺調控迴路。敘述正確。\n- (B) 背核位於中間帶而非背角。此選項位置描述錯誤。為最不恰當選項。\n- (C) 大型運動神經元（large motor neuron）位於前角（anterior horn）。其軸突離開脊髓後支配骨骼肌（skeletal muscle）。敘述正確。\n- (D) 交感神經節前神經元（preganglionic sympathetic neuron）細胞體位於中間帶的外側柱（lateral horn）。此結構僅見於胸腰段脊髓。敘述正確。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "dorsal spinocerebellar tract",
-          "correct": "背側脊髓小腦徑"
-        }
-      ]
+      "level": "checked"
     },
     "6": {
       "text": "**答案：D**\n\n**關鍵觀念**\n鼓膜（tympanic membrane）體感覺由多條腦神經支配。外側面接受三叉神經（trigeminal nerve）、顏面神經（facial nerve）與迷走神經（vagus nerve）分支。內側面由舌咽神經（glossopharyngeal nerve）鼓室神經（tympanic nerve）支配。前庭耳蝸神經（vestibulocochlear nerve）僅傳導聽覺與平衡覺，不具體感覺功能。\n\n**選項解析**\n- (A) 包含前庭耳蝸神經，該神經無體感覺功能，故錯誤。\n- (B) 同樣包含前庭耳蝸神經，且未列入迷走神經，故錯誤。\n- (C) 遺漏三叉神經，其耳顳神經（auriculotemporal nerve）確實支配鼓膜外側，故錯誤。\n- (D) 完整列出三叉神經、顏面神經、舌咽神經與迷走神經，符合解剖學描述。",
@@ -73,7 +67,12 @@
     },
     "18": {
       "text": "**答案：B**\n\n**關鍵觀念**\n主胰管（main pancreatic duct）與膽管（bile duct）多數會匯合。兩者共同構成肝胰十二指腸乳頭（hepatopancreatic ampulla）。此乳頭開口於十二指腸下降段（descending part of duodenum）內側壁。開口周圍受奧迪氏括約肌（sphincter of Oddi）控制。\n\n**選項解析**\n- (A) 十二指腸上段（superior part of duodenum）主要承接胃（stomach）內容物。此區無相關管腔開口。\n- (B) 十二指腸下降段內側壁具大十二指腸乳頭（major duodenal papilla）。主胰管與膽管共同開口於此處。\n- (C) 十二指腸水平段（horizontal part of duodenum）橫行於脊柱（vertebral column）前方。此段無相關管腔開口。\n- (D) 十二指腸上升段（ascending part of duodenum）向上移行於空腸（jejunum）。此區亦無相關管腔開口。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "hepatopancreatic ampulla"
+        }
+      ]
     },
     "19": {
       "text": "**答案：A**\n\n**關鍵觀念**\n腹股溝深環（deep inguinal ring）是腹股溝管（inguinal canal）的腹腔側開口。此環狀缺口由腹橫筋膜（transversalis fascia）向外膨出所形成。精索（spermatic cord）或子宮圓韌帶（round ligament of uterus）由此穿入腹壁。臨床上常以此環作為直疝（direct inguinal hernia）與間接疝（indirect inguinal hernia）的鑑別點。\n\n**選項解析**\n- (A) 腹橫筋膜構成腹股溝深環的實質壁層。此選項正確。\n- (B) 腹內斜肌（internal oblique muscle）位於腹橫筋膜的淺層。該肌肉下緣纖維斜行覆蓋精索上方。\n- (C) 腹外斜肌腱膜（aponeurosis of external oblique muscle）構成腹股溝淺環（superficial inguinal ring）。該開口位於深環的皮下側。\n- (D) 腹橫肌腱膜（aponeurosis of transversus abdominis）與腹內斜肌下緣融合。此聯合腱（conjoint tendon）位於精索上方，不形成深環。",
@@ -125,13 +124,7 @@
     },
     "31": {
       "text": "**答案：C**\n\n**關鍵觀念**\n踝關節（ankle joint）在解剖學上又稱脛距關節（tibiotalar joint）。此結構屬於滑膜關節（synovial joint）中的樞紐關節（hinge joint）。上方由脛骨（tibia）遠端與腓骨（fibula）遠端共同圍成。下方則為距骨（talus）的滑車部（trochlea）。\n\n**選項解析**\n- (A) 股骨（femur）位於大腿區域。該構造不參與下肢遠端關節的組成。\n- (B) 跟骨（calcaneus）位於足跟部位。該構造主要與距骨形成距下關節（subtalar joint）。\n- (C) 脛骨、腓骨與距骨正確構成踝關節。此組合負責足部背屈（dorsiflexion）與蹠屈（plantarflexion）動作。\n- (D) 跟骨不直接接觸踝關節的關節面。該選項混淆了踝關節與距下關節的解剖位置。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "trochlea",
-          "correct": "滑車"
-        }
-      ]
+      "level": "checked"
     },
     "32": {
       "text": "**答案：C**\n\n**關鍵觀念**\n胚內體腔（intraembryonic coelom）形成於第三週。外側中胚層（lateral mesoderm）會向兩側擴展。此層隨後分裂為體壁中胚層（somatic mesoderm）與臟壁中胚層（splanchnic mesoderm）。兩層間的裂隙即為胚內體腔。此腔隙未來發展為胸膜腔（pleural cavity）、心包腔（pericardial cavity）與腹膜腔（peritoneal cavity）。\n\n**選項解析**\n- (A) 軸旁中胚層（paraxial mesoderm）位於脊索（notochord）兩側。此結構分段形成體節（somite）。體節發育為骨骼肌（skeletal muscle）與脊椎（vertebrae）。此區不產生體腔。\n- (B) 中間中胚層（intermediate mesoderm）位於軸旁與外側中胚層之間。此區發育為泌尿生殖系統（urogenital system）。此區不產生體腔。\n- (C) 外側中胚層位於胚胎最外側。此層分裂後直接形成胚內體腔。此選項正確。\n- (D) 內胚層（endoderm）位於胚胎最內層。此層發育為消化管（alimentary tract）與呼吸道（respiratory tract）上皮（epithelium）。此層不參與體腔形成。",
@@ -147,13 +140,7 @@
     },
     "35": {
       "text": "**答案：B**\n\n**關鍵觀念**\n胎兒（Fetus）期肺部未通氣，肺血管阻力（Pulmonary vascular resistance）維持高值。出生後嬰兒（Neonate）開始呼吸，肺泡（Alveoli）擴張會促使肺血管阻力下降。此生理變化會直接導致肺部血流量（Pulmonary blood flow）顯著上升。同時左心房（Left atrium）壓力會高於右心房（Right atrium）壓力。\n\n**選項解析**\n- (A) 錯誤。出生後肺泡通氣會使肺血管阻力顯著下降，而非增加。\n- (B) 正確。肺血管阻力下降後，右心室（Right ventricle）輸出量會大量流入肺部，使肺部血流量上升。\n- (C) 錯誤。胎兒期肺動脈（Pulmonary artery）平滑肌較厚以適應高阻力。出生後血管阻力降低，管壁平滑肌會逐漸萎縮變薄。\n- (D) 錯誤。出生後肺循環（Pulmonary circulation）阻力下降，左心房壓力會高於右心房壓力。此壓力差會促使卵圓孔（Foramen ovale）功能性關閉。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Neonate",
-          "correct": "新生兒"
-        }
-      ]
+      "level": "checked"
     },
     "36": {
       "text": "**答案：B**\n\n**關鍵觀念**\n神經管（neural tube）前端會膨脹形成三個原發性腦泡（primary brain vesicles）。中腦（mesencephalon）在發育過程中不會再分裂。其中腔會直接發育為大腦導水管（cerebral aqueduct）。此結構連接第三腦室（third ventricle）與第四腦室（fourth ventricle）。\n\n**選項解析**\n- (A) 菱腦（rhombencephalon）的腔室會發育為第四腦室。此選項錯誤。\n- (B) 中腦的腔室直接形成大腦導水管。此選項正確。\n- (C) 間腦（diencephalon）衍生自前腦（prosencephalon）。其腔室會發育為第三腦室。此選項錯誤。\n- (D) 端腦（telencephalon）亦衍生自前腦。其腔室會發育為側腦室（lateral ventricle）。此選項錯誤。",
@@ -201,17 +188,7 @@
     },
     "49": {
       "text": "**答案：D**\n\n**關鍵觀念**\n自主神經系統（autonomic nervous system）的節前神經元（preganglionic neuron）細胞本體位於中樞神經系統（central nervous system）。交感神經（sympathetic nervous system）的節前神經元集中於脊髓胸腰段（thoracolumbar segment）。這些細胞本體主要分佈於灰質（gray matter）的中間側柱（intermediolateral column）。此構造負責調節內臟平滑肌（visceral smooth muscle）與腺體（gland）分泌。副交感神經（parasympathetic nervous system）節前神經元則位於腦幹（brainstem）與薦髓（sacral spinal cord）。\n\n**選項解析**\n- (A) 背根神經節（dorsal root ganglion）內含感覺神經元（sensory neuron）細胞本體。此處不負責自主神經輸出。\n- (B) 膠狀質（substantia gelatinosa）位於脊髓灰質後角（dorsal horn）。此區主要處理痛覺（pain sensation）與溫度覺（temperature sensation）傳導。\n- (C) 雷克斯第九層（Rexed's laminae IX）為脊髓前角（ventral horn）運動神經元（motor neuron）所在。此區支配骨骼肌（skeletal muscle）收縮。\n- (D) 中間側柱位於脊髓灰質側角（lateral horn）。此處正是交感神經節前神經元（sympathetic preganglionic neuron）的聚集位置。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "dorsal horn",
-          "correct": "背角"
-        },
-        {
-          "en": "ventral horn",
-          "correct": "腹角"
-        }
-      ]
+      "level": "checked"
     },
     "50": {
       "text": "**答案：A**\n\n**關鍵觀念**\n自律神經系統（Autonomic nervous system）通常呈現拮抗作用。唾液腺（Salivary gland）是少數雙重支配作用一致的例外。交感神經（Sympathetic nerve）與副交感神經（Parasympathetic nerve）皆能促進唾液分泌。兩者主要差異在於分泌物的濃稠度。\n\n**選項解析**\n- (A) 正確。交感神經與副交感神經皆能增加唾液腺的分泌量。副交感神經主要促進水樣唾液分泌。交感神經主要促進黏稠唾液分泌。兩者作用方向一致。\n- (B) 錯誤。交感神經會增加心臟（Heart）跳動速率。副交感神經會降低心臟跳動速率。兩者作用相反。\n- (C) 錯誤。交感神經會抑制胃腸（Gastrointestinal tract）蠕動。副交感神經會促進胃腸蠕動。兩者作用相反。\n- (D) 錯誤。交感神經會促進膀胱括約肌（Bladder sphincter）收縮。副交感神經會促進膀胱括約肌放鬆。兩者作用相反。",
@@ -223,7 +200,12 @@
     },
     "52": {
       "text": "**答案：B**\n\n**關鍵觀念**\n褪黑激素（melatonin）分泌受晝夜節律調節。光線訊號由視網膜（retina）傳至視交叉上核（suprachiasmatic nucleus）。該核團透過多突觸路徑支配松果體（pineal gland）。松果體內的N-乙醯轉移酶（N-acetyltransferase）為合成關鍵酵素。其活性於暗期顯著上升。\n\n**選項解析**\n- (A) 視丘下視路（retinohypothalamic tract）傳遞光線訊號。路徑萎縮會中斷節律輸入。褪黑激素濃度變化必受影響。\n- (B) 膝狀神經節（geniculate ganglion）屬面神經（facial nerve）感覺神經節。其功能主司味覺傳導。該結構不參與視覺傳導或褪黑激素調節。缺損最不可能影響題目現象。\n- (C) 松果體為分泌褪黑激素器官。分泌細胞凋亡會直接減少合成。血液濃度變化必然改變。\n- (D) N-乙醯轉移酶為褪黑激素合成限速酵素。藥物抑制活性會阻斷合成。暗期濃度上升現象將消失。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "retinohypothalamic tract"
+        }
+      ]
     },
     "53": {
       "text": "**答案：D**\n\n**關鍵觀念**\n漸進電位（Graded potential）是細胞膜（Cell membrane）局部的電位變化。其幅度與刺激強度成正比。電位變化會隨距離增加而衰減。此特性稱為電位衰減（Decremental conduction）。\n\n**選項解析**\n- (A) 正確。漸進電位具有加成性（Summation）。多個刺激可在時間加成（Temporal summation）或空間加成（Spatial summation）下疊加。\n- (B) 正確。漸進電位幅度隨刺激強度改變。刺激越強，離子通道（Ion channel）開啟越多，電位變化越大。\n- (C) 正確。漸進電位可為去極化（Depolarization）或過極化（Hyperpolarization）。視離子流動方向而定。\n- (D) 錯誤。漸進電位無論去極化或過極化，皆會隨距離增加而消減。此為被動電位傳播特性。",
@@ -243,13 +225,7 @@
     },
     "57": {
       "text": "**答案：B**\n\n**關鍵觀念**\n惡性貧血（Pernicious anemia）屬自體免疫疾病。胃壁細胞（Parietal cell）遭破壞。內因子（Intrinsic factor）分泌不足。內因子為維生素B₁₂（Vitamin B12）於回腸（Ileum）吸收之必需蛋白。缺乏維生素B₁₂會阻礙DNA合成（DNA synthesis）。紅血球前驅細胞（Erythroid precursor）無法分裂。最終形成巨母細胞性貧血（Megaloblastic anemia）。補充維生素B₁₂可恢復造血。\n\n**選項解析**\n- (A) 維生素A（Vitamin A）維持上皮組織功能。不參與造血。此選項錯誤。\n- (B) 維生素B₁₂（Vitamin B12）為惡性貧血缺乏物質。補充可修復DNA合成障礙。此選項正確。\n- (C) 維生素D（Vitamin D）調節鈣磷代謝。不影響造血機轉。此選項錯誤。\n- (D) 維生素K（Vitamin K）為凝血因子（Coagulation factor）合成輔酶。與貧血無關。此選項錯誤。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Ileum",
-          "correct": "迴腸"
-        }
-      ]
+      "level": "checked"
     },
     "58": {
       "text": "**答案：B**\n\n**關鍵觀念**\n第一心音（First heart sound）標誌心室收縮期（Ventricular systole）開始。第二心音（Second heart sound）標誌心室舒張期（Ventricular diastole）開始。兩心音之間主要為心室射血期（Ventricular ejection phase）。此階段心室肌強烈收縮。血液被大量泵入主動脈（Aorta）與肺動脈（Pulmonary artery）。心室容積（Ventricular volume）因此呈現快速下降趨勢。\n\n**選項解析**\n- (A) 心房去極化（Atrial depolarization）對應心電圖（Electrocardiogram）P波（P wave）。此電生理事件發生於心室舒張末期。時間點明顯早於第一心音。\n- (B) 心室射血期完整涵蓋於兩心音之間。血液持續流出心室腔。導致心室容積快速下降。此為正確描述。\n- (C) 心房壓力（Atrial pressure）在此階段因靜脈（Vein）血液持續回流而緩慢上升。壓力明顯下降發生於房室瓣（Atrioventricular valve）開啟後。該時間點已進入第二心音之後。\n- (D) 心室壓力（Ventricular pressure）於等容收縮期（Isovolumetric contraction）急劇上升。射血期壓力維持高值並伴隨輕微波動。絕非維持不變。",
@@ -261,13 +237,7 @@
     },
     "60": {
       "text": "**答案：A**\n\n**關鍵觀念**\n大失血會導致動脈血壓（Arterial blood pressure）下降。壓力感受器反射（Baroreceptor reflex）會抑制迷走神經（Vagus nerve）。同時會活化交感神經系統（Sympathetic nervous system）。此機制旨在提升心輸出量（Cardiac output）與周邊血管阻力（Peripheral vascular resistance）。\n\n**選項解析**\n- (A) 副交感神經（Parasympathetic nerve）支配竇房結（Sinoatrial node）。失血時其活性應降低。活性降低才會使心跳增快。故本選項錯誤。\n- (B) 交感神經（Sympathetic nerve）釋放正腎上腺素（Norepinephrine）。此物質結合心肌細胞（Cardiomyocyte）受體。能增強心室收縮力與心搏量（Stroke volume）。\n- (C) 交感神經收縮靜脈（Vein）。可增加靜脈回流（Venous return）。進而提升心臟舒張末期容積（End-diastolic volume）。\n- (D) 交感神經收縮微動脈（Arteriole）。可縮小血管半徑。能增加周邊總阻力（Total peripheral resistance）。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "End-diastolic volume",
-          "correct": "心室舒張末期容積"
-        }
-      ]
+      "level": "checked"
     },
     "61": {
       "text": "**答案：B**\n\n**關鍵觀念**\n冠狀動脈（coronary artery）的血流調節主要依賴心肌代謝需求。代謝產物累積會引發血管擴張。心跳速率（heart rate）下降會減少心肌耗氧量（myocardial oxygen consumption）。耗氧量降低會減少代謝性血管擴張因子（metabolic vasodilators）的釋放。因此血管會相對收縮。\n\n**選項解析**\n- (A) 腺苷（adenosine）是強效血管擴張劑。局部濃度增加會使血管擴張。\n- (B) 心跳速率減緩會降低心肌耗氧量。代謝需求下降會減少血管擴張刺激。冠狀動脈因此呈現收縮狀態。\n- (C) 一氧化氮（nitric oxide）能活化鳥苷酸環化酶（guanylyl cyclase）。細胞內環磷酸鳥苷（cyclic guanosine monophosphate）濃度上升會導致平滑肌放鬆。血管會擴張。\n- (D) 心臟代謝率（cardiac metabolic rate）增加會產生更多代謝產物。這些物質會引發冠狀動脈擴張。",
@@ -347,13 +317,7 @@
     },
     "80": {
       "text": "**答案：A**\n\n**關鍵觀念**\n拓樸異構酶（Topoisomerase）主要調節去氧核糖核酸（Deoxyribonucleic acid）的拓樸結構。該酵素會暫時切斷磷酸二酯鍵（Phosphodiester bond）以釋放扭力。此機制能直接改變去氧核糖核酸的超螺旋（Supercoil）狀態。適當的螺旋張力是遺傳物質進行複製的前提。\n\n**選項解析**\n- (A) 正確。拓樸異構酶透過切斷並重接磷酸二酯鍵，直接調節去氧核糖核酸的超螺旋程度。\n- (B) 錯誤。鹼基配對（Base-pairing）專一性由氫鍵（Hydrogen bond）決定，不受此酵素影響。\n- (C) 錯誤。核苷酸（Nucleotide）數目改變涉及核酸合成或切除，非本酵素功能。\n- (D) 錯誤。去氧核糖核酸與核糖核酸（Ribonucleic acid）的置換屬轉錄過程，由聚合酶（Polymerase）執行。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Deoxyribonucleic acid",
-          "correct": "去氧核醣核酸"
-        }
-      ]
+      "level": "checked"
     },
     "81": {
       "text": "**答案：A**\n\n**關鍵觀念**\n鹼基切除修復（Base excision repair）主要針對單一鹼基（Base）損傷。此路徑第一步由特異性酵素識別異常結構。該酵素會水解受損鹼基與脫氧核糖（Deoxyribose）間的糖苷鍵（Glycosidic bond）。此反應會產生無鹼基位點（Apurinic/apyrimidinic site）。\n\n**選項解析**\n- (A) DNA糖基化酶（DNA glycosylase）能特異性識別受損鹼基。它會切除異常鹼基並保留磷酸二酯鍵（Phosphodiester bond）。此酵素確實啟動修復程序。故為正確答案。\n- (B) Apurinic/apyrimidinic核酸內切酶（AP endonuclease）作用於第二步。它會切開無鹼基位點旁的骨架鍵。它並非起始酵素。\n- (C) DNA連接酶（DNA ligase）作用於修復末端。它負責封合最後的骨架缺口。此步驟發生在過程最後階段。\n- (D) Dam甲基化酶（Dam methylase）參與原核生物甲基化修飾。它主要用於區分複製的母鏈與子鏈。此酵素與本修復路徑無關。",
@@ -365,7 +329,12 @@
     },
     "83": {
       "text": "**答案：D**\n\n**關鍵觀念**\nRas蛋白（Ras protein）屬於小分子GTP酶（GTPase）。它必須經過脂質修飾（lipid modification）才能定位於細胞膜（cell membrane）。法尼基化（prenylation）會在C端半胱胺酸（cysteine）殘基接上疏水性脂質側鏈。此修飾提供膜錨定作用，使蛋白能參與膜上訊號傳導。\n\n**選項解析**\n- (A) 泛素化（ubiquitination）主要標記蛋白質以供蛋白酶體（proteasome）降解。\n- (B) 乙醯化（acetylation）常見於組織蛋白（histone）或代謝酵素（enzyme）的活性調節。\n- (C) 腺苷酸化（adenylation）多用於胺基酸（amino acid）活化或酵素調控，不具膜結合功能。\n- (D) 法尼基化屬於異戊二烯化（isoprenylation）的一種。它將法尼基（farnesyl）基團接至Ras蛋白C端。此脂質錨定使Ras能穩定結合細胞膜並傳遞訊息。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "prenylation"
+        }
+      ]
     },
     "84": {
       "text": "**答案：D**\n\n**關鍵觀念**\n原核生物（prokaryote）RNA聚合酶（RNA polymerase）由核心酵素（core enzyme）與σ次單元（sigma subunit）組成全酵素（holoenzyme）。σ次單元主要負責辨識啟動子（promoter）並啟動轉錄起始作用（initiation）。轉錄作用（transcription）進入延伸作用（elongation）階段後，σ次單元會從複合體上解離。此時僅剩核心酵素繼續合成RNA鏈（RNA strand）。\n\n**選項解析**\n- (A) α次單元（alpha subunit）負責酵素組裝與啟動子結合，延伸階段仍保留於核心酵素中。\n- (B) β次單元（beta subunit）構成催化活性中心，直接參與核苷酸（nucleotide）聚合反應。\n- (C) β’次單元（beta prime subunit）負責緊密結合DNA模板（DNA template），延伸階段不可或缺。\n- (D) σ次單元僅參與起始階段，進入延伸作用後即解離，因此參與最少。",
@@ -395,13 +364,7 @@
     },
     "89": {
       "text": "**答案：A**\n\n**關鍵觀念**\n醣蛋白質（glycoproteins）的醣基（carbohydrate moiety）主要透過兩種機轉結合。第一種為N-連結醣基化（N-linked glycosylation）。醣基連接於天冬醯胺（asparagine）殘基。第二種為O-連結醣基化（O-linked glycosylation）。醣基連接於絲胺酸（serine）或蘇胺酸（threonine）殘基。此三種胺基酸殘基（amino acid residues）為核心考點。\n\n**選項解析**\n- (A) 正確。天冬醯胺參與N-連結。絲胺酸與蘇胺酸參與O-連結。三者皆符合題意。\n- (B) 錯誤。半胱胺酸（cysteine）主要形成二硫鍵（disulfide bond）。天冬胺酸（aspartate）與麩胺酸（glutamate）不參與醣基鍵結。\n- (C) 錯誤。麩醯胺（glutamine）與精胺酸（arginine）側鏈結構不符。兩者皆非醣基化位點。\n- (D) 錯誤。天冬胺酸與精胺酸皆無此功能。僅蘇胺酸正確。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "aspartate",
-          "correct": "天門冬胺酸"
-        }
-      ]
+      "level": "checked"
     },
     "90": {
       "text": "**答案：B**\n\n**關鍵觀念**\n膽鹽（bile salts）由膽固醇（cholesterol）在肝臟（liver）合成。其結構同時具備親水與疏水區域，屬於兩性分子（amphipathic molecules）。此特性使其能乳化脂質（lipids）。乳化作用可促進脂質在小腸（small intestine）的吸收。合成路徑的速率決定步驟由7α-羥化酶（7α-hydroxylase）催化。\n\n**選項解析**\n- (A) 正確。膽鹽生合成的速率決定步驟確實由7α-羥化酶（7α-hydroxylase）催化。\n- (B) 錯誤。膽鹽並非非極性分子。其真實結構為兩性分子。兩親性才能形成微膠粒（micelles）以乳化脂質。\n- (C) 正確。7α-羥化酶（7α-hydroxylase）屬於細胞色素P450（cytochrome P450）酵素（enzyme）家族。合成過程需此酵素參與。\n- (D) 正確。膽鹽的前驅物為膽固醇。兩者代謝量密切相關。",
@@ -409,13 +372,7 @@
     },
     "91": {
       "text": "**答案：C**\n\n**關鍵觀念**\n高雪氏症（Gaucher's disease）是因葡萄糖腦質酶（glucocerebrosidase）缺乏所致的溶小體儲積症（lysosomal storage disorder）。此酵素（enzyme）負責分解葡萄糖腦苷脂（glucocerebroside）。酵素缺陷會導致該物質在巨噬細胞（macrophage）內異常堆積。堆積的細胞會形成特徵性的高雪氏細胞（Gaucher cell）。\n\n**選項解析**\n- (A) 錯誤。醣原（glycogen）代謝異常會引起醣原儲積症（glycogen storage disease），與本題無關。\n- (B) 錯誤。膽鹼（choline）主要參與磷脂質（phospholipid）合成，非本病代謝標的。\n- (C) 正確。葡萄糖腦苷脂屬於鞘脂類（sphingolipid），其分解路徑受阻即為高雪氏症的致病機轉。\n- (D) 錯誤。N-乙醯麩胺酸（N-acetylglutamate）是尿素循環（urea cycle）的別構活化劑，與溶小體儲積症無關。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "glycogen storage disease",
-          "correct": "肝醣儲積症"
-        }
-      ]
+      "level": "checked"
     },
     "92": {
       "text": "**答案：D**\n\n**關鍵觀念**\n脂肪酸（Fatty acid）的omega氧化（ω-oxidation）屬於次要分解途徑。此反應主要發生於內質網（Endoplasmic reticulum）。該部位富含細胞色素P450（Cytochrome P450）酵素系統。酵素會攻擊脂肪酸碳鏈末端的甲基（Methyl group）。甲基會逐步氧化成羧基（Carboxyl group）。反應產物為雙羧酸（Dicarboxylic acid）。雙羧酸可進入粒線體（Mitochondria）進行β-氧化（β-oxidation）。\n\n**選項解析**\n- (A) 細胞核（Nucleus）負責遺傳物質儲存與轉錄。不參與脂質代謝。\n- (B) 粒線體是β-氧化主要場所。非omega氧化起始處。\n- (C) 高基氏體（Golgi apparatus）負責蛋白質修飾與分選。缺乏相關氧化酵素。\n- (D) 內質網具備完整酵素系統。為omega氧化正確部位。",
@@ -439,7 +396,13 @@
     },
     "97": {
       "text": "**答案：A**\n\n**關鍵觀念**\n細胞外配體結合受體後，會啟動細胞內第二信使（second messenger）系統。環磷酸腺苷（cyclic adenosine monophosphate, cAMP）是常見的第二信使。多數G蛋白偶聯受體（G protein-coupled receptor）活化腺苷酸環化酶（adenylyl cyclase）以生成cAMP。心房利鈉肽（atrial natriuretic peptide, ANF）的訊號傳遞機轉不同於此路徑。\n\n**選項解析**\n- (A) 心房利鈉肽（atrial natriuretic factor, ANF）結合鳥苷酸環化酶受體（guanylyl cyclase receptor）。此受體活化後會直接合成環磷酸鳥苷（cyclic guanosine monophosphate, cGMP）。cGMP為其主要第二信使，而非cAMP。\n- (B) 胰高血糖素（glucagon）結合Gs蛋白偶聯受體。該受體活化腺苷酸環化酶。細胞內cAMP濃度因此上升。\n- (C) 多巴胺（dopamine）作用於D1型受體（D1 receptor）時會活化Gs蛋白。此路徑會促進cAMP生成。\n- (D) 血清素（serotonin）作用於5-HT4型受體（5-HT4 receptor）時會活化Gs蛋白。其訊息傳遞會提升細胞內cAMP濃度。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "glucagon",
+          "correct": "升糖素"
+        }
+      ]
     },
     "98": {
       "text": "**答案：D**\n\n**關鍵觀念**\n兒茶酚胺類激素（catecholamine hormones）的合成起始於酪胺酸（tyrosine）。酪胺酸經酪胺酸羥化酶（tyrosine hydroxylase）催化生成左旋多巴（L-DOPA）。左旋多巴再經多巴脫羧酶（dopa decarboxylase）轉為多巴胺（dopamine）。多巴胺可進一步合成正腎上腺素（norepinephrine）與腎上腺素（epinephrine）。\n\n**選項解析**\n- (A) 天門冬醯胺（asparagine）主要參與蛋白質合成，非此類激素前驅物。\n- (B) 穀胺酸（glutamate）屬興奮性神經傳導物質，不參與此路徑。\n- (C) 精胺酸（arginine）為一氧化氮（nitric oxide）前驅物，與本題無關。\n- (D) 酪胺酸為正確答案。其為唯一能經酵素級聯反應生成兒茶酚胺類激素的胺基酸。",
@@ -447,17 +410,7 @@
     },
     "99": {
       "text": "**答案：D**\n\n**關鍵觀念**\n限制酶（restriction enzyme）辨識的迴文序列（palindromic sequence）具雙重對稱性。該序列在去氧核糖核酸（deoxyribonucleic acid）雙股中，兩股鹼基（base）方向相反。任一股自五端（5' end）至三端（3' end）之讀序，與互補股（complementary strand）自五端（5' end）至三端（3' end）讀序完全相同。此結構使酵素能精準截切。\n\n**選項解析**\n- (A) 此為同質鹼基（homopolymer）重複。互補股為GGGGGG，正反讀序不同，非正確答案。\n- (B) 互補股為TCGTCG。兩股讀序不一致，不符合定義。\n- (C) 互補股為ATCC TA。正反讀取結果不同，無法形成對稱切點。\n- (D) 互補股為CGATCG。互補股自五端（5' end）至三端（3' end）讀序仍為GCTAGC。兩股讀序一致，符合標準。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "deoxyribonucleic acid",
-          "correct": "去氧核醣核酸"
-        },
-        {
-          "en": "homopolymer",
-          "correct": "同聚物"
-        }
-      ]
+      "level": "checked"
     },
     "100": {
       "text": "**答案：D**\n\n**關鍵觀念**\n聚合酶鏈鎖反應（polymerase chain reaction, PCR）為體外核酸擴增技術。該技術依賴熱循環進行去氧核糖核酸（deoxyribonucleic acid, DNA）複製。體系需雙股模板、引子與去氧核糖核酸聚合酶（DNA polymerase）。反轉錄酶（reverse transcriptase）用於核糖核酸（ribonucleic acid, RNA）轉錄，非標準PCR所需。\n\n**選項解析**\n- (A) 正確。PCR需以DNA雙股模板（template）作為複製藍圖。\n- (B) 正確。引子（primer）提供游離末端，供聚合酶起始合成。\n- (C) 正確。去氧核糖核酸聚合酶負責催化核苷酸（nucleotide）聚合。\n- (D) 錯誤。反轉錄酶僅用於反轉錄聚合酶鏈鎖反應（reverse transcription polymerase chain reaction, RT-PCR）。標準PCR直接以去氧核糖核酸（DNA）為起始物，故不需此酵素。",

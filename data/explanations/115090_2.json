@@ -10,8 +10,10 @@
       "level": "unchecked",
       "terms": [
         {
-          "en": "Rocky Mountain spotted fever",
-          "correct": "洛磯山斑疹熱"
+          "en": "recrudescent typhus"
+        },
+        {
+          "en": "Rickettsia akari"
         }
       ]
     },
@@ -33,7 +35,13 @@
     },
     "7": {
       "text": "**答案：A**\n\n**關鍵觀念**\n青黴素結合蛋白質（penicillin-binding protein）是細菌細胞壁（cell wall）合成過程中的關鍵酵素（enzyme）。此蛋白質具有轉肽酶（transpeptidase）活性。β-內醯胺類抗生素（β-lactam antibiotics）會與該酵素結合並抑制其功能。當細菌發生基因突變或超量表現此蛋白質時，藥物便無法有效結合。細菌因此能繼續合成細胞壁並產生抗藥性。此為臨床常見的抗藥機轉之一。\n\n**選項解析**\n- (A) 頭孢子素類（cephalosporins）屬於β-內醯胺類抗生素（β-lactam antibiotics）。其作用靶點正是青黴素結合蛋白質。靶點結構改變或數量增加會直接導致此類藥物失效。\n- (B) 大環內酯類（macrolides）的作用靶點為細菌核糖體（ribosome）的五十S次單元。其機轉主要抑制細菌蛋白質（protein）合成。與細胞壁合成無關。\n- (C) 磺胺類（sulfonamides）會競爭性抑制二氫葉酸合成酶（dihydropteroate synthase）。此酵素參與葉酸（folate）代謝途徑。與青黴素結合蛋白質無關。\n- (D) 胺基醣苷類（aminoglycosides）主要結合細菌核糖體的三十S次單元。其作用會干擾蛋白質合成起始複合體。不影響細胞壁酵素。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "dihydropteroate synthase",
+          "correct": "二氫蝶酸合成酶"
+        }
+      ]
     },
     "8": {
       "text": "**答案：B**\n\n**關鍵觀念**\n破傷風梭菌（Clostridium tetani）會分泌破傷風毒素（tetanus toxin）。此毒素會沿著神經軸突（nerve axon）逆行至中樞神經系統（central nervous system）。破傷風免疫球蛋白（tetanus immunoglobulin）屬於被動免疫（passive immunity）製劑。其主要功能是中和血液中尚未與神經組織結合的游離毒素。此舉可防止病情進一步惡化。\n\n**選項解析**\n- (A) 破傷風毒素會抑制抑制性神經傳導物質（neurotransmitter）的釋放。免疫球蛋白無法直接刺激神經傳導物質釋放。\n- (B) 免疫球蛋白能特異性結合游離毒素。此作用可中和未結合的破傷風毒素。此為臨床給藥的最主要目的。\n- (C) 免疫球蛋白僅提供短期保護。它無法刺激機體產生記憶性B細胞（memory B cell）。長期免疫力需依靠破傷風類毒素疫苗（tetanus toxoid vaccine）。\n- (D) 免疫球蛋白屬於抗體（antibody）製劑。它不具有殺菌活性。清除細菌需依賴抗生素（antibiotics）與傷口清創。",
@@ -65,13 +73,7 @@
     },
     "16": {
       "text": "**答案：C**\n\n**關鍵觀念**\n病毒（Virus）感染宿主細胞（Host cell）後，會干擾細胞生長調控。細胞轉型（Cellular transformation）指病毒基因改變細胞複製機制。此改變使細胞突破接觸抑制。轉型細胞會獲得無限分裂能力，此現象稱為細胞永生（Cellular immortalization）。\n\n**選項解析**\n- (A) 潛伏性感染（Latent infection）指病毒基因組靜止於細胞內。此狀態不產生子代病毒，亦不會引發細胞衰老（Cellular senescence）。\n- (B) 流產性感染（Abortive infection）指病毒無法完成複製週期。此過程僅合成部分病毒蛋白，通常不會造成細胞死亡（Cell death）。\n- (C) 細胞被轉型後，會獲得無限增殖特性。此狀態即定義為細胞永生。敘述正確。\n- (D) 細胞轉型並非僅限於DNA病毒（DNA virus）。部分RNA病毒（RNA virus）如逆轉錄病毒（Retrovirus）亦能引發轉型。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "Retrovirus",
-          "correct": "反轉錄病毒"
-        }
-      ]
+      "level": "unchecked"
     },
     "17": {
       "text": "**答案：A**\n\n**關鍵觀念**\n變色糠疹（pityriasis versicolor）由糠秕孢子菌（Malassezia furfur）引起。該菌屬於嗜脂性酵母菌（lipophilic yeast）。菌體缺乏合成長鏈脂肪酸（long-chain fatty acids）的酵素（enzyme）。因此培養時必須在培養基（culture medium）中補充外源性脂質。實驗室常添加橄欖油（olive oil）以利生長。\n\n**選項解析**\n- (A) 橄欖油提供必要脂質，符合嗜脂特性，為正確選項。\n- (B) 硫胺素（thiamine）屬水溶性維生素，非該菌培養必需成分。\n- (C) 菸鹼酸（nicotinic acid）屬水溶性維生素，無法促進該菌繁殖。\n- (D) 肌醇（inositol）屬細胞膜成分，不能替代長鏈脂肪酸功能。",
@@ -79,13 +81,7 @@
     },
     "18": {
       "text": "**答案：D**\n\n**關鍵觀念**\n先天性免疫（innate immunity）屬非特異性防線。它依賴模式辨識受體（pattern recognition receptors）識別病原菌（pathogens）。此系統缺乏抗原特異性（antigen specificity）與免疫記憶（immunological memory）。\n\n**選項解析**\n- (A) 會動員巨噬細胞（macrophages）與中性球（neutrophils）等吞噬細胞（phagocytes）。補體系統（complement system）亦會活化。正確。\n- (B) 受體基因屬種系固定（germline encoded）。發育期不會發生基因重組（gene recombination）。正確。\n- (C) 感染處會釋放腫瘤壞死因子（tumor necrosis factor）等細胞激素（cytokines）。此作用會引發局部發炎反應（inflammatory response）。正確。\n- (D) 抗原特異性與免疫記憶屬後天性免疫（adaptive immunity）特徵。先天性免疫無此能力。最不適當。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "pathogens",
-          "correct": "病原體"
-        }
-      ]
+      "level": "unchecked"
     },
     "19": {
       "text": "**答案：B**\n\n**關鍵觀念**\n主要組織相容性複合體（Major histocompatibility complex）基因群具有高度多態性。該基因群屬於多基因（Polygenic）家族。人類第一型主要組織相容性複合體（MHC class I）包含三個古典基因。這些基因在細胞表面呈現共顯性（Codominant expression）表現。此機制確保細胞能同時呈獻胜肽（Peptide）片段。\n\n**選項解析**\n- (A) 錯誤。主要組織相容性複合體為多基因家族。該複合體並非由單一基因構成。\n- (B) 正確。人類第一型主要組織相容性複合體具有三個主要古典基因。這三個基因分別為 HLA-A、HLA-B 與 HLA-C。\n- (C) 錯誤。主要組織相容性複合體表現具共顯性。等位基因排斥（Allelic exclusion）僅見於淋巴球受體（Lymphocyte receptor）基因重組。\n- (D) 錯誤。干擾素-γ（Interferon-gamma）才是關鍵調節分子。該細胞激素（Cytokine）可促進抗原呈獻細胞（Antigen-presenting cell）表現第二型主要組織相容性複合體（MHC class II）。",
@@ -125,13 +121,7 @@
     },
     "29": {
       "text": "**答案：A**\n\n**關鍵觀念**\n十二指腸鉤蟲（Ancylostoma duodenale）的感染型為絲狀幼蟲（filariform larva）。此幼蟲主要棲息於溫暖潮濕的土壤。人類赤足接觸受污染土壤時，幼蟲會直接穿透皮膚（skin）。感染後幼蟲會進入微血管（microvessel）並隨血流（blood circulation）循環。最終幼蟲會移行至小腸（small intestine）並發育為成蟲（adult）。\n\n**選項解析**\n- (A) 十二指腸鉤蟲的絲狀幼蟲具鑽入皮膚能力。赤足踩泥田是典型感染途徑。此選項正確。\n- (B) 犬蛔蟲（Toxocara canis）以經口吞食感染性蟲卵（infective egg）為主。幼蟲無法穿透完整皮膚。此選項錯誤。\n- (C) 肝毛線蟲（Capillaria hepatica）主要經口攝入蟲卵感染。成蟲寄生於肝臟（liver）實質。此選項錯誤。\n- (D) 有棘頜口線蟲（Gnathostoma spinigerum）多因生食未煮熟之魚類或家禽感染。幼蟲不經皮膚鑽入。此選項錯誤。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "blood circulation",
-          "correct": "血液循環"
-        }
-      ]
+      "level": "unchecked"
     },
     "30": {
       "text": "**答案：A**\n\n**關鍵觀念**\n廣東住血線蟲（Angiostrongylus cantonensis）以陸生螺類為中間宿主。人類誤食後幼蟲會移行並侵犯中樞神經系統（central nervous system）。部分幼蟲亦可進入視網膜（retina）造成眼部病變。臺灣東部與南部曾有地方性流行紀錄。\n\n**選項解析**\n- (A) 正確。該蟲幼蟲可侵入眼部組織。臺灣東部與南部曾有多起群聚感染案例。\n- (B) 錯誤。旋毛蟲（Trichinella spiralis）主要寄生於橫紋肌（skeletal muscle）。臨床表現以肌肉痛與發燒為主。不會侵犯眼部。\n- (C) 錯誤。犬鉤蟲（Ancylostoma caninum）幼蟲主要引起皮膚幼蟲移行症（cutaneous larva migrans）。病變局限於表皮層。無眼部侵犯特性。\n- (D) 錯誤。蟠尾絲蟲（Onchocerca volvulus）主要流行於非洲地區。其微絲蚴（microfilaria）會導致河盲症（river blindness）。臺灣並無此蟲之地方性流行。",
@@ -151,17 +141,16 @@
     },
     "34": {
       "text": "**答案：A**\n\n**關鍵觀念**\n非洲錐蟲（African trypanosomes）的致病機轉與蟲株種類密切相關。布氏羅德西亞錐蟲（Trypanosoma brucei rhodesiense）的毒力（virulence）確實受寄生蟲基因型（genotype）與人類宿主基因型交互作用影響。此交互作用決定疾病進展速度與臨床表現。\n\n**選項解析**\n- (A) 正確。布氏羅德西亞錐蟲的毒力取決於蟲體與人類宿主的基因型交互作用。\n- (B) 錯誤。頸部與鼠蹊部淋巴結（lymph node）腫大稱為 Winterbottom 徵象（Winterbottom sign）。Jericho boil 並非標準臨床名詞。\n- (C) 錯誤。錐蟲在病媒（vector）體內會表現前環素蛋白（procyclin）。進入哺乳類宿主後才會表現變異表面醣蛋白（variant surface glycoprotein）。\n- (D) 錯誤。蟲體入侵中樞神經系統（central nervous system）發生於感染後期。此階段才會出現昏睡症（sleeping sickness）的臨床症狀。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "sleeping sickness",
-          "correct": "昏睡病"
-        }
-      ]
+      "level": "unchecked"
     },
     "35": {
       "text": "**答案：D**\n\n**關鍵觀念**\n恙蟲病（scrub typhus）由恙蟲斑次螺旋體（Orientia tsutsugamushi）引起。病原體主要寄生於恙蟎（chigger mite）體內。人類被感染恙蟎幼蟲叮咬後會發病。蘭嶼為臺灣本土流行區之一。\n\n**選項解析**\n- (A) 犬心絲蟲症（dirofilariasis）由犬心絲蟲（Dirofilaria immitis）引起。主要透過蚊蟲（mosquito）叮咬傳播。與蟎類無關。\n- (B) 瘧疾（malaria）由瘧原蟲（Plasmodium spp.）引起。主要透過雌性按蚊（Anopheles mosquito）叮咬傳播。與蟎類無關。\n- (C) 黃熱病（yellow fever）由黃熱病毒（yellow fever virus）引起。主要透過埃及斑蚊（Aedes aegypti）叮咬傳播。與蟎類無關。\n- (D) 恙蟲病由恙蟲斑次螺旋體引起。病原體專性寄生於恙蟎幼蟲。蘭嶼為臺灣已知流行區。叮咬後常出現焦痂（eschar）與發燒。符合題幹描述。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Orientia tsutsugamushi"
+        }
+      ]
     },
     "36": {
       "text": "**答案：A**\n\n**關鍵觀念**\n此題考查合併變異數（pooled variance）的計算原則。當兩個獨立樣本來自變異數相等的母體時，應以自由度（degrees of freedom）進行加權平均。計算公式為兩組樣本變異數（sample variance）乘以其各自自由度後相加。總和再除以兩組自由度之和，即可估計共同母體變異數（population variance）。\n\n**選項解析**\n- (A) 正確。第一組自由度為 18，第二組為 26。加權總和為 18 乘 1.5 加 26 乘 1.7，結果為 71.2。除以總自由度 44 後約為 1.62。此數值最接近 1.6。\n- (B) 錯誤。此數值未進行自由度加權。僅為簡單平均或計算錯誤所致。\n- (C) 錯誤。此數值遠高於原始資料。不符合變異數加權平均的數學特性。\n- (D) 錯誤。此數值同樣明顯偏大。可能誤將樣本數直接代入公式計算。",
@@ -233,13 +222,7 @@
     },
     "53": {
       "text": "**答案：D**\n\n**關鍵觀念**\n毛果芸香鹼（pilocarpine）為直接作用型毒蕈鹼受體（muscarinic receptor）促進劑。此藥物會模擬副交感神經（parasympathetic nervous system）的興奮效應。臨床主要用於促進外分泌腺（exocrine gland）分泌與調節眼內壓。\n\n**選項解析**\n- (A) 正確。口服會刺激腸胃道（gastrointestinal tract）平滑肌（smooth muscle）收縮。此作用易引發腹瀉（diarrhea）副作用。\n- (B) 正確。藥物可使睫狀體（ciliary body）收縮。此變化能促進房水（aqueous humor）排出。因此可用於治療青光眼（glaucoma）。\n- (C) 正確。此藥能直接刺激唾液腺（salivary gland）分泌唾液（saliva）。臨床常用於緩解乾燥症（Sjögren syndrome）的口乾症狀。\n- (D) 最不適當。膀胱過動症（overactive bladder）需抑制逼尿肌（detrusor muscle）收縮。毛果芸香鹼會興奮膀胱（bladder）受體。此藥反而會加劇尿急，故不適用。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "gastrointestinal tract",
-          "correct": "胃腸道"
-        }
-      ]
+      "level": "unchecked"
     },
     "54": {
       "text": "**答案：C**\n\n**關鍵觀念**\n骨骼肌鬆弛劑（Skeletal muscle relaxants）依作用部位分為中樞性與外周性。中樞性藥物主要調節神經傳導受體。外周性藥物直接作用於肌肉細胞。掌握各藥物之受體作用類型即可判題。臨床需嚴格區分激動劑（Agonist）與拮抗劑（Antagonist）。\n\n**選項解析**\n- (A) 地西泮（Diazepam）屬於苯二氮平類藥物。它會活化中樞神經系統（Central nervous system）的γ-氨基丁酸A型受體（GABA_A receptor）。此機制可增強抑制性神經傳導。敘述正確。\n- (B) 巴氯芬（Baclofen）為γ-氨基丁酸（GABA）結構類似物。它會活化中樞神經系統的γ-氨基丁酸B型受體（GABA_B receptor）。此作用可降低脊髓反射。敘述正確。\n- (C) 替扎尼定（Tizanidine）為α₂-腎上腺素受體（α₂-adrenoceptor）之激動劑。它並非拮抗劑。該藥物透過活化受體來減少興奮性胺基酸釋放。敘述錯誤。\n- (D) 丹曲林（Dantrolene）直接作用於骨骼肌細胞（Skeletal muscle cell）。它會抑制肌漿網（Sarcoplasmic reticulum）上的ryanodine受體通道（ryanodine receptor channel）。此機制可減少鈣離子（Calcium ion）釋放。敘述正確。",
@@ -247,13 +230,7 @@
     },
     "56": {
       "text": "**答案：D**\n\n**關鍵觀念**\n芳香化酶抑制劑（Aromatase inhibitor）可阻斷周邊組織合成雌激素。此類藥物僅對雌激素受體（Estrogen receptor）陽性乳癌（Breast cancer）有效。缺乏雌激素受體與黃體素受體（Progesterone receptor）的腫瘤無法從此機轉獲益。\n\n**選項解析**\n- (A) 停經婦女可先使用他莫昔芬（Tamoxifen），後續接續阿那曲唑（Anastrozole）能降低復發率。\n- (B) 環磷醯胺（Cyclophosphamide）、甲氨蝶呤（Methotrexate）與氟尿嘧啶（Fluorouracil）為輔助性化療（Adjuvant chemotherapy）經典方案。\n- (C) 人類表皮生長因子受體二型（HER-2）過表現時加用曲妥珠單株（Trastuzumab），能增強蒽環類（Anthracycline）與紫杉烷類（Taxane）療效。\n- (D) 來曲唑（Letrozole）與阿那曲唑皆屬芳香化酶抑制劑。此藥僅適用於荷爾蒙受體陽性腫瘤。缺乏雌激素受體及黃體素受體的癌組織對此無效。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "Methotrexate",
-          "correct": "胺甲葉酸"
-        }
-      ]
+      "level": "unchecked"
     },
     "57": {
       "text": "**答案：D**\n\n**關鍵觀念**\n本題考查抗瘧藥物的臨床應用與交互作用。氯喹（chloroquine）與美佛奎寧（mefloquine）皆屬4-胺基喹啉類藥物（4-aminoquinoline drugs）。兩藥作用機轉相似且代謝路徑重疊。併用會顯著增加神經毒性風險。臨床絕對禁止同時投予。\n\n**選項解析**\n- (A) 正確。氯喹會誘發乾癬（psoriasis）發作或惡化。乾癬患者屬相對禁忌症。\n- (B) 正確。含鈣（calcium）及鎂（magnesium）制酸劑會與氯喹形成不溶性複合物。此現象會大幅降低藥物腸道吸收率。\n- (C) 正確。氯喹抗藥性惡性瘧原蟲（Plasmodium falciparum）可改用美佛奎寧治療。兩藥交叉抗藥性較低。\n- (D) 錯誤。美佛奎寧與奎寧（quinine）併用會增加癲癇（epilepsy）發作機率。兩藥作用機轉相近且具相加毒性。併用無法提升療效反而危及生命。",
@@ -264,8 +241,7 @@
       "level": "unchecked",
       "terms": [
         {
-          "en": "Peripheral neuropathy",
-          "correct": "周邊神經病變"
+          "en": "Vincristine"
         }
       ]
     },
@@ -282,8 +258,8 @@
       "level": "unchecked",
       "terms": [
         {
-          "en": "synthetic polypeptide",
-          "correct": "合成多肽"
+          "en": "cytokine",
+          "correct": "細胞激素"
         }
       ]
     },
@@ -305,13 +281,7 @@
     },
     "66": {
       "text": "**答案：B**\n\n**關鍵觀念**\n強心劑（digitalis）主要抑制心肌細胞膜上的鈉鉀幫浦（Na⁺/K⁺-ATPase）。細胞內鈉離子濃度上升會減緩鈉鈣交換體（Na⁺/Ca²⁺ exchanger）功能。細胞內鈣離子因此累積並促進收縮。此藥物治療指數（therapeutic index）極為狹窄。此藥亦會增加迷走神經（vagus nerve）張力並減慢房室結傳導。臨床用藥必須嚴格監控血中濃度與電解質。定期抽血檢驗可預防嚴重不良反應。\n\n**選項解析**\n- (A) 正確。藥物會刺激延髓嘔吐中樞（vomiting center）與腸胃道迷走神經。患者常出現噁心、嘔吐與腹瀉等腸胃道症狀。\n- (B) 錯誤。強心劑中毒主要引發延遲後除極（delayed after-depolarizations）。早期後除極（early after-depolarizations）通常發生於動作電位（action potential）第二或第三期。此現象常見於低血鉀（hypokalemia）或長QT症候群（long QT syndrome）。\n- (C) 正確。有效治療劑量與中毒劑量範圍高度重疊。醫師需依據腎功能調整給藥劑量。\n- (D) 正確。迴圈利尿劑（loop diuretics）會促進鉀離子隨尿液排出。低血鉀環境會增強強心劑與鈉鉀幫浦（Na⁺/K⁺-ATPase）的結合力。兩者合用確實顯著增加心臟毒性（cardiac toxicity）風險。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "digitalis",
-          "correct": "毛地黃"
-        }
-      ]
+      "level": "unchecked"
     },
     "67": {
       "text": "**答案：B**\n\n**關鍵觀念**\n支氣管平滑肌（bronchial smooth muscle）張力受自律神經調節。活化β₂腎上腺素受體（β₂ adrenergic receptor）會提升細胞內環磷酸腺苷（cyclic adenosine monophosphate）濃度。此變化能降低細胞內鈣離子濃度。平滑肌因而放鬆。臨床以此機轉治療氣喘（asthma）與慢性阻塞性肺病（chronic obstructive pulmonary disease）。\n\n**選項解析**\n- (A) 活化α₁腎上腺素受體（α₁ adrenergic receptor）主要引起血管平滑肌（vascular smooth muscle）收縮。對支氣管擴張無助益。\n- (B) 活化β₂腎上腺素受體（β₂ adrenergic receptor）可直接放鬆支氣管平滑肌。為首選支氣管擴張藥物目標。\n- (C) 活化M₃膽鹼受體（M₃ cholinergic receptor）會促進支氣管平滑肌收縮。臨床需使用抗M₃膽鹼受體藥物。\n- (D) 活化血清素5-HT₃受體（serotonin 5-HT₃ receptor）主要引發噁心與嘔吐反應。與支氣管調節無關。",
@@ -335,7 +305,12 @@
     },
     "73": {
       "text": "**答案：B**\n\n**關鍵觀念**\n苯二氮平類（benzodiazepines）為正調變劑（positive allosteric modulator）。它結合在γ-胺基丁酸A型受體（GABA_A receptor）的特定位點。此結合會增加受體對γ-胺基丁酸（GABA）的親和力。氯離子通道（chloride channel）開啟頻率因此上升。\n\n**選項解析**\n- (A) 正確。該藥物確實作用於γ-胺基丁酸A型受體（GABA_A receptor）。此受體屬於配體門控離子通道（ligand-gated ion channel）。\n- (B) 錯誤。該藥物的結合位點位於α次單位（α subunit）與γ次單位（γ subunit）之間。選項所述α次單位（α subunit）與β次單位（β subunit）之間為γ-胺基丁酸的結合位點。\n- (C) 正確。該藥物屬於間接作用藥物。若缺乏γ-胺基丁酸，它無法直接開啟氯離子通道。\n- (D) 正確。氟硝西泮（flurazepam）屬於長效型藥物。其活性代謝物半衰期可達數十日。阿普唑侖（alprazolam）則為中效型藥物。半衰期約為十一至十五小時。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "flurazepam"
+        }
+      ]
     },
     "74": {
       "text": "**答案：A**\n\n**關鍵觀念**\n成癮風險取決於藥物對中樞神經系統獎賞迴路的影響強度。尼古丁與酒精會直接活化多巴胺（dopamine）系統，產生強烈依賴性。大麻素（cannabinoids）主要作用於內源性系統，成癮潛力中等。氯胺酮（ketamine）為N-甲基-D-天胺酸（NMDA）受體拮抗劑，獎賞效應較弱，臨床成癮風險相對最低。\n\n**選項解析**\n- (A) 氯胺酮為非競爭性NMDA受體拮抗劑。其主要作用為解離性麻醉。藥物對獎賞迴路的刺激較弱。成癮風險在四者中最低。\n- (B) 大麻素作用於大麻素一型（CB1）受體。長期使用會導致心理依賴。成癮風險高於氯胺酮。\n- (C) 酒精（alcohol）會增強γ-胺基丁酸（GABA）受體活性。中樞神經系統依賴性極高。成癮風險顯著。\n- (D) 尼古丁（nicotine）為菸鹼型乙醯膽鹼（nicotinic acetylcholine）受體激動劑。會快速提升腦內多巴胺濃度。成癮性極強。",
@@ -343,7 +318,12 @@
     },
     "75": {
       "text": "**答案：C**\n\n**關鍵觀念**\n汞元素（elemental mercury）中毒主要影響中樞神經系統（central nervous system）與周邊神經系統（peripheral nervous system）。患者常出現顫抖（tremor）與牙齦口炎（gingivostomatitis）。長期暴露可發展出肢痛病（acrodynia）。吸入蒸氣會引發化學性肺炎（chemical pneumonia）。\n\n**選項解析**\n- (A) 無機鉛（inorganic lead）中毒主要造成腹絞痛（abdominal colic）與周邊神經病變（peripheral neuropathy）。典型表現為腕下垂（wrist drop）。不會引起肢痛病。\n- (B) 有機鉛（organic lead）脂溶性較高。主要損害中樞神經系統。臨床以意識障礙（altered consciousness）為主。缺乏牙齦口炎特徵。\n- (C) 汞元素蒸氣吸入後會穿透血腦屏障（blood-brain barrier）。其毒性表現完全符合題幹所述。為正確選項。\n- (D) 無機砷鹽（inorganic arsenic salts）中毒以急性腸胃炎（gastroenteritis）為主。慢性中毒可見梅氏斑（Mees' lines）。不具顫抖與肢痛病表現。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Mees' lines"
+        }
+      ]
     },
     "76": {
       "text": "**答案：C**\n\n**關鍵觀念**\n細胞適應（cell adaptation）是細胞對環境壓力的可逆性反應。化生（metaplasia）指一種成熟細胞被另一種成熟細胞取代。長期慢性刺激會使化生組織產生異型性（dysplasia）。異型性屬於癌前病變（precancerous lesion）。此病變極易進展為惡性變化（malignant transformation）。\n\n**選項解析**\n- (A) 肥大（hypertrophy）僅增加細胞體積與功能。此改變不影響細胞核結構。通常不會引發基因突變（gene mutation）。\n- (B) 發育不全（aplasia）指組織發育完全停止。此屬先天性發育異常。與後天惡性變化無關。\n- (C) 化生常見於慢性發炎（chronic inflammation）環境。細胞類型轉換後易累積遺傳損傷。此過程最易演變為惡性腫瘤（malignant tumor）。\n- (D) 萎縮（atrophy）指細胞體積縮小或數量減少。此為代謝降低的保護反應。一般不具致癌風險。",
@@ -383,27 +363,11 @@
     },
     "85": {
       "text": "**答案：A**\n\n**關鍵觀念**\n骨髓化生不良症候群（myelodysplastic syndrome）是一組克隆性造血幹細胞（hematopoietic stem cell）疾病。其主要特徵為骨髓造血細胞（hematopoietic cell）出現化生不良（dysplasia）與血球減少症（cytopenia）。此疾病具有明確的惡性潛能。部分病例會進展為急性骨髓性白血病（acute myeloid leukemia）。\n\n**選項解析**\n- (A) 正確。約百分之十至四十的患者會進展成急性骨髓性白血病。此轉化率與疾病風險分層相關。\n- (B) 錯誤。此疾病好發於老年人。中位發病年齡超過六十歲。兒童與青少年極少罹患。\n- (C) 錯誤。周邊血液常呈現紅血球（erythrocyte）、白血球（leukocyte）及血小板（platelet）減少。患者多表現為貧血（anemia）或出血傾向。\n- (D) 錯誤。骨髓塗片可見明顯的化生不良現象。細胞形態異常且常伴隨原始細胞（blast cell）比例上升。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "dysplasia",
-          "correct": "發育不良"
-        }
-      ]
+      "level": "unchecked"
     },
     "86": {
       "text": "**答案：B**\n\n**關鍵觀念**\n惡性間皮細胞瘤（malignant mesothelioma）是一種高度惡性的胸腔腫瘤（pleural tumor）。此病預後極差，中位存活期通常不足一年。臨床診斷需依賴免疫組織化學染色（immunohistochemical staining）進行鑑別。\n\n**選項解析**\n- (A) 正確。腫瘤可起源於臟側肋膜（visceral pleura）或體側肋膜（parietal pleura）。\n- (B) 錯誤。此病進展迅速且對化學治療（chemotherapy）反應不佳。大多數病人存活期短於兩年，中位存活時間約為十二至十八個月。\n- (C) 正確。轉移性肺腺癌（lung adenocarcinoma）是重要鑑別診斷。醫師會使用免疫組織化學染色檢測特定標記物以區分兩者。\n- (D) 正確。該腫瘤常見體細胞突變（somatic mutation）涉及腫瘤抑制基因（tumor suppressor gene）。CDKN2A、BAP1 與 NF2 基因突變在文獻中已被廣泛確認。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "pleural tumor",
-          "correct": "胸膜腫瘤"
-        },
-        {
-          "en": "visceral pleura",
-          "correct": "胸膜臟層"
-        }
-      ]
+      "level": "unchecked"
     },
     "87": {
       "text": "**答案：D**\n\n**關鍵觀念**\n孤立性纖維瘤（solitary fibrous tumor）源自間葉組織（mesenchymal tissue）。此腫瘤最常見於肋膜（pleura）。診斷需依賴免疫組織化學（immunohistochemistry）染色。特定標記可協助確認病變性質。\n\n**選項解析**\n- (A) 錯誤。此腫瘤非上皮來源。角質蛋白（keratin）染色呈現陰性。陽性結果常見於癌細胞。\n- (B) 錯誤。腫瘤細胞具特徵性表現。CD34（cluster of differentiation 34）染色呈現強烈陽性。陰性結果不符合典型病理。\n- (C) 錯誤。此腫瘤與職業暴露無關。石綿（asbestos）吸入主要引發惡性間皮瘤（malignant mesothelioma）。兩者病因截然不同。\n- (D) 正確。此腫瘤舊稱為肋膜孤立性纖維瘤。臨床資料顯示肋膜為最常見部位。其他器官亦可發生但比例較低。",
@@ -423,7 +387,12 @@
     },
     "91": {
       "text": "**答案：A**\n\n**關鍵觀念**\n第一型自體免疫胰臟炎（type 1 autoimmune pancreatitis）為全身性自體免疫疾病。病理特徵為淋巴漿細胞性硬化性胰臟炎（lymphoplasmacytic sclerosing pancreatitis）。組織學可見大量漿細胞（plasma cell）浸潤、網狀纖維化（storiform fibrosis）及閉塞性靜脈炎（obliterative phlebitis）。本病與 IgG4 相關疾病（IgG4-related disease）密切相關。\n\n**選項解析**\n- (A) CFTR（cystic fibrosis transmembrane conductance regulator）或 PRSS1（protease serine 1）突變主要導致遺傳性胰臟炎（hereditary pancreatitis）。此基因異常與自體免疫機轉無關。故為錯誤選項。\n- (B) 組織切片可見豐富漿細胞浸潤。同時伴隨明顯纖維化（fibrosis）改變。此敘述正確。\n- (C) 閉塞性靜脈炎為典型病理表現。血管壁發炎並導致管腔狹窄。此敘述正確。\n- (D) 本病為 IgG4 相關疾病的胰臟表現。患者血清 IgG4 濃度常升高。此敘述正確。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "storiform fibrosis"
+        }
+      ]
     },
     "92": {
       "text": "**答案：A**\n\n**關鍵觀念**\n多瘤病毒（Polyomavirus）感染腎臟（kidney）時，主要針對腎小管上皮細胞（tubular epithelial cells）進行複製。病毒在細胞核（cell nucleus）內大量增殖，會形成特徵性的核內包涵體（intranuclear inclusion）。此病變常見於接受器官移植（organ transplantation）後使用免疫抑制劑（immunosuppressants）的患者。病理切片可見受感染細胞脫落至尿液（urine）中，稱為誘餌細胞（decoy cells）。\n\n**選項解析**\n- (A) 正確。多瘤病毒嗜性明確，主要感染腎小管上皮細胞。病毒複製會導致細胞核腫大並出現核內包涵體。\n- (B) 錯誤。足細胞（podocytes）主要參與腎絲球（glomerulus）過濾屏障。多瘤病毒並不以足細胞為主要感染目標。\n- (C) 錯誤。單核球細胞（monocytes）屬於血液中的白血球（leukocytes）。此類細胞並非多瘤病毒在腎臟組織中的主要感染對象。\n- (D) 錯誤。膈細胞（mesangial cells）位於腎絲球內部並提供結構支持。多瘤病毒感染罕見以此類細胞為主。",

@@ -3,17 +3,7 @@
   "questions": {
     "1": {
       "text": "**答案：C**\n\n**關鍵觀念**\n本題考查細菌（bacteria）鑑定特徵。金黃色葡萄球菌（Staphylococcus aureus）為好氧（aerobic）微生物。該菌具備觸酶（catalase）活性。該菌亦具備凝集酶（coagulase）活性。此菌能於高鹽培養基（high-salt medium）中生長。上述特性可導致化膿（purulent）病灶與紅斑（erythema）。\n\n**選項解析**\n- (A) 創傷弧菌（Vibrio vulnificus）屬革蘭氏陰性桿菌（Gram-negative bacilli）。該菌缺乏凝集酶活性。故不選。\n- (B) 腸炎弧菌（Vibrio parahaemolyticus）主要引起腸胃道感染（gastrointestinal infection）。該菌亦屬革蘭氏陰性桿菌。故不選。\n- (C) 金黃色葡萄球菌符合觸酶與凝集酶皆陽性。該菌耐鹽且常引發皮膚化膿感染。故為正確答案。\n- (D) 表皮葡萄球菌（Staphylococcus epidermidis）為凝集酶陰性。該菌多屬機會性感染（opportunistic infection）。故不選。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "purulent",
-          "correct": "膿性"
-        },
-        {
-          "en": "opportunistic infection",
-          "correct": "伺機性感染"
-        }
-      ]
+      "level": "unchecked"
     },
     "2": {
       "text": "**答案：C**\n\n**關鍵觀念**\n花柳性淋巴肉芽腫（lymphogranuloma venereum）由沙眼衣原體（Chlamydia trachomatis）L1至L3血清型引起。此病原體為專性細胞內寄生菌（obligate intracellular parasite）。治療需選擇能穿透細胞膜的四環黴素類（tetracyclines）藥物。多西環素（doxycycline）為目前臨床指南推薦的首選用藥。\n\n**選項解析**\n- (A) 甲硝唑（metronidazole）主要用於治療滴蟲（Trichomonas）與厭氧菌（anaerobic bacteria）感染。此藥對衣原體（Chlamydia）無效。\n- (B) 盤尼西林（penicillin）主要針對革蘭氏陽性菌（Gram-positive bacteria）與梅毒螺旋體（Treponema pallidum）。此藥無法進入宿主細胞內殺滅病原體。\n- (C) 多西環素屬於四環黴素類抗生素。此藥能有效滲入細胞內抑制病原體蛋白質合成。此為治療本病的首選藥物。\n- (D) 異煙肼（isoniazid）為抗結核分枝桿菌（Mycobacterium tuberculosis）的專用藥物。此藥對衣原體完全無效。",
@@ -33,17 +23,7 @@
     },
     "6": {
       "text": "**答案：C**\n\n**關鍵觀念**\n無乳鏈球菌（Streptococcus agalactiae）主要定植於人體下生殖道（lower genital tract）與腸道（gastrointestinal tract）。該菌為革蘭氏陽性球菌（Gram-positive coccus）。該菌具莢膜（capsule）可逃避吞噬作用。該菌是新生兒敗血症（neonatal sepsis）與腦膜炎（meningitis）的重要病原。孕婦常規篩檢可預防圍產期感染（perinatal infection）。\n\n**選項解析**\n- (A) 正確。此菌屬於B群鏈球菌（Group B streptococci）。\n- (B) 正確。血清學鑑定確實包含Lancefield B群抗原（Lancefield group B antigen）、莢膜多醣體（capsular polysaccharides）與表面蛋白質（surface proteins）。\n- (C) 錯誤。該菌主要棲居於下生殖道與腸道，而非上呼吸道（upper respiratory tract）。\n- (D) 正確。產婦陰道帶菌可於分娩時垂直感染（vertical transmission）新生兒。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "gastrointestinal tract",
-          "correct": "胃腸道"
-        },
-        {
-          "en": "vertical transmission",
-          "correct": "垂直傳播"
-        }
-      ]
+      "level": "unchecked"
     },
     "8": {
       "text": "**答案：A**\n\n**關鍵觀念**\n鬆脆類桿菌（Bacteroides fragilis）為人體大腸（large intestine）內主要的厭氧菌（anaerobic bacteria）。該菌具有厚實的莢膜（capsule），此構造為其重要毒力因子（virulence factor）。莢膜能助其逃避免疫吞噬並促進膿瘍（abscess）形成。\n\n**選項解析**\n- (A) 錯誤。鬆脆類桿菌具有明顯莢膜，而非缺乏莢膜的病原菌。\n- (B) 正確。該菌可分泌不耐熱（heat-labile）的鋅金屬蛋白酶（zinc metalloprotease）毒素，會破壞腸道黏膜（intestinal mucosa）並引發腹瀉（diarrhea）。\n- (C) 正確。其脂多醣體（lipopolysaccharides, LPS）結構與腸桿菌科（Enterobacteriaceae）不同，內毒素（endotoxin）活性極低或無毒性。\n- (D) 正確。該菌能大量合成β-內酰胺酶（β-lactamases），可水解β-內酰胺環，因此對青黴素（penicillin）具天然抗藥性（resistance）。",
@@ -83,7 +63,19 @@
     },
     "17": {
       "text": "**答案：C**\n\n**關鍵觀念**\n接合菌門（Zygomycetes）的菌絲（hyphae）特徵為寬大且無中隔（septum）。此類真菌在組織切片中常呈現直角分枝。臨床常見的毛黴目（Mucorales）包含根黴屬（Rhizopus spp.）。辨識菌絲中隔多寡是區分黴菌的重要依據。\n\n**選項解析**\n- (A) 麥角黴屬（Fusarium spp.）屬於子囊菌門（Ascomycota）。其菌絲具明顯中隔。該菌會產生大型分生孢子（macroconidia）。此選項錯誤。\n- (B) 髮黴屬（Trichosporon spp.）主要呈酵母型（yeast form）生長。其菌絲具中隔。該菌常見於白癬病（white piedra）。此選項錯誤。\n- (C) 根黴屬為接合菌門代表。其菌絲寬大且缺乏中隔。此特徵符合題幹描述。\n- (D) 小枝孢黴屬（Scedosporium spp.）菌絲具中隔。其形態與曲黴屬（Aspergillus spp.）相似。該菌常見於免疫低下（immunocompromised）患者。此選項錯誤。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Fusarium spp.",
+          "correct": "鐮孢菌"
+        },
+        {
+          "en": "white piedra"
+        },
+        {
+          "en": "Scedosporium spp."
+        }
+      ]
     },
     "18": {
       "text": "**答案：D**\n\n**關鍵觀念**\n樹突狀細胞（dendritic cell）是聯結先天免疫（innate immunity）與後天免疫（adaptive immunity）的核心細胞。該細胞在周邊組織吞噬病原體後會啟動成熟程序並遷移至淋巴結（lymph node）。其表面會高表現主要組織相容性複合體（major histocompatibility complex）分子。此機制能將抗原肽（antigen peptide）有效呈獻給初始T淋巴球（naive T lymphocyte）。\n\n**選項解析**\n- (A) 自然殺手細胞（natural killer cell）屬於先天免疫細胞。該細胞主要負責殺傷受感染細胞與腫瘤細胞。其作用不依賴抗原呈獻（antigen presentation）機制。\n- (B) 嗜鹼性球（basophil）參與過敏反應與寄生蟲感染。該細胞表面表現免疫球蛋白E（immunoglobulin E）受體。其功能不具備啟動後天免疫的抗原呈獻能力。\n- (C) 嗜中性球（neutrophil）是急性發炎反應的主要吞噬細胞。該細胞壽命短暫且主要執行吞噬作用。其缺乏活化初始T淋巴球所需的共刺激分子（costimulatory molecule）。\n- (D) 樹突狀細胞具備強大的抗原捕捉與加工能力。該細胞能活化初始T淋巴球。此特性使其成為啟動特異性免疫反應的關鍵橋樑。",
@@ -129,13 +121,7 @@
     },
     "27": {
       "text": "**答案：D**\n\n**關鍵觀念**\n子宮頸癌（cervical cancer）的主要致病因子為高危險型人類乳突病毒（human papillomavirus, HPV）。HPV-16 與 HPV-18 佔所有病例的七成以上。目前臨床使用的 HPV 疫苗（vaccine）皆針對高危險型別設計。疫苗可誘導中和抗體（antibody），阻斷病毒侵入子宮頸上皮細胞（cell）。\n\n**選項解析**\n- (A) HPV-1 屬低危險型。主要引起普通疣（common wart）。不具致癌性。\n- (B) HPV-4 屬低危險型。常見於皮膚感染。與子宮頸癌無關。\n- (C) HPV-8 屬低危險型。主要與疣狀表皮發育不良症（epidermodysplasia verruciformis）相關。非疫苗預防目標。\n- (D) HPV-16 屬高危險型。其病毒蛋白質（protein）會抑制 p53蛋白質（p53 protein）與 retinoblastoma蛋白質（retinoblastoma protein）。導致細胞週期失控與惡性轉變。為子宮頸癌疫苗的核心預防型別。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "common wart",
-          "correct": "尋常疣"
-        }
-      ]
+      "level": "unchecked"
     },
     "28": {
       "text": "**答案：A**\n\n**關鍵觀念**\n慢性骨髓白血病（chronic myeloid leukemia）的致病機轉與染色體易位有關。第九號與第二十二號染色體易位會形成費城染色體（Philadelphia chromosome）。此易位會產生融合基因（fusion gene）。該基因會轉譯出異常的融合蛋白（fusion protein）。此蛋白具有持續活化的酪胺酸激酶（tyrosine kinase）活性。標靶藥物（targeted drug）會特異性抑制此激酶。抑制後可阻斷細胞異常增殖訊號。\n\n**選項解析**\n- (A) 正確。慢性骨髓白血病的標靶藥物作用於此融合蛋白。該蛋白具備異常活化的酪胺酸激酶結構。藥物結合後可阻斷下游訊號傳導。\n- (B) 錯誤。p53 蛋白（p53 protein）屬於腫瘤抑制蛋白（tumor suppressor protein）。此蛋白主要調節細胞週期檢查點。本病標靶藥物不作用於此蛋白。\n- (C) 錯誤。Ras 蛋白（Ras protein）屬於小分子 GTPase（small GTPase）。此蛋白常見於多種實體腫瘤突變。本病標靶藥物不作用於此蛋白。\n- (D) 錯誤。Her-2/neu 抗原（Her-2/neu antigen）屬於表皮生長因子受體（epidermal growth factor receptor）家族。此抗原主要與乳癌（breast cancer）相關。本病標靶藥物不作用於此抗原。",
@@ -159,13 +145,7 @@
     },
     "33": {
       "text": "**答案：D**\n\n**關鍵觀念**\n黑熱病（Kala-azar）由杜氏利什曼原蟲（Leishmania donovani）引起。病原體寄生於巨噬細胞（macrophage）。疾病主要侵犯內臟器官。治療後患者可出現後黑熱病皮膚病變（post-kala-azar dermal leishmaniasis）。\n\n**選項解析**\n- (A) 錯誤。致病原為杜氏利什曼原蟲。熱帶利什曼原蟲（Leishmania tropica）引起皮膚利什曼病（cutaneous leishmaniasis）。\n- (B) 錯誤。無鞭毛體（amastigote）形態相似。分類依據前鞭毛體（promastigote）特徵。\n- (C) 錯誤。病名源自皮膚色素沉著（hyperpigmentation）。黑尿（black urine）屬黑尿熱（blackwater fever）症狀。\n- (D) 正確。後黑熱病好發於治療後。皮膚會出現紅斑與脫色素結節（depigmented nodule）。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "blackwater fever",
-          "correct": "黑水熱"
-        }
-      ]
+      "level": "unchecked"
     },
     "34": {
       "text": "**答案：A**\n\n**關鍵觀念**\n蟠尾絲蟲（Onchocerca volvulus）主要寄生於人體皮下組織（subcutaneous tissue）與眼部（eye）。其生活史需依賴吸血昆蟲作為中間宿主。雌蟲產下的幼蟲（larva）會移行至皮膚表層。病媒吸血時會將幼蟲吸入體內並完成發育。感染性幼蟲隨下次叮咬進入人體，引發河盲症（river blindness）。\n\n**選項解析**\n- (A) 蚋（Simulium spp.）是蟠尾絲蟲的唯一自然病媒。雌蚋（female blackfly）在流動溪水中產卵。幼蟲成熟後會叮咬人體並傳播寄生蟲（parasite）。此選項正確。\n- (B) 蠓（Culicoides spp.）主要傳播多種節肢動物性病毒（arthropod-borne virus）。其並非絲蟲（filarial worm）的傳播媒介。此選項錯誤。\n- (C) 虻（Chrysops spp.）是羅阿絲蟲（Loa loa）的主要病媒。羅阿絲蟲會引起眼部游走性腫塊。此選項錯誤。\n- (D) 蚊（mosquito）主要傳播班氏絲蟲（Wuchereria bancrofti）與馬來絲蟲（Brugia malayi）。這兩種寄生蟲主要引起象皮病（elephantiasis）。此選項錯誤。",
@@ -173,7 +153,12 @@
     },
     "35": {
       "text": "**答案：A**\n\n**關鍵觀念**\n恙蟲病（tsutsugamushi disease）由恙蟲（Orientia tsutsugamushi）引起。該病原體主要透過恙蟎屬（Leptotrombidium spp.）傳播。恙蟎生活史包含卵、幼蟎（larvae）、稚蟎（nymph）與成蟎（adult）四個時期。僅有幼蟎會叮咬脊椎動物（vertebrate）並吸食組織液。稚蟎與成蟎主要棲息於土壤。它們以無脊椎動物（invertebrate）為食或完全不進食。因此幼蟎是唯一能將病原體傳給人類的感染時期。\n\n**選項解析**\n- (A) 幼蟎為正確答案。此時期具備口器且會主動尋找宿主。叮咬時會將恙蟲注入人體皮膚。\n- (B) 稚蟎不叮咬人類。它們脫皮後會鑽入土壤中。主要攝食土壤中的小型節肢動物（arthropod）。\n- (C) 雌蟎（female）屬於成蟎階段。成蟎不吸血且無傳播病原能力。雌蟎主要負責產卵以延續族群。\n- (D) 雄蟎（male）同樣屬於成蟎階段。雄蟎不具吸血行為。亦不會接觸人類皮膚造成感染。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Orientia tsutsugamushi"
+        }
+      ]
     },
     "36": {
       "text": "**答案：D**\n\n**關鍵觀念**\n本題考查分類變數關聯性的統計檢定原則。吸菸與肺功能皆為二分類變數。資料可整理為二乘二列聯表（Contingency table）。卡方檢定（Chi-square test）用於評估兩變數是否獨立。勝算比值（Odds ratio）等於一代表無關聯。信賴區間（Confidence interval）是否包含一可判斷顯著性。檢定統計量與關聯強度指標無直接換算關係。\n\n**選項解析**\n- (A) 正確。兩變數皆為分類資料。可使用該檢定評估獨立性。\n- (B) 正確。該比值等於一表示無關聯。檢定其是否為一可判斷關聯性。\n- (C) 正確。可計算該比值的九十五百分比信賴區間。區間若不包含一則具統計顯著性。\n- (D) 錯誤。卡方檢定統計量反映觀察值與期望值的偏離程度。該數值大小受樣本數（Sample size）影響極大。勝算比值僅反映關聯強度與方向。兩者數學公式不同。統計量大不代表勝算比值一定較大。",
@@ -193,13 +178,7 @@
     },
     "40": {
       "text": "**答案：B**\n\n**關鍵觀念**\n游離性輻射（Ionizing radiation）的劑量單位需嚴格區分。侖目（Roentgen）是測量空氣電離程度的曝露量單位。雷德（Rad）是測量組織吸收能量的吸收劑量單位。兩者物理意義不同，不可直接劃等號。\n\n**選項解析**\n- (A) 游離性輻射能量足以使原子失去電子。此離子化（Ionization）過程會破壞生物大分子（Macromolecule）結構。敘述正確。\n- (B) 侖目僅代表空氣電離量，非生物效應單位。雷德代表組織吸收的輻射能量。實務上需乘以質因數（Quality factor）才能評估生物效應。兩者不可直接等同。敘述最不恰當。\n- (C) 高劑量輻射會嚴重損傷細胞核（Cell nucleus）。細胞分裂（Cell division）受抑制會導致組織衰竭。極高劑量確實可致立即死亡。敘述正確。\n- (D) 輻射誘發的基因突變（Gene mutation）需經細胞複製才會表現。分裂旺盛的組織較易累積損傷。長期暴露確為致癌風險因子。敘述正確。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "Roentgen",
-          "correct": "倫琴"
-        }
-      ]
+      "level": "unchecked"
     },
     "41": {
       "text": "**答案：B**\n\n**關鍵觀念**\n環境毒性物質對呼吸道的影響取決於理化性質。氣體毒性主要與水溶性有關。微粒沉積部位與粒徑大小呈U型曲線關係。極細微粒會因擴散作用改變沉積分佈。\n\n**選項解析**\n- (A) 二氧化硫（Sulfur dioxide）水溶性高。它主要在上呼吸道（Upper respiratory tract）黏膜被吸收。此過程會引發局部刺激反應。敘述正確。\n- (B) 微粒（Particulate matter）沉積率與粒徑並非單純正相關。粒徑介於0.5至5微米者最易到達肺泡（Alveoli）。小於0.1微米的極細微粒會因布朗運動（Brownian motion）在上呼吸道大量沉積。因此肺泡沉積比例並非隨粒徑變小而持續升高。敘述最不恰當。\n- (C) 花粉（Pollen）與孢子（Spores）屬常見過敏原（Allergen）。吸入後會啟動過敏性反應（Allergic reaction）。此機轉會導致支氣管收縮（Bronchoconstriction）。進而誘發氣喘（Asthma）。敘述正確。\n- (D) 臭氧（Ozone）與氮氧化物（Nitrogen oxides）具強氧化性。長期暴露會破壞彈力纖維（Elastic fibers）。此損傷會波及肺泡與支氣管（Bronchi）結構。最終將減弱換氣功能（Ventilation function）。敘述正確。",
@@ -254,8 +233,7 @@
       "level": "unchecked",
       "terms": [
         {
-          "en": "deoxyribonucleic acid",
-          "correct": "去氧核醣核酸"
+          "en": "anthracycline"
         }
       ]
     },
@@ -309,7 +287,12 @@
     },
     "67": {
       "text": "**答案：A**\n\n**關鍵觀念**\n急性腦損傷（Acute brain injury）會引發壓力反應並減少胃黏膜（Gastric mucosa）血流。此變化會促使壓力性潰瘍（Stress ulcer）形成。質子幫浦抑制劑（Proton pump inhibitor）能抑制胃壁細胞（Gastric parietal cell）的氫鉀離子交換酵素（H+/K+-ATPase）。此機轉可快速提升胃內酸鹼值。\n\n**選項解析**\n- (A) 潘妥拉唑（pantoprazole）屬於質子幫浦抑制劑。它能直接抑制胃酸分泌並保護胃黏膜。此藥為治療壓力性潰瘍的首選藥物。\n- (B) 酮洛芬（ketoprofen）屬於非類固醇抗發炎藥（Nonsteroidal anti-inflammatory drug）。此藥會抑制前列腺素（Prostaglandin）合成並削弱黏膜屏障。使用此藥會加重胃出血風險。\n- (C) 匹羅卡品（pilocarpine）屬於麩膽鹼受體促效劑（Muscarinic receptor agonist）。此藥會刺激胃腺分泌大量胃酸。此藥會惡化潰瘍症狀。\n- (D) 美克氯嗪（meclizine）屬於抗組織胺藥（Antihistamine）。此藥主要用於治療暈動症。此藥對胃酸分泌與潰瘍無治療作用。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Muscarinic receptor agonist"
+        }
+      ]
     },
     "68": {
       "text": "**答案：C**\n\n**關鍵觀念**\n急性氣喘（Asthma）發作時，支氣管平滑肌（Bronchial smooth muscle）會嚴重痙攣。治療首選短效β2受體作用劑（Short-acting beta-2 agonist）。此藥能迅速結合β2受體（Beta-2 receptor）。活化後提升細胞內環磷酸腺苷（Cyclic adenosine monophosphate, cAMP）。最終使平滑肌快速鬆弛，緩解呼吸困難。\n\n**選項解析**\n- (A) 沙美特羅（Salmeterol）屬長效β2受體作用劑（Long-acting beta-2 agonist）。起效緩慢，僅用於長期控制。不適用於急性發作。\n- (B) 扎非盧斯特（Zafirlukast）為白三烯受體拮抗劑（Leukotriene receptor antagonist）。需口服給藥，作用較慢。僅用於預防發炎，無法快速解痙。\n- (C) 沙丁胺醇（Albuterol）為短效β2受體作用劑。吸入後數分鐘即具強效支氣管擴張力。是兒童急性氣喘發作的首選急救藥。\n- (D) 異丙托溴銨（Ipratropium）為短效抗膽鹼藥物（Short-acting muscarinic antagonist）。擴張效果弱於前者。僅作重度發作之輔助用藥。",
@@ -357,13 +340,7 @@
     },
     "79": {
       "text": "**答案：A**\n\n**關鍵觀念**\n傳染性單核白血球增多症（infectious mononucleosis）主要由愛潑斯坦巴爾病毒（Epstein-Barr virus）引起。此病會導致B淋巴細胞（B lymphocyte）增生與細胞毒性T淋巴細胞（cytotoxic T lymphocyte）反應性增多。巨細胞病毒（cytomegalovirus）感染可呈現相似臨床症狀與非典型淋巴細胞（atypical lymphocyte）。\n\n**選項解析**\n- (A) 正確。巨細胞病毒感染確實會引起類似臨床表現。周邊血液檢查亦會出現非典型淋巴細胞。\n- (B) 錯誤。肝脾腫大（hepatosplenomegaly）主因是實質器官浸潤。並非淋巴濾泡（lymphoid follicle）大量增生所致。\n- (C) 錯誤。t(8;14)染色體轉位（chromosomal translocation）主要見於伯基特氏淋巴瘤（Burkitt lymphoma）。此轉位發生於B淋巴細胞，而非T淋巴細胞（T lymphocyte）。\n- (D) 錯誤。淋巴結腫大（lymphadenopathy）主因是副皮質區（paracortex）增生。此為T淋巴細胞反應性增多，非竇組織細胞增生症（sinus histiocytosis）。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "lymphadenopathy",
-          "correct": "淋巴腺病"
-        }
-      ]
+      "level": "unchecked"
     },
     "80": {
       "text": "**答案：C**\n\n**關鍵觀念**\n工業毒物對神經系統的毒性取決於其代謝產物。部分化學物質會直接損害軸突（Axon）或髓鞘（Myelin sheath）。這些物質主要引起周邊神經病變（Peripheral neuropathy）或中樞神經病變（Central nervous system lesions）。甲醛主要作用於黏膜，較少造成神經系統損害。\n\n**選項解析**\n- (A) 丙烯醯胺（Acrylamide）會干擾微管蛋白（Tubulin）聚合。此物質主要引起周邊神經病變。患者會出現遠端對稱性感覺運動障礙。\n- (B) 酮類（Ketones）如甲基丁酮可在體內代謝。其代謝產物會與蛋白質結合。此過程會導致周邊神經病變。\n- (C) 甲醛（Formaldehyde）主要引起黏膜刺激與呼吸道發炎。此物質在體內代謝迅速。文獻指出其最不易引起周邊及中樞神經病變。\n- (D) 汞（Mercury）具有高度神經毒性。此重金屬可穿透血腦屏障（Blood-brain barrier）。暴露後會造成周邊神經病變與中樞神經病變。",
@@ -371,13 +348,7 @@
     },
     "81": {
       "text": "**答案：C**\n\n**關鍵觀念**\n遺傳性非息肉病大腸癌（Hereditary nonpolyposis colon cancer）又稱林奇症候群（Lynch syndrome）。此病主要由錯配修復基因（Mismatch repair gene）突變引起。患者腸道息肉較少。病變惡化為腺癌（Adenocarcinoma）風險極高。\n\n**選項解析**\n- (A) MSH2 屬錯配修復基因。突變會導致微衛星不穩定（Microsatellite instability）。此機轉與林奇症候群相關。\n- (B) MSH6 同為錯配修復基因。功能喪失會增加遺傳性非息肉病大腸癌風險。\n- (C) APC 為腫瘤抑制基因（Tumor suppressor gene）。變異主要引發家族性腺瘤性息肉病（Familial adenomatous polyposis）。該病特徵為腸道出現多顆腺瘤（Adenoma）。此屬息肉病型別，與本題無關。\n- (D) MLH1 屬錯配修復基因。突變會造成去氧核糖核酸（Deoxyribonucleic acid）修復缺陷。此為林奇症候群致病基因。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "Deoxyribonucleic acid",
-          "correct": "去氧核醣核酸"
-        }
-      ]
+      "level": "unchecked"
     },
     "82": {
       "text": "**答案：C**\n\n**關鍵觀念**\n本題考的是羊水栓塞（amniotic fluid embolism）的病理機轉。分娩過程會使羊水進入母體靜脈。羊水內含有胎兒脫落的鱗狀上皮細胞（squamous epithelial cells）。這些細胞會隨血流抵達肺動脈（pulmonary artery）。細胞會造成血管機械性阻塞。同時會引發嚴重的過敏樣反應。臨床表現為突發性呼吸窘迫與低血壓。\n\n**選項解析**\n- (A) 空氣栓塞（air embolism）多見於外科手術或創傷。產後自然發生機率極低。\n- (B) 骨髓栓塞（bone marrow embolism）常見於長骨骨折。與本題產後情境不符。\n- (C) 正確。肺動脈內發現鱗狀上皮細胞是羊水栓塞的病理特徵。此發現可解釋突發性呼吸衰竭與意識障礙。\n- (D) 血栓栓塞（thromboembolism）多源自下肢深靜脈血栓（deep vein thrombosis）。發病過程較緩慢。較少伴隨突發性痙攣。",
@@ -409,13 +380,7 @@
     },
     "90": {
       "text": "**答案：A**\n\n**關鍵觀念**\nα1-抗胰蛋白酶缺乏症（Alpha1-antitrypsin deficiency）為遺傳性疾病。突變蛋白在肝細胞（hepatocyte）內質網（endoplasmic reticulum）異常堆積。堆積物會造成肝臟（liver）損傷與肺部（lung）彈性蛋白酶（elastase）失衡。\n\n**選項解析**\n- (A) 肝細胞內可見圓形內含物。此內含物對PAS染色（periodic acid-Schiff staining）呈陽性。但該物質為澱粉酶（diastase）抗性，不可被分解。故本選項錯誤。\n- (B) PiZ突變（PiZ mutation）為最常見型別。PiZZ純合子（PiZZ homozygotes）患者血清（serum）濃度僅約正常值百分之十。敘述正確。\n- (C) 嬰兒期常以新生兒肝炎（neonatal hepatitis）發病。病程可進展為膽汁淤積（cholestasis）與肝細胞壞死。長期可發展為慢性肝炎（chronic hepatitis）。敘述正確。\n- (D) 該疾病會導致肺泡（alveolus）彈性組織破壞。患者極易合併早發性全腺泡型肺氣腫（panacinar emphysema）。敘述正確。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "cholestasis",
-          "correct": "膽汁鬱積"
-        }
-      ]
+      "level": "unchecked"
     },
     "91": {
       "text": "**答案：B**\n\n**關鍵觀念**\n大腸癌（colorectal carcinoma）多由腺瘤（adenoma）演變而來。腺瘤具有明確的惡化潛能。增生性息肉（hyperplastic polyp）屬於非腺瘤性病變。此類病變通常不會進展為惡性腫瘤（malignant tumor）。\n\n**選項解析**\n- (A) 絨毛狀腺瘤（villous adenoma）屬於腺瘤亞型。其細胞異型性較高。惡化風險顯著大於管狀腺瘤（tubular adenoma）。\n- (B) 增生性息肉多位於直腸（rectum）或乙狀結腸（sigmoid colon）。組織學呈現隱窩底部細胞增生。此病變缺乏腺瘤的基因突變特徵。臨床惡化機率極低。\n- (C) 家族性腺瘤樣息肉症（familial adenomatous polyposis）為常染色體顯性遺傳疾病。患者大腸（large intestine）內會生長數千顆腺瘤。若不進行預防性切除，惡化率接近百分之百。\n- (D) 青少年息肉症候群（juvenile polyposis syndrome）為遺傳性息肉疾病。患者腸道內充滿發炎性息肉（inflammatory polyp）。此症候群具有明確的惡化風險。",

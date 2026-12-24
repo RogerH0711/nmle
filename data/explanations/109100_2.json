@@ -31,7 +31,12 @@
     },
     "8": {
       "text": "**答案：A、B**\n\n**關鍵觀念**\n厭氧性革蘭氏陽性球菌（anaerobic Gram-positive cocci）多為正常菌叢，屬於伺機性（opportunistic）感染。氨基醣苷類藥物（aminoglycosides）需氧氣依賴進入細菌，對厭氧菌無效。部分特殊種類雖不產芽胞，但絕對敘述可能因例外而錯誤。\n\n**選項解析**\n- (A) 此敘述過於絕對。雖然多數如消化球菌（Peptostreptococcus）不產芽胞（spores），但極少數菌種可形成芽胞，故全稱錯誤。\n- (B) 氨基醣苷類藥物需氧依賴機制進入細菌細胞，抑制蛋白質合成。厭氧環境下無法發揮殺菌作用，因此不能治療此類感染。\n- (C) 此類細菌通常棲居於口腔、腸胃道、泌尿道及皮膚黏膜，屬於正常菌群的一部分，敘述正確。\n- (D) 它們多為伺機性病原體，常在組織壞死或缺氧時引發感染，敘述正確。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Peptostreptococcus"
+        }
+      ]
     },
     "9": {
       "text": "**答案：B**\n\n**關鍵觀念**\n炭疽桿菌（Bacillus anthracis）是一種革蘭氏陽性芽孢（spore）桿菌。它主要透過三種途徑進入人體造成疾病。這三種類型分別是皮膚型、吸入型和腸胃型炭疽。肌肉壞死通常是由梭菌屬（Clostridium）細菌引起，與炭疽桿菌無關。\n\n**選項解析**\n- (A) 腸胃型炭疽（Gastrointestinal anthrax）是攝入受污染食物後發生的感染。雖然罕見，但確實屬於炭疽桿菌引起的臨床表現之一。\n- (B) 肌肉壞死型炭疽（Myonecrotic anthrax）不是炭疽桿菌造成的疾病。此類型的肌肉組織壞死常見於產氣梭菌（Clostridium perfringens）感染，稱為氣性壞疽。\n- (C) 皮膚型炭疽（Cutaneous anthrax）是最常見的臨床類型。它佔所有炭疽病例的絕大多數，通常由接觸受污染動物製品引起。特徵為黑色焦痂。\n- (D) 吸入性炭疽（Inhalation anthrax）是吸入含有芽孢的塵埃後發生的嚴重感染。此型疾病進展迅速，若未及時治療致死率極高。常伴隨縱隔腔（mediastinum）出血。",
@@ -51,7 +56,12 @@
     },
     "13": {
       "text": "**答案：D**\n\n**關鍵觀念**\n流感病毒減毒疫苗（live attenuated influenza vaccine）屬於鼻噴式活疫苗（live vaccine）。\n其病毒株經過冷適應（cold-adapted）。能在較低溫度下進行複製。\n此疫苗主要誘發呼吸道黏膜免疫（mucosal immunity）。產生分泌型免疫球蛋白 A（secretory IgA antibody）。\n高齡者因免疫力下降，通常不建議使用此類活疫苗製劑。\n成人及兒童適用年齡有明確限制，需遵循公衛指引。\n\n**選項解析**\n- (A) 敘述正確。減毒株最適生長溫度約攝氏 25 度（25°C）。無法在較高體溫複製。\n- (B) 敘述正確。疫苗經鼻噴入，主要在鼻咽部（nasopharynx）感染細胞進行複製與免疫反應。\n- (C) 敘述正確。活病毒（live virus）刺激黏膜免疫系統，容易誘導 IgA 抗體產生保護力。\n- (D) 敘述錯誤。60 歲以上成人免疫力較弱，使用活疫苗風險較高，建議改用滅活疫苗（inactivated vaccine）。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "inactivated vaccine"
+        }
+      ]
     },
     "14": {
       "text": "**答案：C**\n\n**關鍵觀念**\n腸病毒（Enterovirus）71 型具有高度嗜神經性（neurotropism）。\n重症患者死亡主因是侵犯中樞神經（central nervous system）組織（tissue）。\n常見嚴重併發症包含腦幹腦炎（brainstem encephalitis）或自主神經（autonomic nerve）功能異常。\n這會導致神經源性肺水腫（neurogenic pulmonary edema）或心肺衰竭而致死。\n\n**選項解析**\n- (A) 腸病毒雖可感染腸胃道細胞（gastrointestinal cells），但嚴重電解質（electrolyte）不平衡非主要致死原因。此症狀較少見於重症病例。\n- (B) 腸病毒通常不潛伏在腸道 M 細胞（M cell）中造成多次再活化症狀。此特性常見於疱疹病毒（Herpes virus）。\n- (C) 正確，病毒侵犯不同部位組織，尤其是神經系統（nervous system）引發致命併發症。\n- (D) 病人體內產生的抗體（antibody）通常為中和作用，不會增加感染力。",
@@ -67,7 +77,12 @@
     },
     "17": {
       "text": "**答案：A**\n\n**關鍵觀念**\n抗黴菌藥物（anti-fungal agents）依作用機轉分為干擾細胞膜（cell membrane）合成與直接結合細胞膜兩類。麥角固醇（ergosterol）是黴菌（fungi）細胞膜的重要結構成分，類似人類細胞膜的膽固醇（cholesterol）。多數藥物透過抑制合成酵素（synthetic enzymes）來減少麥角固醇生成，導致細胞膜完整性受損。\n\n**選項解析**\n- (A) 多烯類（Polyenes）如制黴素（nystatin）或製黴菌素（amphotericin B），直接與麥角固醇結合形成孔洞，非抑制合成酵素。造成細胞內物質外洩而殺菌。\n- (B) 烯丙胺類（Allylamines）如特比萘芬（terbinafine），抑制角鯊烯環氧化酶（squalene epoxidase），阻斷麥角固醇前體轉化。\n- (C) 咪唑類（Imidazoles）如克黴唑（clotrimazole），抑制細胞色素 P450 依賴之 14α-去甲基酶（14α-demethylase）。\n- (D) 三唑類（Triazoles）如氟康唑（fluconazole），作用機轉與咪唑類相似，亦阻斷麥角固醇合成途徑。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "amphotericin B"
+        }
+      ]
     },
     "18": {
       "text": "**答案：B**\n\n**關鍵觀念**\n干擾素（interferon）是一種重要的細胞激素（cytokine）。它主要參與先天性免疫力（innate immunity）的抗病毒防禦機制。其核心功能在於誘導鄰近未感染細胞進入抗病毒狀態。\n\n**選項解析**\n- (A) 錯誤。干擾素屬於細胞激素，並非趨化激素（chemokine）。趨化激素的主要功能是引導白血球（leukocyte）向感染處移動。\n- (B) 正確。干擾素能激活細胞內特定酵素（enzyme），抑制病毒（virus）複製過程。這使得正常細胞不易被病毒感染，從而保護組織（tissue）。\n- (C) 錯誤。干擾素是先天性免疫系統的重要分子（molecule）。它不屬於適應性免疫力（adaptive immunity）的產物或特徵。\n- (D) 錯誤。干擾素-alpha 主要由白血球或纖維母細胞（fibroblast）產生。活化 T 細胞（T cell）主要分泌的是干擾素-gamma，而非 alpha 型。",
@@ -131,7 +146,12 @@
     },
     "34": {
       "text": "**答案：D**\n\n**關鍵觀念**\n本題考的是病媒生物與傳染病的對應關係。\n蜱（tick）是某些細菌或螺旋體的傳播媒介。\n回歸熱（relapsing fever）的病原體屬於疏螺旋體屬（Borrelia），可由硬蜱（hard tick）叮咬傳播。\n此為寄生蟲學中病媒傳播途徑的重要考點。\n\n**選項解析**\n- (A) 黑熱病（kala-azar）是由白蛉（sandfly）叮咬傳播，並非蜱類媒介。\n- 病原體為利什曼原蟲（Leishmania）。\n- (B) 戰壕熱（trench fever）由體蝨（body louse）傳播，常見於衛生條件差環境。\n- 病原體為五日熱巴通體（Bartonella quintana）。\n- (C) 黃熱病（yellow fever）屬於蚊媒傳染病，主要媒介為埃及斑蚊（Aedes aegypti）。\n- 病原體為黃熱病病毒（yellow fever virus）。\n- (D) 回歸熱有蜱傳型與蝨傳型，其中蜱傳型由硬蜱屬（Ornithodoros）傳播。\n- 病原體多為赫氏疏螺旋體（Borrelia hermsii）。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Ornithodoros"
+        }
+      ]
     },
     "35": {
       "text": "**答案：（D）**\n\n**關鍵觀念**\n恙蟎（chigger mite）是傳播叢林斑疹傷寒（scrub typhus）的主要媒介。\n該疾病由恙蟲病東方體（Orientia tsutsugamushi）引起，是一種立克次體病（rickettsial disease）。\n幼蟲階段會叮咬人類皮膚並注入病原體，導致全身性斑疹與發熱症狀。\n醫師國考常考不同節肢動物媒介與傳染病的配對關係。\n\n**選項解析**\n- (A) 落磯山斑疹熱（Rocky Mountain spotted fever）主要由蜱（tick）傳播，而非恙蟎。\n- (B) 流行性斑疹傷寒（epidemic typhus）是由體蝨（body lice）傳播的立克次體病。\n- (C) 地方性斑疹傷寒（endemic typhus）通常透過跳蚤（flea）叮咬人類而傳染。\n- (D) 叢林斑疹傷寒正是由感染恙蟲病東方體的恙蟎幼蟲傳播。",
@@ -151,7 +171,12 @@
     },
     "39": {
       "text": "**答案：(C)**\n\n**關鍵觀念**\n此題考的是機率（Probability）中的獨立事件（Independent Events）計算原則。\n在常染色體顯性遺傳病（Autosomal Dominant Disease）情境下，父母一方為雜合子時，子女帶致病基因機率固定為 1/2。\n每個孩子的遺傳狀況互不干擾，因此需將個別機率相乘得到聯合機率。\n獨立事件定義為一事件發生不影響另一事件發生的機率。\n此邏輯適用於所有無關聯的隨機事件，是公共衛生（Public Health）統計基礎與流行病學（Epidemiology）分析的重要工具。\n\n**選項解析**\n- (A) 0：錯誤，因為此事件並非不可能發生，故機率不為零。\n- (B) 1/2：這是單一子女得病的機率，非兩個小孩皆得病的結果。\n- (C) 1/4：正確，計算方式為第一個孩子 1/2 乘以第二個孩子 1/2。\n- (D) 1/8：此數值不符合獨立事件相乘的邏輯，係錯誤計算。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Autosomal Dominant Disease"
+        }
+      ]
     },
     "40": {
       "text": "**答案：（A）**\n\n**關鍵觀念**\n生態謬誤（Ecological Fallacy）是指從群體資料推論個體關係時產生的錯誤。本研究使用各縣市之統計資料。分析香菸（Cigarette）攝取量與冠心症（Coronary Heart Disease）發生率之關聯。兩者相關並不代表個體吸菸者都會得病。或每個不吸菸者不會得病。群體平均數可能隱藏了個體間的變異性。需注意個別風險因子。\n\n**選項解析**\n- (A) 生態謬誤：正確。因為這是群體層級資料推論到個體風險。容易產生誤解。此為公共衛生常見偏誤。需謹慎解讀群體與個體之差異。\n- (B) 家族聚集（Family Aggregation）：錯誤。這指疾病在家族中集中發生。與縣市統計無關。\n- (C) 共同感染（Co-infection）：錯誤。這指同時感染多種病原體。與香菸和冠心症無關。\n- (D) 世代效應（Cohort Effect）：錯誤。這指不同出生世代因經歷不同而有差異。非此題重點，因未涉及出生世代比較。",
@@ -223,7 +248,12 @@
     },
     "58": {
       "text": "**答案：A**\n\n**關鍵觀念**\n此題考抗血小板藥物（antiplatelet drugs）機轉。\n醣蛋白（glycoprotein）GP IIb/IIIa 是血小板（platelet）表面重要受體。\n阻斷此受體可抑制聚集，用於急性冠狀動脈症候群（acute coronary syndromes）。\n部分藥物亦拮抗維體蛋白（vitronectin）受體。\n\n**選項解析**\n- (A) 阿昔單抗（abciximab）為單株抗體（monoclonal antibody），專一結合 GP IIb/IIIa 受體。\n它阻斷纖維蛋白原（fibrinogen）與血小板結合，抑制血栓形成。\n此藥亦拮抗維體蛋白受體，符合題目描述。\n- (B) 雙嘧達莫（dipyridamole）為磷酸二酯酶（phosphodiesterase）抑制劑。\n它增加細胞內環腺苷單磷酸（cAMP）與環鳥苷單磷酸（cGMP），使血管擴張並抑制血小板活化。\n主要用於預防中風，非此題描述之機轉。\n- (C) 西洛他唑（cilostazol）亦為磷酸二酯酶抑制劑。\n它選擇性抑制磷酸二酯酶 3 型（PDE3），用於治療間歇性跛行。\n其作用與 GP IIb/IIIa 受體拮抗無關。\n- (D) 普拉格雷（prasugrel）屬於噻吩吡啶類（thienopyridine）藥物。\n它不可逆地阻斷腺苷二磷酸（ADP）受體 P2Y12，抑制血小板活化。\n此為 P2Y12 抑制劑，非醣蛋白 GP IIb/IIIa 拮抗劑。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "vitronectin"
+        }
+      ]
     },
     "59": {
       "text": "**答案：（D）**\n\n**關鍵觀念**\nClomiphene（clomiphene）是一種選擇性雌激素受體調節劑（selective estrogen receptor modulator）。它主要作用於下視丘（hypothalamus）的雌激素受體（estrogen receptor）。藥物阻斷負回饋機制（negative feedback mechanism）。這促使促性腺激素釋放激素（gonadotropin-releasing hormone）分泌增加。進而刺激腦下垂體（pituitary gland）分泌濾泡刺激素（follicle-stimulating hormone）與黃體生成素（luteinizing hormone）。最終誘發卵巢（ovary）排卵，達到治療目的。\n\n**選項解析**\n- (A) Progesterone（progesterone）為孕激素（progestogen），主要用於維持妊娠或調節月經週期（menstrual cycle），非誘發排卵首選藥物。\n- (B) Ketoconazole（ketoconazole）為抗黴菌藥（antifungal agent），可抑制類固醇合成酵素（steroidogenic enzymes），不具誘導排卵作用。\n- (C) Tamoxifen（tamoxifen）雖同屬選擇性雌激素受體調節劑，但主要用於乳癌（breast cancer）治療，非此題標準答案。\n- (D) Clomiphene（clomiphene）為抗雌激素藥物，透過拮抗下視丘受體來誘發排卵，符合題目描述。",
@@ -271,15 +301,31 @@
     },
     "70": {
       "text": "**答案：(B)**\n\n**關鍵觀念**\n此題考的是多巴胺（dopamine）受體（receptor）激動劑對腦下垂體（pituitary gland）的抑制作用。溴隱亭（bromocriptine）是一種多巴胺 D2 受體激動劑（dopamine D2 receptor agonist）。它能有效抑制泌乳素細胞分泌過多的泌乳素（prolactin）。因此是治療腦下垂瘤（pituitary tumor）導致高泌乳素血症（hyperprolactinemia）的首選藥物。\n\n**選項解析**\n- (A) 麥角新鹼（ergonovine）主要用於子宮（uterus）收縮，無法降低泌乳素濃度。\n- (B) 溴隱亭能活化下視丘（hypothalamus）分泌的多巴胺受體，抑制腦下垂體前葉（anterior pituitary）釋放泌乳素。\n- (C) 甲硫色胺（methysergide）為血清素（serotonin）拮抗劑，用於偏頭痛（migraine）預防，無此適應症。\n- (D) 酮色林（ketanserin）主要阻斷 5-HT2 受體（5-HT2 receptor），不影響泌乳素調節機制。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "methysergide"
+        }
+      ]
     },
     "71": {
       "text": "**答案：D**\n\n**關鍵觀念**\n前列腺素類似物（Prostaglandin analogs）是治療青光眼（Glaucoma）的首選藥物。\n這類藥物能增加葡萄膜鞏膜房水流出，從而顯著降低眼內壓（Intraocular pressure）。\n在藥理學分類中，比馬前列素（Bimatoprost）屬於此類降眼壓效果最明顯的藥物之一。\n其作用機轉是活化前列腺素受體。\n改變小梁網（Trabecular meshwork）細胞骨架結構。\n促進房水排出。\n\n**選項解析**\n- (A) 塞列昔帕（Selexipag）是選擇性 IP 受體（IP receptor）激動劑，主要用於治療肺動脈高血壓（Pulmonary arterial hypertension）。\n- (B) 伊洛前列素（Iloprost）是前列腺素 I2（Prostacyclin）類似物，適應症為肺動脈高血壓或周邊血管疾病。\n- (C) 阿爾普斯他定（Alprostadil）是前列腺素 E1（Prostaglandin E1），常用於維持導管動脈（Ductus arteriosus）導通或治療勃起功能障礙。\n- (D) 比馬前列素是前列腺素 F2α類似物（Prostaglandin F2α analog），能增加房水流出，降眼壓效果顯著且為臨床首選。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Ductus arteriosus",
+          "correct": "動脈導管"
+        }
+      ]
     },
     "72": {
       "text": "**答案：（A）**\n\n**關鍵觀念**\n巴氯芬 (Baclofen) 是 γ-氨基丁酸 (Gamma-aminobutyric acid) 的結構類似物。它屬於中樞性肌肉鬆弛劑 (Centrally acting muscle relaxant)。其作用機制為活化脊髓 (Spinal cord) 中的 GABA_B 受體 (GABA_B receptors)。這會抑制單突觸反射 (Monosynaptic reflexes) 與多突觸反射 (Polysynaptic reflexes)。GABA (Gamma-aminobutyric acid) 為主要抑制性神經傳導物質。\n\n**選項解析**\n- (A) 正確。巴氯芬 為 GABA_B 受體 (GABA_B receptors) 的活化劑 (Agonist)。它增強抑制性神經傳導，降低肌肉張力。\n- (B) 錯誤。巴氯芬是活化劑而非抑制劑。若抑制受體會導致肌肉痙攣加重。\n- (C) 錯誤。活化 α₂-腎上腺素受體 (α₂-adrenergic receptors) 的藥物為氯吡啶 (Clonidine)。此藥用於降血壓或鎮痛，非肌肉鬆弛。\n- (D) 錯誤。巴氯芬不作用於 α₂-腎上腺素受體。抑制此受體會影響去甲腎上腺素釋放。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Clonidine"
+        }
+      ]
     },
     "73": {
       "text": "**答案：A**\n\n**關鍵觀念**\n鴉片類藥物 (opioid drugs) 的止痛強度 (potency) 主要取決於其與受體親和力 (receptor affinity)。\n芬太尼 (fentanyl) 屬於合成阿片類藥物 (synthetic opioid)，具有極高的脂溶性 (lipid solubility)。\n這使得它能快速穿透血腦屏障 (blood-brain barrier)，並對μ-鴉片受體 (mu-opioid receptor) 產生強烈結合。\n\n**選項解析**\n- (A) 芬太尼 的止痛強度 約為嗎啡 (morphine) 的 100 倍，是此題中最高者。\n- (B) 嗎啡 是鴉片類藥物 的標準參考品，其強度低於芬太尼。\n- (C) 美沙酮 (methadone) 雖具強效止痛作用，但單位劑量的強度仍不及芬太尼。\n- (D) 哌替啶 (meperidine) 的止痛強度 較低，且代謝物可能引起神經毒性。",
@@ -347,7 +393,13 @@
     },
     "89": {
       "text": "**答案：（B）**\n\n**關鍵觀念**\nD型肝炎病毒（Hepatitis D virus）是一種有缺陷的 RNA（ribonucleic acid）病毒。它無法自行合成外殼蛋白（envelope protein），必須依賴 B 型肝炎病毒（Hepatitis B virus）的表面抗原。因此 HDV 複製與傳播需要 HBV 的存在作為輔助。\n\n**選項解析**\n- (A) A型肝炎病毒（Hepatitis A virus）主要經糞口途徑傳染，不參與 HDV 外殼形成過程。\n- (B) B型肝炎病毒提供 D 型肝炎病毒所需的表面抗原（surface antigen）。HDV 利用此抗原包裹自身 RNA 進行組裝。\n- (C) C型肝炎病毒（Hepatitis C virus）為 RNA 病毒，與 HDV 無外殼蛋白依賴關係。兩者基因體結構不同。\n- (D) E型肝炎病毒（Hepatitis E virus）主要經糞口傳播，不協助 HDV 複製。其外殼蛋白無法支持 HDV。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "envelope protein",
+          "correct": "套膜蛋白質"
+        }
+      ]
     },
     "90": {
       "text": "**答案：B**\n\n**關鍵觀念**\n家族性結腸息肉病（Familial Adenomatous Polyposis, FAP）是一種高風險的遺傳性大腸癌前驅疾病。\n此症候群主要源於 APC 基因（Adenomatous Polyposis Coli gene）的功能喪失突變。\n其遺傳模式為體染色體顯性遺傳（autosomal dominant）。\n患者通常在青少年時期開始出現息肉，而非出生時即有。\n\n**選項解析**\n- (A) 此病確實屬於體染色體顯性遺傳，患者子女有 50% 機率遺傳致病基因。\n- (B) 大腸腺瘤息肉（adenomas）通常在青春期或成年早期出現，並非出生時就已存在，故本選項敘述錯誤。\n- (C) APC 基因突變與 Gardner 症候群（Gardner syndrome）及 Turcot 症候群（Turcot syndrome）有關，這些均為 FAP 的相關變異型症候群。\n- (D) 若未接受預防性大腸切除術，未治療的患者產生大腸腺癌（adenocarcinoma）的機率幾乎是 100%。",

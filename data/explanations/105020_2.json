@@ -63,7 +63,13 @@
     },
     "17": {
       "text": "**答案：（A）**\n\n**關鍵觀念**\n腎小管（renal tubule）近端上皮細胞（epithelial cell）負責再吸收葡萄糖（glucose）。\n此過程依賴鈉離子（sodium ion）順濃度梯度進入細胞的動力。\n轉運蛋白為鈉-葡萄糖共轉運蛋白（sodium-glucose cotransporter）。\n此機制屬於次級主動運輸（secondary active transport）。\n能量間接來自鈉鉀泵（Na+/K+ ATPase）水解三磷酸腺苷（ATP）建立的離子梯度。\n\n**選項解析**\n- (A) 正確。葡萄糖與鈉離子共同進入細胞，利用鈉梯度驅動，符合次級主動運輸定義。\n- (B) 錯誤。二價鐵離子（Fe²⁺）主要參與血紅素（hemoglobin）合成或電子傳遞，不介導葡萄糖轉運。\n- (C) 錯誤。胞噬作用（phagocytosis）用於吞噬大分子或顆粒，不適用于小分子營養物質吸收。\n- (D) 錯誤。氧化磷酸化作用（oxidative phosphorylation）發生於線粒體（mitochondrion）產生 ATP，並非跨膜運輸機轉。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "mitochondrion",
+          "correct": "粒線體"
+        }
+      ]
     },
     "18": {
       "text": "**答案：C**\n\n**關鍵觀念**\n腎臟（kidney）清除率（clearance）定義為單位時間內，腎臟完全清除某種物質的血漿（plasma）體積。計算公式為尿液（urine）濃度乘以尿流速，再除以血漿濃度。單位為毫升每分鐘，計算時請注意小數點位置。此題主要測試基礎數學運算與公式記憶。血比容（hematocrit）在此為干擾資訊，不影響物質 X 的清除率計算。因題目已直接提供血漿濃度，無需轉換全血濃度。\n\n**選項解析**\n- (A) 未正確代入數值或計算錯誤導致結果偏小，非正確數值。\n- (B) 可能誤將血比容納入計算，造成干擾而選錯。\n- (C) 正確答案，依據清除率公式 $(36 \\times 1) / 0.25$ 得出 144 mL/min。數值單位一致可直接運算。\n- (D) 計算時可能誤將除數或乘數顛倒，導致結果翻倍，非正確數值。",
@@ -115,7 +121,13 @@
     },
     "30": {
       "text": "**答案：C**\n\n**關鍵觀念**\n核糖核酸 (Ribonucleic Acid) 降解時，嘧啶核苷酸 (Pyrimidine nucleotide) 會先水解為核苷與磷酸。胞嘧啶 (Cytosine) 鹼基經脫氨作用後，會轉化為尿嘧啶 (Uracil)。尿苷單磷酸 (UMP) 則經去磷酸化生成尿苷，再分解出尿嘧啶。此物質是嘧啶降解的共同中間產物，隨後嘧啶環才會開環進入β-氧化途徑生成可溶性小分子。\n\n**選項解析**\n- (A) β-aminoisobutyrate：這是胸腺嘧啶 (Thymine) 鹼基降解後的產物，主要來自脫氧核糖核酸 (Deoxyribonucleic Acid) 代謝過程，與 RNA 無關。\n- (B) thymine：胸腺嘧啶是 DNA 特有的含氮鹼基，RNA 結構中不存在此成分，故非正確選項。\n- (C) uracil：尿嘧啶正確。胞嘧啶與尿嘧啶核苷酸降解後，均會產生尿嘧啶作為主要中間產物。\n- (D) hypoxanthine：次黃嘌呤屬於嘌呤 (Purine) 代謝途徑的產物，源自腺嘌呤或鳥嘌呤分解，不屬於嘧啶路徑。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Deoxyribonucleic Acid",
+          "correct": "去氧核醣核酸"
+        }
+      ]
     },
     "31": {
       "text": "**答案：（B）**\n\n**關鍵觀念**\n核酸去嘌呤作用（depurination of nucleotides）破壞鹼基（base）與核糖（ribose）間的連結。此化學鍵稱為糖苷鍵（glycosidic bond）。在核苷酸（nucleotide）結構中，鹼基連接於戊糖的異頭碳原子。此鍵結屬於 N-β-glycosyl bond 類型，易受水解影響。\n\n**選項解析**\n- (A) 氫鍵（hydrogen bond）主要維持去氧核醣核酸（DNA）雙股結構穩定性。它存在於互補鹼基對之間，而非鹼基與糖之間。因此此選項錯誤。\n- (B) 糖苷鍵連接含氮鹼基與五碳糖的異頭碳。去嘌呤作用即指此鍵水解斷裂。故為正確答案。\n- (C) 磷酸二酯鍵（phosphodiester bond）連接相鄰核苷酸的磷酸與戊糖。它構成核酸骨架，非鹼基連結處。因此此選項錯誤。\n- (D) 醯胺鍵（amide bond）常見於蛋白質的肽鍵（peptide bond）或某些側鏈結構。它不負責鹼基與核糖的結合。因此此選項錯誤。",
@@ -143,7 +155,13 @@
     },
     "37": {
       "text": "**答案：C**\n\n**關鍵觀念**\n細胞凋亡（apoptosis）受 Bcl-2 家族蛋白質（protein）調控。\n該家族分為抗凋亡（anti-apoptotic）與促凋亡（pro-apoptotic）兩類。\nBcl-2 蛋白主要位於線粒體（mitochondrion）外膜，阻止細胞色素 c（cytochrome c）釋放。\n若無此抑制作用，會啟動下游酵素（enzyme）導致細胞死亡。\n\n**選項解析**\n- (A) Bak 屬於促凋亡蛋白質，會促進細胞凋亡。\n- (B) Bax 亦為促凋亡成員，與 Bak 功能相似，誘導線粒體膜通透性改變。\n- (C) Bcl-2 是抗凋亡蛋白質，能抑制細胞色素 c（cytochrome c）釋放，阻斷死亡訊號傳導。\n- (D) FASL 為 FAS 配體（ligand），活化外源性路徑，引發細胞凋亡而非抑制。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "mitochondrion",
+          "correct": "粒線體"
+        }
+      ]
     },
     "38": {
       "text": "**答案：A**\n\n**關鍵觀念**\n成熟紅血球（Red Blood Cell）缺乏粒線體（mitochondria），無法進行有氧氧化。因此主要依賴糖解作用（glycolysis）產生三磷酸腺苷（ATP）供能。此途徑同時生成還原型輔酶Ⅱ（NADPH）與 2,3-雙磷酸甘油酸（2,3-bisphosphoglycerate）。\n\n**選項解析**\n- (A) 紅血球無粒線體，故糖解作用產生的三磷酸腺苷是主要能量來源。此敘述正確。\n- (B) 糖解作用除產生能量外，亦生成 2,3-雙磷酸甘油酸（2,3-bisphosphoglycerate）調節血紅素氧親和力。故選項錯誤。\n- (C) 克氏循環（TCA cycle）需粒線體參與，成熟紅血球缺乏此構造，故無法進行。此敘述錯誤。\n- (D) 五碳糖磷酸途徑（pentose phosphate pathway）發生於細胞質（cytosol），而非粒線體。此敘述錯誤。",
@@ -155,11 +173,22 @@
     },
     "40": {
       "text": "**答案：B**\n\n**關鍵觀念**\n激烈運動時，骨骼肌（skeletal muscle）耗氧量大於供氧量。糖酵解（glycolysis）產生大量還原型輔酵素（NADH），必須再氧化為氧化型輔酵素（NAD⁺）才能持續進行。此過程發生在細胞質（cytosol）中，不需依賴線粒體（mitochondria）功能。\n\n**選項解析**\n- (A) α-酮基戊二酸（α-ketoglutarate）轉為琥珀醯輔酵素 A（succinyl-CoA）屬於三羧酸循環（tricarboxylic acid cycle）步驟。此反應位於線粒體內，無法直接再生細胞質還原型輔酵素。\n- (B) 丙酮酸（pyruvate）在乳酸去氫酶（lactate dehydrogenase）作用下轉為乳酸（lactate）。此反應氧化還原型輔酵素生成氧化型輔酵素（NAD⁺），維持無氧糖酵解作用。\n- (C) 輔酵素 Q（coenzyme Q）與細胞色素 b（cytochrome b）參與電子傳遞鏈（electron transport chain）運作。該系統需氧氣作為最終電子接受體，缺氧時無法再氧化還原型輔酵素。\n- (D) 丙酮酸轉為乙醯輔酵素 A（acetyl-CoA）由丙酮酸去氫酶複合體催化。此反應發生於線粒體基質，需氧氣環境支持後續循環。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "mitochondria",
+          "correct": "粒線體"
+        }
+      ]
     },
     "41": {
       "text": "**答案：B**\n\n**關鍵觀念**\n胰臟（pancreas）β細胞（beta cell）利用葡萄糖激酶（glucokinase）作為血糖（blood glucose）濃度感測器。當血糖上升時，此酵素（enzyme）催化速率增加，產生更多三磷酸腺苷（ATP）。ATP 升高會關閉鉀離子通道（potassium channel），導致細胞去極化並引發胰島素（insulin）分泌。\n\n**選項解析**\n- (A) 糖原合成酶（glycogen synthase）主要負責儲存肝醣（glycogen），不直接參與血糖感測與胰島素分泌調控。\n- (B) 葡萄糖激酶又稱己糖激酶 IV（hexokinase IV），是此路徑的限速酵素（rate-limiting enzyme），反應速率隨血糖濃度上升而提高。\n- (C) 磷酸化酶激酶（phosphorylase kinase）參與肝醣分解途徑，與胰臟β細胞感測血糖機制無關。\n- (D) 糖原磷酸化酶（glycogen phosphorylase）負責分解肝醣為葡萄糖，在β細胞中非主要調控胰島素分泌的酵素。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "glycogen phosphorylase"
+        }
+      ]
     },
     "42": {
       "text": "**答案：A**\n\n**關鍵觀念**\n低密度脂蛋白（LDL）負責將血液中的膽固醇（cholesterol）運送至周邊組織細胞（cell）。\n細胞表面的受體（receptor）會辨識低密度脂蛋白上的載脂蛋白 B-100（Apo B-100）。\n此結合動作是促進細胞攝取血液中膽固醇的關鍵機轉。\n\n**選項解析**\n- (A) 正確。載脂蛋白 B-100（Apo B-100）是低密度脂蛋白的主要結構蛋白，作為配體（ligand）與受體結合。\n- (B) 錯誤。載脂蛋白 C-I（Apo C-I）主要抑制卵磷脂膽固醇酰基轉移酶（LCAT）活性，不參與受體辨識。\n- (C) 錯誤。載脂蛋白 C-II（Apo C-II）功能是活化脂蛋白脂肪酶（lipoprotein lipase），協助三酸甘油酯（triglyceride）分解而非細胞攝取。\n- (D) 錯誤。脂蛋白脂肪酶是一種酵素（enzyme），負責水解乳糜微粒（chylomicron）與極低密度脂蛋白（VLDL）中的三酸甘油酯。",
@@ -183,7 +212,13 @@
     },
     "47": {
       "text": "**答案：A、D**\n\n**關鍵觀念**\n線粒體（Mitochondria）電子傳遞鏈中，載體分為水溶性和脂溶性兩類。泛醌（Coenzyme Q）具有疏水長鏈，可自由穿梭於脂質雙層（Lipid Bilayer）內。本題將與膜結合緊密的細胞色素 c（Cytochrome c）亦歸類為膜相關脂溶性傳遞者。\n\n**選項解析**\n- (A) 細胞色素 c（Cytochrome c）位於線粒體內膜外側表面，雖具水溶性特徵，但與膜結合後參與電子傳遞，本題將其列為正確選項之一。\n- (B) 還原型煙醯胺腺嘌呤二核苷酸（NADH）主要存在於基質中，屬於水溶性分子，無法直接溶入脂質雙層進行運送。\n- (C) 還原型黃素腺嘌呤二核苷酸（FADH₂）通常與酶複合體共價結合，亦為水溶性輔因子，不具備在膜內擴散的脂溶性。\n- (D) 泛醌含有異戊二烯側鏈，完全溶於膜脂質環境中，是典型的脂溶性電子傳遞者，負責在不同複合體間運送電子。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Mitochondria",
+          "correct": "粒線體"
+        }
+      ]
     },
     "48": {
       "text": "**答案：（D）**\n\n**關鍵觀念**\n原始致癌基因（proto-oncogenes）負責調節細胞週期（cell cycle）與分裂。\n轉變為致癌基因（oncogenes）後，會導致細胞失控增生。\n此過程通常涉及基因表現量增加或蛋白質（protein）活性增強。\n因此，合成量下降不會造成癌變，而是功能喪失。\n腫瘤抑制基因（tumor suppressor genes）才是因突變而失去功能。\n\n**選項解析**\n- (A) 化學性誘導突變（chemical-induced mutation）可改變基因序列，使蛋白質過度活化。\n- (B) 染色體重組（chromosomal rearrangement）可能將基因置於強啟動子（promoter）下，增加表現量。\n- (C) 病毒感染（viral infection）如逆轉錄病毒（retrovirus），可插入致癌序列或激活宿主基因。\n- (D) 啟動區（promoter region）突變導致合成量下降，屬於功能喪失而非活化。",
@@ -211,7 +246,13 @@
     },
     "54": {
       "text": "**答案：D**\n\n**關鍵觀念**\n本題考點在於抗黴菌藥（Antifungal agent）的臨床應用與吸收特性。免疫低下患者易發生口腔念珠菌（Candida）感染，需使用不經腸胃吸收的局部用藥。黴菌素（Nystatin）屬於多烯類抗黴菌藥（Polyene antifungal），主要作用於黏膜表面，全身毒性極低。\n\n**選項解析**\n- (A) 灰黃黴素（Griseofulvin）為抗黴菌藥，但僅針對皮質黴菌（Dermatophyte）感染有效。它無法治療念珠菌引起的口腔問題，故不選。\n- (B) 咪康唑（Miconazole）雖具抗黴菌活性，但多用於皮膚或全身性黴菌感染。在口腔預防上，其吸收特性不如黴菌素安全穩定，非首選藥物。\n- (C) 特比萘芬（Terbinafine）屬於烯丙胺類抗黴菌藥（Allylamine antifungal），主要抑制角質合成。此藥物針對皮質黴菌如灰指甲，對念珠菌效果不佳。\n- (D) 黴菌素為多烯類抗黴菌藥，能與細胞膜（Cell membrane）上的麥角固醇（Ergosterol）結合。此作用會導致細胞膜通透性改變。這會使離子外漏而殺死黴菌。因口服不吸收，適合用於口腔念珠菌預防。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Dermatophyte",
+          "correct": "皮癬菌"
+        }
+      ]
     },
     "55": {
       "text": "**答案：C**\n\n**關鍵觀念**\n恩夫韋肽（Enfuvirtide）是一種抗人類免疫缺乏病毒（Human Immunodeficiency Virus）的融合抑制劑。它的作用機轉是與病毒包膜蛋白（viral envelope protein）結合，阻斷病毒與宿主細胞膜（host cell membrane）的融合過程。這使得病毒無法進入細胞內進行複製。\n\n**選項解析**\n- (A) 利巴韋林（Ribavirin）是一種鳥苷類似物，主要用於治療呼吸道合胞病毒（Respiratory syncytial virus）或丙型肝炎（Hepatitis C）。它干擾病毒 RNA（Ribonucleic acid）的合成，而非阻斷膜融合。\n- (B) 阿德福韋（Adefovir）是一種核苷酸類似物，用於治療乙型肝炎病毒（Hepatitis B virus）。它抑制病毒 DNA（Deoxyribonucleic acid）聚合酶（DNA Polymerase）的活性。\n- (C) 恩夫韋肽是正確的選項，它直接結合病毒表面糖蛋白 gp41，阻止構形改變以達成融合。\n- (D) 阿巴卡韋（Abacavir）是一種核苷類反轉錄酶抑制劑，用於治療 HIV。它競爭性抑制反轉錄酶（Reverse transcriptase）的活性，不影響膜融合步驟。",
@@ -223,7 +264,15 @@
     },
     "57": {
       "text": "**答案：(A)**\n\n**關鍵觀念**\n纖維蛋白溶解（Fibrinolysis）是分解血栓（Thrombus）的生理過程。\n拮抗劑（Antagonist）藥物（Drug）用於抑制此過程以達到止血效果。\n這類藥物用於止血。它們稱為纖維蛋白溶解抑制劑（Fibrinolytic inhibitors）。\n\n**選項解析**\n- (A) 水蛭素（Hirudin）是直接凝血酶抑制劑（Direct thrombin inhibitor），主要用於抗凝血治療。\n- (B) 氨甲環酸（Aminocaproic acid）屬於賴氨酸類似物（Lysine analog），可阻斷纖溶酶原（Plasminogen）活化。\n- (C) 傳明酸（Tranexamic acid）也是賴氨酸類似物，能抑制纖維蛋白溶解。\n- (D) 抑肽酶（Aprotinin）是絲胺酸蛋白酶抑制劑（Serine protease inhibitor），直接抑制纖溶酶（Plasmin）活性。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Aminocaproic acid"
+        },
+        {
+          "en": "Lysine analog"
+        }
+      ]
     },
     "58": {
       "text": "**答案：（C）**\n\n**關鍵觀念**\n他莫昔芬（Tamoxifen）是一種選擇性雌激素受體（Estrogen Receptor）調節劑。它在不同組織表現出拮抗或激動作用。在乳腺組織為拮抗，但在肝臟與骨骼則呈現雌激素樣效應。\n\n**選項解析**\n- (A) 此藥屬於非類固醇的抗雌激素藥物。它會與雌激素受體結合，進而抑制內生性雌激素作用於乳腺細胞。描述正確。\n- (B) 他莫昔芬廣泛地被使用來治療乳癌（Breast Cancer）患者。特別是對於激素受體陽性的病患效果顯著。描述正確。\n- (C) 在停經後婦女，他莫昔芬對肝臟呈現雌激素激動作用。這會導致血中總膽固醇（Cholesterol）及低密度脂蛋白（Low-density lipoprotein）濃度下降，而非升高。故本選項錯誤。\n- (D) 由於骨骼組織受其雌激素樣效應保護。使用可降低停經後婦女腰椎骨密度（Lumbar bone density）降低的風險。描述正確。",
@@ -263,7 +312,12 @@
     },
     "67": {
       "text": "**答案：B**\n\n**關鍵觀念**\n手術後尿滯留（postoperative urinary retention）通常因膀胱逼尿肌（detrusor muscle）收縮力不足所致。治療需使用膽鹼能促效劑（cholinomimetic）來刺激 M 受體（muscarinic receptor）。貝膽鹼（Bethanechol）是選擇性 M 受體促效劑，可增強膀胱平滑肌（smooth muscle）收縮而不影響神經節（ganglion）傳導。\n\n**選項解析**\n- (A) 阿托品（Atropine）為抗膽鹼藥物（anticholinergic）。會抑制膀胱收縮，加重尿滯留症狀，故禁用。\n- (B) 貝膽鹼直接作用於 M 受體，增加逼尿肌張力與收縮力，促進排尿。\n- (C) 毛果黴靈（Pilocarpine）雖為 M 受體促效劑，但副作用較多，臨床主要用於青光眼（glaucoma）或口乾症（xerostomia）。\n- (D) 利瓦斯替明（Rivastigmine）為膽鹼酯酶抑制劑（cholinesterase inhibitor）。主要用於阿茲海默症（Alzheimer's disease）治療，非尿滯留首選。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Pilocarpine"
+        }
+      ]
     },
     "68": {
       "text": "**答案：D**\n\n**關鍵觀念**\n運動引起的氣管痙攣（Exercise-Induced Bronchospasm, EIB）預防需使用快速作用的藥物。\n茶鹼類藥物（Theophylline）作用緩慢。\n其治療指數窄，不適合用於急性預防。\n臨床上首選為吸入型支氣管擴張劑（Bronchodilator）。\n\n**選項解析**\n- (A) 色甘酸鈉（Cromolyn）是肥大細胞（Mast cell）穩定劑，可抑制介質釋放，適合運動前使用。\n- (B) 特布他林（Terbutaline）為短效乙型交感神經（Sympathetic nerve）刺激劑，作用快速，是首選預防藥物。\n- (C) 沙美特羅（Salmeterol）屬長效乙型交感神經刺激劑，雖非首選但仍有預防效果。\n- (D) 茶鹼為甲基黃嘌呤類（Methylxanthines）。\n口服吸收慢且副作用多，不建議用於運動前即時預防。",
@@ -347,7 +401,13 @@
     },
     "88": {
       "text": "**答案：B**\n\n**關鍵觀念**\n藥物 (drug) 性肝臟 (liver) 傷害的病理表現多樣。乙醯氨基酚 (acetaminophen) 在正常劑量下經葡萄糖醛酸 (glucuronide) 代謝。過量時則轉為細胞色素 P450 酵素 (enzyme) 代謝路徑。產生毒性分子 (molecule) NAPQI。此分子會結合肝細胞 (hepatocyte) 蛋白質。當谷胱甘肽 (glutathione) 耗竭後，引發氧化壓力。最終導致肝小葉 (lobule) 中央區的肝細胞 凝固性壞死 (coagulative necrosis)。\n\n**選項解析**\n- (A) 胺碘酮 (amiodarone) 為抗心律不整藥物，易造成磷脂質沉積與纖維化。\n- (B) acetaminophen 是解熱鎮痛藥，過量時毒性代謝物導致肝細胞 壞死為主。\n- (C) 吩噻嗪類 (phenothiazine) 為抗精神病藥，典型副作用為膽汁鬱積型黃疸。\n- (D) 甲氨蝶呤 (methotrexate) 為葉酸拮抗劑，長期使用易致肝纖維化或肝硬化。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "glutathione",
+          "correct": "穀胱甘肽"
+        }
+      ]
     },
     "89": {
       "text": "**答案：D**\n\n**關鍵觀念**\n本題描述年輕男性出現腹痛、發燒及右下腹壓痛。\n內視鏡顯示迴腸（ileum）與升結腸（ascending colon）病變，橫結腸（transverse colon）與降結腸（descending colon）正常。\n這種節段性跳躍病變是克羅恩氏病（Crohn's disease）的典型特徵。\n其組織病理學最特異的表現為非乾酪性肉芽腫（non-caseating granulomas），常伴隨透壁性發炎（transmural inflammation）與裂溝（fissure）形成。\n\n**選項解析**\n- (A) 隱窩膿瘍（crypt abscess）常見於潰瘍性結腸炎（ulcerative colitis），通常從直腸（rectum）連續向上蔓延。\n- (B) 腺癌（adenocarcinoma）屬於惡性腫瘤，不會呈現急性發炎與跳躍性病變的臨床表現。\n- (C) 壞死性血管炎（necrotizing vasculitis）多見於多發性動脈炎（polyarteritis nodosa），非本症特徵。\n- (D) 非乾酪性肉芽腫是克羅恩氏病的病理標誌，符合患者迴腸與結腸受累情形。",

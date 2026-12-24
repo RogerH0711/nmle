@@ -127,11 +127,25 @@
     },
     "32": {
       "text": "**答案：C**\n\n**關鍵觀念**\n胚胎早期，橫膈膜 (diaphragm) 原位於頸部 C3-C5 椎骨 (vertebra) 水平。中膈 (septum transversum) 從頸部下降至胸部。由於胚體 (embryo) 快速的成長。軀幹長度增加速度快於神經管 (neural tube)。這導致脊椎 (vertebral column) 相對延長。這使得橫膈膜位置相對於脊椎下降。最終成人的橫膈膜背部肌肉 (muscle) 起源附著於腰椎 (lumbar vertebra) 區域。\n\n**選項解析**\n- (A) T8：這是橫膈膜中央腱 (central tendon) 在成人常見的椎骨高度，非背部肌肉起源處。\n- (B) T10：此高度對應食道裂孔 (esophageal hiatus)，主要通過迷走神經 (vagus nerve) 與食道。\n- (C) L1：胚胎發育過程中，橫膈膜背部源自體壁中胚層 (body wall mesoderm)，最終附著於 L1 椎骨附近。\n- (D) L3：此高度過低，通常與腎臟 (kidney) 位置或脊髓終絲 (filum terminale) 相關，非橫膈膜結構。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "septum transversum",
+          "correct": "橫中隔"
+        }
+      ]
     },
     "33": {
       "text": "**答案：A**\n\n**關鍵觀念**\n胚胎發育時，咽溝（pharyngeal groove）位於鰓弓（pharyngeal arch）之間。第一咽溝（first pharyngeal groove）會持續存在並深化。它最終衍生形成外聽道（external acoustic meatus）。第一鰓膜（first pharyngeal membrane）則形成鼓膜（tympanic membrane）。其他咽溝通常會被覆蓋或閉鎖消失。\n\n**選項解析**\n- (A) 第一咽溝確實會深化，形成外聽道。這是正確答案。\n- (B) 第二咽溝（second pharyngeal groove）會被舌骨弓（hyoid arch）覆蓋。它會形成頸竇（cervical sinus），最終閉鎖消失。\n- (C) 第三咽溝（third pharyngeal groove）參與形成胸腺（thymus）和甲狀旁腺下葉（inferior parathyroid glands）。與外聽道無關。\n- (D) 第四咽溝（fourth pharyngeal groove）參與形成甲狀旁腺上葉（superior parathyroid glands）。不會形成外聽道結構。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "inferior parathyroid glands"
+        },
+        {
+          "en": "superior parathyroid glands"
+        }
+      ]
     },
     "34": {
       "text": "**答案：B**\n\n**關鍵觀念**\n鞘突（processus vaginalis）是腹膜（peritoneum）向陰囊突出的盲管狀結構。\n它在睪丸（testis）下降過程中先行進入陰囊，引導睪丸移動。\n出生後，鞘突應逐漸閉鎖並消失。\n若閉鎖不全，腹腔液體流入精索區域即形成精索積水（hydrocele of the spermatic cord），此為常見先天性異常。\n\n**選項解析**\n- (A) 白膜（tunica albuginea）是覆蓋在睪丸表面的纖維囊，主要保護內部組織。\n- (B) 鞘突若未完全閉鎖，會導致液體積聚於精索部位，形成局部腫塊，為正確原因。\n- (C) 泌尿生殖竇（urogenital sinus）主要參與膀胱與尿道上皮的發育，不形成陰囊內容物。\n- (D) 泌尿生殖褶（urogenital fold）參與外生殖器腹側結構的形成，非積水發生的解剖基礎。",
@@ -227,7 +241,12 @@
     },
     "57": {
       "text": "**答案：B**\n\n**關鍵觀念**\n肌肉（Muscle）收縮遵循大小原則（Size Principle）。\n運動單位（Motor unit）依細胞（Cell）體大小與興奮閾值順序募集。\n低強度活動先使用肌纖維（Muscle fibers），高強度活動才動用快肌纖維。\n不同肌纖維代謝特性決定其耐力與力量輸出能力。\n站立與走路依賴氧化磷酸化（Oxidative phosphorylation）。\n快跑需大量三磷酸腺苷（ATP），主要依賴糖酵解（Glycolysis）供能。\n\n**選項解析**\n- (A) 此選項將快肌纖維置於最前，違反大小原則。\n快肌纖維興奮閾值較高，不會在低強度時被激活。\n- (B) 正確，符合從低強度到高強度的能量需求與募集順序。\n慢氧化纖維（Slow-oxidative fibers）最先參與維持姿勢。\n慢氧化糖酵解纖維（Fast-oxidative-glycolytic fibers）介於中間強度。\n快糖酵解纖維（Fast-glycolytic fibers）用於極高強度爆發活動。\n- (C) 順序顛倒，快糖酵解纖維通常用於極高強度爆發。\n此順序無法滿足走路到快跑的漸進性需求。\n能量代謝路徑轉換不符合生理機制。\n- (D) 起始即使用快肌纖維，不符合生理學常理。\n這會導致快速疲勞且能量消耗效率低落。\n身體不會在站立時就調動爆發型肌纖維。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Fast-oxidative-glycolytic fibers"
+        }
+      ]
     },
     "58": {
       "text": "**答案：（D）**\n\n**關鍵觀念**\nABO 血型系統 (ABO Blood Group System) 取決於紅血球 (Red Blood Cell) 表面抗原 (Antigen)。\nO 型血 (Blood Type O) 的紅血球缺乏 A 抗原 (Antigen A) 與 B 抗原 (Antigen B)。\n但 O 型血的血漿 (Plasma) 中會自然存在 anti-A 抗體 (Anti-A Antibody)。\n同時也會存在 anti-B 抗體 (Anti-B Antibody)。\n輸血時若輸入異型紅血球，抗體 (Antibody) 會結合抗原 引發免疫反應 (Immune Reaction)。\n\n**選項解析**\n- (A) O 君白血球 (White Blood Cell) 表面無 A 抗原，且白血球不會包覆紅血球造成凝集 (Agglutination)。\n- (B) Rh-positive (Rhesus Positive) 代表有 D 抗原 (Antigen D)。O 君不會產生抗 Rhesus 抗體 (Anti-Rh Antibody)。\n- (C) 吞噬作用 (Phagocytosis) 主要發生在巨噬細胞 (Macrophage)，非白血球直接吞噬紅血球。\n- (D) O 君血漿含有 anti-A 抗體，會與 A 型紅血球的 A 抗原結合，導致溶血 (Hemolysis)。",
@@ -311,7 +330,12 @@
     },
     "78": {
       "text": "**答案：C**\n\n**關鍵觀念**\n生物素（biotin）是一種水溶性維生素，作為羧化酵素（carboxylase enzyme）的輔酶（coenzyme）。它負責傳遞二氧化碳（carbon dioxide）基團，參與碳鏈的延伸反應。缺乏時會導致依賴此機轉的代謝途徑受阻。此反應通常需要消耗三磷酸腺苷（ATP）來活化二氧化碳。生物素與酵素上的胺基酸殘基共價結合。\n\n**選項解析**\n- (A) 轉氨基反應（transamination）需要維生素 B6（Vitamin B6）衍生的磷酸吡哆醛（pyridoxal phosphate），與生物素無關。\n- (B) 磷酸化反應（phosphorylation）通常由激酶（kinase）催化，利用 ATP 提供磷酸基團，不需生物素參與。\n- (C) 羧化反應（carboxylation）必須依賴生物素作為輔因子，例如丙酮酸羧化酵素（pyruvate carboxylase）即需此維生素，參與糖質新生作用。\n- (D) 甲基化反應（methylation）主要使用 S-腺苷甲硫氨酸（S-adenosylmethionine）作為甲基供體，與生物素功能不同。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "S-adenosylmethionine"
+        }
+      ]
     },
     "79": {
       "text": "**答案：（B）**\n\n**關鍵觀念**\n雙股 DNA（DNA）的熔解溫度（melting temperature）定義為雙螺旋結構發生變性時的特定溫度點。在此溫度下，恰好有百分之五十的 DNA 分子（molecule）從雙股狀態轉變為單股狀態。這代表一半的氫鍵（hydrogen bond）斷裂，使雙螺旋結構解開。此數值常用來評估核酸的穩定性與鹼基組成比例。變性曲線呈 S 型，中點即為熔解溫度。GC 含量越高，穩定性越強，溫度也越高。紫外光吸收值在此時會增加百分之五十。\n\n**選項解析**\n- (A) 25%：此時僅少部分 DNA 分子開始變性，尚未達到熔解溫度的定義標準。\n- (B) 50%：符合熔解溫度之標準定義，即一半的雙股結構發生解離時的溫度點。\n- (C) 75%：此時大部分 DNA 分子已變性，溫度通常高於熔解溫度。\n- (D) 100%：代表所有雙股結構完全分離，這通常發生在更高溫度的環境下。",
@@ -343,11 +367,26 @@
     },
     "86": {
       "text": "**答案：C**\n\n**關鍵觀念**\n許多去氧核糖核酸（DNA）結合蛋白質（protein）必須形成二聚體（dimer）才能有效發揮功能。亮氨酸拉鍊（leucine zipper）是負責此結構穩定性的主要基序（motif）。該結構透過兩股α-螺旋（alpha helix）的疏水性交互作用，使蛋白質形成穩定的二聚體複合體。\n\n**選項解析**\n- (A) β-桶狀結構（β-barrel）：常見於膜蛋白質或孔道蛋白質，主要負責物質運輸，並非 DNA 結合二聚化的主要基序。\n- (B) 同源域（homeodomain）：雖為常見的 DNA 結合基序，但主要功能是識別特定序列，其形成二聚體的特性不如亮氨酸拉鍊顯著。\n- (C) 亮氨酸拉鍊：正確選項。由重複的亮氨酸（leucine）殘基構成疏水界面，驅動兩條螺旋相互纏繞，促成二聚體形成。\n- (D) 鋅指（zinc finger）：利用鋅離子（zinc ion）穩定結構以結合 DNA，多為單體作用，非主要負責二聚化形成的基序。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "leucine zipper"
+        },
+        {
+          "en": "leucine",
+          "correct": "白胺酸"
+        }
+      ]
     },
     "87": {
       "text": "**答案：（A）**\n\n**關鍵觀念**\n克氏循環（TCA cycle）中有兩個中間產物可直接參與胺基酸（amino acid）合成。\n這兩個分子皆能透過一次轉胺反應（transamination）生成對應的胺基酸。\n此機轉是連接碳代謝（carbon metabolism）與氮代謝（nitrogen metabolism）的重要橋樑。\n生物體內許多非必需胺基酸由此途徑產生，屬於代謝整合的一部分。\n\n**選項解析**\n- (A) 草醯乙酸（oxaloacetate）可接受胺基形成天門冬胺酸（aspartate）。\nα-酮基戊二酸（α-ketoglutarate）可接受胺基形成谷氨酸（glutamate）。\n兩者皆符合題目描述，故為正確選項。\n- (B) 檸檬酸（citrate）主要參與脂肪酸合成或進入循環，不直接轉胺。\n琥珀酸（succinate）是中間產物，但不直接經轉胺反應生成胺基酸。\n- (C) 琥珀酸與蘋果酸（malate）均無法直接進行此類轉胺作用。\n蘋果酸需先氧化為草醯乙酸後才能參與合成。\n- (D) α-酮基戊二酸雖可生成谷氨酸，但異檸檬酸（isocitrate）不行。\n異檸檬酸是循環中間產物，無直接對應的胺基酸合成途徑。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "glutamate",
+          "correct": "麩胺酸"
+        }
+      ]
     },
     "88": {
       "text": "**答案：（B）**\n\n**關鍵觀念**\n本題考代謝途徑中脫羧反應（decarboxylation）的發生位置。三羧酸循環（tricarboxylic acid cycle）會釋放二氧化碳（carbon dioxide）。丙酮酸（pyruvate）氧化過程亦會產生二氧化碳。糖解作用（glycolysis）則不產生氣體副產物。\n\n**選項解析**\n- (A) 異檸檬酸脫氫酶（isocitrate dehydrogenase）催化異檸檬酸（isocitrate）轉化為α-酮戊二酸（α-ketoglutarate）。此步驟會釋放二氧化碳。\n- (B) 3-磷酸甘油醛脫氫酶（glyceraldehyde-3-phosphate dehydrogenase）催化糖解作用中氧化還原反應。不產生二氧化碳。\n- (C) α-酮戊二酸脫氫酶（α-ketoglutarate dehydrogenase）催化α-酮戊二酸轉化為琥珀醯輔酶 A（succinyl-CoA）。此步驟會釋放二氧化碳。\n- (D) 丙酮酸脫氫酶（pyruvate dehydrogenase）複合體（complex）催化丙酮酸氧化脫羧。產生乙醯輔酶 A（acetyl-CoA）與二氧化碳。",
@@ -363,7 +402,12 @@
     },
     "91": {
       "text": "**答案：D**\n\n**關鍵觀念**\n鈉 - 鉀離子唧筒 (Na⁺-K⁺ pump) 屬於 P-type ATPase 家族。它利用三磷酸腺苷 (ATP) 水解提供的能量，逆濃度梯度進行離子運送。此過程涉及構型改變與蛋白質磷酸化作用，並發生於細胞 (cell) 膜上。\n\n**選項解析**\n- (A) 每消耗一莫耳三磷酸腺苷，會將三莫耳鈉離子 (Na⁺) 泵出細胞外，同時帶入兩莫耳鉀離子 (K⁺)。此敘述正確，符合化學計量比。\n- (B) 當鈉離子與細胞內側結合後，會誘導 ATP 水解並使唧筒磷酸化。磷酸化導致構型改變，開啟對外的通道並釋放鈉離子。\n- (C) 心臟毒性類固醇 (Cardiotonic steroid)，例如洋地黃 (digitalis)，能結合於鉀離子的結合部位。這會抑制鈉 - 鉀離子唧筒的功能，增加細胞內鈉離子濃度與心臟收縮力。\n- (D) 磷酸化的鈉 - 鉀離子唧筒構型改變後，對鉀離子的親和力會顯著升高。此時對鈉離子的親和力則大幅降低，以便釋放鈉離子並結合鉀離子。因此選項敘述錯誤。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Cardiotonic steroid"
+        }
+      ]
     },
     "92": {
       "text": "**答案：C**\n\n**關鍵觀念**\nHMG-CoA 合成酶（HMG-CoA synthase）在人體有兩種同工酶（isozyme）。肝臟（liver）粒線體（mitochondria）內的酵素（enzyme）主要負責酮體（ketone body）生成。細胞質（cytosol）內的同工酶則參與膽固醇（cholesterol）合成路徑。此區分是生物化學（biochemistry）國考重點。\n\n**選項解析**\n- (A) 膽固醇合成發生在細胞質。此路徑使用細胞質型 HMG-CoA 合成酶。肝臟粒線體內的酵素不負責此功能。\n- (B) 脂肪酸（fatty acid）合成主要依賴脂肪酸合成酶複合體。HMG-CoA 合成酶並非其關鍵限速酵素。\n- (C) 肝臟粒線體內的 HMG-CoA 合成酶催化 HMG-CoA 轉為乙酰乙酸（acetoacetate）。這是酮體合成的限速步驟，故正確。\n- (D) 糖質新生（gluconeogenesis）涉及磷酸烯醇丙酮酸羧激酶（PEPCK）等酵素。HMG-CoA 合成酶不參與此代謝路徑。",
@@ -371,7 +415,13 @@
     },
     "93": {
       "text": "**答案：D**\n\n**關鍵觀念**\n血基質（heme）生合成（biosynthesis）途徑始於線粒體（mitochondria），經細胞質（cytosol）再返回線粒體。此過程需要甘胺酸（glycine）與琥珀醯輔酶 A（succinyl-CoA）作為起始前驅物（precursor）。δ-氨基酮戊酸（δ-aminolevulinate）是第一個特異性中間產物（intermediate）。膽紅素（bilirubin）則是血基質分解後的代謝產物，並非合成途徑中的成分。\n\n**選項解析**\n- (A) 甘胺酸與琥珀醯輔酶 A（succinyl-CoA）在酵素（enzyme）作用下生成δ-氨基酮戊酸（δ-aminolevulinate），屬於前驅物。\n- (B) 琥珀醯輔酶 A（succinyl-CoA）提供碳骨架，是血基質生合成的必要前驅物之一。\n- (C) δ-氨基酮戊酸（δ-aminolevulinate）為生合成途徑中的第一個中間產物。\n- (D) 膽紅素源自血基質分解，經氧化生成膽綠素（biliverdin）後還原而成，屬於降解產物而非前驅物。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "mitochondria",
+          "correct": "粒線體"
+        }
+      ]
     },
     "94": {
       "text": "**答案：C**\n\n**關鍵觀念**\n谷草轉氨酶 (GOT) 和 谷丙轉氨酶 (GPT) 是臨床常用的肝臟 (liver) 功能指標。這兩種酵素 (enzyme) 主要參與體內胺基酸 (amino acid) 的代謝過程。它們的生化特性在於催化氨基 (amino group) 在不同分子 (molecule) 間的轉移反應。此反應需要維生素 B6 (Vitamin B6) 作為輔因子參與。因此，這類具有轉移氨基能力的酵素被歸類為轉氨酶 (transaminase)。\n\n**選項解析**\n- (A) 激酶 (kinase) 主要負責催化磷酸基 (phosphate group) 的轉移作用，並非轉移氨基。\n- (B) 脫羧酶 (decarboxylase) 的功能是移除分子結構上的羧基 (carboxyl group)，與 GOT 和 GPT 活性不同。\n- (C) 轉氨酶 能將氨基從一個胺基酸轉移至酮酸，完全符合 GOT 和 GPT 的生化特性。\n- (D) 甲基轉移酶 (methyltransferase) 主要負責轉移甲基 (methyl group)，與此題酵素活性無關。",

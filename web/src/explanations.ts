@@ -9,7 +9,8 @@ export type { ExplanationLevel }
 export interface Explanation {
   text: string
   level: ExplanationLevel
-  terms?: { en: string; correct: string }[]
+  /** 中文譯錯的名詞；沒有 correct 的（藥名、查不到出處的譯名）以英文為準 */
+  terms?: { en: string; correct?: string }[]
 }
 
 interface ExplanationFile {

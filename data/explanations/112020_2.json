@@ -3,13 +3,7 @@
   "questions": {
     "1": {
       "text": "**答案：B**\n\n**關鍵觀念**\n肺炎鏈球菌（Streptococcus pneumoniae）屬於鏈球菌屬（Streptococcus）且為觸酶（catalase）陰性。其在血瓊脂培養基（blood agar）上呈現alpha溶血（alpha-hemolysis）。莢膜（capsule）為其重要毒力因子，該菌亦是兒童細菌性肺炎（bacterial pneumonia）的常見致病菌。\n\n**選項解析**\n- (A) 化膿性鏈球菌（Streptococcus pyogenes）為beta溶血（beta-hemolysis）。該菌主要引起咽喉炎（pharyngitis）。不符合題目描述。\n- (B) 肺炎鏈球菌符合alpha溶血特徵。該菌觸酶反應為陰性。莢膜可幫助細菌逃避免疫吞噬作用（phagocytosis）。此菌最常導致社區型肺炎（community-acquired pneumonia）。為正確選項。\n- (C) 表皮葡萄球菌（Staphylococcus epidermidis）屬於葡萄球菌屬（Staphylococcus）。該菌觸酶反應為陽性。不符合題目條件。\n- (D) 金黃色葡萄球菌（Staphylococcus aureus）亦為觸酶陽性。該菌通常呈現beta溶血。非本題答案。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "pharyngitis",
-          "correct": "咽炎"
-        }
-      ]
+      "level": "checked"
     },
     "2": {
       "text": "**答案：B**\n\n**關鍵觀念**\nβ-內醯胺類藥物（β-lactam antibiotics）的作用標的是細菌細胞壁（cell wall）。此類藥物會結合青黴素結合蛋白質（penicillin-binding protein）。結合後會阻斷胜肽聚糖（peptidoglycan）的交聯反應。肺炎黴漿菌（Mycoplasma pneumoniae）天生缺乏細胞壁。該菌不具有胜肽聚糖結構。藥物因無標的而失效。此為天生抗藥性的核心機轉。臨床治療需改用大環內酯類（macrolides）或四環黴素類（tetracyclines）。\n\n**選項解析**\n- (A) 青黴素結合蛋白質突變是其他細菌的抗藥機制。本菌不以此方式抗藥。\n- (B) 肺炎黴漿菌缺乏細胞壁。該菌不具有胜肽聚糖結構。藥物無標的可作用，故為正確答案。\n- (C) 分泌β-內醯胺酶（β-lactamase）是腸桿菌科（Enterobacteriaceae）的抗藥方式。本菌不具備此酵素（enzyme）。\n- (D) 藥物外排泵（efflux pump）常見於大環內酯類抗藥性。此機制與本題無關。",
@@ -21,13 +15,7 @@
     },
     "4": {
       "text": "**答案：C**\n\n**關鍵觀念**\n呼氣測試（breath test）用於診斷胃幽門桿菌（Helicobacter pylori）感染。該菌會分泌尿素酶（urease）。尿素酶能分解胃內尿素（urea）。分解產物包含二氧化碳（CO₂）與氨（ammonia）。二氧化碳（CO₂）進入血液後由肺部排出。檢測呼氣中的二氧化碳（CO₂）即可確認感染。\n\n**選項解析**\n- (A) 傷寒沙門氏菌（Salmonella Typhi）不具尿素酶活性。呼氣測試不用於診斷該菌。\n- (B) 空腸彎曲桿菌（Campylobacter jejuni）主要引起腸胃炎（gastroenteritis）。該菌不具尿素酶活性。\n- (C) 胃幽門桿菌具尿素酶活性。呼氣測試偵測二氧化碳（CO₂）正確。\n- (D) 大腸桿菌（Escherichia coli）不具尿素酶活性。呼氣測試不偵測氧氣（O₂）。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "gastroenteritis",
-          "correct": "胃腸炎"
-        }
-      ]
+      "level": "checked"
     },
     "5": {
       "text": "**答案：D**\n\n**關鍵觀念**\n退伍軍人菌屬（Legionella）為革蘭氏陰性桿菌（Gram-negative bacillus）。此菌染色性差，常規染色不易觀察。該菌屬兼性細胞內寄生菌（facultative intracellular parasite）。它能在宿主巨噬細胞（macrophage）內存活並增殖。分離此菌需特殊培養基。\n\n**選項解析**\n- (A) 敘述正確。此菌細胞壁脂質特殊，常規染劑附著力弱，需改用銀染法（silver stain）或螢光抗體法（fluorescent antibody test）檢測。\n- (B) 敘述正確。細菌進入呼吸道後會被巨噬細胞吞噬。它具備抑制吞噬體（phagosome）與溶酶體（lysosome）融合的機制，得以在細胞內繁殖。\n- (C) 敘述正確。此菌天然棲息於淡水環境。它常與自由生活阿米巴原蟲（amoeba）共生，並易在醫院供水系統中滋生。\n- (D) 敘述錯誤。此菌為營養需求挑剔菌。它在普通血培養基（blood agar）上無法生長。實驗室分離必須使用含半胱胺酸（cysteine）與鐵離子（iron ion）的緩衝活性炭酵母萃取培養基（buffered charcoal yeast extract agar）。",
@@ -75,7 +63,13 @@
     },
     "16": {
       "text": "**答案：A**\n\n**關鍵觀念**\n三唑類（triazole）抗黴菌藥物的作用標的是麥角固醇（ergosterol）合成途徑中的羊毛甾醇去甲基酶（lanosterol 14α-demethylase）。此酵素由 CYP51A 基因（CYP51A gene）編碼。麴菌（Aspergillus）的該基因發生突變會改變酵素結構。藥物因此無法與酵素結合。抗藥性隨即產生。\n\n**選項解析**\n- (A) 正確。三唑類藥物直接結合該去甲基酶。基因突變會阻斷藥物結合。\n- (B) 錯誤。棘白菌素（echinocandin）的作用標的是細胞壁合成酵素 β-1,3-葡聚糖合成酶（β-1,3-glucan synthase）。其抗藥性與 FKS 基因（FKS gene）突變有關。\n- (C) 錯誤。多烯類（polyene）藥物直接與細胞膜上的麥角固醇結合。其抗藥性通常與麥角固醇合成減少有關。\n- (D) 錯誤。烯丙胺類（allylamines）的作用標的是角鯊烯環化酶（squalene epoxidase）。其抗藥性與該酵素基因突變相關。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "squalene epoxidase",
+          "correct": "鯊烯環氧酶"
+        }
+      ]
     },
     "17": {
       "text": "**答案：D**\n\n**關鍵觀念**\n本題考查雙相型真菌（dimorphic fungus）的溫度依賴性形態轉換。低溫環境下菌體呈現絲狀菌型（mold form）。高溫環境下菌體轉為酵母型（yeast form）。此特性為鑑別病原真菌（pathogenic fungus）的重要依據。\n\n**選項解析**\n- (A) 錯誤。Emergomyces pasteurianus 屬雙相型真菌，但培養基（culture medium）不會滲出紅色色素（red pigment）。\n- (B) 錯誤。Scedosporium apiospermum 具雙相性，但菌落無色素分泌現象。\n- (C) 錯誤。Paracoccidioides brasiliensis 在高溫下呈酵母型，特徵為船輪狀出芽（captain’s wheel budding），無紅色色素。\n- (D) 正確。馬尼菲青黴菌（Talaromyces marneffei）為雙相型真菌。二十五攝氏度培養呈絲狀菌型。三十五攝氏度培養轉為酵母型。菌落會分泌紅色色素並擴散至培養基。常見於後天免疫缺乏症候群（acquired immunodeficiency syndrome, AIDS）患者。",
@@ -91,7 +85,15 @@
     },
     "20": {
       "text": "**答案：C**\n\n**關鍵觀念**\n主要組織相容性複合體第二型（MHC class II）呈獻外源性抗原。不變鏈（Invariant chain）於內質網（endoplasmic reticulum）與之結合。此結合阻斷內源性肽段進入肽槽。不變鏈引導複合體至內體（endosome）。酸性環境促使不變鏈降解。HLA-DM酵素（HLA-DM enzyme）協助裝載外來抗原肽。\n\n**選項解析**\n- (A) 卡內醯蛋白（Calnexin）為內質網駐留蛋白。它協助主要組織相容性複合體第一型（MHC class I）摺疊。不參與MHC class II路徑。\n- (B) 卡爾醯蛋白（Calreticulin）為內質網分子伴侶。它參與主要組織相容性複合體第一型品質管制。與MHC class II無關。\n- (C) 不變鏈為MHC class II路徑關鍵蛋白。它防止內質網內源性肽段結合。並引導複合體至內體裝載抗原。此為正確選項。\n- (D) 抗原處理相關轉運蛋白（Transporters associated with antigen processing, TAPs）位於內質網膜。它輸送細胞質短肽至內質網腔。專屬於主要組織相容性複合體第一型路徑。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "Calnexin"
+        },
+        {
+          "en": "Calreticulin"
+        }
+      ]
     },
     "21": {
       "text": "**答案：B**\n\n**關鍵觀念**\nT細胞（T cell）在胸腺（thymus）發育時會經歷正向選擇（positive selection）。此過程發生於胸腺皮質（thymic cortex）。胸腺細胞（thymocyte）的T細胞受體（T cell receptor）需與胸腺上皮細胞（thymic epithelial cell）表面的主要組織相容性複合體（major histocompatibility complex）胜肽（peptide）結合。結合強度必須達中等程度。訊號適中者才能存活。\n\n**選項解析**\n- (A) 錯誤。AIRE（autoimmune regulator）蛋白參與負向選擇（negative selection）。它促進周邊抗原在髓質胸腺上皮細胞（medullary thymic epithelial cell）表現。此機制用於清除自體反應性T細胞（autoreactive T cell）。\n- (B) 正確。正向選擇依賴中等強度的T細胞受體訊號。此訊號確保細胞能辨識自身主要組織相容性複合體。符合條件者會存活。\n- (C) 錯誤。無法辨識自身主要組織相容性複合體的細胞會因缺乏訊號而凋亡。此現象稱為發育失敗（death by neglect）。\n- (D) 錯誤。強烈結合自身抗原複合體會觸發負向選擇。此過程會誘導細胞凋亡（apoptosis）以維持免疫耐受（immune tolerance）。",
@@ -107,13 +109,7 @@
     },
     "24": {
       "text": "**答案：D**\n\n**關鍵觀念**\n人體共生菌相（commensal microbiota）主要定植於腸道（gastrointestinal tract）等黏膜（mucosa）表面。這些微生物能發酵未消化的膳食纖維（dietary fiber）。發酵過程會產生維生素K₁（vitamin K₁）與短鏈脂肪酸（short-chain fatty acids）。這些代謝產物（metabolic products）能維持上皮細胞（epithelial cells）的能量供應與屏障功能（barrier function）。\n\n**選項解析**\n- (A) 錯誤。不同解剖部位（anatomical sites）的微環境差異大，菌種組成（bacterial composition）截然不同。\n- (B) 錯誤。共生菌相並非天生抗藥，不當使用抗生素（antibiotics）反而會導致菌群失衡（dysbiosis）。\n- (C) 錯誤。免疫系統（immune system）會分泌分泌型免疫球蛋白A（secretory immunoglobulin A）來調節菌群，並非完全無反應。\n- (D) 正確。腸道菌群（intestinal flora）能合成維生素K₁（vitamin K₁）與短鏈脂肪酸，供宿主吸收利用。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "gastrointestinal tract",
-          "correct": "胃腸道"
-        }
-      ]
+      "level": "checked"
     },
     "25": {
       "text": "**答案：A**\n\n**關鍵觀念**\n人類免疫缺乏病毒（Human immunodeficiency virus）感染會誘發特異性免疫反應。患者體內確實會活化毒殺型CD8 T細胞（Cytotoxic CD8 T cells）與產生中和抗體（Neutralizing antibodies）。病毒無法被清除的主因是高突變率與免疫逃逸機轉。\n\n**選項解析**\n- (A) 錯誤。此病毒感染後，適應性免疫系統（Adaptive immune system）會正常活化。毒殺型CD8 T細胞與專一性抗體（Specific antibodies）皆會大量產生。效應分子無法根除病毒，並非因為沒有產生。\n- (B) 正確。此病毒的反轉錄酶（Reverse transcriptase）缺乏校正功能。病毒複製時突變率極高。抗原表位（Antigenic epitopes）快速改變會使原有免疫反應失去作用。\n- (C) 正確。此病毒的Nef蛋白（Nef protein）會干擾第一型主要組織相容性複合體（Major histocompatibility complex class I）的運輸。受感染細胞表面表現下降。這能避免被毒殺型CD8 T細胞識別。\n- (D) 正確。此病毒主要感染表現CD4受器（CD4 receptor）的細胞。目標包含CD4 T細胞（CD4 T cells）、樹突細胞（Dendritic cells）與巨噬細胞（Macrophages）。持續的細胞破壞會導致CD4 T細胞數量下降。",
@@ -221,13 +217,7 @@
     },
     "52": {
       "text": "**答案：A**\n\n**關鍵觀念**\n利福平（Rifampin）的作用標的是細菌的DNA依賴性RNA聚合酶（DNA-dependent RNA polymerase）。該藥物會阻斷細菌的轉錄過程。單藥治療極易誘發抗藥性。臨床必須採多藥併用策略。\n\n**選項解析**\n- (A) 錯誤。利福平結合的是RNA聚合酶（RNA polymerase）。它並不作用於DNA聚合酶（DNA polymerase）。抗藥性主因是酵素（Enzyme）結構突變導致結合親和力下降。\n- (B) 正確。開放性肺結核病（Pulmonary tuberculosis）傳染力強。必須與異煙肼（Isoniazid）等藥物併用。此舉可有效預防抗藥菌株出現。\n- (C) 正確。利福平為強效酵素誘導劑。它能活化細胞色素P450（Cytochrome P450）系統。此機制會加速美沙酮（Methadone）或抗凝血劑（Anticoagulants）的代謝與排除。\n- (D) 正確。利福黴素類（Rifamycins）藥物作用機制相同。細菌若對其中一種產生抗藥性。通常會對同類藥物產生交叉抗藥性（Cross-resistance）。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Isoniazid",
-          "correct": "異菸鹼醯"
-        }
-      ]
+      "level": "checked"
     },
     "53": {
       "text": "**答案：C**\n\n**關鍵觀念**\n抗癌藥物（Antineoplastic drugs）的劑量限制性毒性（Dose-limiting toxicity）具有高度器官特異性。臨床處方必須密切監測特定器官功能。正確掌握各藥物的主要毒性，可預防嚴重併發症。\n\n**選項解析**\n- (A) 正確。阿黴素（Doxorubicin）會引發心臟毒性（Cardiotoxicity）。其機制與自由基（Free radicals）損傷心肌細胞（Cardiomyocytes）有關。\n- (B) 正確。奧沙利鉑（Oxaliplatin）主要造成周邊感覺神經病變（Peripheral sensory neuropathy）。患者常出現肢端麻木（Distal paresthesia）或遇冷加劇的症狀。\n- (C) 錯誤。長春鹼（Vincristine）的主要毒性為周邊神經病變（Peripheral neuropathy）。肺纖維化（Pulmonary fibrosis）是博萊黴素（Bleomycin）的典型毒性。\n- (D) 正確。環磷醯胺（Cyclophosphamide）代謝物會導致出血性膀胱炎（Hemorrhagic cystitis）。臨床常併用美司納（Mesna）以保護膀胱黏膜（Bladder mucosa）。",
@@ -239,13 +229,7 @@
     },
     "55": {
       "text": "**答案：B**\n\n**關鍵觀念**\n本題考查抗β-內醯胺酶青黴素類（β-lactamase-resistant penicillins）的臨床應用。金黃色葡萄球菌（Staphylococcus aureus）常分泌β-內醯胺酶（β-lactamase）。此酵素會水解β-內醯胺環（β-lactam ring）。導致藥物失去抗菌活性。抗青黴素酶青黴素類具有龐大側鏈。可空間阻斷酵素作用。因此能維持對產酶菌株的療效。\n\n**選項解析**\n- (A) 安黴素（ampicillin）屬於胺基青黴素類（aminopenicillins）。其結構無法抵抗β-內醯胺酶水解。故不適合治療此類感染。\n- (B) 雙氯青黴素（dicloxacillin）屬於抗青黴素酶青黴素類。其側鏈可保護β-內醯胺環。能有效抑制產酶金黃色葡萄球菌。為本題最佳選擇。\n- (C) 青黴素G（penicillin G）為天然青黴素（natural penicillins）。極易被β-內醯胺酶破壞。對產酶菌株完全無效。\n- (D) 哌拉西林（piperacillin）屬於廣效型青黴素（broad-spectrum penicillins）。主要針對革蘭氏陰性桿菌（Gram-negative bacilli）。本身亦無法抵抗β-內醯胺酶。不適用於此病例。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "piperacillin",
-          "correct": "必倍西林"
-        }
-      ]
+      "level": "checked"
     },
     "56": {
       "text": "**答案：C**\n\n**關鍵觀念**\n利伐沙班（rivaroxaban）為直接凝血因子Xa（coagulation factor Xa）抑制劑。此藥物主要依賴腎臟（kidney）與肝臟（liver）進行代謝清除。年長者因器官功能自然衰退，藥物清除率會下降。因此其半衰期（half-life）通常會延長而非縮短。\n\n**選項解析**\n- (A) 正確。此藥直接結合並抑制凝血因子Xa（coagulation factor Xa），阻斷凝血反應。\n- (B) 正確。臨床常用於治療靜脈血栓症（venous thrombosis）及預防復發。\n- (C) 錯誤。年長者肝臟與腎臟功能較弱，藥物代謝變慢。半衰期會顯著延長，需謹慎調整劑量。\n- (D) 正確。安地沙班特阿法（andexanet alfa）為特異性解毒劑。此分子可模擬凝血因子Xa（coagulation factor Xa）並結合藥物。",
@@ -261,7 +245,12 @@
     },
     "59": {
       "text": "**答案：A**\n\n**關鍵觀念**\n本題考查藥物受體分類。G蛋白耦合受體（G protein-coupled receptor, GPCR）具七次跨膜結構。生長激素（somatotropin）的作用對象為細胞因子受體（cytokine receptor）。該受體活化後啟動JAK-STAT途徑（JAK-STAT pathway）。此機轉不依賴G蛋白。\n\n**選項解析**\n- (A) 生長激素結合細胞因子受體。該受體無七次跨膜構造。下游活化JAK-STAT途徑。故非G蛋白耦合受體。\n- (B) 溴隱亭（bromocriptine）作用於多巴胺受體（dopamine receptor）。該受體屬G蛋白耦合受體。\n- (C) 去氨加壓素（desmopressin）作用於血管加壓素受體（vasopressin receptor）。該受體屬G蛋白耦合受體。\n- (D) 亮丙瑞林（leuprolide）作用於促性腺激素釋放激素受體（gonadotropin-releasing hormone receptor）。該受體屬G蛋白耦合受體。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "cytokine receptor"
+        }
+      ]
     },
     "60": {
       "text": "**答案：C**\n\n**關鍵觀念**\n選擇性雌激素受體調控劑（Selective Estrogen Receptor Modulators）可針對不同組織表現雌激素受體（Estrogen Receptor）的激動或拮抗作用。雷洛昔芬（Raloxifene）屬於此類藥物。它在骨骼表現激動作用。此作用能抑制破骨細胞（Osteoclast）活性。因此可治療停經後骨質疏鬆（Postmenopausal Osteoporosis）。\n\n**選項解析**\n- (A) 奧美拉唑（Omeprazole）為質子幫浦抑制劑（Proton Pump Inhibitor）。它抑制胃壁細胞（Parietal Cell）的氫離子鉀離子三磷酸腺苷酶（H+/K+ ATPase）。此藥用於治療胃食道逆流疾病（Gastroesophageal Reflux Disease）。它與雌激素受體無關。\n- (B) 地舒單抗（Denosumab）為單株抗體（Monoclonal Antibody）。它結合並抑制RANK配體（RANK Ligand）。此藥可抑制破骨細胞分化。但作用對象並非雌激素受體。\n- (C) 雷洛昔芬主要作用對象為雌激素受體。它在骨骼表現激動作用。此機轉符合題目所述適應症。\n- (D) 潑尼松龍（Prednisolone）為糖皮質激素（Glucocorticoid）。它結合糖皮質激素受體（Glucocorticoid Receptor）。長期使用會促進骨質流失。此藥不適用於治療骨質疏鬆。",
@@ -269,13 +258,7 @@
     },
     "61": {
       "text": "**答案：A**\n\n**關鍵觀念**\n腎上腺皮質素（adrenal corticosteroids）合成起始於膽固醇（cholesterol）。膽固醇需經膽固醇側鏈裂解酵素（cholesterol side-chain cleavage enzyme）催化，才能轉為孕烯醇酮（pregnenolone）。此為類固醇合成之限速步驟。抑制該酵素即可阻斷下游皮質醇（cortisol）與皮質酮（corticosterone）生成。\n\n**選項解析**\n- (A) 氨苯丁達（aminoglutethimide）可抑制膽固醇側鏈裂解酵素。該藥阻斷膽固醇轉為孕烯醇酮之初始反應。符合題幹，為正確答案。\n- (B) 甲吡酮（metyrapone）主要抑制十一β羥化酵素（11β-hydroxylase）。該藥阻斷十一去氧皮質醇（11-deoxycortisol）轉為皮質醇之步驟。作用點位於路徑後段，故不選。\n- (C) 米非司酮（mifepristone）為皮質類固醇受器（glucocorticoid receptor）拮抗劑。該藥阻斷激素與受器結合，不影響酵素活性。機轉不符，故不選。\n- (D) 曲洛司坦（trilostane）主要抑制三β羥類固醇去氫酵素（3β-hydroxysteroid dehydrogenase）。該藥阻斷孕烯醇酮轉為孕酮（progesterone）之反應。作用點在初始步驟後，故不選。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "aminoglutethimide",
-          "correct": "胺麩精"
-        }
-      ]
+      "level": "checked"
     },
     "62": {
       "text": "**答案：C**\n\n**關鍵觀念**\n甲基多巴（Methyldopa）進入中樞神經系統後，會經酵素轉換為α-甲基去甲腎上腺素（α-methylnorepinephrine）。此代謝物可活化中樞α2-腎上腺素受體（α2-adrenergic receptor）。活化後會抑制交感神經衝動傳導。此藥物主要經肝臟代謝，腎臟排泄比例低。故適用於腎功能不全（Renal insufficiency）的高血壓患者。\n\n**選項解析**\n- (A) 氯壓定（Clonidine）為直接的中樞α2-腎上腺素受體（α2-adrenergic receptor）作用劑，不會轉換成α-甲基去甲腎上腺素（α-methylnorepinephrine）。\n- (B) 卡托普利（Captopril）屬於血管收縮素轉化酶抑制劑（ACE inhibitor），主要作用於周邊循環，嚴重腎功能不全時需謹慎使用。\n- (C) 甲基多巴符合題述機轉，且對腎臟功能影響極小，為正確選項。\n- (D) 敏絡地爾（Minoxidil）為直接血管擴張劑（Direct vasodilator），作用機制為開啟鉀離子通道（Potassium channel），與中樞轉換無關。",
@@ -335,13 +318,7 @@
     },
     "77": {
       "text": "**答案：D**\n\n**關鍵觀念**\n組織（Tissue）再生能力取決於細胞（Cell）的更新週期。肝臟（Liver）屬於穩定細胞（Stable cells）。此類細胞平時分裂不活躍。受損後能迅速進入細胞週期進行再生。此特性使器官可恢復原有體積與功能。\n\n**選項解析**\n- (A) 肺（Lung）的肺泡上皮細胞（Alveolar epithelial cells）具一定再生能力。但間質（Interstitium）受損易形成瘢痕（Scar）。整體再生力不及肝臟。\n- (B) 骨骼肌（Skeletal muscle）與心肌（Cardiac muscle）屬永久性細胞（Permanent cells）。此類細胞成熟後幾乎無法分裂。損傷後主要依賴結締組織（Connective tissue）修復。\n- (C) 胰臟（Pancreas）的腺泡細胞（Acinar cells）與島細胞（Islet cells）再生能力有限。慢性損傷多導致纖維化（Fibrosis）與功能喪失。\n- (D) 肝臟的肝細胞（Hepatocytes）具強大再生潛力。成人切除大部分後仍可於數週內恢復原貌。為選項中再生能力最強者。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Islet cells",
-          "correct": "胰島細胞"
-        }
-      ]
+      "level": "checked"
     },
     "78": {
       "text": "**答案：C**\n\n**關鍵觀念**\n唐氏症候群（Down syndrome）為第21號染色體（chromosome 21）三體所致。確診以染色體核型分析（karyotype analysis）為標準。螢光原位雜交法（fluorescence in situ hybridization）可快速偵測染色體數目異常。此技術常用於產前與新生兒篩檢。\n\n**選項解析**\n- (A) 單核苷酸多態性（single nucleotide polymorphism）用於偵測點突變（point mutation）。此法無法偵測染色體數目異常。故不適合診斷唐氏症候群。\n- (B) 約百分之九十五個案為減數分裂不分離（meiotic nondisjunction）所致。此型為自由型三體（free trisomy）。轉位型（translocation）僅佔百分之三至四。故比例與機轉皆錯誤。\n- (C) 螢光原位雜交法利用探針結合目標序列。此法可精確計數第21號染色體拷貝數（copy number）。故為正確診斷工具。\n- (D) 鑲嵌型（mosaicism）源於受精卵有絲分裂不分離（mitotic nondisjunction）。此現象與染色體短臂無關。故機轉錯誤。",
@@ -373,13 +350,7 @@
     },
     "85": {
       "text": "**答案：B**\n\n**關鍵觀念**\n本題描述為再生不良性貧血（Aplastic anemia）。此病特徵為全血球減少（Pancytopenia）與骨髓造血組織減少。骨髓切片會顯示脂肪組織（Adipose tissue）比例顯著上升。多數病例找不到明確誘因，屬於原發性（Idiopathic）再生不良性貧血。\n\n**選項解析**\n- (A) 黴漿菌（Mycoplasma）感染並非此病常見病因。病毒感染如愛潑斯坦巴爾病毒（Epstein-Barr virus）或肝炎病毒（Hepatitis virus）較常相關。\n- (B) 原發性機轉佔所有病例多數。免疫系統異常攻擊造血幹細胞（Hematopoietic stem cells）是主要病理機轉。\n- (C) 此病通常不會出現脾臟腫大（Splenomegaly）。若合併脾腫大應考慮其他血液疾病。\n- (D) 化療藥物確實可能引發此病。但烷化劑（Alkylating agents）或抗代謝劑（Antimetabolites）較常見，紫杉醇（Paclitaxel）並非最常見病因。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Idiopathic",
-          "correct": "特發性"
-        }
-      ]
+      "level": "checked"
     },
     "86": {
       "text": "**答案：D**\n\n**關鍵觀念**\n肺（Lung）的鱗狀細胞癌（Squamous cell carcinoma）屬於非小細胞肺癌（Non-small cell lung cancer）。此腫瘤好發於中央氣道（Central airway）。腫瘤細胞常分泌副腫瘤症候群（Paraneoplastic syndrome）相關分子。其中最具代表性的是副甲狀腺素相關蛋白（Parathyroid hormone-related protein），此蛋白會直接導致高鈣血症（Hypercalcemia）。\n\n**選項解析**\n- (A) 此腫瘤與吸菸（Smoking）高度相關。男性（Male）患者比例高於女性（Female）。\n- (B) 腫瘤多起源於主支氣管（Main bronchus）。病變位置屬於中央型（Central type）。周邊型（Peripheral type）常見於腺癌（Adenocarcinoma）。\n- (C) 表皮生長因子受體（Epidermal growth factor receptor）突變常見於腺癌。鱗狀細胞癌較少出現此突變。\n- (D) 腫瘤細胞會分泌副甲狀腺素相關蛋白。此物質會促進骨骼分解。腎臟（Kidney）的鈣離子（Calcium ion）重吸收也會增加。因此高鈣血症在此組織型別中最為常見。",
@@ -414,12 +385,7 @@
       "level": "terms",
       "terms": [
         {
-          "en": "proximal tubule",
-          "correct": "近端小管"
-        },
-        {
-          "en": "glomerular basement membrane",
-          "correct": "腎絲球基底膜"
+          "en": "lipoid nephrosis"
         }
       ]
     },
@@ -445,13 +411,7 @@
     },
     "99": {
       "text": "**答案：D**\n\n**關鍵觀念**\n庫賈氏症（Creutzfeldt-Jakob disease）屬於普里昂蛋白病（prion disease）。異常普里昂蛋白（prion protein）會誘導正常蛋白質（protein）錯誤摺疊。錯誤摺疊的蛋白質在大腦皮質（cerebral cortex）與基底核（basal ganglia）堆積。此過程導致神經元（neuron）死亡與空泡化（vacuolization）。組織學呈現典型的海綿狀腦病變（spongiform encephalopathy）。\n\n**選項解析**\n- (A) 錯誤。脫髓鞘斑塊（demyelinated plaque）是多發性硬化症（multiple sclerosis）的特徵性病變。\n- (B) 錯誤。環狀出血（ring hemorrhage）常見於腦膿瘍（brain abscess）或腦腫瘤（brain tumor）。\n- (C) 錯誤。T_H17 T細胞（T_H17 T cell）浸潤主要參與自體免疫疾病（autoimmune disease），並非本病機轉。\n- (D) 正確。海綿狀腦病變描述大腦皮質因廣泛空泡化而呈現海綿狀外觀，為本病核心病理特徵。",
-      "level": "conflict",
-      "terms": [
-        {
-          "en": "spongiform encephalopathy",
-          "correct": "海綿狀腦病"
-        }
-      ]
+      "level": "conflict"
     },
     "100": {
       "text": "**答案：B**\n\n**關鍵觀念**\n橋腦（pons）的膠質瘤（glioma）在最新世界衛生組織分類中，已獨立為彌散性中線膠質瘤（diffuse midline glioma）。此類腫瘤的核心特徵是組蛋白（histone）H3.1或H3.3的賴胺酸（lysine）27位點突變為甲硫胺酸（methionine）。該突變會抑制多梳抑制複合體（polycomb repressive complex 2）的甲基化活性。此基因改變使腫瘤具備高度惡性，病理分期直接歸類為第四級。\n\n**選項解析**\n- (A) ATRX基因（ATRX gene）表現缺失常見於星形膠質瘤（astrocytoma），並非腦幹腫瘤的特異性標記。\n- (B) H3.1或H3.3 K27M突變（H3.1 or H3.3 K27M mutation）是彌散性中線膠質瘤的定義性基因改變，符合題幹所述。\n- (C) MGMT啟動子（MGMT promoter）高甲基化（hypermethylation）主要見於膠母細胞瘤（glioblastoma），用於預測替莫唑胺（temozolomide）療效。\n- (D) 1p/19q共缺失（1p/19q co-deletion）是寡突膠質瘤（oligodendroglioma）的診斷必要條件，與腦幹腫瘤無關。",

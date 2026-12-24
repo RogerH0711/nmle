@@ -23,7 +23,12 @@
     },
     "6": {
       "text": "**答案：D**\n\n**關鍵觀念**\n細菌莢膜（capsule）是部分細菌細胞壁（cell wall）外的一層黏液狀保護結構。\n其主要成分多為多醣類（polysaccharide）。\n少數菌種則由聚谷胺酸（polyglutamate）組成。\n此結構能幫助細菌抵抗宿主免疫系統。\n特別是抑制吞噬作用（phagocytosis）。\n莢膜可掩蓋細菌表面抗原。\n此舉能降低巨噬細胞（macrophage）對病原體的識別與攝取效率。\n缺乏莢膜的細菌株通常致病性較弱。\n易被宿主清除。\n此結構屬於細菌重要的毒力因子之一。\n能顯著提升存活率。\n\n**選項解析**\n- (A) 錯誤。胜肽聚醣（peptidoglycan）是細菌細胞壁的主要骨架成分，並非莢膜主要成分。\n- (B) 錯誤。並非所有細菌皆具備莢膜，僅部分致病菌在特定環境下才會形成此結構。\n- (C) 錯誤。革蘭氏染色（Gram stain）反應差異主要取決於細胞壁厚度與結構，非莢膜所致。\n- (D) 正確。莢膜具有抗吞噬功能，能減少巨噬細胞對細菌的攝取，增加致病性。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "polyglutamate"
+        }
+      ]
     },
     "7": {
       "text": "**答案：（A）**\n\n**關鍵觀念**\n肉毒素（Botulinum toxin）是一種強效的神經毒素（neurotoxin）。它主要作用於神經肌肉接合處（neuromuscular junction）。其機轉是抑制乙醯膽鹼（acetylcholine）的釋放。肉毒素會切割 SNARE 蛋白（SNARE proteins）。這阻斷了突觸囊泡融合（vesicle fusion）。Rho-GTPase 分子（Rho-GTPase）失活並非肉毒素的作用目標。此為梭菌其他外毒素（Clostridium exotoxins）的特徵。\n\n**選項解析**\n- (A) 此敘述錯誤。肉毒素主要作用於 SNARE 蛋白，而非使 Rho-GTPase 失去活性。這是梭菌其他外毒素的機制。\n- (B) 此敘述正確。食入受肉毒桿菌（Clostridium botulinum）汙染的罐頭食品會造成食源性肉毒症（foodborne botulism）。\n- (C) 此敘述正確。嬰兒腸道內的芽胞可能發芽產生毒素，造成嬰兒型肉毒症（infant botulism）。\n- (D) 此敘述正確。肉毒素毒性極強，可被視為生化武器，導致吸入性肉毒症（inhalation botulism）。",
@@ -47,7 +52,12 @@
     },
     "12": {
       "text": "**答案：（C）**\n\n**關鍵觀念**\n傳染性蛋白質（Prion）是一種錯誤摺疊的蛋白質分子。它不含核酸（Nucleic acid），因此缺乏抗原決定簇（Antigenic determinant）。宿主免疫系統（Immune system）無法辨識其為異物。故不產生干擾素（Interferon）反應。\n\n**選項解析**\n- (A) 錯誤。因為缺少核酸結構，傳染性蛋白質通常不具有明顯的抗原性。\n- (B) 錯誤。傳染性蛋白質對福馬林（Formalin）及紫外線（Ultraviolet radiation）具有高度抗性。常規滅菌無法去除活性。\n- (C) 正確。由於缺乏核酸成分，傳染性蛋白質無法有效刺激宿主產生干擾素。\n- (D) 錯誤。傳染性蛋白質主要侵犯中樞神經系統（Central nervous system）。造成海綿狀腦病變（Spongiform encephalopathy），而非肺泡細胞（Alveolar cells）病變。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Antigenic determinant"
+        }
+      ]
     },
     "13": {
       "text": "**答案：B**\n\n**關鍵觀念**\n流感病毒（Influenza virus）A 型具有質子通道（proton channel）功能。\n此功能由膜蛋白質（membrane protein, M2）提供。\n當病毒（virus）進入細胞（cell）後，M2 允許質子流入病毒內部。\n酸鹼度改變導致基質蛋白質（matrix protein, M1）與核殼體（nucleocapsid）分離。\n\n**選項解析**\n- (A) 基質蛋白質主要維持病毒結構穩定性。\n它並非質子通道，無法調節內部酸鹼環境。\n- (B) 膜蛋白質是特異性的質子通道。\n它能促進病毒脫殼，使遺傳物質釋放到細胞質（cytoplasm）。\n因此這是正確選項。\n- (C) 核殼體蛋白質（nucleocapsid protein, NP）負責結合病毒核糖核酸（RNA）。\n它參與形成核殼體結構，不具備通道功能。\n- (D) RNA 聚合酶（polymerase, PA）屬於複製酵素（enzyme）。\n它負責病毒基因組（genome）的轉錄與複製過程。",
@@ -115,7 +125,12 @@
     },
     "29": {
       "text": "**答案：B**\n\n**關鍵觀念**\n海獸胃線蟲（Anisakis spp.）是人畜共通寄生蟲。\n人類屬於非正常宿主，幼蟲無法在體內發育成熟產卵。\n診斷主要依靠內視鏡（Endoscopy）或影像檢查，糞便檢查無助於確認。\n成蟲通常寄生於海洋哺乳動物（Marine mammals）的胃中。\n\n**選項解析**\n- (A) 正確。該寄生蟲生活史需經過橈腳類（Copepoda）與魚類兩種中間宿主發育。人類為非正常宿主，直接吞食含幼蟲之魚類即感染。\n- (B) 錯誤。人體感染後幼蟲多停留於胃腸道壁，不會成熟為成蟲產卵。因此糞便內查不到蟲卵，無法藉此確認感染。需靠內視鏡取出蟲體確診。\n- (C) 正確。人類通常因食用未煮熟之海水魚生魚片而吞入感染性第三期幼蟲（L3 larva）。此為主要傳染途徑。\n- (D) 正確。寄生蟲侵入胃腸黏膜會引起急性發炎反應，導致腹痛、噁心或嘔吐症狀。此症候群稱為異嗜性胃炎（Anisakiasis）。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Anisakiasis"
+        }
+      ]
     },
     "30": {
       "text": "**答案：A**\n\n**關鍵觀念**\n班氏絲蟲（Wuchereria bancrofti）的生活週期需要中間宿主。病媒蚊（vector mosquito）吸血時注入的是第三期幼蟲，而非微絲蟲（microfilaria）。成蟲寄生於淋巴系統，導致淋巴管（lymphatic vessel）阻塞與乳糜尿（chyluria）。\n\n**選項解析**\n- (A) 錯誤。病媒蚊吸血時，將第三期幼蟲注入人體皮膚。微絲蟲需先在蚊子體內發育為感染性幼蟲。\n- (B) 正確。幼蟲進入人體後，移行至淋巴管並發育為成蟲。成蟲阻塞淋巴回流造成象皮腫（elephantiasis）。\n- (C) 正確。微絲蟲具有夜間週期性，夜間在末梢血液（peripheral blood）中數量最多。這有助於診斷抽血時間。\n- (D) 正確。淋巴管阻塞時可發生乳糜尿，尿液中可能發現微絲蟲。",
@@ -223,7 +238,12 @@
     },
     "56": {
       "text": "**答案：（A）**\n\n**關鍵觀念**\n治療血鈣過高（hypercalcemia）需先補充生理食鹽水（normal saline）擴張血容。\n接著使用袢利尿劑（loop diuretic）促進鈣離子（calcium ion）從尿液排出。\n呋塞米（furosemide）作用於腎臟（kidney）髓袢昇支粗段（thick ascending limb）。\n它抑制鈉鉀氯共轉運蛋白（Na-K-2Cl cotransporter）功能。\n此機轉減少管腔內正電位，降低旁細胞（paracellular）再吸收。\n\n**選項解析**\n- (A) 呋塞米為袢利尿劑，可顯著增加尿鈣排泄。合併生理食鹽水注射效果最佳，故選此項。\n- (B) 噻嗪類利尿劑（thiazide diuretic）如氫氯噻嗪（hydrochlorothiazide），會減少尿鈣排泄。使用後可能加重血鈣過高症狀，故不選。\n- (C) 阿米洛利（amiloride）為保鉀利尿劑（potassium-sparing diuretic）。其對鈣離子影響較小，非治療嚴重血鈣過高首選藥物。\n- (D) 康尼伐坦（conivaptan）為 V2 受體拮抗劑（V2 receptor antagonist）。主要用於治療低血鈉症（hyponatremia），與鈣離子代謝無直接關聯，故不選。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "thick ascending limb"
+        }
+      ]
     },
     "57": {
       "text": "**答案：D**\n\n**關鍵觀念**\n某些抗心律不整藥物會引發藥物誘發性類紅斑性狼瘡（drug-induced lupus erythematosus）。普魯卡因胺（procainamide）是發生此副作用風險最高的藥物之一。其機轉與慢乙醯化代謝型（slow acetylator）族群有關，導致代謝產物累積引發免疫反應。N-乙醯轉移酵素 (N-acetyltransferase) 活性低者風險更高。\n\n**選項解析**\n- (A) 索他洛爾（sotalol）為兼具β-阻斷劑 (beta-blocker) 作用的第三類 (Class III) 抗心律不整藥。其主要副作用為心跳過緩或 QT 間期延長 (QT interval)，而非類紅斑性狼瘡症狀。\n- (B) 雙異丙吡胺（disopyramide）屬於 IA 類 (Class IA) 抗心律不整藥。其常見副作用為抗膽鹼能作用，如口乾、尿滯留，引發類紅斑性狼瘡機率極低。\n- (C) 胺碘酮（amiodarone）是第三類 抗心律不整藥。其主要臨床副作用包含甲狀腺功能異常或肺纖維化 (pulmonary fibrosis)，很少引起類紅斑性狼瘡症狀。\n- (D) 普魯卡因胺為 IA 類 抗心律不整藥。長期使用易引發藥物誘發性類紅斑性狼瘡，是此題正確選項。",
@@ -243,7 +263,12 @@
     },
     "61": {
       "text": "**答案：（D）**\n\n**關鍵觀念**\n青黴素類藥物（Penicillins）依抗菌範圍可分為不同類別。\n抗綠膿桿菌青黴素類（Antipseudomonal penicillins）包含羧基青黴素（Carboxypenicillins）與脲基青黴素（Ureidopenicillins）。\n此類藥物對綠膿桿菌（Pseudomonas aeruginosa）具活性，常與氨基糖苷類抗生素（Aminoglycosides）併用產生協同作用。\n此組合可增強殺滅細菌效果，用於嚴重綠膿桿菌感染之治療。\n\n**選項解析**\n- (A) 阿莫西林（Amoxicillin）屬於胺基青黴素類（Aminopenicillins），主要針對腸桿菌科（Enterobacteriaceae），無抗綠膿桿菌活性。\n- (B) 雙氯西林（Dicloxacillin）為耐青黴素酶青黴素（Penicillinase-resistant penicillins），主要用於抗金黃色葡萄球菌（Staphylococcus aureus）。\n- (C) 萘夫西林（Nafcillin）亦屬耐青黴素酶青黴素，對綠膿桿菌無效，不作為此類感染用藥。\n- (D) 羧苄西林（Ticarcillin）屬於羧基青黴素，具抗綠膿桿菌活性，符合題目描述之藥物分類。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Ticarcillin"
+        }
+      ]
     },
     "62": {
       "text": "**答案：A**\n\n**關鍵觀念**\n頭孢曲松（ceftriaxone）屬於第三代頭孢菌素（cephalosporins）。此藥對淋病球菌（Neisseria gonorrhoeae）具有高度抗菌活性。其排泄途徑主要為膽汁（bile）。因此腎衰竭（renal failure）時通常不需調整劑量（dose）。\n\n**選項解析**\n- (A) 正確。美國疾病管制中心建議頭孢曲松為淋病感染的首選用藥。\n- (B) 錯誤。頭孢曲松屬於第三代頭孢菌素，而非第四代頭孢菌素。\n- (C) 錯誤。克拉維酸（clavulanate）常與阿莫西林（amoxicillin）併用以抑制β-內醯胺酶（beta-lactamase）。頭孢曲松本身對酵素（enzyme）穩定。不需此組合。\n- (D) 錯誤。此藥經膽道（biliary tract）及腎臟（kidney）雙重排泄。因此單純腎衰竭病人通常無需降低劑量。",
@@ -299,7 +324,15 @@
     },
     "75": {
       "text": "**答案：（D）**\n\n**關鍵觀念**\n本題考的是重金屬與放射性離子 (radioactive ion) 的解毒劑選擇。普魯士藍 (prussian blue) 是一種離子交換樹脂 (ion exchange resin)。它能在腸道內結合銫離子 (cesium ion) 或鉈離子 (thallium ion)。此機制可阻斷腸肝循環 (enterohepatic circulation)，促進排泄。\n\n**選項解析**\n- (A) EDTA：乙二胺四乙酸鈣 (calcium disodium edetate) 主要用於鉛中毒 (lead poisoning)。它不適用於銫或鉈的治療。結合特性不同。\n- (B) unithiol：二巰基丙磺酸鈉 (sodium dimercaptosuccinate) 可用於砷 (arsenic) 或汞 (mercury) 中毒。對放射性銫無效。非首選解毒劑。\n- (C) deferasirox：去鐵酮 (deferasirox) 是一種鐵螯合劑 (iron chelator)。用於治療鐵過載症候群，非重金屬解毒藥物。\n- (D) prussian blue：普魯士藍 口服後不吸收。它選擇性結合腸道內的銫與鉈離子。因此是放射性銫 (radioactive cesium) 污染或鉈鹽 (thallium salts) 中毒的特效解毒劑。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "sodium dimercaptosuccinate"
+        },
+        {
+          "en": "deferasirox"
+        }
+      ]
     },
     "76": {
       "text": "**答案：（B）**\n\n**關鍵觀念**\n臨床症狀發燒與咳嗽提示肺部存在急性感染。\n病理上，大量中性球（neutrophil）浸潤代表急性化膿性發炎反應。\n圓形病灶內含黏稠液體，符合膿瘍（abscess）的影像特徵。\n74 歲長者免疫力較差。\n易發生細菌感染形成膿瘍。\n其內容物包含液化壞死的細胞殘骸與黏稠的膿液（pus）。\n\n**選項解析**\n- (A) 肥厚性瘢痕（hypertrophic scar）是傷口癒合後的纖維增生，不會有急性發炎細胞浸潤。\n- (B) 此病灶含大量中性球與壞死細胞，符合膿瘍的病理定義。\n- (C) 血腫（hematoma）是血管破裂後血液積聚，主要成分為紅血球而非中性球。\n- (D) 結核病（tuberculosis）典型表現為乾酪樣壞死與肉芽腫，非急性化膿性變化。",
@@ -323,7 +356,12 @@
     },
     "81": {
       "text": "**答案：（C）**\n\n**關鍵觀念**\n剛果紅（Congo red）染色在偏光顯微鏡（polarized microscope）下呈現蘋果綠雙折射，是澱粉樣物質（amyloid）的特徵。\n老年男性出現孤立性心臟衰竭（heart failure），且無惡性或發炎病史，最可能是野生型轉甲蛋白（transthyretin）堆積。\n這稱為老年人全身性澱粉樣變性（senile systemic amyloidosis）。\n此病變主要影響心肌細胞（cardiomyocyte），導致心臟功能逐漸退化。\n\n**選項解析**\n- (A) 免疫球蛋白（immunoglobulin）會形成 AL 型澱粉樣變性，常與多發性骨髓瘤（multiple myeloma）相關。\n- (B) β2-微球蛋白（β2-microglobulin）常見於長期洗腎患者的透析相關澱粉樣變性，但病人無腎臟疾病。\n- (C) 轉甲蛋白是老年人心臟澱粉樣變性的主要成因，符合患者年齡與臨床表現。\n- (D) 降鈣素（calcitonin）堆積見於甲狀腺髓質癌（medullary thyroid carcinoma），但病人無惡性腫瘤病史。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "transthyretin"
+        }
+      ]
     },
     "82": {
       "text": "**答案：C**\n\n**關鍵觀念**\n本題考查微血管病變性溶血（microangiopathic hemolytic anemia）的共同特徵。此類疾病會因小血管內血栓（thrombus）形成。紅血球（red blood cell）通過時受機械性剪切力破壞。臨床表現包含溶血性貧血（hemolytic anemia）、血小板低下（thrombocytopenia）及血液抹片出現碎裂紅血球（schistocytes）。\n\n**選項解析**\n- (A) 此組合漏掉瀰漫性血管內凝血，且包含巨大血管瘤，但邏輯不全面。\n- (B) 此組合排除巨大血管瘤，但該症候群確實可引發消耗性凝血異常。\n- (C) 栓塞性血小板低下紫斑（thrombotic thrombocytopenic purpura）會造成微血栓與紅血球碎裂。巨大的血管瘤（hemangioma）若伴隨卡薩巴氏美瑞現象（Kasabach-Merritt phenomenon），亦會出現類似機轉。瀰漫性血管內凝血（disseminated intravascular coagulation）則因全身凝血活化導致相同結果。三者皆符合題目描述，且均涉及微血管病變性溶血之範疇。\n- (D) 免疫性血小板低下紫斑（immune thrombocytopenic purpura）僅造成血小板破壞，不會引發溶血或碎裂紅血球。",
@@ -339,7 +377,12 @@
     },
     "85": {
       "text": "**答案：A**\n\n**關鍵觀念**\n本題考的是免疫性血小板減少性紫斑症（Immune Thrombocytopenic Purpura, ITP）的病理機轉。\n兒童在病毒感染後常發生自體免疫反應，產生針對血小板（platelet）的抗體（antibody）。\n這些抗體標記血小板，使其被脾臟巨噬細胞（macrophage）吞噬破壞，導致血小板數量顯著下降。\n類固醇（steroids）治療可抑制免疫反應，因此症狀會隨之緩和。\n此病為自限性。多數兒童在數週內可自然恢復。\n\n**選項解析**\n- (A) 抗血小板抗體（anti-platelet antibodies）：正確。此為 ITP 的主要成因，自體抗體結合血小板表面抗原（antigen），引發破壞。\n- (B) 骨髓造血不良（bone marrow failure）：錯誤。若為造血功能障礙，紅血球（red blood cell）與白血球（white blood cell）計數通常也會異常，但本例僅血小板降低。\n- (C) 醣蛋白 IIb-IIIa 功能不全（glycoprotein IIb-IIIa dysfunction）：錯誤。此為先天性疾病格蘭茲曼氏血栓形成不良症（Glanzmann thrombasthenia），血小板計數通常正常，且無感染後發病特徵。\n- (D) vWF 金屬酵素缺乏（vWF metalloprotease deficiency）：錯誤。此為血栓性血小板減少性紫斑症（TTP），常伴隨微血管溶血性貧血（hemolytic anemia）。本例紅血球指數正常。故可排除此診斷。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Glanzmann thrombasthenia"
+        }
+      ]
     },
     "86": {
       "text": "**答案：B**\n\n**關鍵觀念**\n突觸小泡蛋白（Synaptophysin）與嗜鉻粒蛋白（Chromogranin）是神經內分泌細胞（neuroendocrine cells）的特異性標記物。腫瘤細胞表現這些抗原時，代表具有神經外胚層（neural ectoderm）分化特徵。嗅母神經胚細胞癌起源於鼻腔頂部的嗅覺感受器（olfactory receptor）神經元（neuron），因此常表現這些神經內分泌抗原。\n\n**選項解析**\n- (A) 鼻咽上皮細胞癌（nasopharyngeal carcinoma）屬於上皮性腫瘤，主要表現角蛋白（Keratin），而非神經內分泌標記。\n- (B) 嗅母神經胚細胞癌（olfactory neuroblastoma）起源於鼻腔頂部的嗅覺感受器神經元，具有神經內分泌特性。此為惡性腫瘤，好發於鼻腔上部。\n- (C) 喉頭上皮細胞癌多為鱗狀上皮來源，免疫染色以角蛋白陽性為主，缺乏神經內分泌標記。\n- (D) NUT 中線癌（NUT midline carcinoma）特徵為 NUT 基因（NUT gene）重排，屬於極少數的惡性腫瘤，非典型神經內分泌表現。",
@@ -387,7 +430,12 @@
     },
     "98": {
       "text": "**答案：（C）**\n\n**關鍵觀念**\n狂犬病（Rabies）是由狂犬病毒（Rabies virus）感染中樞神經系統（Central Nervous System）所致的致命性腦脊髓炎（Encephalomyelitis）。\n病理切片檢查時，最可靠的診斷依據是發現神經元（Neuron）細胞質內的嗜酸性包涵體（Eosinophilic inclusion body）。\n此特徵性構造被命名為奈格里小體（Negri body），代表病毒在細胞內複製聚集。\n\n**選項解析**\n- (A) 路易氏體（Lewy body）常見於帕金森氏症（Parkinson's disease）患者黑質（Substantia nigra）的神經元內。\n- (B) 庫魯斑塊（Kuru plaque）是朊病毒病（Prion disease）的一種病理表現，主要見於庫魯病（Kuru）的腦組織切片中。\n- (C) 奈格里小體是狂犬病毒感染後形成的嗜酸性包涵體，好發於海馬迴（Hippocampus）或小腦皮質（Cerebellar cortex）。\n- (D) 應力顆粒（Stress granules）是細胞在氧化壓力下形成的核糖核蛋白複合物（Ribonucleoprotein complex），缺乏疾病特異性。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Prion disease"
+        }
+      ]
     },
     "99": {
       "text": "**答案：C**\n\n**關鍵觀念**\n類肉瘤病（sarcoidosis）是一種原因不明的全身性非乾酪樣化肉芽腫性疾病。\n眼部是該疾病常見的受累器官，其中葡萄膜炎（uveitis）為主要臨床表現之一。\n此炎症反應特徵為肉芽腫（granuloma）形成，因此稱為肉芽腫性葡萄膜炎。\n其機轉涉及免疫細胞（immune cells）聚集，導致組織結構破壞與功能障礙。\n\n**選項解析**\n- (A) 惡性黑色素瘤（malignant melanoma）主要為色素細胞（melanocyte）惡性腫瘤，通常不引發肉芽腫性發炎反應。\n- (B) 惡性淋巴瘤（malignant lymphoma）為淋巴球（lymphocyte）惡性增生，雖可侵犯眼部但非典型肉芽腫性病變模式。\n- (C) 類肉瘤病常伴隨全身多器官肉芽腫形成，葡萄膜炎是其常見且重要的併發症。\n- (D) 紅斑性狼瘡（lupus erythematosus）屬自體免疫血管炎（vasculitis），眼部病變多為視網膜血管阻塞而非肉芽腫。",

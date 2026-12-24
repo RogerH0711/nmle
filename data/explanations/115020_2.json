@@ -3,13 +3,7 @@
   "questions": {
     "1": {
       "text": "**答案：C**\n\n**關鍵觀念**\n胺基醣苷類（aminoglycosides）抗生素主要結合細菌（bacteria）核糖體小亞基（30S subunit）。此結合會干擾轉譯起始複合物（translation initiation complex）形成。藥物進入細菌細胞依賴需氧主動運輸機轉（oxygen-dependent active transport）。因此該類藥物對厭氧菌（anaerobes）無效。\n\n**選項解析**\n- (A) 敘述正確。此類藥物結合核糖體後會抑制蛋白質生合成（protein synthesis）。其作用機制具殺菌性（bactericidal）。\n- (B) 敘述正確。細菌可透過改變外膜孔蛋白（porins）來減少藥物進入。此為常見抗藥性（antibiotic resistance）機轉之一。\n- (C) 敘述錯誤。胺基醣苷類需依賴氧氣驅動的主動運輸才能穿過細胞膜（cell membrane）。厭氧菌缺乏此運輸系統。故厭氧菌對此類藥物具天然抗性（intrinsic resistance）。\n- (D) 敘述正確。卡納黴素（kanamycin）與阿米卡星（amikacin）皆屬此類藥物。臨床上常用於治療革蘭氏陰性桿菌（Gram-negative bacilli）感染。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "protein synthesis",
-          "correct": "蛋白質合成"
-        }
-      ]
+      "level": "checked"
     },
     "2": {
       "text": "**答案：B**\n\n**關鍵觀念**\n磺胺類藥物（sulfonamides）為對胺基苯甲酸（para-aminobenzoic acid）之結構類似物。此藥物會競爭性抑制細菌（bacteria）之二氫蝶酸合酶（dihydropteroate synthase）。該酵素（enzymes）負責催化葉酸（folic acid）合成路徑。哺乳類動物細胞（mammalian cells）缺乏此合成路徑。人類必須由飲食直接攝取葉酸。因此藥物僅對微生物（microorganisms）具選擇性毒性。\n\n**選項解析**\n- (A) 錯誤。哺乳類動物細胞根本無葉酸合成酵素。並非親合力低。\n- (B) 正確。哺乳類動物細胞無法自行合成葉酸。故不受藥物抑制。\n- (C) 錯誤。細胞無法合成替代衍生物。仍需依賴外源性葉酸。\n- (D) 錯誤。葉酸為核酸（nucleic acids）與胺基酸（amino acids）合成之必需輔酶（coenzymes）。哺乳類動物細胞高度依賴。",
@@ -33,13 +27,7 @@
     },
     "7": {
       "text": "**答案：C**\n\n**關鍵觀念**\n單核細胞增生性李斯特菌（Listeria monocytogenes）為兼性細胞內寄生菌（facultative intracellular pathogen）。該菌具備穿透胎盤（placenta）屏障的能力。細菌可進入羊膜腔（amniotic cavity）。孕婦（pregnant women）因妊娠（pregnancy）期間細胞免疫（cellular immunity）相對受抑，感染後易出現類流感症狀（flu-like symptoms）。此菌最常引發流產（miscarriage）或新生兒敗血症（neonatal sepsis）。\n\n**選項解析**\n- (A) 化膿性鏈球菌（Streptococcus pyogenes）主要引起咽喉炎（pharyngitis）或丹毒（erysipelas）。該菌缺乏穿透胎盤的機轉。孕婦感染後通常僅造成局部症狀。\n- (B) 紅斑丹毒絲菌（Erysipelothrix rhusiopathiae）多見於屠宰業者的職業性皮膚感染（occupational skin infection）。此菌不會造成垂直傳播（vertical transmission）。臨床極少見嚴重全身性併發症。\n- (C) 單核細胞增生性李斯特菌可經消化道（gastrointestinal tract）入侵。該菌能跨越胎盤感染胎兒（fetus）。此為正確選項。\n- (D) 流行性嗜血桿菌（Haemophilus influenzae）主要導致兒童（children）呼吸道感染（respiratory tract infection）或腦膜炎（meningitis）。該菌非孕婦常見致病原（pathogen）。疫苗接種已大幅降低其盛行率。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "pharyngitis",
-          "correct": "咽炎"
-        }
-      ]
+      "level": "checked"
     },
     "8": {
       "text": "**答案：D**\n\n**關鍵觀念**\n抗病毒藥物（Antiviral drugs）主要干擾病毒複製週期。臨床常採聯合用藥以延緩抗藥性。藥物設計需針對特定病毒酵素。\n\n**選項解析**\n- (A) 高效抗反轉錄病毒療法（Highly Active Antiretroviral Therapy, HAART）需聯合多種藥物。單一用藥會加速抗藥性病毒株（Drug-resistant viral strains）出現。\n- (B) C 型肝炎病毒（Hepatitis C virus, HCV）現行治療使用直接作用抗病毒藥物（Direct-Acting Antivirals, DAAs）。其成分包含蛋白酶抑制劑（Protease Inhibitor, PI）與非結構蛋白抑制劑（Non-structural protein inhibitors）。並非全針對 RNA 聚合酶（RNA polymerase）。\n- (C) 抗病毒藥物具廣效性。阿昔洛韋（Acyclovir）即可治療多種皰疹病毒（Herpesviruses）。\n- (D) Zidovudine（Retrovir）為核苷類反轉錄酶抑制劑（Nucleoside Reverse Transcriptase Inhibitor, NRTI）。此藥可競爭性抑制反轉錄酶（Reverse transcriptase）。確實用於人類免疫缺乏病毒（Human Immunodeficiency Virus, HIV）治療。",
@@ -51,27 +39,24 @@
     },
     "10": {
       "text": "**答案：C**\n\n**關鍵觀念**\n念珠菌（Candida）多數物種會形成假菌絲（pseudohyphae）與真菌絲（hyphae）。光滑念珠菌（Candida glabrata）為例外。該菌種僅以單細胞型式（yeast form）存在。它缺乏形成菌絲的基因調控機制。此形態特徵可用於實驗室初步鑑別。\n\n**選項解析**\n- (A) 克柔氏念珠菌（Candida krusei）會產生假菌絲與真菌絲。\n- (B) 熱帶念珠菌（Candida tropicalis）同樣會形成假菌絲與真菌絲。\n- (C) 光滑念珠菌僅維持單細胞型式。它不產生假菌絲或真菌絲。此為正確答案。\n- (D) 副念珠菌（Candida parapsilosis）在適當培養條件下會發育出假菌絲與真菌絲。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Candida parapsilosis",
-          "correct": "近平滑念珠菌"
-        }
-      ]
+      "level": "checked"
     },
     "11": {
       "text": "**答案：D**\n\n**關鍵觀念**\n塔拉菌病（Talaromycosis）由塔拉青黴菌（Talaromyces marneffei）引起。該病原菌在攝氏三十七度環境下會轉化為酵母型態。其細胞分裂方式為二分裂（binary fission）。此機制不同於一般真菌的出芽生殖。因此可在巨噬細胞（macrophages）內觀察到具中央橫隔的裂殖酵母（fission yeasts）。此形態特徵為臨床上鑑別診斷的關鍵依據。\n\n**選項解析**\n- (A) 暗色絲菌病（Emergomycosis）的病原菌在組織中多呈雪茄型酵母。該菌不會出現裂殖現象。\n- (B) 球孢子菌病（Coccidioidomycosis）在組織內會形成大型孢子囊（spherules）。囊內含有內孢子，並非酵母型態。\n- (C) 組織胞漿菌病（Histoplasmosis）的病原菌寄生於巨噬細胞內。該菌以出芽方式繁殖，屬於出芽酵母。\n- (D) 塔拉菌病的病原菌在吞噬細胞（phagocytes）內進行二分裂。該菌呈現典型的裂殖酵母形態。此為本題正確答案。",
-      "level": "checked"
-    },
-    "12": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n規律間隔重複短迴文序列簇／CRISPR 相關蛋白系統（clustered regularly interspaced short palindromic repeats/CRISPR associated proteins）是細菌（bacteria）的適應性免疫機制。該系統會截取噬菌體（bacteriophage）或外源質體（plasmid）的核酸（nucleic acid）片段。這些片段會整合至細菌染色體（chromosome）的特定位點。當相同外源核酸再次入侵時，細胞會轉錄出導引RNA（guide RNA）。導引RNA會引導CRISPR 相關蛋白（Cas proteins）進行精準切割。此機制能有效阻斷外源基因（gene）的嵌合作用（integration）。\n\n**選項解析**\n- (A) SOS 反應（SOS response）是去氧核糖核酸（deoxyribonucleic acid）嚴重損傷時的緊急修復途徑。它主要啟動易誤修復（error-prone repair）機制。此反應會增加突變（mutation）率，並無抗噬菌體功能。\n- (B) 此系統具備外源核酸識別與切割能力。它能提供序列特異性的保護作用。為細菌防禦外源遺傳物質入侵的主要機制。\n- (C) 易誤修復屬於SOS反應的一部分。它使用低保真度去氧核糖核酸聚合酶（DNA polymerase）填補缺口。此過程會導致基因突變（gene mutation），無法防禦外源去氧核糖核酸。\n- (D) 裁除式修復（excision repair）主要處理紫外線引起的嘧啶二聚體（pyrimidine dimer）或鹼基損傷。它屬於常規去氧核糖核酸修復途徑，不具免疫記憶（immune memory）功能。",
       "level": "terms",
       "terms": [
         {
-          "en": "deoxyribonucleic acid",
-          "correct": "去氧核醣核酸"
+          "en": "Emergomycosis"
+        },
+        {
+          "en": "spherules",
+          "correct": "球形體"
         }
       ]
+    },
+    "12": {
+      "text": "**答案：B**\n\n**關鍵觀念**\n規律間隔重複短迴文序列簇／CRISPR 相關蛋白系統（clustered regularly interspaced short palindromic repeats/CRISPR associated proteins）是細菌（bacteria）的適應性免疫機制。該系統會截取噬菌體（bacteriophage）或外源質體（plasmid）的核酸（nucleic acid）片段。這些片段會整合至細菌染色體（chromosome）的特定位點。當相同外源核酸再次入侵時，細胞會轉錄出導引RNA（guide RNA）。導引RNA會引導CRISPR 相關蛋白（Cas proteins）進行精準切割。此機制能有效阻斷外源基因（gene）的嵌合作用（integration）。\n\n**選項解析**\n- (A) SOS 反應（SOS response）是去氧核糖核酸（deoxyribonucleic acid）嚴重損傷時的緊急修復途徑。它主要啟動易誤修復（error-prone repair）機制。此反應會增加突變（mutation）率，並無抗噬菌體功能。\n- (B) 此系統具備外源核酸識別與切割能力。它能提供序列特異性的保護作用。為細菌防禦外源遺傳物質入侵的主要機制。\n- (C) 易誤修復屬於SOS反應的一部分。它使用低保真度去氧核糖核酸聚合酶（DNA polymerase）填補缺口。此過程會導致基因突變（gene mutation），無法防禦外源去氧核糖核酸。\n- (D) 裁除式修復（excision repair）主要處理紫外線引起的嘧啶二聚體（pyrimidine dimer）或鹼基損傷。它屬於常規去氧核糖核酸修復途徑，不具免疫記憶（immune memory）功能。",
+      "level": "checked"
     },
     "13": {
       "text": "**答案：B**\n\n**關鍵觀念**\n霍亂毒素（cholera toxin）屬於AB型外毒素（AB exotoxin）。其B次單位會結合腸道上皮細胞（intestinal epithelial cell）表面的GM1神經節苷脂（GM1 ganglioside）。A次單位進入細胞後會活化鳥苷酸結合蛋白（G protein）。此過程會使Gs亞基（Gs subunit）發生ADP核糖基化（ADP-ribosylation）。結果會持續活化腺苷酸環化酶（adenylate cyclase）。細胞內環磷酸腺苷（cyclic AMP）濃度因此上升。最終導致氯離子（chloride ion）與水分（water）大量分泌至腸腔（intestinal lumen）。\n\n**選項解析**\n- (A) 白喉毒素（diphtheria toxin）的作用機轉不同。它會使真核細胞延伸因子二（eukaryotic elongation factor 2）發生ADP核糖基化。此作用會抑制蛋白質合成（protein synthesis）。\n- (B) 大腸桿菌（Escherichia coli）的第一型熱不穩定毒素（LT-Ⅰ）機轉與霍亂毒素高度相似。它同樣會活化Gs亞基並提升環磷酸腺苷濃度。兩者皆屬於腸毒素（enterotoxin）。\n- (C) 副溶血弧菌（Vibrio parahaemolyticus）的溶血素（hemolysin）屬於穿孔毒素（pore-forming toxin）。它會在細胞膜（cell membrane）上形成孔洞。此作用與酵素活化無關。\n- (D) 痢疾志賀氏桿菌（Shigella dysenteriae）的侵入素（invasin）主要協助細菌穿入宿主細胞（host cell）。它不具備ADP核糖基轉移酶（ADP-ribosyltransferase）活性。",
@@ -99,7 +84,13 @@
     },
     "19": {
       "text": "**答案：B**\n\n**關鍵觀念**\n痛風（gout）發炎由尿酸結晶（urate crystals）觸發。結晶進入巨噬細胞（macrophage）後活化NLRP3發炎小體（NLRP3 inflammasome）。此複合體活化半胱天冬酶一（caspase-1）。酵素切割前驅型白介素一β（pro-IL-1β）使其成熟。成熟細胞因子（cytokine）釋放引發關節（joint）發炎。\n\n**選項解析**\n- (A) NLRP1主要識別細菌毒素（bacterial toxins），不感應結晶。\n- (B) NLRP3能感知尿酸結晶與離子變化，為正確答案。\n- (C) MDA5主要識別病毒RNA（viral RNA），參與抗病毒反應。\n- (D) cGAS主要識別細胞質雙股DNA（dsDNA），啟動干擾素（interferon）途徑。",
-      "level": "conflict"
+      "level": "conflict",
+      "terms": [
+        {
+          "en": "cytokine",
+          "correct": "細胞激素"
+        }
+      ]
     },
     "20": {
       "text": "**答案：A**\n\n**關鍵觀念**\n主要組織相容性複合體（Major Histocompatibility Complex, MHC）具有高度多型性（Polymorphism）。此特性使不同個體能結合並呈獻不同胜肽（Peptide）片段。族群內抗原呈獻（Antigen presentation）的差異性可擴大免疫辨識範圍。單一病毒（Virus）突變難以逃脫整體族群的免疫監控。\n\n**選項解析**\n- (A) 正確。MHC 多型性增加可被呈獻的抗原種類。此機制有利於抑制病毒在族群中傳播。\n- (B) 錯誤。MHC 呈獻取決於基因型與胜肽結合槽特性。並非固定呈獻最易記憶的主要表位（Epitope）。\n- (C) 錯誤。抗病毒免疫力會隨年齡增長而衰退。MHC 多型性無法消除年齡相關的免疫差異。\n- (D) 錯誤。T 細胞（T cell）毒殺作用與自體免疫反應（Autoimmune response）的調節無關。此功能主要依賴調節性 T 細胞（Regulatory T cell）與共刺激訊號（Costimulatory signal）。",
@@ -119,17 +110,16 @@
     },
     "24": {
       "text": "**答案：B**\n\n**關鍵觀念**\n呼吸道剛被病毒感染時，宿主細胞會透過模式識別受器（Pattern recognition receptors）偵測病毒核酸。細胞隨即啟動干擾素刺激因子（Interferon regulatory factors）路徑。這會誘導第一型干擾素（Type I interferon）與趨化因子（Chemokines）快速分泌。第二型干擾素（Type II interferon）需依賴活化T細胞（Activated T cells）產生，屬於晚期反應。\n\n**選項解析**\n- (A) 第一型干擾素是抗病毒初期核心分子。感染細胞會立即大量合成。\n- (B) 第二型干擾素又稱干擾素γ（Interferon gamma）。它需依賴抗原特異性T細胞（Antigen-specific T cells）活化。呼吸道剛感染時尚未產生。\n- (C) CCL2（Chemokine ligand 2）是單核球趨化因子（Monocyte chemoattractant protein 1）。病毒感染初期即可誘導分泌。它能招募單核球（Monocytes）至感染部位。\n- (D) IL-18（Interleukin 18）屬於促炎性細胞激素（Proinflammatory cytokines）。它可由巨噬細胞（Macrophages）在感染早期釋放。它能促進自然殺手細胞（Natural killer cells）活性。",
-      "level": "checked"
-    },
-    "25": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n肺炎鏈球菌（Streptococcus pneumoniae）屬於胞外菌（extracellular bacteria）。其莢膜多醣（capsular polysaccharide）可阻礙補體系統（complement system）活化。此機制能抑制吞噬作用（phagocytosis）。細菌因此得以存活。\n\n**選項解析**\n- (A) 錯誤。肺炎鏈球菌為革蘭氏陽性菌（Gram-positive bacteria）。該菌不具備脂多醣（lipopolysaccharide）。\n- (B) 錯誤。該菌無法形成孢子（spores）。孢子主要見於梭狀桿菌屬（Clostridium）或芽孢桿菌屬（Bacillus）。\n- (C) 錯誤。減少基因表達（gene expression）並非免疫逃避機制。細菌仍需維持基本代謝。\n- (D) 正確。莢膜多醣具親水性。此結構可干擾補體活化反應（complement activation）。吞噬細胞（phagocytes）因而無法清除細菌。",
       "level": "terms",
       "terms": [
         {
-          "en": "gene expression",
-          "correct": "基因表現"
+          "en": "Interferon regulatory factors"
         }
       ]
+    },
+    "25": {
+      "text": "**答案：D**\n\n**關鍵觀念**\n肺炎鏈球菌（Streptococcus pneumoniae）屬於胞外菌（extracellular bacteria）。其莢膜多醣（capsular polysaccharide）可阻礙補體系統（complement system）活化。此機制能抑制吞噬作用（phagocytosis）。細菌因此得以存活。\n\n**選項解析**\n- (A) 錯誤。肺炎鏈球菌為革蘭氏陽性菌（Gram-positive bacteria）。該菌不具備脂多醣（lipopolysaccharide）。\n- (B) 錯誤。該菌無法形成孢子（spores）。孢子主要見於梭狀桿菌屬（Clostridium）或芽孢桿菌屬（Bacillus）。\n- (C) 錯誤。減少基因表達（gene expression）並非免疫逃避機制。細菌仍需維持基本代謝。\n- (D) 正確。莢膜多醣具親水性。此結構可干擾補體活化反應（complement activation）。吞噬細胞（phagocytes）因而無法清除細菌。",
+      "level": "checked"
     },
     "26": {
       "text": "**答案：D**\n\n**關鍵觀念**\n免疫檢查點抑制劑（immune checkpoint inhibitor）主要用於實體腫瘤治療。其作用機轉為解除T細胞（T cell）的抑制訊號。此類藥物對血液腫瘤的療效普遍有限。急性淋巴細胞白血病（acute lymphocytic leukemia）的標準治療仍以化學治療與嵌合型抗原受體T細胞（chimeric antigen receptor T cell）療法為主。\n\n**選項解析**\n- (A) 正確。該藥物在黑色素瘤（melanoma）等實體腫瘤展現顯著療效，已改變臨床治療指引。\n- (B) 正確。Pembrolizumab（pembrolizumab）與Nivolumab（nivolumab）為PD-1（programmed cell death protein 1）單株抗體。臨床數據顯示其客觀反應率通常優於CTLA-4（cytotoxic T lymphocyte associated protein 4）抑制劑。\n- (C) 正確。Ipilimumab（ipilimumab）為CTLA-4（cytotoxic T lymphocyte associated protein 4）單株抗體。其引發自體免疫性不良事件的發生率確實高於PD-1（programmed cell death protein 1）抑制劑。\n- (D) 最不適當。免疫檢查點抑制劑對急性淋巴細胞白血病缺乏顯著療效。該疾病目前主要依賴化學治療與CAR-T（chimeric antigen receptor T cell）細胞療法。",
@@ -161,13 +151,7 @@
     },
     "33": {
       "text": "**答案：D**\n\n**關鍵觀念**\n人巴貝氏原蟲症（human babesiosis）由巴貝氏原蟲（Babesia）感染引起。該寄生蟲寄生於紅血球（erythrocyte）內。標準治療需使用克林達黴素（clindamycin）合併奎寧（quinine）。此藥物組合能穿透細胞膜並抑制寄生蟲代謝。\n\n**選項解析**\n- (A) 錯誤。青黴素（penicillin）主要針對細菌細胞壁。對細胞內寄生蟲無效。\n- (B) 錯誤。四環素（tetracycline）雖具抗立克次體活性。但非本病首選藥物。\n- (C) 錯誤。四環素療效不足。奎寧單用療效較差。\n- (D) 正確。克林達黴素與奎寧為經典標準療法。兩者合併使用可達最佳療效。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Babesia",
-          "correct": "巴貝西蟲"
-        }
-      ]
+      "level": "checked"
     },
     "34": {
       "text": "**答案：C**\n\n**關鍵觀念**\n本題考查非洲錐蟲病（African trypanosomiasis）的臨床特徵。布氏岡比亞錐蟲（Trypanosoma brucei gambiense）由采采蠅（tsetse fly）傳播，初期叮咬處會形成初發下疳（primary chancre）。晚期病原體穿透血腦屏障（blood-brain barrier），導致腦脊髓液（cerebrospinal fluid）寄生蟲數升高。\n\n**選項解析**\n- (A) 杜氏利什曼原蟲（Leishmania donovani）由白蛉（sandfly）傳播，主要引起內臟利什曼病（visceral leishmaniasis），無後頸淋巴結腫大表現。\n- (B) 枯西氏錐蟲（Trypanosoma cruzi）由接吻蟲（triatomine bug）傳播，特徵為羅曼納氏徵（Romaña sign），與非洲旅遊史不符。\n- (C) 布氏岡比亞錐蟲符合非洲旅遊史，初發下疳與後頸淋巴結腫大為典型早期症狀，晚期腦脊髓液寄生蟲增多符合病程。\n- (D) 惡性瘧原蟲（Plasmodium falciparum）由按蚊（Anopheles mosquito）傳播，雖可併發腦型瘧疾（cerebral malaria），但無初發下疳表現。",
@@ -179,13 +163,7 @@
     },
     "36": {
       "text": "**答案：B**\n\n**關鍵觀念**\n世代研究（Cohort study）屬於觀察性研究。研究者先根據暴露（Exposure）狀態將受試者分組。接著進行長期追蹤（Follow-up）並比較疾病發病率（Incidence）。\n\n**選項解析**\n- (A) 隨機對照試驗（Randomized controlled trial）需由研究者主動分配介入措施。本題僅觀察員工自然接觸油漆的情形。不符合隨機分配與主動介入原則。\n- (B) 世代研究從暴露群與非暴露群開始追蹤。題目員工自一九八零年起定期健檢並追蹤肝癌（Liver cancer）發生情形。此為典型的前瞻性世代研究設計。\n- (C) 病例對照研究（Case-control study）先選出已患病與未患病者。再回溯比較過去的暴露史。本題是先有暴露資料再追蹤疾病。因果推論方向相反。\n- (D) 橫斷性研究（Cross-sectional study）僅在單一時間點收集資料。無法建立時間先後順序。本題跨越多年定期追蹤。不符合此設計。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Incidence",
-          "correct": "發生率"
-        }
-      ]
+      "level": "checked"
     },
     "37": {
       "text": "**答案：C**\n\n**關鍵觀念**\n交互作用（interaction）在流行病學（epidemiology）中指多個危險因子（risk factor）共同作用時，聯合效應不等於單獨效應之和。探討此現象旨在確認因子並存時，是否產生協同或拮抗效應。此機轉能精確評估真實疾病風險。\n\n**選項解析**\n- (A) 錯誤。干擾因子（confounder）會造成虛假關聯。需以統計方法控制。非交互作用重點。\n- (B) 錯誤。中介因子（mediator）位於因果路徑中間。探討其影響屬機制研究。\n- (C) 正確。交互作用旨在評估兩個以上危險因子並存時，對疾病發生率（incidence）的聯合影響是否偏離加和效應。\n- (D) 錯誤。干擾因子與中介因子屬不同因果概念。不應與交互作用混淆。",
@@ -265,15 +243,19 @@
     },
     "56": {
       "text": "**答案：D**\n\n**關鍵觀念**\n華法林（warfarin）主要經細胞色素P450酵素（cytochrome P450）代謝。抑制該酵素會使華法林血中濃度上升。濃度上升會延長凝血酶原時間（prothrombin time）。延長凝血酶原時間會顯著增加出血風險。\n\n**選項解析**\n- (A) 膽結酸螯合劑（cholestyramine）會結合腸道藥物。此作用會降低華法林吸收。吸收降低會減少出血風險。\n- (B) 氯噻酮（chlorthalidone）為噻嗪類利尿劑（thiazide diuretic）。此藥不影響細胞色素P450酵素。合併使用不會增加出血風險。\n- (C) 苯二氮平類（benzodiazepines）主要經肝臟代謝。此類藥物通常不抑制華法林代謝酵素。合併使用不會顯著增加出血風險。\n- (D) 胺碘酮（amiodarone）為強效細胞色素P450酵素抑制劑。此藥會抑制華法林代謝。抑制代謝會使華法林濃度上升。濃度上升會大幅增加出血風險。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "cholestyramine"
+        }
+      ]
     },
     "57": {
       "text": "**答案：B**\n\n**關鍵觀念**\n血友病A（hemophilia A）因第八凝血因子（factor VIII）缺乏所致。去氨加壓素（desmopressin）為抗利尿激素（vasopressin）類似物。此藥作用於內皮細胞V2受體（V2 receptor）。它能促使韋伯氏小體（Weibel-Palade bodies）釋放第八凝血因子。此機制可快速提升凝血活性。因此適用於輕型血友病A（mild hemophilia A）。\n\n**選項解析**\n- (A) 去鐵胺（deferoxamine）為鐵離子螯合劑（iron chelator）。此藥用於鐵質沉積症（iron overload）。它無凝血作用。\n- (B) 去氨加壓素可刺激內皮細胞釋放第八凝血因子。此藥為輕型血友病A（hemophilia A）首選。\n- (C) 促巨核細胞生成素（oprelvekin）為重組白介素-11（recombinant interleukin-11）。此藥用於血小板低下症（thrombocytopenia）。它不影響凝血。\n- (D) 羥基蔗糖鐵（ferumoxytol）為靜脈鐵劑（intravenous iron）。此藥用於缺鐵性貧血（iron deficiency anemia）。它無止血功效。",
       "level": "terms",
       "terms": [
         {
-          "en": "thrombocytopenia",
-          "correct": "血小板減少症"
+          "en": "ferumoxytol"
         }
       ]
     },
@@ -283,13 +265,7 @@
     },
     "59": {
       "text": "**答案：C**\n\n**關鍵觀念**\n促進胰島素分泌藥物主要包含磺醯脲類（Sulfonylureas）與格列奈類（Meglitinides）。這類藥物會結合胰島素β細胞（Pancreatic beta cells）膜上的受體。結合後會關閉ATP敏感性鉀通道（ATP-sensitive potassium channels）。細胞去極化會引發鈣離子內流。鈣離子內流最終觸發胰島素（Insulin）釋放。\n\n**選項解析**\n- (A) 奈格列奈（Nateglinide）屬於格列奈類藥物。它能促進胰島素分泌。此選項錯誤。\n- (B) 格列美脲（Glimepiride）屬於磺醯脲類藥物。它能促進胰島素分泌。此選項錯誤。\n- (C) 舒必利（Sulpiride）為多巴胺D2受體阻斷劑（Dopamine D2 receptor antagonist）。它主要用於治療精神分裂症（Schizophrenia）。它不具有促進胰島素分泌的作用。此選項正確。\n- (D) 瑞格列奈（Repaglinide）屬於格列奈類藥物。它能促進胰島素分泌。此選項錯誤。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Nateglinide",
-          "correct": "那格列奈"
-        }
-      ]
+      "level": "checked"
     },
     "60": {
       "text": "**答案：B**\n\n**關鍵觀念**\n糖皮質素（glucocorticoids）會促進肝臟（liver）糖質新生（gluconeogenesis）。此作用會升高血糖（blood glucose）濃度。長期使用易導致類固醇性糖尿病（steroid-induced diabetes）。因此低血糖並非其副作用。\n\n**選項解析**\n- (A) 正確。糖皮質素會促進蛋白質（protein）分解。此作用會導致肌肉（muscle）量減少與肌力下降。\n- (B) 錯誤。糖皮質素會促進糖質新生。此作用會升高血糖濃度。長期使用易引發高血糖或類固醇性糖尿病。\n- (C) 正確。糖皮質素會抑制成骨細胞（osteoblast）活性。此作用會減少骨質生成並增加腸道鈣質流失。長期使用易導致骨質疏鬆（osteoporosis）。\n- (D) 正確。糖皮質素會抑制前列腺素（prostaglandin）合成。此作用會削弱胃黏膜（gastric mucosa）保護層。長期使用易增加消化性潰瘍（peptic ulcer）風險。",
@@ -301,13 +277,7 @@
     },
     "62": {
       "text": "**答案：C**\n\n**關鍵觀念**\n雄激素（androgen）會改變血脂代謝。此類藥物會降低高密度脂蛋白（HDL）濃度。同時會升高低密度脂蛋白（LDL）濃度。因此選項敘述與實際藥理作用相反。\n\n**選項解析**\n- (A) 正確。睪酮環戊丙酸酯（testosterone cypionate）為脂溶性酯類。臨床上常以肌肉注射（intramuscular injection）給藥。\n- (B) 正確。雄激素可能引起膽汁淤積。部分患者會出現黃疸（jaundice）等肝毒性表現。\n- (C) 錯誤。雄激素會降低高密度脂蛋白濃度。同時會升高低密度脂蛋白濃度。選項敘述恰好相反。\n- (D) 正確。部分雄激素會經芳香化酶（aromatase）轉化為雌激素（estrogen）。雌激素作用可導致男性乳房增大（gynecomastia）。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "gynecomastia",
-          "correct": "男性女乳症"
-        }
-      ]
+      "level": "checked"
     },
     "63": {
       "text": "**答案：D**\n\n**關鍵觀念**\n奈普利西酶抑制劑（neprilysin inhibitor）可阻斷多種胜肽降解。此藥會同時提升利鈉胜肽（natriuretic peptide）與血管收縮物質濃度。臨床需搭配血管收縮素受體阻斷劑（angiotensin receptor blocker）以平衡效應。\n\n**選項解析**\n- (A) 奈普利西酶（neprilysin）負責分解腦利鈉胜肽（brain natriuretic peptide）與心房利鈉胜肽（atrial natriuretic peptide）。抑制該酵素可延長兩者半衰期。此敘述正確。\n- (B) 該酵素亦會代謝血管收縮素一（angiotensin I）與血管收縮素二（angiotensin II）。抑制後兩者濃度上升，故需合併血管收縮素二受體阻斷劑（angiotensin II receptor blocker）拮抗。此敘述正確。\n- (C) 血管收縮素二受體阻斷劑選擇性阻斷血管收縮素一型受體（AT₁ receptor）。阻斷後可解除對血管收縮素二型受體（AT₂ receptor）的抑制，促進血管擴張。此敘述正確。\n- (D) 該酵素同時參與緩激肽（bradykinin）分解。抑制後會導致緩激肽累積，進而增加血管性水腫（angioedema）風險。此敘述錯誤，為本題答案。",
@@ -347,7 +317,12 @@
     },
     "72": {
       "text": "**答案：C**\n\n**關鍵觀念**\n乙醯脒（ethosuximide）主要用於治療失神發作（absence seizure）。其機轉為阻斷丘腦皮質神經元（thalamocortical neurons）的T型鈣離子通道（T-type calcium channels）。此藥物半衰期相對較長。與丙戊酸（valproate）合用時會抑制代謝並提升血中濃度。\n\n**選項解析**\n- (A) 突然停藥會打破神經興奮與抑制平衡。此敘述正確。\n- (B) 阻斷該通道可抑制丘腦皮質迴路異常放電。此敘述正確。\n- (C) 丙戊酸會抑制乙醯脒代謝。血中濃度上升會增強療效或增加毒性。此敘述錯誤。\n- (D) 臨床最常見副作用為胃腸不適（gastrointestinal discomfort）。此敘述正確。",
-      "level": "checked"
+      "level": "terms",
+      "terms": [
+        {
+          "en": "ethosuximide"
+        }
+      ]
     },
     "73": {
       "text": "**答案：A**\n\n**關鍵觀念**\n阿茲海默症（Alzheimer disease）的治療藥物主要針對神經傳導物質（neurotransmitter）失衡。多奈哌齊（donepezil）、利斯的明（rivastigmine）與加蘭他敏（galantamine）皆為乙醯膽鹼酯酶（acetylcholinesterase）抑制劑。美曼汀（memantine）則為N-甲基-D-天門冬胺酸受體（NMDA receptor）拮抗劑，可阻斷麩胺酸（glutamate）過度活化。\n\n**選項解析**\n- (A) 正確。美曼汀為N-甲基-D-天門冬胺酸受體拮抗劑，機制與其他三項不同。\n- (B) 錯誤。多奈哌齊為乙醯膽鹼酯酶抑制劑。\n- (C) 錯誤。利斯的明為乙醯膽鹼酯酶抑制劑。\n- (D) 錯誤。加蘭他敏為乙醯膽鹼酯酶抑制劑。",
@@ -362,8 +337,11 @@
       "level": "terms",
       "terms": [
         {
-          "en": "alkylamides",
-          "correct": "烷醯胺"
+          "en": "alkylamides"
+        },
+        {
+          "en": "Vinca alkaloids",
+          "correct": "長春花生物鹼類"
         }
       ]
     },
@@ -401,13 +379,7 @@
     },
     "84": {
       "text": "**答案：C**\n\n**關鍵觀念**\n缺鐵性貧血（iron deficiency anemia）會導致體內鐵（iron）儲備耗竭。肝臟（liver）會代償性增加轉鐵蛋白（transferrin）的合成。血漿的總鐵結合力（total iron-binding capacity）主要反映轉鐵蛋白的濃度。因此該數值會高於正常範圍。\n\n**選項解析**\n- (A) 血比容（hematocrit）代表紅血球（erythrocyte）佔全血的體積比例。缺鐵會抑制血紅素（hemoglobin）合成，導致紅血球數量減少。此數值會低於正常值。\n- (B) 紅血球的平均血紅素濃度（mean cell hemoglobin concentration）反映紅血球內血紅素的濃縮程度。缺鐵性貧血屬於低血色素性貧血（hypochromic anemia）。此數值通常維持正常或略低，不會升高。\n- (C) 血漿的總鐵結合力測量血漿結合游離鐵的能力。體內缺鐵時，肝臟會大量合成轉鐵蛋白以抓取更多鐵質。此數值會顯著高於正常值。\n- (D) 血清中的鐵蛋白（ferritin）是體內主要的鐵儲存蛋白。缺鐵性貧血時，鐵質儲備已嚴重不足。此數值會明顯低於正常值。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "hypochromic anemia",
-          "correct": "低色素性貧血"
-        }
-      ]
+      "level": "checked"
     },
     "85": {
       "text": "**答案：D**\n\n**關鍵觀念**\n葡萄糖-6-磷酸鹽去氫酶（glucose-6-phosphate dehydrogenase, G6PD）缺乏症屬於性聯隱性（X-linked recessive）遺傳疾病。致病基因位於X染色體（X chromosome）上。男性僅有一條X染色體，單一突變即會表現臨床症狀。女性需兩條X染色體皆帶突變才會發病，多數僅為無症狀帶因者。\n\n**選項解析**\n- (A) 體染色體顯性（autosomal dominant）遺傳錯誤。致病基因不在體染色體（autosome）上，且非單一突變即表現。\n- (B) 體染色體隱性（autosomal recessive）遺傳錯誤。遺傳模式與體染色體無關，基因位置明確位於性染色體（sex chromosome）。\n- (C) 性聯顯性（X-linked dominant）遺傳錯誤。女性帶因者通常不發病，不符合顯性遺傳特徵。\n- (D) 性聯隱性遺傳正確。符合基因定位結果與臨床流行病學表現。",
@@ -435,23 +407,11 @@
     },
     "91": {
       "text": "**答案：B**\n\n**關鍵觀念**\n大葉性肺炎（lobar pneumonia）的病理演變具有固定時序。其變化依序為充血期（congestion）、紅色肝變期（red hepatization）、灰色肝變期（gray hepatization）與消解期（resolution）。紅色肝變期以紅血球（erythrocyte）滲出為主。灰色肝變期則以纖維素（fibrin）與白血球（leukocyte）滲出為主。選項B將紅色與灰色肝變期順序顛倒，故為錯誤敘述。\n\n**選項解析**\n- (A) 細菌性肺炎（bacterial pneumonia）依病變分佈可分為支氣管肺炎（bronchopneumonia）與大葉性肺炎。此敘述正確。\n- (B) 大葉性肺炎的病理分期應為充血期、紅色肝變期、灰色肝變期及消解期。選項順序錯誤。\n- (C) 肺炎鏈球菌（Streptococcus pneumoniae）、嗜血桿菌（Haemophilus influenzae）、卡他莫拉氏菌（Moraxella catarrhalis）與金黃色葡萄球菌（Staphylococcus aureus）均為常見社區型肺炎（community-acquired pneumonia）致病菌。此敘述正確。\n- (D) 綠膿桿菌（Pseudomonas aeruginosa）為常見院內感染肺炎（hospital-acquired pneumonia）致病菌。此敘述正確。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "fibrin",
-          "correct": "纖維蛋白"
-        }
-      ]
+      "level": "checked"
     },
     "92": {
       "text": "**答案：D**\n\n**關鍵觀念**\n支氣管擴張症（bronchiectasis）是支氣管壁（bronchial wall）結構永久性破壞的疾病。反覆感染會導致黏液（mucus）分泌增加與清除機制受損。患者常出現慢性咳嗽、大量膿痰與反覆咳血。過度換氣（hyperventilation）並非此病的典型表現。\n\n**選項解析**\n- (A) 黏膜慢性發炎會吸引中性球（neutrophil）聚集。壞死細胞與細菌混合形成膿痰（mucopurulent sputum）。此為典型症狀。\n- (B) 氣道內積聚的分泌物會刺激咳嗽感受器（cough receptor）。患者會產生重度持續咳嗽（severe persistent cough）以清除分泌物。此為典型症狀。\n- (C) 擴張的支氣管壁血管（blood vessel）增生且脆弱。慢性發炎易導致血管破裂。咳血（hemoptysis）是常見併發症。\n- (D) 過度換氣多見於焦慮症（anxiety disorder）或代謝性酸中毒（metabolic acidosis）代償。支氣管擴張症主要引起通氣（ventilation）與換氣（gas exchange）功能下降。兩者相關性較低。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "gas exchange",
-          "correct": "氣體交換"
-        }
-      ]
+      "level": "checked"
     },
     "93": {
       "text": "**答案：D**\n\n**關鍵觀念**\n自體免疫性肝炎（autoimmune hepatitis）屬於慢性肝臟發炎疾病。其診斷需依賴血清自體抗體檢測。第一型與第二型在抗體標記上有所差異。本病典型血清學特徵為免疫球蛋白G（immunoglobulin G）升高。免疫球蛋白M（immunoglobulin M）升高並非本病表現。\n\n**選項解析**\n- (A) 正確。本病發病與人類白血球抗原（human leukocyte antigen）DR3、DR4 及 DRB1 等位基因密切相關。\n- (B) 正確。第一型自體免疫性肝炎（type 1 autoimmune hepatitis）患者常帶有抗核抗體（antinuclear antibody）。此型亦常合併抗平滑肌抗體（anti-smooth muscle antibody）。\n- (C) 正確。第二型自體免疫性肝炎（type 2 autoimmune hepatitis）好發於兒童。其特徵性標記為抗肝腎微粒體一型抗體（anti-liver kidney microsomal type 1 antibody）。\n- (D) 錯誤。本病典型表現為免疫球蛋白G（immunoglobulin G）顯著上升。血清免疫球蛋白M（immunoglobulin M）升高常見於原發性膽管炎（primary biliary cholangitis）。此為膽管系統疾病之特徵。",
@@ -467,17 +427,7 @@
     },
     "96": {
       "text": "**答案：B**\n\n**關鍵觀念**\n本題考查局部節段型腎絲球硬化症（focal segmental glomerulosclerosis, FSGS）的病理特徵。原發性 FSGS 病變起始於近髓質（juxtamedullary）腎絲球（glomerulus）。此區域承受較高濾過壓力。該處易發生超濾過損傷（hyperfiltration injury）。足突（foot process）融合為主要電子顯微鏡（electron microscopy）發現。\n\n**選項解析**\n- (A) 錯誤。兒童腎病症候群（nephrotic syndrome）最常見原因為微小病變型腎絲球腎炎（minimal change disease）。FSGS 較常見於成人。\n- (B) 正確。原發性 FSGS 病變確實最先發生於近髓質腎絲球。該處壓力較高且易受損。\n- (C) 錯誤。電子顯微鏡主要見足突廣泛融合。本病通常缺乏大量免疫沉澱物（immune deposit）。\n- (D) 錯誤。FSGS 對類固醇（corticosteroid）治療反應較差。許多患者屬於類固醇抵抗型。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "electron microscopy",
-          "correct": "電子顯微術"
-        },
-        {
-          "en": "corticosteroid",
-          "correct": "皮質類固醇"
-        }
-      ]
+      "level": "checked"
     },
     "97": {
       "text": "**答案：A**\n\n**關鍵觀念**\n橋本氏甲狀腺炎（Hashimoto thyroiditis）屬於器官特異性自體免疫疾病（organ-specific autoimmune disease）。病變主要針對甲狀腺濾泡細胞（thyroid follicular cells）。患者血清最常偵測到抗甲狀腺球蛋白抗體（antithyroglobulin antibody）。同時也會出現抗甲狀腺過氧化物酶抗體（antithyroid peroxidase antibody）。這兩種抗體會引發慢性淋巴細胞浸潤。濾泡上皮細胞會增生並形成嗜酸性變。最終導致甲狀腺機能低下（hypothyroidism）。\n\n**選項解析**\n- (A) 正確。抗甲狀腺球蛋白抗體與抗甲狀腺過氧化物酶抗體為本病最特異的標記。臨床診斷常依賴這兩項檢驗。\n- (B) 錯誤。抗TSH受體抗體（anti-TSH receptor antibody）主要見於葛瑞夫氏病（Graves disease）。該抗體會刺激甲狀腺分泌過多荷爾蒙。\n- (C) 錯誤。抗核抗體（antinuclear antibody）為全身性自體免疫疾病（systemic autoimmune disease）的常見標記。例如紅斑性狼瘡（systemic lupus erythematosus）患者常呈陽性。\n- (D) 錯誤。抗粒線體抗體（antimitochondrial antibody）為原發性膽汁性膽管炎（primary biliary cholangitis）的特異性抗體。與甲狀腺病變無直接關聯。",

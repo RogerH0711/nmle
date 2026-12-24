@@ -35,7 +35,12 @@
     },
     "9": {
       "text": "**答案：A**\n\n**關鍵觀念**\n聚合酶連鎖反應（PCR）主要用於擴增脫氧核糖核酸（DNA）片段。\n反轉錄作用（reverse transcription）是將核糖核酸（RNA）轉換為互補脫氧核糖核酸（cDNA）的過程。\n病毒基因體若為 DNA，則可直接作為 PCR 模板進行檢測。\n若病毒基因體為 RNA，則必須先經過反轉錄步驟才能擴增。\n\n**選項解析**\n- (A) 腺病毒（adenovirus）屬於雙股脫氧核糖核酸病毒。其基因體可直接作為 PCR 模板。無需反轉錄作用即可檢測。\n- (B) A 型流感病毒（influenza A virus）屬於單股核糖核酸病毒。檢測時必須先進行反轉錄作用。才能擴增其基因片段。\n- (C) 中東呼吸症候群冠狀病毒（MERS-CoV）屬於正鏈核糖核酸病毒。同樣需要反轉錄步驟配合 PCR 技術。進行檢測。\n- (D) 呼吸道細胞融合病毒（respiratory syncytial virus）亦為單股核糖核酸病毒。無法直接以標準 PCR 檢測。需先轉換為 DNA。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "cDNA"
+        }
+      ]
     },
     "10": {
       "text": "**答案：B**\n\n**關鍵觀念**\n人類乳突瘤病毒（Human Papillomavirus, HPV）的致癌機轉與早期蛋白質有關。E6 蛋白質（E6 protein）主要結合 p53 腫瘤抑制蛋白（p53 tumor suppressor protein），導致其降解。E7 病毒蛋白質（E7 viral protein）則結合 Rb 蛋白（Retinoblastoma protein），釋放 E2F 轉錄因子（E2F transcription factor）促進細胞週期（cell cycle）進程。\n\n**選項解析**\n- (A) HPV-6 和 HPV-11 屬於低危險病毒株，主要引起生殖器疣（Genital warts），雖偶見子宮頸癌（Cervical cancer）但非主因，此敘述視為相對正確。\n- (B) E5 病毒蛋白質（E5 viral protein）主要參與細胞生長因子受體調節與免疫逃避，並非直接與 p53 結合，故本選項錯誤，為正確答案。\n- (C) E7 病毒蛋白質確實會與 Rb 蛋白結合，使細胞脫離 G1 期檢查點，此敘述正確。\n- (D) E1 蛋白質（E1 protein）具有解旋酶（helicase）活性，負責病毒基因體（viral genome）的複製起始，此敘述正確。",
@@ -55,7 +60,13 @@
     },
     "14": {
       "text": "**答案：B**\n\n**關鍵觀念**\n本題考深層黴菌（deep mycosis）的形態學特徵。巴西副球黴菌（Paracoccidioides brasiliensis）是雙相型黴菌（dimorphic fungus）。其酵母菌型（yeast form）在組織內會呈現多重出芽生殖（multiple budding reproduction）。這種型態常被形容為舵輪樣（mariner's wheel pattern）或船長輪。\n\n**選項解析**\n- (A) 粗球黴菌（Coccidioides immitis）主要引起肺球黴病（coccidioidomycosis）。其組織形態是孢子囊（spherule），並非酵母菌出芽型態。\n- (B) 巴西副球黴菌可引起全身性感染（systemic infection）。其酵母細胞常有多個子細胞，形成舵輪樣結構，符合題目描述。\n- (C) 莢膜組織胞漿菌（Histoplasma capsulatum）為雙相型黴菌。其酵母型體積小，常位於巨噬細胞（macrophage）內，無舵輪樣特徵。\n- (D) 皮炎芽生菌（Blastomyces dermatitidis）引起芽生菌病（blastomycosis）。其酵母型特徵為寬基出芽（broad-based budding），通常只有一個子細胞。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "spherule",
+          "correct": "球形體"
+        }
+      ]
     },
     "15": {
       "text": "**答案：（D）**\n\n**關鍵觀念**\n粗球孢子菌（Coccidioides immitis）屬於雙相性真菌（dimorphic fungus），為致病性真菌。\n在土壤環境中生長為菌絲（hyphae），產生關節孢子（arthroconidia）作為傳播形式。\n吸入後進入肺泡轉化為厚壁球形體（spherules），內含內孢子（endospores）進行繁殖。\n\n**選項解析**\n- (A) 鬚髮癬菌（Trichophyton mentagrophytes）屬於皮膚黴菌，主要產生分生孢子，不形成厚壁球形體。此菌引起皮膚感染，無厚壁球形體結構。\n- (B) 申克孢子絲菌（Sporothrix schenckii）在體內呈雪茄形酵母細胞，環境中為菌絲形態。此菌引起皮下感染，非肺部厚壁球形體。\n- (C) 莢膜組織胞漿菌（Histoplasma capsulatum）在體內為小酵母細胞，主要寄生於巨噬細胞（macrophage）內。此菌引起全身感染，無厚壁球形體結構。\n- (D) 粗球孢子菌符合題目描述之厚壁球形體與關節孢子特徵。此為其致病形態，好發於乾燥地區。",
@@ -123,7 +134,13 @@
     },
     "31": {
       "text": "**答案：（C）**\n\n**關鍵觀念**\n衛氏肺吸蟲 (Paragonimus westermani) 為寄生於人體肺部 (lungs)。其分類為扁形動物門吸蟲綱。其生活史需第一中間宿主淡水蝸牛 (snail) 參與。第二中間宿主為甲殼類，如淡水螃蟹 (freshwater crab) 或龍蝦 (crayfish)。人類因生食含囊狀幼蟲 (metacercaria) 之宿主而感染。\n\n**選項解析**\n- (A) 生食淡水魚主要導致華枝睪吸蟲 (Clonorchis sinensis) 感染，非肺吸蟲。\n- (B) 水生植物可能傳播布氏姜片蟲 (Fasciolopsis buski)，與本題無關。\n- (C) 正確，囊狀幼蟲 包圍於淡水螃蟹肌肉組織 (muscle tissue) 內，生食即為感染源。\n- (D) 尾動幼蟲 (cercaria) 鑽入皮膚是血吸蟲 (Schistosoma) 的感染方式。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "crayfish",
+          "correct": "螯蝦"
+        }
+      ]
     },
     "32": {
       "text": "**答案：（A）**\n\n**關鍵觀念**\n本題考的是原發性阿米巴腦膜腦炎（Primary Amebic Meningoencephalitis, PAM）的臨床表現。\n福氏內格里阿米巴（Naegleria fowleri）經鼻腔黏膜（Nasal mucosa）進入。\n它沿嗅覺神經（Olfactory nerve）上行侵犯中樞神經系統（Central Nervous System）。\n感染後病程進展極快，數天內即可致死，常發生於溫暖淡水水域游泳者。\n\n**選項解析**\n- (A) 福氏內格里阿米巴為自由生活之變形蟲（Free-living amoeba），可經鼻腔侵入導致急性腦膜腦炎，符合本案例快速致死之特徵。\n- (B) 痢疾阿米巴（Entamoeba histolytica）主要引起腸道阿米巴痢疾或肝膿瘍（Liver abscess），極少侵犯中樞神經系統。\n- (C) 棘阿米巴（Acanthamoeba spp.）常導致肉芽腫性阿米巴腦膜腦炎（Granulomatous Amebic Encephalitis, GAE），病程較緩慢且多見於免疫低下者（Immunocompromised patients）。\n- (D) 大腸阿米巴（Entamoeba coli）為人類腸道共生之非致病性寄生蟲，不會引起此類嚴重感染症狀。",
@@ -163,7 +180,13 @@
     },
     "41": {
       "text": "**答案：B**\n\n**關鍵觀念**\n飲用水中的硝酸鹽（Nitrate）是造成幼兒藍嬰症（blue baby syndrome）的主因。\n幼兒胃腸道（gastrointestinal tract）內細菌（bacteria）較多，會將硝酸鹽還原為亞硝酸鹽（nitrite）。\n亞硝酸鹽進入血液（blood）後，氧化血紅蛋白（hemoglobin）成為高鐵血紅蛋白（methemoglobin）。\n高鐵血紅蛋白無法攜帶氧氣（oxygen），導致組織缺氧與發紺（cyanosis）。\n此現象常見於使用地下水或井水的幼兒。\n\n**選項解析**\n- (A) 硫酸鹽（sulfate）攝取過量主要引起腹瀉（diarrhea），不會造成高鐵血紅蛋白血症（methemoglobinemia）。\n- (B) 硝酸鹽污染水源後，易被幼兒腸道細菌轉化，引發此症候群。\n- (C) 磷酸鹽（phosphate）過多會導致水體富營養化（eutrophication），非直接毒性。\n- (D) 碳酸鹽（carbonate）主要影響水的硬度與氫離子濃度指數（pH），無此特定毒性作用。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "eutrophication",
+          "correct": "優養化"
+        }
+      ]
     },
     "42": {
       "text": "**答案：D**\n\n**關鍵觀念**\n電磁波（electromagnetic wave）依能量高低分為游離輻射與非游離輻射。\n游離輻射（ionizing radiation）具有足夠能量使原子游離。\n此過程可能破壞 DNA（Deoxyribonucleic acid）。\n非游離輻射（non-ionizing radiation）能量較低，不會直接造成游離作用。\n電磁波譜（electromagnetic spectrum）包含可見光與不可見光。\n此分類依據光子能量是否高於游離電位。\n游離輻射可能導致細胞（cell）突變或癌變風險增加。\n\n**選項解析**\n- (A) 宇宙射線（cosmic rays）屬於高能粒子流，具有游離能力，故不選。\n- (B) X 光射線（X ray）常用於影像檢查。其能量足以使物質游離。屬於游離輻射。\n- (C) 迦馬射線（Gamma ray）源自放射性衰變，穿透力強且具游離性，不屬於非游離輻射。\n- (D) 紅外線（infrared radiation）主要產生熱效應。能量不足以使原子游離。故為正確選項。",
@@ -211,7 +234,12 @@
     },
     "54": {
       "text": "**答案：B**\n\n**關鍵觀念**\n肝硬化（Liver cirrhosis）會導致第二型醛固酮（Aldosterone）增多症，使鈉離子（Sodium ion）滯留。\n醛固酮受體阻斷劑（Aldosterone receptor antagonists）能拮抗此機轉，故為首選藥物。\n作用部位主要在腎臟（Kidney）集合管（Collecting duct），減少鈉重吸收。\n\n**選項解析**\n- (A) 甘露醇（Mannitol）是滲透性利尿藥（Osmotic diuretic），肝硬化患者使用易致肺水腫（Pulmonary edema），不建議作為首選。\n- (B) 依普利酮（Eplerenone）屬於醛固酮受體阻斷劑，能拮抗肝硬化的醛固酮作用，反應最佳。\n- (C) 布美他尼（Bumetanide）是袢利尿藥（Loop diuretic），雖可排水但無法對抗高醛固酮狀態，通常與 B 併用而非單用最佳。\n- (D) 噻嗪類（Thiazides）利尿效果較弱，不適用於嚴重肝硬化水腫之治療。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "Loop diuretic"
+        }
+      ]
     },
     "55": {
       "text": "**答案：B**\n\n**關鍵觀念**\n急性肺水腫（Acute pulmonary edema）需要快速且強效的利尿作用來減輕心臟（Heart）負荷。\n袢利尿劑（Loop diuretics）作用於亨利氏環昇支厚段（Thick ascending limb of Loop of Henle）。\n抑制鈉鉀氯共輸送體（Na-K-2Cl cotransporter），能迅速排出體內多餘水分，改善呼吸困難。\n\n**選項解析**\n- (A) 噻嗪類利尿劑（Thiazide diuretics）屬於中效利尿劑，作用較弱且緩慢，不適合緊急狀況使用。\n- (B) 依他尼酸（Ethacrynic acid）屬於袢利尿劑，利尿效力強且起效迅速，可用於急性肺水腫病人。\n- (C) 乙醯唑胺（Acetazolamide）為碳酸酐酶抑制劑（Carbonic anhydrase inhibitors），主要用於代謝性鹼中毒（Metabolic alkalosis）或高山症（High altitude sickness），利尿效果有限。\n- (D) 螺內酯（Spironolactone）為保鉀利尿劑（Potassium-sparing diuretics），作用緩慢且弱，通常用於慢性心衰竭（Chronic heart failure）的長期治療。",
@@ -231,7 +259,12 @@
     },
     "59": {
       "text": "**答案：C**\n\n**關鍵觀念**\n苯二氮平類藥物（benzodiazepines）的代謝途徑差異，決定其臨床應用時機。部分藥物經肝臟氧化後會產生具有生物活性的代謝產物（metabolites）。這些活性代謝產物會延長藥效，不利於肝功能受損者使用。勞拉西泮（lorazepam）主要經葡萄糖醛酸結合反應（glucuronidation）直接排出。因此適合老年或肝病患者。\n\n**選項解析**\n- (A) 氟馬西泮（flurazepam）屬於長效型藥物，其代謝產物去烷基氟馬西泮（desalkylflurazepam）仍具活性。\n- (B) 地西泮（diazepam）經肝臟代謝後，會產生去甲地西泮（nordiazepam）、奧沙西泮（oxazepam）等具有生物活性的代謝產物。\n- (C) 勞拉西泮不經過氧化代謝，直接與葡萄糖醛酸結合，因此不會產生活性代謝產物。\n- (D) 氯氮卓（chlordiazepoxide）在體內經代謝後，會生成去甲基氯氮卓（desmethylchlordiazepoxide）等活性物質。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "flurazepam"
+        }
+      ]
     },
     "60": {
       "text": "**答案：B**\n\n**關鍵觀念**\n苯二氮平類藥物（benzodiazepines）依半衰期（half-life）可分為短效、中效與長效。\n短效鎮靜安眠藥（sedative-hypnotics）主要用於治療入睡困難。\n因代謝迅速所以作用時間較短。\n三唑侖（Triazolam）屬於超短效製劑，其半衰期在選項中最短，不適合長期使用。\n\n**選項解析**\n- (A) 阿普唑侖（Alprazolam）屬於中效苯二氮平類藥物，半衰期約數小時，具抗焦慮作用（anxiolytic effect）。\n- (B) 三唑侖為超短效鎮靜安眠藥，半衰期僅約兩至五小時，故選此項。\n- (C) 誇西泮（Quazepam）屬於長效藥物，其代謝物（metabolites）亦具活性，作用時間較久，易造成宿醉效應。\n- (D) 地西泮（Diazepam）為典型長效製劑，且含有活性代謝物，半衰期可達數日，需謹慎使用。",
@@ -303,7 +336,13 @@
     },
     "77": {
       "text": "**答案：C**\n\n**關鍵觀念**\n細胞 (cell) 缺氧 (hypoxia) 時，線粒體 (mitochondria) 氧化磷酸化受阻。\n導致三磷酸腺苷 (ATP) 生成不足。\n影響離子泵 (ion pump) 功能。\n鈉鉀泵 (Na+/K+ ATPase) 與鈣離子 (calcium ion) 泵運作失調。\n造成胞內鈉離子 (sodium)、水增加及鈣離子濃度升高。\n細胞膜 (cell membrane) 去極化。\n鈣通道 (calcium channel) 開放，鈣流入胞內。\n\n**選項解析**\n- (A) 鈉離子和水進入細胞：鈉鉀泵失效，鈉離子滯留胞內，水隨之進入造成腫脹。此為常見變化。\n- (B) 細胞內 pH 值下降：無氧糖解作用 (anaerobic glycolysis) 增加，乳酸 (lactic acid) 堆積導致酸中毒。此為常見變化。\n- (C) 鈣離子由細胞內流出：鈣離子泵失效，胞外鈣流入或胞內釋放，導致胞內鈣濃度升高。故不會流出。\n- (D) 細胞內 ATP 下降：線粒體缺氧，氧化磷酸化受阻，ATP 生成減少。此為核心變化。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "mitochondria",
+          "correct": "粒線體"
+        }
+      ]
     },
     "78": {
       "text": "**答案：A**\n\n**關鍵觀念**\n本題考的是遺傳性疾病的致病機轉分類。\n埃勒斯－當洛症候群（Ehlers-Danlos syndrome）屬於膠原蛋白（collagen）合成或結構異常的疾病。\n膠原蛋白是細胞外基質（extracellular matrix）的主要組織結構蛋白（structural proteins）。\n結締組織（connective tissue）功能因此受損，導致關節過動與皮膚鬆弛。\n其他選項多為溶體酵素（lysosomal enzymes）缺損造成的貯積症，非結構蛋白問題。\n\n**選項解析**\n- (A) 正確。此症候群因膠原蛋白基因突變，導致皮膚與關節過度伸展及脆弱。\n- (B) 錯誤。黏多醣貯積症（mucopolysaccharidoses）是溶體酵素缺損，造成黏多醣（glycosaminoglycans）堆積於細胞。\n- (C) 錯誤。高雪氏症（Gaucher disease）因葡萄糖腦苷脂酶（glucocerebrosidase）缺乏，導致脂質在巨噬細胞（macrophages）內貯積。\n- (D) 錯誤。戴－薩克斯症（Tay-Sachs disease）是神經節苷脂酵素（ganglioside hydrolases）異常，引起神經元（neurons）損傷與死亡。",
@@ -331,7 +370,12 @@
     },
     "84": {
       "text": "**答案：D**\n\n**關鍵觀念**\n本題考急性骨髓性白血病（acute myeloid leukemia）的診斷標準與遺傳學特徵。\n骨髓中原始細胞（blast cells）超過百分之二十即符合急性白血病的定義。\nt(15;17) 染色體轉位會產生 PML-RARA 融合基因，阻斷粒細胞分化。\n針狀小體（Auer rods）是髓系原始細胞的特徵性構造，常見於急性早幼粒细胞白血病（acute promyelocytic leukemia）。\n\n**選項解析**\n- (A) 骨髓化生不良症候群（myelodysplastic syndrome）患者通常有血球減少，但原始細胞比例未達急性白血病標準。\n- (B) 蘭格罕組織球增生症（Langerhans cell histiocytosis）是組織球疾病，與粒細胞分化異常無關。\n- (C) 慢性骨髓性白血病（chronic myeloid leukemia）特徵為費城染色體（Philadelphia chromosome）t(9;22)，且嗜中性球成熟階梯完整。\n- (D) 急性骨髓性白血病符合原始細胞增生、針狀小體及 t(15;17) 轉位之診斷，臨床常伴隨感染症狀。",
-      "level": "unchecked"
+      "level": "unchecked",
+      "terms": [
+        {
+          "en": "acute promyelocytic leukemia"
+        }
+      ]
     },
     "85": {
       "text": "**答案：（D）**\n\n**關鍵觀念**\n前縱隔腔（Anterior mediastinum）腫瘤（tumor）遵循四 T 原則。\n包含胸腺瘤（Thymoma）、生殖細胞腫瘤（germ cell tumor）、甲狀腺（Thyroid）或副甲狀腺組織（parathyroid tissue），以及淋巴瘤（Lymphoma）。\n神經源性腫瘤（Neurogenic tumor）則主要發生於後縱隔腔（Posterior mediastinum）。\n\n**選項解析**\n- (A) 何杰金氏淋巴瘤（Hodgkin lymphoma）屬於淋巴系統（lymphatic system）惡性腫瘤。\n常好發於前縱隔腔，是常見原因之一。\n- (B) 生殖細胞腫瘤包含畸胎瘤或精原細胞瘤。\n為前縱隔腔最常見的惡性腫瘤類別。\n- (C) 副甲狀腺瘤（parathyroid adenoma）可能源自異位副甲狀腺組織。\n雖較少見，但仍屬於前縱隔腔腫塊的鑑別診斷範圍。\n- (D) 節細胞神經母細胞瘤（ganglioneuroblastoma）源自交感神經系統（sympathetic nervous system）。\n此類神經源性腫瘤最常位於後縱隔腔而非前縱隔腔。\n故在前縱隔腔發生機率最少見。",

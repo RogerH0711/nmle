@@ -8,7 +8,7 @@
 
 分級（網站依此標示，做法見 docs/design.md「詳解與題目正確率」）：
 - checked：和參考詳解比對沒有衝突，名詞檢查也沒有判定譯錯
-- terms：比對沒有衝突，但有名詞被判定譯錯，而且建議的譯名在國教院或題庫的對照表裡（附上建議的譯名）
+- terms：比對沒有衝突，但有名詞被判定譯錯（附上建議的譯名；藥名和查不到出處的只附英文，網站顯示「以英文為準」）
 - conflict：和參考詳解的結論衝突
 - unchecked：沒有參考詳解可以比對，或比對失敗
 生成被截斷的題目不匯出，網站上那題維持只有「問 AI」。
@@ -64,13 +64,15 @@ def export(exam_id, args):
         if g.get("done_reason") == "length" or not g.get("text"):
             skipped += 1
             continue
-        # 只放建議譯名查得到出處的（known 是國教院和題庫的譯名）。10/22 抽樣：模型自己想的譯名約 12% 比原文還差
-        # （毛地黃→地高辛、利福平→利福黴素），查得到出處的約 7 成正確，而且沒有誤導的建議（docs/design.md）
-        wrong = [{"en": t["en"], "correct": t["correct"]} for t in terms.get(key, {}).get("flagged", [])
-                 if t.get("judge") == "wrong" and t.get("correct") in (t.get("known") or [])]
-        # 名詞檢查是逐處標記，同一個名詞出現幾次就有幾筆；網站只需要列一次
-        seen = set()
-        wrong = [w for w in wrong if not ((k := (w["en"].lower(), w["correct"])) in seen or seen.add(k))]
+        # 沒有 correct 的是以英文為準（terms.py 的 review）。有 correct 但不在 known（國教院和題庫的譯名）裡的是模型自己想的，
+        # 整筆不放：10/22 抽樣約 12% 比原文還差（毛地黃→地高辛、利福平→利福黴素，docs/design.md）
+        wrong = {}
+        for t in terms.get(key, {}).get("flagged", []):
+            if t.get("judge") != "wrong" or ("correct" in t and t["correct"] not in t["known"]):
+                continue
+            # 名詞檢查是逐處標記，同一個名詞出現幾次就有幾筆；網站只需要列一次
+            wrong.setdefault(t["en"].lower(), {k: t[k] for k in ("en", "correct") if k in t})
+        wrong = list(wrong.values())
         item = {"text": drop_repeated_english(g["text"]), "level": level_of(checks.get(key), wrong)}
         if wrong:
             item["terms"] = wrong

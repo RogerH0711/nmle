@@ -274,5 +274,41 @@
     "take": 2
    }
   }
+ },
+ "yiqing": {
+  "reference": {
+   "ref": {
+    "take": null,
+    "note": "有大舌頭，發音不標準，也不像台灣年輕人說話的口音"
+   },
+   "ref2": {
+    "take": "G_s2"
+   }
+  }
+ },
+ "jingcheng": {
+  "reference": {
+   "ref": {
+    "take": null,
+    "note": "太像大陸腔，聲音太老"
+   },
+   "ref2": {
+    "take": "G_s3"
+   }
+  }
+ },
+ "ying": {
+  "reference": {
+   "ref": {
+    "take": "C_s9"
+   }
+  }
+ },
+ "zhixun": {
+  "reference": {
+   "ref": {
+    "take": "A_s3"
+   }
+  }
  }
 }

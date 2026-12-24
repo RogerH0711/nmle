@@ -38,7 +38,7 @@
         { "speaker": "narration", "text": "對面翻書的聲音停了。" },
         { "speaker": "jingcheng", "id": "jingcheng-story-1-01", "expression": "normal", "text": "筆借我。" },
         { "speaker": "narration", "text": "她把你的筆記翻到空白頁，從左邊開始畫。線條很直，像用尺畫的。" },
-        { "speaker": "jingcheng", "id": "jingcheng-story-1-02", "expression": "normal", "text": "C5 到 T1，五條神經根。往外是根、幹、股、索、支，先把這五層畫出來，再往裡面填名字。" },
+        { "speaker": "jingcheng", "id": "jingcheng-story-1-02", "expression": "normal", "text": "C5 到 T1，五條神經根。往外是神經根、神經幹、分部、神經索、分支，先把這五層畫出來，再往裡面填名字。" },
         { "speaker": "jingcheng", "id": "jingcheng-story-1-03", "expression": "normal", "text": "最後分出五條終末分支：肌皮、腋、橈、正中、尺神經。你每次都漏腋神經。" },
         { "speaker": "player", "text": "學姊怎麼知道我每次都漏掉？" },
         { "speaker": "jingcheng", "id": "jingcheng-story-1-04", "expression": "surprised", "text": "…………" },

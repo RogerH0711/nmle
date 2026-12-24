@@ -23,12 +23,25 @@ CKPT = Path.home() / 'code' / 'breeze-tts-2'
 sys.path[:0] = [str(ART), str(REPO)]
 
 from voice_breezy import DATA, OUT, REF_TEXT, TEST_LINES, story_lines, voice_items  # noqa: E402
+from voice_say import read_aloud  # noqa: E402
 
 # 試念的台詞：voice_breezy 的 TEST_LINES，加上 11/12 B_s1 念不好的（停頓、醫學名詞、語氣詞）
 EVAL_LINES = {
     'fei': TEST_LINES['fei'] + ['fei-correct-009', 'fei-correct-012', 'fei-wrong-008', 'fei-start-007',
                                 'fei-streak-006', 'fei-gift-002', 'fei-correct-001', 'fei-correct-011'],  # 後兩句有「嗯」
+    # 12/23 挑參考聲音用：每位一句平常的反應、一句醫學名詞、一句有「謝謝」的（最聽得出是不是台灣腔）
+    'jingcheng': ['jingcheng-start-006', 'jingcheng-correct-005', 'jingcheng-story-4-03'],
+    'yiqing': ['yiqing-start-002', 'yiqing-wrong-006', 'yiqing-gift-002'],
+    'ying': ['ying-comeback-002', 'ying-correct-004', 'ying-gift_liked-001'],
+    'zhixun': ['zhixun-finish-001', 'zhixun-wrong-010', 'zhixun-gift-002'],
 }
+
+
+def ref_text(cid, ref):
+    """參考音檔實際念的內容：定案的寫在 REF_TEXT，還在挑的由 voice_ref_pick.py 寫進 refs.json"""
+    if (cid, ref) in REF_TEXT:
+        return REF_TEXT[cid, ref]
+    return json.loads((OUT.parent / 'refs.json').read_text(encoding='utf-8'))[cid][ref]
 
 # 11/13：clone 的錯字多半是大陸讀音（「學姊」念成 zǐ、「乾酪」念成 qián），換成同音、大陸也念對的字
 # 11/13 Roger：clone-say「大陸腔有點變重」，姊→姐 拿掉，只留乾酪
@@ -206,7 +219,8 @@ def spoken(key, text, say=False, tags=False, replace=()):
     """實際送進模型的文字（換字、語氣標記）"""
     for a, b in (SAY + LINE_SAY.get(key.split('.')[0], []) if say else []) + (TAGS if tags else []) + [r.split('=', 1) for r in replace]:
         text = text.replace(a, b)
-    return text
+    # 英文縮寫、數字的念法（voice_say.py）。顏緋的已經定案，照原本的 LINE_SAY，不套用
+    return read_aloud(text) if say and not key.startswith('fei-') else text
 
 
 ACCENT = '台灣人說的國語，捲舌音輕、不帶兒化音，語尾助詞自然。'
@@ -223,12 +237,13 @@ DIRECTION = {
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('character')
-    ap.add_argument('ref')
+    ap.add_argument('ref', help='參考聲音，例如 B_s1；挑參考聲音時可以用逗號一次給好幾個')
     ap.add_argument('--mode', choices=['clone', 'direct', 'seg'], default='clone')
     ap.add_argument('--takes', type=int, default=4)
     ap.add_argument('--lines', nargs='+')
     ap.add_argument('--keys', nargs='+', help='只念這幾個展開後的 key（例如 fei-gift-001.latte），其他略過')
     ap.add_argument('--all', action='store_true')
+    ap.add_argument('--no-gift', action='store_true', help='跳過要念禮物名稱的（每種禮物一版，用 voice_gift_splice.py 另外做）')
     ap.add_argument('--cfg-scale', type=float, default=None, help='預設 clone 1.0、direct 4（官方範例）')
     ap.add_argument('--tag', help='輸出資料夾再加的後綴')
     ap.add_argument('--en', action='store_true', help='direct 的指示用英文（DIRECTION_EN）')
@@ -253,8 +268,13 @@ def main():
     lines = json.loads((DATA / f'{cid}.json').read_text(encoding='utf-8'))['lines'] + story_lines(cid)
     expression = {l['id']: l.get('expression', 'normal') for l in lines}
     items = voice_items(lines, None if args.all else set(args.lines or EVAL_LINES[cid]))
+    if args.no_gift:
+        gift = {l['id'] for l in lines if '{gift}' in l['text']}
+        items = [it for it in items if it[0].split('.')[0] not in gift]
     if args.keys:
         items = [it for it in items if it[0] in args.keys]
+    elif not (args.all or args.lines):  # 試念不用學弟、學妹各一次
+        items = [it for it in items if not it[0].endswith('.f')]
 
     tokenizer, model, audio_tokenizer = load_runtime(CKPT, device='cuda:0', attn_implementation='eager')
     update_generation_config_for_breeze(model)
@@ -264,54 +284,55 @@ def main():
         fast_backbone_decode=False, fast_depth_decoder=False, fast_codec=False, repetition_penalty=1.1), tokenizer=tokenizer)
     print(f'loaded, GPU {torch.cuda.memory_allocated() / 2**30:.2f} GiB', flush=True)
 
-    ref_wav = ART / 'bakeoff' / 'voice' / cid / f'{args.ref}.wav'
-    cfg_scale = args.cfg_scale or (4.0 if args.mode == 'direct' else 1.0)
-    name = f'breeze2-{args.mode}-{args.ref}' + (f'-{args.tag}' if args.tag else '')
-    out = OUT / cid / name
-    out.mkdir(parents=True, exist_ok=True)
-    for n, (key, text) in enumerate(items, 1):
-        text = spoken(key, text, args.say, args.tags, args.replace)
-        # 實際念的文字和分段記在 sent.json，給 voice_export（評分扣掉語氣標記換掉的字）和 voice_prosody（找問句段）用
-        sent_path = out / 'sent.json'
-        sent = json.loads(sent_path.read_text(encoding='utf-8')) if sent_path.exists() else {}
-        sent[key] = {'text': text, 'pieces': [t for t, _ in segments(text, args.merge_short) if t] if args.mode == 'seg' else [text]}
-        sent_path.write_text(json.dumps(sent, ensure_ascii=False, indent=1), encoding='utf-8')
-        request = {'id': key, 'text': text, 'speaker': 'S0', 'ref_audio_path': str(ref_wav), 'ref_text': REF_TEXT[(cid, args.ref)]}
-        if args.instruct:
-            request['instruction'] = args.instruct
-        elif key in LINE_DIRECTION:
-            request['instruction'] = LINE_DIRECTION[key]
-        elif args.mode == 'direct' or args.emo:
-            face = expression[key.split('.')[0]]
-            request['instruction'] = (EMOTION_EN[face] if args.emo else ACCENT_EN + DIRECTION_EN[face] if args.en
-                                      else ACCENT + DIRECTION[face])
-        for k in range(1, args.takes + 1):
-            path = out / f'{key}_t{k}.wav'
-            if path.exists():
-                continue
-            def say_one(t, rid):
-                set_all_seeds(k)
-                req = {**request, 'text': t, 'id': rid}
-                inputs = prepare_inputs(tokenizer, audio_tokenizer, model, [req], get_template(select_template_name(req)),
-                                        guidance_scale=max(cfg_scale, 1.5) if 'instruction' in req else cfg_scale,
-                                        guidance_scale_ref=None, guidance_scale_ins=None)
-                return np.concatenate([c.audio for c in runtime.iter_audio_chunks(inputs, request_id=rid, seed=k)])
+    for ref in args.ref.split(','):
+        ref_wav = ART / 'bakeoff' / 'voice' / cid / f'{ref}.wav'
+        cfg_scale = args.cfg_scale or (4.0 if args.mode == 'direct' else 1.0)
+        name = f'breeze2-{args.mode}-{ref}' + (f'-{args.tag}' if args.tag else '')
+        out = OUT / cid / name
+        out.mkdir(parents=True, exist_ok=True)
+        for n, (key, text) in enumerate(items, 1):
+            text = spoken(key, text, args.say, args.tags, args.replace)
+            # 實際念的文字和分段記在 sent.json，給 voice_export（評分扣掉語氣標記換掉的字）和 voice_prosody（找問句段）用
+            sent_path = out / 'sent.json'
+            sent = json.loads(sent_path.read_text(encoding='utf-8')) if sent_path.exists() else {}
+            sent[key] = {'text': text, 'pieces': [t for t, _ in segments(text, args.merge_short) if t] if args.mode == 'seg' else [text]}
+            sent_path.write_text(json.dumps(sent, ensure_ascii=False, indent=1), encoding='utf-8')
+            request = {'id': key, 'text': text, 'speaker': 'S0', 'ref_audio_path': str(ref_wav), 'ref_text': ref_text(cid, ref)}
+            if args.instruct:
+                request['instruction'] = args.instruct
+            elif key in LINE_DIRECTION:
+                request['instruction'] = LINE_DIRECTION[key]
+            elif args.mode == 'direct' or args.emo:
+                face = expression[key.split('.')[0]]
+                request['instruction'] = (EMOTION_EN[face] if args.emo else ACCENT_EN + DIRECTION_EN[face] if args.en
+                                          else ACCENT + DIRECTION[face])
+            for k in range(1, args.takes + 1):
+                path = out / f'{key}_t{k}.wav'
+                if path.exists():
+                    continue
+                def say_one(t, rid):
+                    set_all_seeds(k)
+                    req = {**request, 'text': t, 'id': rid}
+                    inputs = prepare_inputs(tokenizer, audio_tokenizer, model, [req], get_template(select_template_name(req)),
+                                            guidance_scale=max(cfg_scale, 1.5) if 'instruction' in req else cfg_scale,
+                                            guidance_scale_ref=None, guidance_scale_ins=None)
+                    return np.concatenate([c.audio for c in runtime.iter_audio_chunks(inputs, request_id=rid, seed=k)])
 
-            sr = runtime.sample_rate
-            if args.mode == 'seg':
-                segs = segments(text, args.merge_short)
-                voiced = level([trim(say_one(t, f'{key}-{i}').astype(np.float32), sr) for i, (t, _) in enumerate(segs) if t],
-                               expression[key.split('.')[0]])
-                parts = []
-                for t, gap in segs:
-                    if t:
-                        parts.append(voiced.pop(0))
-                    parts.append(np.zeros(int(gap * sr), np.float32))
-                y = np.concatenate(parts)
-            else:
-                y = say_one(text, key)
-            sf.write(path, y, sr, subtype='PCM_16')
-        print(f'{n}/{len(items)} {key}  peak GPU {torch.cuda.max_memory_allocated() / 2**30:.2f} GiB', flush=True)
+                sr = runtime.sample_rate
+                if args.mode == 'seg':
+                    segs = segments(text, args.merge_short)
+                    voiced = level([trim(say_one(t, f'{key}-{i}').astype(np.float32), sr) for i, (t, _) in enumerate(segs) if t],
+                                   expression[key.split('.')[0]])
+                    parts = []
+                    for t, gap in segs:
+                        if t:
+                            parts.append(voiced.pop(0))
+                        parts.append(np.zeros(int(gap * sr), np.float32))
+                    y = np.concatenate(parts)
+                else:
+                    y = say_one(text, key)
+                sf.write(path, y, sr, subtype='PCM_16')
+            print(f'{ref} {n}/{len(items)} {key}  peak GPU {torch.cuda.max_memory_allocated() / 2**30:.2f} GiB', flush=True)
 
 
 if __name__ == '__main__':

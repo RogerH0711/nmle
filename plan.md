@@ -26,7 +26,7 @@
 
 1. **配音**：
    - 顏緋的收禮台詞（`{gift}` 兩句 × 15 種禮物）：29 句接好、還沒匯出，網站上這兩句目前沒有聲音；剩 gift-004 的拭鏡布沒挑到能用的。等 Roger 聽 `fei-gift-joined.html` 說換上才匯出（`voice_export.py` 還沒有匯出接好那批的功能，要先補）。
-   - 其他四位：先挑參考聲音（要用 GPU），流程同顏緋（「Breeze TTS 2 評估」）。
+   - 其他四位：台詞檢查完（改了 7 句），參考聲音 Roger 選好了（沈靜澄 G_s3、夏以晴 G_s2、葉縈 C_s9、溫芷薰 A_s3）。**等 Roger 聽過 `cast.html`**（`python art/voice_server.py`，開 `http://localhost:8765/cast.html`），沒問題就用 `art/voice_rounds2.sh` 量產，四位約 25 小時（「其他四位的配音」）。
 2. **105–109 年詳解的名詞判斷**：`terms.py judge` 本機約 60 小時，等 Roger 決定怎麼跑；跑完 `collect --results local` 再重新匯出這 18 份。110–115 年用新擷取規則多抓出的 393 組名詞一起跑（另加 1–1.5 天）。
 3. **台詞與劇情**：11/06 五位都照「台詞寫法」改寫完，等 Roger 和同學看過再決定要不要調整。
 4. **全面檢查剩下的項目**（`reports/improvement-review.md`，狀態在開頭的表）：
@@ -37,7 +37,6 @@
 **Roger**
 
 - **線上資料備份**：12/23 跑過第一次（存在家裡 Windows 的 `~/nmle-backups`）。之後每週一次、`db:push` 有新 migration 之前也跑（`supabase/README.md`「備份線上資料」）。
-- **推 migration**：網站部署好之後 `npm run db:push`（`20261223180000_report_device.sql`，把舊回報的裝置代碼換成新的亂數，和使用統計分開）。
 - **看線上錯誤**：每次部署隔天、還有每週備份時，照 `supabase/README.md`「查線上錯誤」查一次。
 - 公開前的步驟照 `docs/launch.md`，Google 登入的「發布應用程式」現在就能做。
 - 聽顏緋收禮台詞接好的整句，決定要不要換上。

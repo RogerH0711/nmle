@@ -17,8 +17,9 @@
 | 封面 | `cover_restyle.py`；Logo 是 `cover_logo.html` |
 | 網站圖示 | `icons.py` |
 | BGM | `bgm.py` 生成 → `bgm_listen.py` 試聽頁 → `bgm_loop.py` 切循環點、匯出 |
-| 配音：挑參考聲音 | `voice_design.py` |
-| 配音：念台詞 | `voice_breeze2.py`（Breeze TTS 2） |
+| 配音：挑參考聲音 | `voice_design.py`（Qwen）、`voice_design_breeze.py`（Breeze）生成候選，`voice_ref_pick.py`（篩選、試念後的挑選頁） |
+| 配音：量產前聽一遍 | `voice_cast.py`（五位定案的聲音放在同一頁） |
+| 配音：念台詞 | `voice_breeze2.py`（Breeze TTS 2）、`voice_rounds2.sh`（量產）、`voice_say.py`（縮寫、數字的念法） |
 | 配音：檢查 | `voice_check.py`（語音辨識）、`voice_prosody.py`（音量、語氣） |
 | 配音：給 Roger 挑 | `voice_pick.py`（挑選頁）、`voice_server.py`（本機伺服器），結果存在 `voice_picks.json` |
 | 配音：收禮台詞 | `voice_gift_splice.py`（禮物名稱和後半句分開挑再接） |

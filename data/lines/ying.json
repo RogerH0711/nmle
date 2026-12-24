@@ -24,7 +24,7 @@
     { "id": "ying-correct-006", "situation": "correct", "affection_min": 0, "expression": "normal", "text": "對了。瘧原蟲經由雌性瘧蚊傳入人體，先在肝細胞發育，再進入紅血球繁殖呢。", "keywords": ["瘧", "malaria", "plasmodium", "anopheles"] },
     { "id": "ying-correct-007", "situation": "correct", "affection_min": 0, "expression": "happy", "text": "答對了。你看，跟我一起讀，是不是比較好？" },
     { "id": "ying-correct-008", "situation": "correct", "affection_min": 1, "expression": "shy", "text": "……好厲害。這樣的你，我想一直看著。一直喔。", "rare": true },
-    { "id": "ying-correct-009", "situation": "correct", "affection_min": 1, "expression": "happy", "text": "答對了。你最近答對的題目，比上個月多了好多呢。……我有在算喔。" },
+    { "id": "ying-correct-009", "situation": "correct", "affection_min": 1, "expression": "happy", "text": "答對了。你答對的題目，又多了一題呢。……我有在算喔。" },
     { "id": "ying-correct-010", "situation": "correct", "affection_min": 0, "expression": "normal", "text": "正確。MHC 第一類把抗原呈現給 CD8 T 細胞，第二類給 CD4。一對一對的，很好記呢。", "keywords": ["MHC", "HLA", "主要組織相容"] },
     { "id": "ying-correct-011", "situation": "correct", "affection_min": 2, "expression": "happy", "text": "對了呢。你答對的時候會偷偷笑一下……這個表情，我收藏起來了。" },
     { "id": "ying-correct-012", "situation": "correct", "affection_min": 0, "expression": "normal", "text": "答對了。結核菌的細胞壁有分枝菌酸，所以抗酸性染色是陽性喔。很頑固的細菌呢。", "keywords": ["分枝菌酸", "mycolic", "抗酸", "acid-fast", "結核", "tuberculosis", "mycobacterium"] },

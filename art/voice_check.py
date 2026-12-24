@@ -2,7 +2,7 @@
 #
 # 環境：.venv-tts（transformers 4.57），顯示記憶體約 3 GB。
 #   .venv-tts/Scripts/python.exe -X utf8 art/voice_check.py            # 檢查 voice_design.py 的候選聲音
-#   .venv-tts/Scripts/python.exe -X utf8 art/voice_check.py breezy     # 檢查 voice_breezy.py 念的台詞
+#   .venv-tts/Scripts/python.exe -X utf8 art/voice_check.py breezy [角色 ...]   # 檢查念好的台詞，沒給角色就是全部
 # 錯字率（CER）是辨識結果和原文的編輯距離 ÷ 原文字數，標點、空白不算。辨識本身也會錯，
 # 所以 CER 高的只是「要人聽」的名單，不代表一定念錯。最長停頓用來抓卡住、拖很久沒聲音的音檔。
 import html
@@ -90,7 +90,7 @@ PASS = 0.10  # 試聽頁只放錯字率在這以下的候選
 
 def page(rows):
     """候選聲音的試聽頁：每位學姊一區，描述 A、B 分開，只放錯字率 PASS 以下的"""
-    from voice_design import NAMES, OUT, VOICES, instructs
+    from voice_design import NAMES, OUT, VOICES, instructs, text_of
 
     parts = ['<!doctype html><meta charset="utf-8"><title>候選聲音</title><style>'
              'body{font:15px/1.6 sans-serif;max-width:860px;margin:24px auto;padding:0 16px}'
@@ -104,14 +104,14 @@ def page(rows):
             ok = [r for r in mine if r[0].stem.startswith(name + '_') and r[3] <= PASS]
             parts.append(f'<h3>描述 {name}（{len(ok)} 個）</h3><p class="dim">{html.escape(instruct)}</p><table>')
             for path, secs, pause, e, hyp in ok:
-                rate = len(plain(v['text'])) / secs
+                rate = len(plain(text_of(cid, path.stem))) / secs
                 parts.append(f'<tr><td>{path.stem}</td><td><audio controls preload="none" src="{cid}/{path.name}"></audio></td>'
                              f'<td>{secs:.1f} 秒・{rate:.1f} 字/秒・錯字率 {e:.0%}<br><span class="dim">{html.escape(hyp)}</span></td></tr>')
             parts.append('</table>')
     (OUT / 'index.html').write_text('\n'.join(parts), encoding='utf-8')
 
 
-def check_breezy(asr):
+def check_breezy(asr, only=()):
     """voice_breezy.py 念的台詞。每句念了好幾次（<台詞 id>_t<k>.wav），每次都辨識，結果寫進 results.json；
     每個設定（資料夾）印出每句最好的那次，和「最好的那次錯字率 5% 以下」的句數"""
     import json
@@ -121,8 +121,8 @@ def check_breezy(asr):
     #（2-01 看圖題被當成還在念「圖善題」）。現在每次記下檔案的修改時間（mtime），不一樣就重新辨識
     old_path = OUT / 'results.json'
     old = json.loads(old_path.read_text(encoding='utf-8')) if old_path.exists() else {}
-    results = {}
-    for cdir in sorted(p for p in OUT.iterdir() if p.is_dir()):
+    results = {c: r for c, r in old.items() if only and c not in only}  # 這次沒檢查的角色沿用舊結果
+    for cdir in sorted(p for p in OUT.iterdir() if p.is_dir() and (not only or p.name in only)):
         texts = {}
         for l in json.loads((DATA / f'{cdir.name}.json').read_text(encoding='utf-8'))['lines'] + story_lines(cdir.name):
             texts[l['id']] = l['text'].replace('{player}', '學弟')  # 10/25 試念的檔名沒有 .m／.f，念的是學弟
@@ -134,13 +134,19 @@ def check_breezy(asr):
             done = {(lid, t['take']): t for lid, ts in old.get(cdir.name, {}).get(r.name, {}).get('takes', {}).items() for t in ts}
             takes = {}
             new = []
+            skipped = []
             for w in wavs:
                 lid, k = w.stem.rsplit('_t', 1)
+                if lid not in texts:  # 前後半分開念的收禮台詞（<key>.head），由 voice_gift_splice.py 自己檢查
+                    skipped.append(lid)
+                    continue
                 old_take = done.get((lid, int(k)))
                 if old_take and old_take.get('mtime') == round(w.stat().st_mtime, 1):
                     takes.setdefault(lid, []).append(old_take)
                 else:
                     new.append((w, texts[lid]))
+            if skipped:
+                print(f'{cdir.name}/{r.name}：略過 {len(skipped)} 個不是整句台詞的音檔', flush=True)
             for path, secs, pause, e, hyp in check(asr, new):
                 lid, k = path.stem.rsplit('_t', 1)
                 takes.setdefault(lid, []).append({'take': int(k), 'secs': round(secs, 1), 'pause': round(pause, 1),
@@ -165,14 +171,24 @@ def check_breezy(asr):
 
 def main():
     sys.path.insert(0, str(Path(__file__).parent))
-    if sys.argv[1:] == ['breezy']:
-        return check_breezy(load_asr())
-    from voice_design import OUT, VOICES
+    if sys.argv[1:2] == ['breezy']:
+        return check_breezy(load_asr(), sys.argv[2:])
+    from voice_design import OUT, VOICES, text_of
 
-    items = [(p, VOICES[c]['text']) for c in VOICES for p in sorted((OUT / c).glob('*.wav'))]
-    rows = check(load_asr(), items)
+    items = [(p, text_of(c, p.stem)) for c in VOICES for p in sorted((OUT / c).glob('*.wav'))]
+    # 辨識過的沿用 candidates.json（voice_ref_pick.py 也讀這份），檔案的修改時間不一樣才重新辨識
+    import json
+    old_path = OUT / 'candidates.json'
+    old = json.loads(old_path.read_text(encoding='utf-8')) if old_path.exists() else {}
+    name = lambda p: f'{p.parent.name}/{p.stem}'
+    mtime = lambda p: round(p.stat().st_mtime, 1)
+    new = [it for it in items if old.get(name(it[0]), {}).get('mtime') != mtime(it[0])]
+    for path, secs, pause, e, hyp in (check(load_asr(), new) if new else []):
+        old[name(path)] = {'secs': secs, 'pause': pause, 'cer': e, 'heard': hyp, 'mtime': mtime(path)}
+    old_path.write_text(json.dumps(old, ensure_ascii=False, indent=1), encoding='utf-8')
+    rows = [(p, *(old[name(p)][k] for k in ('secs', 'pause', 'cer', 'heard'))) for p, _ in items]
     for path, secs, pause, e, hyp in rows:
-        rate = len(plain(VOICES[path.parent.name]['text'])) / secs
+        rate = len(plain(text_of(path.parent.name, path.stem))) / secs
         print(f'{path.parent.name}/{path.name}\t{secs:.1f}s\t{rate:.1f}字/s\t停頓{pause:.1f}s\tCER {e:.0%}\t{hyp}', flush=True)
     page(rows)
 

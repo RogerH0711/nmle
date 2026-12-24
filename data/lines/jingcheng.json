@@ -6,7 +6,7 @@
     { "id": "jingcheng-start-003", "situation": "start", "affection_min": 0, "expression": "normal", "text": "上次的筆記帶了嗎。好，今天從那裡接著。" },
     { "id": "jingcheng-start-004", "situation": "start", "affection_min": 1, "expression": "shy", "text": "……我泡了茶。兩杯。你要的話，自己拿。" },
     { "id": "jingcheng-start-005", "situation": "start", "affection_min": 1, "expression": "normal", "text": "你的位子，我放了圖譜。翻到上次那頁了。" },
-    { "id": "jingcheng-start-006", "situation": "start", "affection_min": 2, "expression": "normal", "text": "來了。今天比較冷，你穿這樣不夠。" },
+    { "id": "jingcheng-start-006", "situation": "start", "affection_min": 2, "expression": "normal", "text": "來了。這裡冷氣很強，你穿這樣不夠。" },
     { "id": "jingcheng-start-007", "situation": "start", "affection_min": 2, "expression": "normal", "text": "坐近一點。圖太小，你看不清楚。" },
     { "id": "jingcheng-start-008", "situation": "start", "affection_min": 3, "expression": "shy", "text": "……{player}。我今天，有一點想見你。只有一點。", "rare": true },
 
@@ -78,9 +78,9 @@
     { "id": "jingcheng-msg_comeback-002", "situation": "msg_comeback", "affection_min": 0, "expression": "sad", "text": "{days} 天沒來。位子還留著。" },
     { "id": "jingcheng-msg_comeback-003", "situation": "msg_comeback", "affection_min": 0, "expression": "normal", "text": "還好嗎。不用回，來就好。" },
 
-    { "id": "jingcheng-gift-001", "situation": "gift", "affection_min": 0, "expression": "normal", "text": "……{gift}？給我的。……謝謝。我會用。" },
+    { "id": "jingcheng-gift-001", "situation": "gift", "affection_min": 0, "expression": "normal", "text": "……{gift}？給我的。……謝謝。我會記得。" },
     { "id": "jingcheng-gift-002", "situation": "gift", "affection_min": 0, "expression": "surprised", "text": "送我東西做什麼。我又沒有幫你什麼。……收下了。", "affection_max": 1 },
-    { "id": "jingcheng-gift-003", "situation": "gift", "affection_min": 2, "expression": "shy", "text": "……你記得我在這裡待到很晚。{gift}，剛好用得到。謝謝。" },
+    { "id": "jingcheng-gift-003", "situation": "gift", "affection_min": 2, "expression": "shy", "text": "……你記得我在這裡待到很晚。{gift}，是特地帶來給我的吧。謝謝。" },
     { "id": "jingcheng-gift-004", "situation": "gift", "affection_min": 3, "expression": "shy", "text": "又送我東西。……下次讀書會，我把筆記多畫一份給你。只給你。" },
     { "id": "jingcheng-gift_liked-001", "situation": "gift_liked", "affection_min": 0, "expression": "happy", "gift": "sketchbook", "text": "紙很厚。用針筆畫也不會透到背面。……第一頁，我想畫臂神經叢給你看。" },
     { "id": "jingcheng-gift_liked-002", "situation": "gift_liked", "affection_min": 0, "expression": "normal", "gift": "glasses_cloth", "text": "拭鏡布。……剛好，我那條已經舊了。謝謝。", "affection_max": 1 },

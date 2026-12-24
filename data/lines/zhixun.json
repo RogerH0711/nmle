@@ -3,7 +3,7 @@
   "lines": [
     { "id": "zhixun-start-001", "situation": "start", "affection_min": 0, "expression": "happy", "text": "小{player}來了呀。今天姊姊陪你讀藥理，乖，慢慢來。" },
     { "id": "zhixun-start-002", "situation": "start", "affection_min": 0, "expression": "normal", "text": "先坐好。藥理不用急著背，先懂機轉，劑量才不會下錯。" },
-    { "id": "zhixun-start-003", "situation": "start", "affection_min": 0, "expression": "happy", "text": "剛值完大夜班……眼睛有點睜不開。小{player}，等一下姊姊要是睡著了，記得叫我。" },
+    { "id": "zhixun-start-003", "situation": "start", "affection_min": 0, "expression": "happy", "text": "昨晚值大夜班……眼睛有點睜不開。小{player}，等一下姊姊要是睡著了，記得叫我。" },
     { "id": "zhixun-start-004", "situation": "start", "affection_min": 1, "expression": "shy", "text": "欸，小{player}，姊姊的識別證有沒有掛反？……剛剛同事一直在笑。" },
     { "id": "zhixun-start-005", "situation": "start", "affection_min": 1, "expression": "happy", "text": "小{player}，今天我帶了點心。先吃一口，血糖夠了再開始。" },
     { "id": "zhixun-start-006", "situation": "start", "affection_min": 2, "expression": "normal", "text": "來，坐這裡。你今天好像沒什麼精神，有好好吃飯嗎？" },
@@ -30,7 +30,7 @@
     { "id": "zhixun-correct-012", "situation": "correct", "affection_min": 2, "expression": "happy", "text": "答對了，乖。……頭過來，這次姊姊不只摸一下喔。" },
     { "id": "zhixun-correct-013", "situation": "correct", "affection_min": 3, "expression": "shy", "text": "……好厲害。最近看著你寫題目，姊姊常常忘記自己要說什麼。", "rare": true },
     { "id": "zhixun-correct-014", "situation": "correct", "affection_min": 0, "expression": "normal", "text": "對了。甲醇中毒用 fomepizole，它抑制醇去氫酶，讓甲醇不會被代謝成有毒的甲醛和甲酸。", "keywords": ["甲醇", "methanol", "fomepizole", "乙二醇", "ethylene glycol"] },
-    { "id": "zhixun-correct-015", "situation": "correct", "affection_min": 0, "expression": "normal", "keywords": ["heparin", "肝素", "protamine", "andexanet", "rivaroxaban", "apixaban"], "text": "正確。普通肝素可以用 protamine 逆轉；rivaroxaban、apixaban 這類 Xa 因子抑制劑，則是用 andexanet alfa。" },
+    { "id": "zhixun-correct-015", "situation": "correct", "affection_min": 0, "expression": "normal", "keywords": ["heparin", "肝素", "protamine", "andexanet", "rivaroxaban", "apixaban"], "text": "正確。普通肝素可以用 protamine 逆轉；rivaroxaban、apixaban 這類 Xa 因子抑制劑，專一的解毒劑是 andexanet alfa。" },
 
     { "id": "zhixun-wrong-001", "situation": "wrong", "affection_min": 0, "expression": "normal", "text": "錯了也沒關係，先看一下正解，再試一次。" },
     { "id": "zhixun-wrong-002", "situation": "wrong", "affection_min": 0, "expression": "happy", "text": "哎呀，答錯了。是不是姊姊坐太近，害你分心了？" },

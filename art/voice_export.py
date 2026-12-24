@@ -150,6 +150,15 @@ def trim(y, sr, floor_db=-40):
     return y[a:b]
 
 
+def save_mp3(wav, mp3):
+    """裁掉頭尾空白、統一響度，壓成網站用的 mp3"""
+    y, sr = sf.read(wav, dtype='float64')
+    y = trim(y if y.ndim == 1 else y.mean(1), sr)
+    meter = pyloudnorm.Meter(sr, block_size=min(0.4, len(y) / sr))
+    gain = min(10 ** ((LUFS - meter.integrated_loudness(y)) / 20), PEAK / np.abs(y).max())
+    sf.write(mp3, (y * gain).astype(np.float32), sr, format='MP3', subtype='MPEG_LAYER_III')
+
+
 def best_takes(cid, cfg, max_take=None):
     result = json.loads((BREEZY / 'results.json').read_text(encoding='utf-8'))[cid][cfg]
     folder = BREEZY / cid / cfg
@@ -194,11 +203,7 @@ def main():
     for key, text, best, _ in ([] if page_only else rows):
         mp3 = AUDIO / 'voice' / f'{key}.mp3'
         if live(best):
-            y, sr = sf.read(BREEZY / cid / cfg / f"{key}_t{best['take']}.wav", dtype='float64')
-            y = trim(y if y.ndim == 1 else y.mean(1), sr)
-            meter = pyloudnorm.Meter(sr, block_size=min(0.4, len(y) / sr))
-            gain = min(10 ** ((LUFS - meter.integrated_loudness(y)) / 20), PEAK / np.abs(y).max())
-            sf.write(mp3, (y * gain).astype(np.float32), sr, format='MP3', subtype='MPEG_LAYER_III')
+            save_mp3(BREEZY / cid / cfg / f"{key}_t{best['take']}.wav", mp3)
             voiced.add(key)
         else:
             voiced.discard(key)

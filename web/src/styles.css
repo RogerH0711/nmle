@@ -9,12 +9,13 @@
   --text: #22201d;
   --muted: #6f6a63;
   --line: #e4dfd8;
+  --field: #8c857c; /* 輸入框、下拉選單的框線：白底 3.65:1（看得出是可以填的地方，WCAG 要 3:1） */
   --accent: #e8772e; /* 夏以晴的橘，之後依角色切換 */
   --accent-strong: #b8561a; /* 白字的底色：--accent 配白字對比只有 2.95:1，這個是 4.79:1（WCAG AA 要 4.5） */
   --accent-text: #a84e12; /* 橘色的字：白底 5.58:1、答錯的粉紅底 4.75:1（深色模式改用 --accent） */
-  --right: #2f8a4f;
+  --right: #27743f; /* 白底 5.74:1、答對的底 5.06:1、答錯的底 4.89:1，配白字也夠 */
   --right-bg: #e6f4ea;
-  --wrong: #c2412d;
+  --wrong: #b23a27; /* 白底 5.95:1、答錯的底 5.07:1 */
   --wrong-bg: #fbe9e5;
   --warn-bg: #fff3d6;
   --warn: #8a5a00;
@@ -29,6 +30,7 @@
     --text: #ece8e2;
     --muted: #a39d94;
     --line: #3a3733;
+    --field: #7a746b; /* 卡片上 3.43:1 */
     --right: #6cc58b;
     --right-bg: #1f3427;
     --wrong: #f08a76;
@@ -40,8 +42,31 @@
   }
 }
 
+/* 角色色當文字用：淺色模式調深、深色模式調淺，五位在卡片和答對、答錯的底色上都有 4.5:1。
+   固定深色的遊戲畫面（劇情、校園地圖）用原本的 --char 加亮，不用這個 */
+[style*='--char'] {
+  --char-text: color-mix(in srgb, var(--char) 70%, #000);
+}
+
+@media (prefers-color-scheme: dark) {
+  [style*='--char'] {
+    --char-text: color-mix(in srgb, var(--char) 65%, #fff);
+  }
+}
+
 * {
   box-sizing: border-box;
+}
+
+/* 只給螢幕閱讀器念的字 */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 body {
@@ -169,7 +194,7 @@ button.small:disabled {
 
 .controls select {
   padding: 6px 8px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--field);
   border-radius: var(--r-s);
   background: var(--card);
   max-width: 100%;
@@ -215,8 +240,14 @@ button.small:disabled {
 }
 
 .qnum {
+  margin: 0 4px 0 0;
+  font-size: 1rem;
   font-weight: 600;
-  margin-right: 4px;
+}
+
+/* 模擬考的時間和交卷固定在畫面上方：用 Tab 往回移動時，選到的按鈕不要停在它後面 */
+html:has(.mock-bar) {
+  scroll-padding-top: 88px;
 }
 
 .tag {
@@ -506,7 +537,7 @@ button.small:disabled {
 
 .speaker {
   font-weight: 700;
-  color: var(--char);
+  color: var(--char-text);
   font-size: 0.9rem;
 }
 
@@ -530,6 +561,10 @@ button.small:disabled {
   .stage.answered .speech {
     display: none;
   }
+}
+
+.feedback .char-name {
+  color: var(--char-text);
 }
 
 /* 電腦：立繪在左側欄，題目在右；台詞留在對話框，不在選項下方重複 */
@@ -610,7 +645,7 @@ button.link:hover {
   width: 11em;
   max-width: 50vw;
   padding: 6px 8px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--field);
   border-radius: var(--r-s);
   background: var(--card);
   color: var(--text);
@@ -859,6 +894,7 @@ button.link:hover {
 }
 
 .cell.answered {
+  font-weight: 700;
   background: color-mix(in srgb, var(--accent) 38%, var(--card));
   border-color: transparent;
 }
@@ -896,7 +932,7 @@ button.link:hover {
 .score strong {
   font-size: 2.6rem;
   line-height: 1.1;
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 .score-meta {
@@ -921,7 +957,7 @@ button.link:hover {
 
 .board-filter select {
   padding: 6px 8px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--field);
   border-radius: var(--r-s);
   background: var(--card);
   max-width: 100%;
@@ -1081,7 +1117,7 @@ button.link:hover {
 .report-form textarea {
   width: 100%;
   padding: 8px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--field);
   border-radius: var(--r-s);
   background: var(--card);
   color: var(--text);
@@ -1145,7 +1181,7 @@ button.link:hover {
 }
 
 .hearts {
-  color: var(--char);
+  color: var(--char-text);
   letter-spacing: 1px;
 }
 
@@ -1233,7 +1269,7 @@ button.link:hover {
 
 .confirm-input input {
   padding: 8px 10px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--field);
   border-radius: var(--r-s);
   background: var(--card);
   color: var(--text);
@@ -1288,7 +1324,7 @@ button.danger {
 }
 
 .story-list li .link {
-  color: var(--char);
+  color: var(--char-text);
 }
 
 .story-lock {
@@ -1765,6 +1801,7 @@ button.danger {
 }
 
 .spot-info .hearts {
+  color: var(--char);
   filter: brightness(1.4);
 }
 
@@ -1773,6 +1810,7 @@ button.danger {
   top: 8px;
   right: 8px;
   z-index: 2;
+  min-height: 24px;
   padding: 1px 10px;
   border: 1px solid var(--char);
   border-radius: 999px;
@@ -2005,6 +2043,7 @@ button.danger {
 }
 
 .roster .hearts {
+  color: var(--char);
   filter: brightness(1.4);
 }
 
@@ -2382,7 +2421,7 @@ button.danger {
 
 .guide-cast th {
   white-space: nowrap;
-  color: var(--char);
+  color: var(--char-text);
   border-left: 4px solid var(--char);
 }
 
@@ -2428,7 +2467,7 @@ button.danger {
 }
 
 .guide-stages strong {
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 .guide-note {
@@ -2526,7 +2565,7 @@ button.danger {
   color: var(--text);
 }
 
-.explanation-body h4 {
+.explanation-body h3 {
   margin: 12px 0 4px;
   font-size: 0.92rem;
 }
@@ -2681,7 +2720,7 @@ button.danger {
   margin-left: 6px;
   padding: 0 5px;
   border-radius: 999px;
-  background: #e8344a;
+  background: #d3253b; /* 白字 5.1:1 */
   color: #fff;
   font-size: 0.7rem;
   font-weight: 700;
@@ -3351,17 +3390,41 @@ button.danger {
   height: 100%;
 }
 
-.title-start {
+.title-menu {
   position: absolute;
   right: 3%;
-  bottom: 5%;
+  bottom: 3.5%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55em;
+  font-size: clamp(1.05rem, calc(var(--frame-w) * 0.0125), 1.6rem);
+}
+
+/* 一句話說明這是什麼網站。底下是圖，用半透明的深色底襯著，白字在最亮的地方也有 7:1 */
+.title-note {
+  margin: 0;
+  padding: 0.3em 1em;
+  border-radius: 999px;
+  background: rgb(27 34 68 / 0.78);
+  color: #fff;
+  font-size: max(0.875rem, 0.78em);
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.title-note span {
+  white-space: nowrap;
+}
+
+.title-start {
   min-width: 8.5em;
   padding: 0.55em 1.8em;
   border: 3px solid #1b2244;
   border-radius: 999px;
   background: linear-gradient(180deg, #ffffff 0%, #ffe0ea 100%);
   color: #1b2244;
-  font-size: clamp(1.05rem, calc(var(--frame-w) * 0.0125), 1.6rem);
+  font-size: 1em;
   font-weight: 800;
   letter-spacing: 0.3em;
   box-shadow: 0 4px 0 #1b2244, 0 0 18px rgb(255 143 177 / 0.6);
@@ -3374,9 +3437,29 @@ button.danger {
   background: linear-gradient(180deg, #ffffff 0%, #ffc2d4 100%);
 }
 
-/* 一打開就有焦點（按 Enter 開始）。Safari 預設的焦點框是方的，改成貼著按鈕的形狀 */
-.title-start:focus-visible {
-  outline: 2px solid #1b2244;
+/* 不看說明、不進地圖，馬上寫題目 */
+.title-quick {
+  min-height: 36px;
+  padding: 0.25em 1.4em;
+  border: 2px solid #1b2244;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.88);
+  color: #1b2244;
+  font-size: max(0.95rem, 0.82em);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.title-quick:hover,
+.title-quick:focus-visible {
+  background: #fff;
+}
+
+/* 用 Tab 選到時的框：Safari 預設是方的，改成貼著按鈕的形狀 */
+.title-start:focus-visible,
+.title-quick:focus-visible {
+  outline: 3px solid #1b2244;
+  outline-offset: 2px;
 }
 
 @keyframes title-pulse {
@@ -3388,6 +3471,41 @@ button.danger {
 @media (prefers-reduced-motion: reduce) {
   .title-start {
     animation: none;
+  }
+}
+
+/* 手機橫放：Logo 右邊只剩圖寬的四分之一，說明分兩行、按鈕縮小，才不會蓋到 Logo */
+@media (min-aspect-ratio: 1/1) and (max-height: 500px) {
+  .title-menu {
+    right: 2%;
+    gap: 6px;
+    font-size: 1rem;
+  }
+
+  .title-note {
+    padding: 4px 10px;
+    border-radius: var(--r-m);
+    font-size: 0.8rem;
+    text-align: center;
+  }
+
+  .title-note span {
+    display: block;
+  }
+
+  .title-note .title-dot {
+    display: none;
+  }
+
+  .title-start {
+    min-width: 0;
+    padding: 0.4em 1.6em;
+  }
+
+  .title-quick {
+    min-height: 32px;
+    padding: 0.15em 1.1em;
+    font-size: 0.875rem;
   }
 }
 
@@ -3406,11 +3524,22 @@ button.danger {
     aspect-ratio: 1080 / 2340;
   }
 
-  .title-start {
-    right: 50%;
-    bottom: 7%;
-    transform: translateX(50%);
+  .title-menu {
+    right: 0;
+    left: 0;
+    bottom: 3%;
     font-size: clamp(1.15rem, calc(var(--frame-w) * 0.05), 1.6rem);
+  }
+
+  /* 說明放在 Logo 下面的天空（圖上 Logo 底下到頭髮之間，約是圖寬的 0.40–0.50） */
+  .title-note {
+    position: fixed;
+    top: calc(max(0px, (100dvh - var(--frame-w) * 2340 / 1080) / 2) + var(--frame-w) * 0.41);
+    left: 50%;
+    width: max-content;
+    max-width: calc(100% - 16px);
+    font-size: clamp(0.8rem, calc(var(--frame-w) * 0.036), 1.15rem);
+    transform: translateX(-50%);
   }
 }
 
@@ -3432,9 +3561,28 @@ button.danger {
     object-position: top;
   }
 
-  .title-start {
-    bottom: max(7%, calc(env(safe-area-inset-bottom) + 16px));
+  .title-menu {
+    bottom: max(2.5%, calc(env(safe-area-inset-bottom) + 10px));
     font-size: 1.25rem;
+  }
+
+  /* 滿版時圖的寬度：寬的手機等於螢幕寬，瘦長的手機照高度放大 */
+  .title-note {
+    --cover-w: max(100vw, calc(100dvh * 1080 / 2340));
+    top: calc(var(--cover-w) * 0.405);
+    font-size: clamp(0.8rem, calc(var(--cover-w) * 0.036), 1rem);
+  }
+}
+
+/* 矮的手機：按鈕縮小一點，不要碰到以晴的下巴 */
+@media (max-aspect-ratio: 13/20) and (max-height: 620px) {
+  .title-menu {
+    gap: 6px;
+    font-size: 1.1rem;
+  }
+
+  .title-start {
+    padding-block: 0.4em;
   }
 }
 
@@ -3483,7 +3631,7 @@ ul.login-note {
 
 .login-form input {
   padding: 8px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--field);
   border-radius: var(--r-s);
   background: var(--card);
   color: var(--text);
@@ -3517,7 +3665,7 @@ ul.login-note {
 .bank-search {
   width: 100%;
   padding: 10px 12px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--field);
   border-radius: var(--r-m);
   background: var(--card);
   color: inherit;
@@ -3548,7 +3696,7 @@ ul.login-note {
   gap: 12px;
 }
 
-.bank-item .qnum {
+.bank-item .qnum .link {
   font-weight: 600;
   text-decoration: none;
 }
@@ -3748,7 +3896,7 @@ ul.login-note {
   display: block;
   width: 100%;
   padding: 6px 8px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--field);
   background: var(--card);
   color: var(--text);
   font: inherit;
@@ -3910,7 +4058,7 @@ ul.login-note {
 .goal-field input {
   width: 11em;
   padding: 8px 10px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--field);
   background: var(--card);
   color: var(--text);
   font: inherit;

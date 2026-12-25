@@ -127,7 +127,7 @@ export function GiftShop(props: Props) {
   return (
     <div className="modal-backdrop" onClick={props.onClose}>
       <div className="shop" role="dialog" aria-modal="true" ref={dialogRef} tabIndex={-1} aria-label="商店" onClick={(e) => e.stopPropagation()}>
-        <header className="status-head">
+        <div className="status-head">
           <div>
             <h2>
               商店 <span className="shop-balance">🔖 {shownBalance} 書籤</span>
@@ -141,7 +141,7 @@ export function GiftShop(props: Props) {
           <button className="ghost small" onClick={props.onClose}>
             關閉
           </button>
-        </header>
+        </div>
 
         <div className="shop-tabs" role="tablist" aria-label="送給誰">
           {characters.map((x) => (
@@ -154,7 +154,7 @@ export function GiftShop(props: Props) {
               onClick={() => choose(x.id)}
             >
               <span className="status-avatar">
-                <WornPortrait character={x} expression="normal" />
+                <WornPortrait character={x} expression="normal" decorative />
               </span>
               {x.name}
             </button>
@@ -164,9 +164,9 @@ export function GiftShop(props: Props) {
         <section className="shop-her" style={{ '--char': c.color } as React.CSSProperties}>
           <div className="shop-portrait">
             {preview ? (
-              <Portrait character={c} expression="normal" outfit={preview.folder ?? undefined} bust={preview.bust} />
+              <Portrait character={c} expression="normal" outfit={preview.folder ?? undefined} bust={preview.bust} decorative />
             ) : (
-              <WornPortrait character={c} expression={shown?.expression ?? 'normal'} />
+              <WornPortrait character={c} expression={shown?.expression ?? 'normal'} decorative />
             )}
           </div>
           <div className="shop-her-info">
@@ -246,7 +246,7 @@ export function GiftShop(props: Props) {
                     title={o.description}
                   >
                     <span className="outfit-thumb">
-                      <Portrait character={c} expression="normal" outfit={o.folder ?? undefined} bust={o.bust} />
+                      <Portrait character={c} expression="normal" outfit={o.folder ?? undefined} bust={o.bust} decorative />
                     </span>
                     <span className="shop-name">{o.name}</span>
                     <span className={s.kind === 'buy' ? 'shop-price' : 'outfit-state'}>{outfitLabel(s, on)}</span>

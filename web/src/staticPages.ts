@@ -31,16 +31,22 @@ export const paperPath = (paperId: string) => `q/${paperId}.html`
 export const TOPICS_PATH = 'q/topics.html'
 export const questionPath = (q: Question) => `q/${q.id.slice(0, q.id.lastIndexOf('_'))}/${q.number}.html`
 
+// 每題、每份考卷、常考排行的上一層
+const CRUMB = ' › <a href="{root}q/index.html">歷屆試題</a>'
+
 // 所有靜態頁共用，寫成 q/style.css
 export const STYLE = `
-:root{--bg:#f6f4f1;--card:#fff;--text:#22201d;--muted:#6f6a63;--line:#e4dfd8;--accent:#c85f1c;--right-bg:#e6f4ea;--right:#2f8a4f}
+:root{--bg:#f6f4f1;--card:#fff;--text:#22201d;--muted:#6f6a63;--line:#e4dfd8;--accent:#a84e12;--right-bg:#e6f4ea;--right:#27743f}
 @media (prefers-color-scheme:dark){:root{--bg:#1a1917;--card:#24221f;--text:#ece8e2;--muted:#a39d94;--line:#3a3733;--accent:#f0a46a;--right-bg:#1f3427;--right:#6cc58b}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,'Segoe UI','Noto Sans TC','Microsoft JhengHei',sans-serif;line-height:1.7}
 .wrap{max-width:760px;margin:0 auto;padding:12px 16px 40px}
 a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 nav.crumb{font-size:.85rem;color:var(--muted);margin-bottom:8px}
-h1{font-size:1.2rem;margin:4px 0 12px}
+h1{font-size:1.3rem;line-height:1.4;margin:4px 0 12px}
+h2{font-size:1.1rem;margin:0 0 8px}
+details h2{font-size:1rem;margin:14px 0 4px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px}
 .tag{font-size:.75rem;padding:1px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
 .stem{font-size:1.05rem;white-space:pre-wrap}
@@ -52,7 +58,7 @@ details{border-top:1px solid var(--line);padding:8px 0}
 summary{cursor:pointer;font-weight:600}
 .answer{color:var(--right);font-weight:600}
 .muted{color:var(--muted);font-size:.85rem}
-.cta{display:inline-block;margin:8px 0;padding:8px 14px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+.cta{display:inline-block;margin:8px 0;padding:8px 14px;border-radius:10px;background:#b8561a;color:#fff;text-decoration:none;font-weight:600}
 .pager{display:flex;justify-content:space-between;gap:8px;margin:12px 0}
 ul.list{list-style:none;padding:0;margin:0}
 ul.list li{padding:8px 0;border-bottom:1px solid var(--line)}
@@ -103,8 +109,9 @@ export function questionJsonLd(q: Question, p: PaperInfo, index: Index) {
 export const jsonLdScript = (data: unknown) =>
   `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`
 
-function page(opts: { title: string; description: string; path: string; body: string; jsonLd?: unknown }) {
-  const root = '../'.repeat(opts.path.split('/').length - 1) // 回到網站根目錄的相對路徑
+// crumb：網站名稱後面的上層頁面。root：回到網站根目錄的路徑，預設是相對路徑
+function page(opts: { title: string; description: string; path: string; crumb: string; body: string; jsonLd?: unknown; root?: string; noindex?: boolean }) {
+  const root = opts.root ?? '../'.repeat(opts.path.split('/').length - 1)
   return `<!doctype html>
 <html lang="zh-Hant">
 <head>
@@ -113,7 +120,7 @@ function page(opts: { title: string; description: string; path: string; body: st
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(opts.title)}</title>
 <meta name="description" content="${esc(opts.description)}">
-<link rel="canonical" href="${SITE}${opts.path}">
+${opts.noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${SITE}${opts.path}">`}
 <meta property="og:type" content="article">
 <meta property="og:url" content="${SITE}${opts.path}">
 <meta property="og:title" content="${esc(opts.title)}">
@@ -123,7 +130,10 @@ function page(opts: { title: string; description: string; path: string; body: st
 ${opts.jsonLd ? jsonLdScript(opts.jsonLd) + '\n' : ''}</head>
 <body>
 <div class="wrap">
+<nav class="crumb" aria-label="目前位置"><a href="{root}">${NAME}</a>${opts.crumb}</nav>
+<main>
 ${opts.body}
+</main>
 <footer>
 <p>非官方題庫。試題與答案取自考選部公開的歷屆試題，正解以考選部公告（含更正答案）為準。題目由程式從 PDF 解析，可能有誤，發現問題請到網站上按「回報疑義」。詳解由 AI 生成，沒有經過人工審核，和課本或官方答案不同時以課本與考選部為準。</p>
 <p><a href="{root}">${NAME}</a>：用歷屆試題刷題、錯題複習、模擬考，免費，不登入也能用。</p>
@@ -140,7 +150,7 @@ function explanationHtml(exp: ExplanationData | undefined, q: Question) {
   const blocks = parseExplanation(item.text)
     .map((b) => {
       const inner = b.parts.map((p) => (p.bold ? `<strong>${esc(p.text)}</strong>` : esc(p.text))).join('')
-      return b.kind === 'heading' ? `<h3>${inner}</h3>` : `<p>${inner}</p>`
+      return b.kind === 'heading' ? `<h2>${inner}</h2>` : `<p>${inner}</p>`
     })
     .join('\n')
   const level = LEVELS[item.level]
@@ -157,8 +167,8 @@ export function questionPage(q: Question, p: PaperInfo, index: Index, exp: Expla
   const subject = q.subject ? index.subjects[q.subject] : null
   const heading = `${label} 第 ${q.number} 題`
   const answer = q.free_point ? '本題官方一律給分。' : `正解：${q.answers.join('、')}`
-  const body = `<nav class="crumb"><a href="{root}">${NAME}</a> › <a href="{root}q/index.html">歷屆試題</a> › <a href="{root}${paperPath(p.id)}">${esc(label)}</a></nav>
-<h1>醫師一階 ${esc(heading)}</h1>
+  const crumb = `${CRUMB} › <a href="{root}${paperPath(p.id)}">${esc(label)}</a>`
+  const body = `<h1>醫師一階 ${esc(heading)}</h1>
 <article class="card">
 <p>${subject ? `<span class="tag">${esc(subject)}</span>` : ''}</p>
 <p class="stem">${esc(q.stem)}</p>
@@ -172,15 +182,16 @@ ${q.options.map((o, i) => `<li><span class="key">${LETTERS[i]}</span><span>${esc
 </details>
 ${explanationHtml(exp, q)}
 </article>
-<div class="pager">
+<nav class="pager" aria-label="同一份考卷的上下題">
 <span>${prev ? `<a href="{root}${questionPath(prev)}">← 第 ${prev.number} 題</a>` : ''}</span>
 <span>${next ? `<a href="{root}${questionPath(next)}">第 ${next.number} 題 →</a>` : ''}</span>
-</div>
+</nav>
 <a class="cta" href="{root}#/bank/${p.id}/${q.number}">在網站上看這題、刷整份考卷</a>`
   return page({
     title: `${clip(q.stem, 32)}｜醫師一階 ${heading}`,
     description: clip(`${heading}${subject ? `（${subject}）` : ''}：${q.stem} ${q.options.map((o, i) => `(${LETTERS[i]}) ${o}`).join(' ')}`, 150),
     path: questionPath(q),
+    crumb,
     body,
     jsonLd: questionJsonLd(q, p, index),
   })
@@ -189,8 +200,7 @@ ${explanationHtml(exp, q)}
 export function paperPage(file: ExamFile, p: PaperInfo, index: Index) {
   const label = paperLabel(p)
   const qs = file.questions.filter((q) => q.valid)
-  const body = `<nav class="crumb"><a href="{root}">${NAME}</a> › <a href="{root}q/index.html">歷屆試題</a></nav>
-<h1>醫師一階 ${esc(label)} 歷屆試題</h1>
+  const body = `<h1>醫師一階 ${esc(label)} 歷屆試題</h1>
 <p>共 ${qs.length} 題，點題目看選項、正解和 AI 詳解。</p>
 <a class="cta" href="{root}#/bank/${p.id}">在網站上刷這份考卷</a>
 <ul class="list card">
@@ -205,6 +215,7 @@ ${qs
     title: `醫師一階 ${label} 歷屆試題與詳解｜${NAME}`,
     description: `考選部醫師第一階段考試 ${label} 全部 ${qs.length} 題，含正解與 AI 詳解，可以直接在網站上刷題。`,
     path: paperPath(p.id),
+    crumb: CRUMB,
     body,
   })
 }
@@ -221,8 +232,7 @@ ${rows
   })
   .join('\n')}
 </table>`
-  const body = `<nav class="crumb"><a href="{root}">${NAME}</a> › <a href="{root}q/index.html">歷屆試題</a></nav>
-<h1>醫師一階常考主題排行（${span}）</h1>
+  const body = `<h1>醫師一階常考主題排行（${span}）</h1>
 <p>統計 ${span}共 ${t.sessions} 次考試的歷屆試題，每次考試 200 題。「平均每次」是平均一次考試出幾題，點主題可以看那些題目。</p>
 <a class="cta" href="{root}#/bank/topics">在網站上看排行、直接刷題</a>
 ${Object.entries(index.subjects)
@@ -241,14 +251,14 @@ ${table(t.concepts.filter((c) => c.total > 0).slice(0, 40).map((c) => ({ ...c, h
     title: `醫師一階常考主題排行（${span}）｜${NAME}`,
     description: `醫師第一階段考試 ${span}歷屆試題各科最常考的主題、藥物與病原，平均每次考試出幾題，點進去可以直接看題目。`,
     path: TOPICS_PATH,
+    crumb: CRUMB,
     body,
   })
 }
 
 export function indexPage(index: Index) {
   const years = [...new Set(index.papers.map((p) => p.year))].sort((a, b) => b - a)
-  const body = `<nav class="crumb"><a href="{root}">${NAME}</a></nav>
-<h1>醫師一階歷屆試題（${years[years.length - 1]}–${years[0]} 年）</h1>
+  const body = `<h1>醫師一階歷屆試題（${years[years.length - 1]}–${years[0]} 年）</h1>
 <p>考選部醫師第一階段考試歷屆試題，每題都有正解，多數附 AI 詳解。想刷題、錯題複習、模擬考，到<a href="{root}">網站</a>上做。</p>
 <p><a href="{root}${TOPICS_PATH}">常考主題排行</a>：各科最常考哪些主題、藥物與病原。</p>
 ${years
@@ -265,7 +275,27 @@ ${index.papers
     title: `醫師一階歷屆試題與詳解（${years[years.length - 1]}–${years[0]} 年）｜${NAME}`,
     description: `考選部醫師第一階段考試 ${years[years.length - 1]}–${years[0]} 年歷屆試題，依年度與考卷瀏覽，含正解與 AI 詳解。`,
     path: 'q/index.html',
+    crumb: '',
     body,
+  })
+}
+
+/** 網址打錯、連結失效時看到的頁面（GitHub Pages 用根目錄的 404.html）。網址可能有好幾層，連結要從網站根目錄算 */
+export function notFoundPage() {
+  return page({
+    title: `找不到這個頁面｜${NAME}`,
+    description: '網址可能打錯，或頁面已經搬走。',
+    path: '404.html',
+    crumb: '',
+    root: new URL(SITE).pathname,
+    noindex: true,
+    body: `<h1>找不到這個頁面</h1>
+<p>網址可能打錯，或頁面已經搬走。你可以：</p>
+<ul>
+<li><a href="{root}">回首頁刷題</a></li>
+<li><a href="{root}q/index.html">從歷屆試題總覽找題目</a></li>
+<li><a href="{root}#/bank">用關鍵字搜尋題庫</a></li>
+</ul>`,
   })
 }
 

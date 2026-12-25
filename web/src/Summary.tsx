@@ -34,7 +34,7 @@ export function Summary(props: {
   }
 
   return (
-    <main className="card summary">
+    <div className="card summary">
       <h2>{run.kind === 'review' ? '今天的複習完成了' : run.kind === 'mock' ? '檢討完成' : '這回合結束'}</h2>
       {unlock && (
         <div className="unlock">
@@ -78,6 +78,6 @@ export function Summary(props: {
           重做錯題（{wrong}）
         </button>
       </nav>
-    </main>
+    </div>
   )
 }

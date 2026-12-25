@@ -81,7 +81,7 @@ export function StatusPanel({ characters, subjectNames, records, map, onStudy, s
   return (
     <div className="modal-backdrop" onClick={onClose}>
       <div className="status" role="dialog" aria-modal="true" ref={dialogRef} tabIndex={-1} aria-label="能力值" onClick={(e) => e.stopPropagation()}>
-        <header className="status-head">
+        <div className="status-head">
           <div>
             <h2>能力值</h2>
             <p>
@@ -104,7 +104,7 @@ export function StatusPanel({ characters, subjectNames, records, map, onStudy, s
               關閉
             </button>
           </span>
-        </header>
+        </div>
 
         <div className="status-top">
           <Radar order={order} abilities={bySubject} colorOf={(s) => ownerOf(s)?.color} />
@@ -156,7 +156,7 @@ export function StatusPanel({ characters, subjectNames, records, map, onStudy, s
           <section key={c.id} className="status-group" style={{ '--char': c.color } as React.CSSProperties}>
             <h3>
               <span className="status-avatar">
-                <WornPortrait character={c} expression="normal" />
+                <WornPortrait character={c} expression="normal" decorative />
               </span>
               {c.name}
               <small>{c.title}</small>

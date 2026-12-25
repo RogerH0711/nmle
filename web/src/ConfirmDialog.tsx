@@ -68,12 +68,12 @@ function ConfirmDialog({ req }: { req: Request }) {
   const [typed, setTyped] = useState('')
   const id = useId()
   const cancel = () => settle(req.id, false)
-  const dialogRef = useDialog<HTMLFormElement>(cancel) // Esc、Tab、焦點（dialog.ts）
+  const dialogRef = useDialog(cancel) // Esc、Tab、焦點（dialog.ts）
   useBack(true, cancel) // 手機返回鍵（backStack.ts）
   const ready = !req.requireText || typed.trim() === req.requireText
   return (
     <div className="modal-backdrop confirm-backdrop" onClick={cancel}>
-      <form
+      <div
         className={req.danger ? 'modal confirm danger' : 'modal confirm'}
         role="alertdialog"
         aria-modal="true"
@@ -82,32 +82,35 @@ function ConfirmDialog({ req }: { req: Request }) {
         ref={dialogRef}
         tabIndex={-1}
         onClick={(e) => e.stopPropagation()}
-        onSubmit={(e) => {
-          e.preventDefault() // 輸入框裡按 Enter 也走這裡
-          if (ready) settle(req.id, true)
-        }}
       >
         <h2 id={`${id}-title`}>{req.title}</h2>
         <p className="confirm-message" id={`${id}-message`}>
           {req.message}
         </p>
-        {req.requireText && (
-          <label className="confirm-input">
-            確定的話，請輸入「{req.requireText}」
-            <input value={typed} onChange={(e) => setTyped(e.target.value)} autoFocus autoComplete="off" />
-          </label>
-        )}
-        <div className="confirm-actions">
-          {req.cancel !== null && (
-            <button type="button" className="ghost" onClick={cancel}>
-              {req.cancel ?? '取消'}
-            </button>
+        <form
+          onSubmit={(e) => {
+            e.preventDefault() // 輸入框裡按 Enter 也走這裡
+            if (ready) settle(req.id, true)
+          }}
+        >
+          {req.requireText && (
+            <label className="confirm-input">
+              確定的話，請輸入「{req.requireText}」
+              <input value={typed} onChange={(e) => setTyped(e.target.value)} autoFocus autoComplete="off" />
+            </label>
           )}
-          <button type="submit" className={req.danger ? 'danger' : 'primary'} disabled={!ready}>
-            {req.confirm ?? '確定'}
-          </button>
-        </div>
-      </form>
+          <div className="confirm-actions">
+            {req.cancel !== null && (
+              <button type="button" className="ghost" onClick={cancel}>
+                {req.cancel ?? '取消'}
+              </button>
+            )}
+            <button type="submit" className={req.danger ? 'danger' : 'primary'} disabled={!ready}>
+              {req.confirm ?? '確定'}
+            </button>
+          </div>
+        </form>
+      </div>
     </div>
   )
 }

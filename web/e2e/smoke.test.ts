@@ -17,7 +17,7 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { preview, type PreviewServer } from 'vite'
-import { chromium, devices, webkit, type Browser, type BrowserContext, type Page } from 'playwright'
+import { chromium, devices, webkit, type Browser, type BrowserContext, type LaunchOptions, type Page } from 'playwright'
 import { contentHash } from '../scripts/data-versions.ts'
 
 const WEBKIT = process.env.E2E_BROWSER === 'webkit'
@@ -30,7 +30,10 @@ const dataRequests = new Set<string>() // 所有頁面讀過的資料檔網址�
 
 before(async () => {
   server = await preview({ root: fileURLToPath(new URL('..', import.meta.url)), preview: { port: PORT, strictPort: true }, logLevel: 'warn' })
-  browser = WEBKIT ? await webkit.launch() : await chromium.launch(process.env.E2E_CHANNEL ? { channel: process.env.E2E_CHANNEL } : {})
+  // 除了測試的網站，瀏覽器一律連不到外面：proxy 指向測試用的伺服器，它不會轉送。newContext 也會擋 Supabase，
+  // 但 WebKit 的網頁歸 service worker 管之後，Playwright 攔不到請求，只靠它會把測試資料送進線上的使用統計
+  const options: LaunchOptions = { proxy: { server: SITE, bypass: 'localhost' } }
+  browser = WEBKIT ? await webkit.launch(options) : await chromium.launch({ ...options, channel: process.env.E2E_CHANNEL })
 })
 
 after(async () => {
@@ -65,8 +68,8 @@ async function open(ctx: BrowserContext, path = ''): Promise<Page> {
     if (url.startsWith(SITE) && /\.(json|webp|png|jpe?g|mp3)(\?|$)/.test(url) && !url.includes('/icons/')) dataRequests.add(url)
   })
   page.on('pageerror', (e) => {
-    // WebKit 會把 newContext 故意擋掉的連線也算成例外，不是網站的問題
-    if (/(supabase\.co|challenges\.cloudflare\.com)\S* due to access control checks/.test(e.message)) return
+    // WebKit 把取消的連線也寫成例外：newContext 故意擋掉的，和重新整理時還在下載的。網頁本身不會收到錯誤，不是網站的問題
+    if (/(supabase\.co|challenges\.cloudflare\.com|localhost:\d+)\S* due to access control checks/.test(e.message)) return
     problems.push(`例外：${e.message}`)
   })
   // 原生的 confirm／alert／prompt 在 App 內建的瀏覽器可能被擋，網站一律用 ConfirmDialog.tsx
@@ -398,7 +401,7 @@ test('隨機組卷：100 題、題號 1–100，重新整理接著考；交卷�
   const cells = page.locator('.mock-grid .cell')
   await cells.first().waitFor()
   assert.equal(await cells.count(), 100)
-  assert.deepEqual([await cells.first().textContent(), await cells.last().textContent()], ['1', '100'])
+  assert.deepEqual([await cells.first().textContent(), await cells.last().textContent()], ['第 1 題', '第 100 題']) // 畫面上只有數字，「第」「題」給螢幕報讀器
   await page.locator('button.option').first().click()
   const stem = await page.locator('.stem').textContent()
   await page.reload()

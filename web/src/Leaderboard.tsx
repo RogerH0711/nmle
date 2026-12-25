@@ -38,7 +38,7 @@ export function Leaderboard(props: { user: User | null; index: Index; onLogin: (
   }, [tab, user, mockPaper])
 
   return (
-    <main className="card board">
+    <div className="card board">
       <div className="board-head">
         <h2>排行榜</h2>
         <button className="ghost small" onClick={onClose}>
@@ -76,7 +76,7 @@ export function Leaderboard(props: { user: User | null; index: Index; onLogin: (
       ) : (
         <MockTable rows={mock} index={index} paper={mockPaper} onPaper={setMockPaper} />
       )}
-    </main>
+    </div>
   )
 }
 

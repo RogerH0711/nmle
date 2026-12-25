@@ -46,9 +46,9 @@ export function MessageCenter({ messages, characters, initial, onRead, onAction,
   return (
     <div className="modal-backdrop" onClick={onClose}>
       <div className={open ? 'messages has-thread' : 'messages'} role="dialog" aria-modal="true" ref={dialogRef} tabIndex={-1} aria-label="訊息" onClick={(e) => e.stopPropagation()}>
-        <header className="messages-head">
+        <div className="messages-head">
           {open && (
-            <button className="ghost small messages-back" onClick={() => setOpen(null)}>
+            <button className="ghost small messages-back" onClick={() => setOpen(null)} aria-label="回到訊息列表">
               ←
             </button>
           )}
@@ -56,7 +56,7 @@ export function MessageCenter({ messages, characters, initial, onRead, onAction,
           <button className="ghost small" onClick={onClose}>
             關閉
           </button>
-        </header>
+        </div>
 
         {threads.length === 0 ? (
           <p className="messages-empty">還沒有訊息。錯題到期、久沒上線、有新劇情或連續作答時，學姊會傳訊息給你。</p>
@@ -74,13 +74,18 @@ export function MessageCenter({ messages, characters, initial, onRead, onAction,
                       onClick={() => setOpen(c.id)}
                     >
                       <span className="thread-avatar">
-                        <WornPortrait character={c} expression="normal" />
+                        <WornPortrait character={c} expression="normal" decorative />
                       </span>
                       <span className="thread-text">
                         <strong>{c.name}</strong>
                         <span>{last.text}</span>
                       </span>
-                      {unread > 0 && <span className="unread">{unread}</span>}
+                      {unread > 0 && (
+                        <span className="unread">
+                          {unread}
+                          <span className="sr-only"> 則未讀</span>
+                        </span>
+                      )}
                     </button>
                   </li>
                 )
@@ -96,7 +101,7 @@ export function MessageCenter({ messages, characters, initial, onRead, onAction,
                   return (
                     <li key={m.key} className="bubble-row">
                       <span className="bubble-avatar">
-                        <WornPortrait character={thread.c} expression={m.expression} />
+                        <WornPortrait character={thread.c} expression={m.expression} decorative />
                       </span>
                       <div>
                         <p className="bubble">{m.text}</p>
@@ -135,7 +140,7 @@ export function MessageToast({ message, character, onOpen, onDismiss }: {
     <div className="toast" role="status" style={{ '--char': character.color } as React.CSSProperties}>
       <button className="toast-main" onClick={onOpen}>
         <span className="thread-avatar">
-          <WornPortrait character={character} expression={message.expression} />
+          <WornPortrait character={character} expression={message.expression} decorative />
         </span>
         <span className="thread-text">
           <strong>{character.name} 傳來訊息</strong>

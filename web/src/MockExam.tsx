@@ -65,7 +65,7 @@ export function MockHome(props: {
   for (const r of records) byPaper.set(r.paper_id, [...(byPaper.get(r.paper_id) ?? []), r])
 
   return (
-    <main className="card mock-home">
+    <div className="card mock-home">
       <h2>模擬考</h2>
       <p className="mock-rules">
         一份考卷 100 題、限時 {MOCK_MINUTES / 60} 小時，和正式考試一樣。作答中不顯示對錯，可以改答案、標記題目，交卷後才看分數。
@@ -152,7 +152,7 @@ export function MockHome(props: {
           </table>
         </>
       )}
-    </main>
+    </div>
   )
 }
 
@@ -258,9 +258,9 @@ export function MockRunner(props: {
         </button>
       </div>
 
-      <main className="card">
+      <div className="card">
         <div className="qhead">
-          <span className="qnum">第 {numberOf(pos)} 題</span>
+          <h2 className="qnum">第 {numberOf(pos)} 題</h2>
           {flagged && <span className="tag warn">已標記</span>}
         </div>
         <p className="stem">{q.stem}</p>
@@ -293,14 +293,20 @@ export function MockRunner(props: {
           </button>
         </nav>
         <p className="hint">鍵盤：1–4 選答案（再按一次取消），←／→ 換題，F 標記</p>
-      </main>
+      </div>
 
       <section className="mock-grid" aria-label="題目總覽">
         {questions.map((x, i) => {
           const cls = ['cell', session.picks[x.id] && 'answered', session.flags.includes(x.id) && 'flagged', i === pos && 'current']
           return (
-            <button key={x.id} className={cls.filter(Boolean).join(' ')} onClick={() => go(i)} aria-label={`第 ${numberOf(i)} 題`}>
+            <button key={x.id} className={cls.filter(Boolean).join(' ')} onClick={() => go(i)} aria-current={i === pos || undefined}>
+              <span className="sr-only">第 </span>
               {numberOf(i)}
+              <span className="sr-only">
+                {' '}
+                題{session.picks[x.id] && '，已作答'}
+                {session.flags.includes(x.id) && '，已標記'}
+              </span>
             </button>
           )
         })}
@@ -333,7 +339,7 @@ export function MockResult(props: {
   return (
     <div className={stage ? 'play has-stage' : 'play'}>
       {stage && <CharacterStage reaction={stage} answered={false} />}
-      <main className="card summary mock-result">
+      <div className="card summary mock-result">
         <h2>{label}・模擬考成績</h2>
         <p className="score">
           <strong>{s.score}</strong> / {s.total}
@@ -390,7 +396,7 @@ export function MockResult(props: {
             </button>
           </span>
         </nav>
-      </main>
+      </div>
     </div>
   )
 }

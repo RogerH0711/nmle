@@ -35,9 +35,10 @@ function bustStyle(bust: Bust | undefined) {
   } as React.CSSProperties
 }
 
-// outfit：服裝的資料夾（劇情服裝或換上的服裝），那套服裝缺圖時退回基本服裝；bust：那套立繪的胸像範圍
-export function Portrait(props: { character: Character; expression: string; outfit?: string; bust?: Bust }) {
-  const { character, expression, outfit } = props
+// outfit：服裝的資料夾（劇情服裝或換上的服裝），那套服裝缺圖時退回基本服裝；bust：那套立繪的胸像範圍。
+// decorative：旁邊已經寫了她的名字（地圖、商店、訊息的頭像），螢幕閱讀器不用再念一次
+export function Portrait(props: { character: Character; expression: string; outfit?: string; bust?: Bust; decorative?: boolean }) {
+  const { character, expression, outfit, decorative } = props
   const [, rerender] = useState(0)
   const { id, name, color } = character
   const bust = props.bust ?? character.bust
@@ -50,7 +51,7 @@ export function Portrait(props: { character: Character; expression: string; outf
 
   if (!src) {
     return (
-      <div className="portrait placeholder" style={{ background: color }} aria-label={`${name}（立繪準備中）`}>
+      <div className="portrait placeholder" style={{ background: color }} aria-hidden={decorative} role="img" aria-label={`${name}（立繪準備中）`}>
         <span className="initial">{name.slice(-1)}</span>
         <span className="soon">立繪準備中</span>
       </div>
@@ -60,7 +61,7 @@ export function Portrait(props: { character: Character; expression: string; outf
     <div className="portrait" style={bustStyle(bust)}>
       <img
         src={src}
-        alt={name}
+        alt={decorative ? '' : name}
         onError={() => {
           missing.add(src)
           rerender((n) => n + 1)
@@ -71,9 +72,9 @@ export function Portrait(props: { character: Character; expression: string; outf
 }
 
 /** 平常的畫面用：她現在換上的服裝（outfits.ts）。劇情不用這個，維持劇本寫的服裝 */
-export function WornPortrait({ character, expression }: { character: Character; expression: string }) {
+export function WornPortrait({ character, expression, decorative }: { character: Character; expression: string; decorative?: boolean }) {
   const outfit = worn(character.id, useOutfits())
-  return <Portrait character={character} expression={expression} outfit={outfit?.folder ?? undefined} bust={outfit?.bust} />
+  return <Portrait character={character} expression={expression} outfit={outfit?.folder ?? undefined} bust={outfit?.bust} decorative={decorative} />
 }
 
 // answered：已經對這題作答。手機版這時把台詞移到選項下方（見 App 的 QuestionCard），上方只留立繪表情
@@ -81,7 +82,7 @@ export function CharacterStage({ reaction, answered }: { reaction: Reaction; ans
   const { character, expression, text } = reaction
   usePreloadPortraits(character.id, character.expressions, worn(character.id, useOutfits())?.folder ?? undefined)
   return (
-    <aside className={answered ? 'stage answered' : 'stage'} style={{ '--char': character.color } as React.CSSProperties}>
+    <section className={answered ? 'stage answered' : 'stage'} style={{ '--char': character.color } as React.CSSProperties} aria-label={`${character.name}陪你讀書`}>
       <WornPortrait character={character} expression={expression} />
       <div className="speech">
         <div className="speaker">
@@ -90,6 +91,6 @@ export function CharacterStage({ reaction, answered }: { reaction: Reaction; ans
         </div>
         {text ? <p className="speech-text">{text}</p> : <p className="speech-text quiet">……</p>}
       </div>
-    </aside>
+    </section>
   )
 }

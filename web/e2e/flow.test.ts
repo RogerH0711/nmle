@@ -1,0 +1,164 @@
+// 端對端測試：訪客能不能走到目的地。第一次打開、只用鍵盤、從分享的連結進來，以及中途按返回。
+// 執行方式和 smoke.test.ts 一樣（要先 build）。
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import type { BrowserContext, Page } from 'playwright'
+import { browser, newContext, open, problems, SITE, WEBKIT } from './helpers.ts'
+
+const PHONE = { viewport: { width: 390, height: 664 }, hasTouch: true, isMobile: true }
+
+/** 第一次來的人：沒看過封面和說明，也還沒選稱呼（newContext 會跳過這些） */
+async function firstVisit(options: Parameters<typeof browser.newContext>[0] = {}): Promise<BrowserContext> {
+  const ctx = await browser.newContext(options)
+  await ctx.route(/supabase\.co|challenges\.cloudflare\.com/, (r) => r.abort())
+  return ctx
+}
+
+const inSite = (page: Page) => assert.ok(page.url().startsWith(SITE), `離開網站了：${page.url()}`)
+const question = (page: Page) => page.locator('button.option').first()
+const map = (page: Page) => page.locator('.pin, .spot-main').first()
+
+test('第一次打開：封面說明這是什麼網站，「直接刷題」按一下就看到題目', async () => {
+  const ctx = await firstVisit(PHONE)
+  const page = await open(ctx)
+  assert.match(await page.locator('.title-note').innerText(), /歷屆試題[\s\S]*免費[\s\S]*不用登入/)
+  await page.getByRole('button', { name: '直接刷題' }).click()
+  await question(page).waitFor()
+  assert.equal(await page.getByRole('dialog').count(), 0, '不應該跳出說明或選稱呼')
+  await question(page).click()
+  await page.locator('.feedback').waitFor()
+  // 返回是校園地圖，這時才問稱呼
+  await page.goBack()
+  await map(page).waitFor()
+  await page.getByRole('dialog', { name: '選擇稱呼' }).waitFor()
+  await ctx.close()
+})
+
+test('只用鍵盤：從封面、說明、選稱呼、地圖、劇情一路走到作答', { skip: WEBKIT && 'Safari 預設要按 Option＋Tab 才會選到按鈕' }, async () => {
+  const ctx = await firstVisit({ viewport: { width: 1280, height: 800 } })
+  const page = await open(ctx)
+  /** 按 Tab 直到選到這個按鈕，再按 Enter */
+  const tabTo = async (name: RegExp) => {
+    const seen: string[] = []
+    for (let i = 0; i < 40; i++) {
+      await page.keyboard.press('Tab')
+      const text = await page.evaluate(() => {
+        const el = document.activeElement
+        return el instanceof HTMLButtonElement ? el.innerText.replace(/\s+/g, ' ').trim() : ''
+      })
+      seen.push(text.slice(0, 12))
+      if (name.test(text)) return page.keyboard.press('Enter')
+    }
+    assert.fail(`按 Tab 選不到 ${name}：${seen.join('、')}`)
+  }
+  await page.locator('.title-start').waitFor()
+  await page.keyboard.press('Enter') // 還沒選任何按鈕時，Enter 就是「開始」
+  await page.getByRole('dialog', { name: '怎麼玩' }).waitFor()
+  await tabTo(/^開始讀書$/)
+  await page.getByRole('dialog', { name: '選擇稱呼' }).waitFor()
+  await tabTo(/^學弟$/)
+  await tabTo(/^開始$/)
+  await map(page).waitFor()
+  await tabTo(/一起讀書/)
+  await page.locator('.story').waitFor()
+  const line = () => page.locator('.story-box .sr-only').innerText()
+  const first = await line()
+  await page.keyboard.press('Enter') // 還沒選按鈕：先把整句顯示完
+  await page.keyboard.press('Enter') // 下一句
+  assert.notEqual(await line(), first)
+  await tabTo(/^跳過$/) // 選到按鈕時，Enter 是按那個按鈕，不是下一句
+  await page.locator('.story').waitFor({ state: 'detached' })
+  await question(page).waitFor()
+  await page.keyboard.press('1')
+  await page.locator('.feedback').waitFor()
+  await ctx.close()
+})
+
+// 同一次操作裡關掉一個畫面又打開另一個，返回鍵的紀錄曾經多退一筆：下一次按返回就離開網站（backStack.ts）
+test('返回鍵：從題庫開始刷題、從清單重看劇情之後，返回還在網站裡', async () => {
+  const ctx = await newContext({ characterMode: true, mobile: true })
+  await ctx.addInitScript(() => localStorage.setItem('nmle.story.seen.v1', '["jingcheng-0","yiqing-0","ying-0","zhixun-0","fei-0"]'))
+  const page = await open(ctx)
+  await map(page).waitFor()
+  await page.getByRole('button', { name: '題庫', exact: true }).click()
+  await page.getByRole('searchbox', { name: '搜尋題目' }).fill('vancomycin')
+  await page.getByRole('button', { name: /^刷這/ }).click()
+  await question(page).waitFor()
+  await page.goBack()
+  await map(page).waitFor()
+  inSite(page)
+
+  await page.getByRole('button', { name: '劇情' }).first().click()
+  await page.getByRole('button', { name: '重看' }).first().click()
+  await page.locator('.story').waitFor()
+  await page.getByRole('button', { name: '跳過' }).click()
+  await page.locator('.story').waitFor({ state: 'detached' })
+  await page.waitForTimeout(300) // 原本是過一下才跳走
+  inSite(page)
+  assert.ok(await map(page).isVisible())
+  await ctx.close()
+})
+
+test('從分享的題庫連結進來：可以開始刷題，也可以離開題庫', async () => {
+  const ctx = await newContext({ characterMode: true, mobile: true })
+  const practice = await open(ctx, '#/bank/all?q=vancomycin')
+  await practice.getByRole('button', { name: /^刷這/ }).click()
+  await question(practice).waitFor()
+  await practice.waitForTimeout(300) // 原本會被帶回題庫
+  assert.equal(await practice.locator('.bank').count(), 0)
+  await practice.goBack()
+  await map(practice).waitFor()
+
+  const leave = await open(ctx, '#/bank/115090_1/56')
+  await leave.locator('.bank-item').waitFor()
+  await leave.getByRole('button', { name: '題庫', exact: true }).click()
+  await map(leave).waitFor()
+  await leave.waitForTimeout(300)
+  assert.equal(await leave.locator('.bank').count(), 0)
+  assert.equal(new URL(leave.url()).hash, '')
+  await ctx.close()
+})
+
+test('在題庫裡貼上另一個題庫網址：切換過去，返回回到上一個', async () => {
+  const ctx = await newContext({ characterMode: true })
+  const page = await open(ctx, '#/bank')
+  const paste = (hash: string) => page.evaluate((h) => void (location.hash = h), hash)
+  const search = page.getByRole('searchbox', { name: '搜尋題目' })
+  await search.waitFor()
+  await paste('#/bank/topics')
+  await page.locator('.topic-list').waitFor()
+  await paste('#/bank/all?q=vancomycin')
+  await search.waitFor()
+  assert.equal(await search.inputValue(), 'vancomycin')
+  await page.goBack()
+  await page.locator('.topic-list').waitFor()
+  await page.goBack()
+  await search.waitFor()
+  assert.equal(await search.inputValue(), '')
+  // 換過網址之後離開題庫，也不會被帶回來
+  await paste('#/bank/115090_1')
+  await page.getByText('共 100 題').waitFor()
+  await page.getByRole('button', { name: '題庫', exact: true }).click()
+  await map(page).waitFor()
+  await page.waitForTimeout(300)
+  assert.equal(await page.locator('.bank').count(), 0)
+  inSite(page)
+  await ctx.close()
+})
+
+// service worker 以前把每個網址都接去首頁，打錯網址的人只看到封面，看不到 404 頁
+test('來過的人：首頁由 service worker 打開，其他網址直接連網路（打錯網址才看得到 404 頁）', { skip: WEBKIT && 'WebKit 的測試環境看不出是不是 service worker 回應的' }, async () => {
+  const ctx = await newContext()
+  const page = await open(ctx)
+  await page.evaluate(() => navigator.serviceWorker.ready)
+  await page.reload() // 第一次打開時還沒接手
+  await page.waitForFunction(() => !!navigator.serviceWorker.controller)
+  const fromWorker = async (path: string) => (await page.goto(SITE + path))?.fromServiceWorker()
+  assert.equal(await fromWorker('?a=1'), true)
+  for (const path of ['no-such-page', 'q/115090_1/56.html', 'privacy.html']) assert.equal(await fromWorker(path), false, path)
+  await page.goto(`${SITE}404.html`)
+  await page.getByRole('link', { name: /首頁|開始刷題/ }).first().waitFor()
+  await ctx.close()
+})
+
+test('以上過程沒有 CSP 違規、未處理的例外和原生對話框', () => assert.deepEqual(problems, []))

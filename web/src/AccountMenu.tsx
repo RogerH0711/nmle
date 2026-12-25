@@ -2,6 +2,7 @@ import { useState } from 'react'
 import type { User } from '@supabase/supabase-js'
 import { dismissMerged, syncNow, type SyncStatus } from './answers'
 import { deleteAccount, signOut } from './account'
+import { reload } from './backStack'
 import { ask, tell } from './ConfirmDialog'
 import { displayNameError, NAME_MAX } from './displayName'
 import { usernameOf } from './login'
@@ -47,7 +48,7 @@ export function Account(props: {
     try {
       await deleteAccount(user.id)
       await tell('帳號已刪除', '接下來會重新整理網頁。')
-      window.location.reload() // 重新載入，清掉記憶體裡的紀錄
+      reload() // 重新載入，清掉記憶體裡的紀錄
     } catch {
       setRenameError('刪除失敗，請確認網路連線後再試一次')
       setSaving(false)

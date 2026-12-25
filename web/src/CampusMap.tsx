@@ -140,16 +140,25 @@ export function CampusMap(props: Props) {
         </div>
         <div className="campus-actions">
           {props.goal}
-          <button className="ghost small messages-btn" onClick={props.onMessages} aria-label={props.unreadMessages ? `訊息（${props.unreadMessages} 則未讀）` : '訊息'}>
+          <button className="ghost small messages-btn" onClick={props.onMessages}>
             訊息
-            {props.unreadMessages > 0 && <span className="unread">{props.unreadMessages}</span>}
+            {props.unreadMessages > 0 && (
+              <span className="unread">
+                {props.unreadMessages}
+                <span className="sr-only"> 則未讀</span>
+              </span>
+            )}
           </button>
           <button className="ghost small" onClick={props.onStatus}>
             能力值
           </button>
           {props.balance !== null && (
-            <button className="ghost small" onClick={props.onShop} aria-label={`商店（${props.balance} 書籤）`}>
-              商店 <span className="shop-wallet">🔖 {props.balance}</span>
+            <button className="ghost small" onClick={props.onShop}>
+              商店{' '}
+              <span className="shop-wallet">
+                <span aria-hidden>🔖</span> {props.balance}
+                <span className="sr-only"> 個書籤</span>
+              </span>
             </button>
           )}
         </div>
@@ -192,9 +201,9 @@ function SpotGrid(props: Props) {
         return (
           <div key={c.id} className={`spot bg-${loc}`} style={{ '--char': c.color } as React.CSSProperties}>
             <SpotBackground id={loc} />
-            <button className="spot-main" onClick={() => props.onStudy(c)} aria-label={`到${LOCATION_NAMES[loc] ?? loc}找${c.name}一起讀書`}>
+            <button className="spot-main" onClick={() => props.onStudy(c)}>
               <span className="spot-place">{LOCATION_NAMES[loc] ?? loc}</span>
-              <WornPortrait character={c} expression={hasNewScene(c) ? 'happy' : 'normal'} />
+              <WornPortrait character={c} expression={hasNewScene(c) ? 'happy' : 'normal'} decorative />
               <span className="spot-info">
                 <strong>
                   {c.name}
@@ -203,6 +212,7 @@ function SpotGrid(props: Props) {
                 <span className="spot-subjects">{c.subjects.map((s) => subjects[s] ?? s).join('、')}</span>
                 {a && <AffectionMeter affection={a} />}
               </span>
+              <span className="sr-only">，一起讀書</span>
             </button>
             {hasStories(c) && (
               <button className="spot-story" onClick={() => props.onStories(c)}>
@@ -245,16 +255,16 @@ function MapView(props: Props & { layout: Layout; config: MapLayout; onFail: () 
             className="pin"
             style={{ ...at(loc), '--char': c.color } as React.CSSProperties}
             onClick={() => props.onStudy(c)}
-            aria-label={`到${LOCATION_NAMES[loc] ?? loc}找${c.name}一起讀書`}
           >
             <span className="pin-avatar">
-              <WornPortrait character={c} expression={hasNewScene(c) ? 'happy' : 'normal'} />
+              <WornPortrait character={c} expression={hasNewScene(c) ? 'happy' : 'normal'} decorative />
               {hasNewScene(c) && <span className="pin-new" title="有新劇情" />}
             </span>
             <span className="pin-label">
               <strong>{c.name}</strong>
               <span>{LOCATION_NAMES[loc] ?? loc}</span>
             </span>
+            <span className="sr-only">，一起讀書</span>
           </button>
         )
       })}

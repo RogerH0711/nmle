@@ -6,7 +6,8 @@ import { reportError } from './errorReport'
 import { useSubtopics } from './subtopics'
 import { recordAnswer, recordAnswers, switchUser, useAnswers } from './answers'
 import { dayOf, localDate, reviewStates, reviewSummary } from './review'
-import { getDisplayName, onUserChange, setDisplayName } from './supabase'
+import { finishLogin, getDisplayName, onUserChange, setDisplayName } from './supabase'
+import { loginReturnText } from './login'
 import { LoginDialog } from './LoginDialog'
 import { Leaderboard } from './Leaderboard'
 import {
@@ -47,7 +48,7 @@ import { toOriginal, type Order as OptionOrder } from './options'
 import { reload, useBack, wantsUrl } from './backStack'
 import { LoadError } from './LoadError'
 import { useLoader } from './useLoader'
-import { ask } from './ConfirmDialog'
+import { ask, tell } from './ConfirmDialog'
 import { dialogOpen } from './dialog'
 import { switchMarksUser, updateMark, useMarks } from './marksStore'
 import { listOf } from './marks'
@@ -245,9 +246,13 @@ export default function App() {
         // STORED 只是先用這台裝置的登入紀錄，等 supabase-js 確認後會再收到一次
         if (id && event !== 'STORED') getDisplayName(id).then((name) => setProfile({ id, name })).catch(() => {})
       }, 0)
-      if (event === 'SIGNED_IN' && window.location.search.includes('code=')) {
-        window.history.replaceState(window.history.state, '', window.location.pathname) // 拿掉 OAuth 回傳的 ?code=
-      }
+    })
+  }, [])
+
+  // 從 Google 登入頁轉回來卻沒登入成功：說明原因
+  useEffect(() => {
+    void finishLogin().then((reason) => {
+      if (reason) void tell('登入沒有成功', loginReturnText(reason))
     })
   }, [])
 

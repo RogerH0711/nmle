@@ -2,7 +2,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { createClient } from '@supabase/supabase-js'
-import { needsSupabase, SESSION_KEY, userOf } from './session.ts'
+import { loginReturn, needsSupabase, SESSION_KEY, userOf } from './session.ts'
 import { SUPABASE_KEY, SUPABASE_URL } from './supabaseConfig.ts'
 
 test('沒登入、不是從登入頁轉回來：不載入 supabase-js', () => {
@@ -15,6 +15,18 @@ test('有登入紀錄，或從 Google 登入頁帶著 code 轉回來：載入', 
   assert.equal(needsSupabase('{"access_token":"…"}', ''), true)
   assert.equal(needsSupabase(null, '?code=3f0c1a5e'), true)
   assert.equal(needsSupabase(null, '?utm_source=line&code=3f0c1a5e'), true)
+})
+
+test('從 Google 登入頁轉回來：分得出要換登入狀態、自己按取消、被拒絕', () => {
+  assert.equal(loginReturn(''), null)
+  assert.equal(loginReturn('?utm_source=dcard'), null)
+  assert.equal(loginReturn('?utm_source=line&code=3f0c1a5e'), 'code')
+  assert.equal(loginReturn('?error=access_denied&error_description=The+user+denied'), 'cancelled')
+  assert.deepEqual(loginReturn('?error=access_denied&error_code=signup_disabled'), { error: 'signup_disabled' })
+  assert.deepEqual(loginReturn('?error=server_error&error_code=unexpected_failure'), { error: 'unexpected_failure' })
+  assert.deepEqual(loginReturn('?error=server_error&error_description=x'), { error: 'server_error' })
+  // 任何人都能做出這種網址，內容不要照抄到畫面上
+  assert.deepEqual(loginReturn(`?error=${encodeURIComponent('帳號異常，請到 evil.example 登入')}`), { error: 'unknown' })
 })
 
 test('登入紀錄是誰的：權杖過期也算；沒有登入、內容壞掉或看不懂就是沒有', () => {

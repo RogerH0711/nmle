@@ -1,7 +1,7 @@
 import type { AuthChangeEvent, SupabaseClient, User } from '@supabase/supabase-js'
 import { reportError } from './errorReport'
 import { usernameEmail } from './login'
-import { needsSupabase, SESSION_KEY, userOf } from './session'
+import { loginReturn, needsSupabase, SESSION_KEY, userOf } from './session'
 import { SUPABASE_KEY, SUPABASE_URL } from './supabaseConfig'
 
 // supabase-js（gzip 約 55 KB）只有登入的人用得到，所以用到時才下載：
@@ -142,6 +142,32 @@ export async function signInWithGoogle() {
   const supabase = await loadSupabase()
   const { error } = await supabase.auth.signInWithOAuth({ provider: 'google', options: { redirectTo } })
   if (error) throw error
+}
+
+/**
+ * 打開網站時呼叫：從 Google 登入頁轉回來的話，拿掉網址上的 code、error；沒登入成功就回傳原因（login.ts 的 loginReturnText）。
+ * 不說的話，使用者只看得到「按了登入，回來還是沒登入」。登入成功、自己按了取消，或不是從登入頁回來都是 null
+ */
+export async function finishLogin(): Promise<string | null> {
+  const back = loginReturn(window.location.search)
+  if (!back) return null
+  let reason = back === 'code' || back === 'cancelled' ? null : back.error
+  if (back === 'code') {
+    const c = await client // 上面的 loadIfNeeded 在載入了；離線的話會等到連上網路
+    const { error } = await c.auth.initialize()
+    const { data } = await c.auth.getSession()
+    if (!data.session) {
+      // 沒有錯誤卻也沒登入：按登入時存在瀏覽器裡的驗證碼不在，表示是在別的瀏覽器按的
+      reason = !error ? 'other_browser' : error.name === 'AuthRetryableFetchError' ? 'network' : (error.code ?? 'unknown')
+    }
+  }
+
+  const url = new URL(window.location.href)
+  for (const key of ['code', 'error', 'error_code', 'error_description']) url.searchParams.delete(key)
+  if (url.hash.startsWith('#error=')) url.hash = ''
+  window.history.replaceState(window.history.state, '', url)
+  if (reason && reason !== 'network') reportError('error', new Error(`Google 登入失敗：${reason}`))
+  return reason
 }
 
 // 帳號密碼登入：帳號名稱轉成 名稱@users.invalid（login.ts）。錯誤直接丟出，由畫面轉成中文訊息

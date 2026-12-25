@@ -1,7 +1,7 @@
 // 帳號密碼登入的帳號名稱規則。執行：npm test
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { authErrorText, normalizeUsername, passwordError, usernameEmail, usernameError, usernameOf } from './login.ts'
+import { authErrorText, loginReturnText, normalizeUsername, passwordError, usernameEmail, usernameError, usernameOf } from './login.ts'
 
 test('帳號名稱：轉小寫、去空白，只接受英數和底線', () => {
   assert.equal(normalizeUsername('  Roger_01 '), 'roger_01')
@@ -24,6 +24,12 @@ test('密碼至少 8 個字元，不超過 bcrypt 的 72 bytes', () => {
   assert.equal(passwordError('12345678'), null)
   assert.equal(passwordError('a'.repeat(72)), null)
   assert.ok(passwordError('密'.repeat(25))) // 中文一個字 3 bytes，75 bytes
+})
+
+test('從 Google 轉回來沒登入成功：說明怎麼辦，其他原因附上錯誤代碼', () => {
+  assert.match(loginReturnText('network'), /網路/)
+  assert.match(loginReturnText('other_browser'), /同一個瀏覽器/)
+  assert.match(loginReturnText('unexpected_failure'), /帳號密碼.*unexpected_failure/)
 })
 
 test('Supabase 錯誤代碼轉成中文訊息', () => {

@@ -7,7 +7,7 @@ import { readFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import type { BrowserContext, Page } from 'playwright'
 import type { AxeResults, RunOptions } from 'axe-core'
-import { browser, open } from './helpers.ts'
+import { answerExplained, browser, open } from './helpers.ts'
 
 const AXE = readFileSync(createRequire(import.meta.url).resolve('axe-core/axe.min.js'), 'utf-8')
 const OPTIONS: RunOptions = {
@@ -119,7 +119,7 @@ for (const [variant, options] of Object.entries(VARIANTS)) {
         await page.keyboard.press('Escape')
         await page.locator('button.option').first().waitFor()
         await check(page, '題目（角色模式）')
-        await page.locator('button.option').first().click()
+        await answerExplained(page)
         await page.getByRole('button', { name: /看詳解/ }).click()
         await page.getByRole('button', { name: '寫筆記' }).click()
         await page.getByRole('button', { name: '回報疑義' }).click()

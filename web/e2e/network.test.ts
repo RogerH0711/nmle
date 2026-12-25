@@ -3,7 +3,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import type { BrowserContext, Page } from 'playwright'
-import { newContext, open, problems, waitForCachedQuestions } from './helpers.ts'
+import { answerExplained, newContext, open, problems, waitForCachedQuestions } from './helpers.ts'
 
 const question = (page: Page) => page.locator('button.option').first()
 const stem = (page: Page) => page.locator('.stem').first().textContent()
@@ -128,7 +128,7 @@ test('題庫、常考排行、詳解載入失敗：都能再試一次', async ()
   const ctx = await newContext({ serviceWorkers: false })
   let restore = await block(ctx, '**/explanations/*.json*')
   const page = await open(ctx)
-  await question(page).click()
+  await answerExplained(page)
   await page.getByRole('alert').getByText('詳解載入失敗').waitFor()
   await restore()
   await page.getByRole('button', { name: '再試一次' }).click()

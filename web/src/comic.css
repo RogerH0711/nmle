@@ -1,0 +1,620 @@
+/* 漫畫版「怎麼玩」（GuideComic.tsx）。
+   墨色和櫻花粉取自封面；每格是一塊墨色的底，裡面縮 3 px 再放圖，露出來的就是墨線。
+   斜邊用 --tl／--tr／--bl／--br（四個角各往內縮多少）決定，上下兩格斜一樣多，中間的白邊就會等寬。 */
+
+/* jf open 粉圓（justfont，SIL OFL 1.1）裁出漫畫用到的字：art/comic_font.py */
+@font-face {
+  font-family: 'NMLE Comic';
+  src: url('./fonts/comic.woff2') format('woff2');
+  font-display: swap;
+}
+
+.guide .comic {
+  --ink: #1b2244;
+  --frame: var(--ink); /* 墨線；深色模式改成白線，像漫畫的夜景頁 */
+  --stroke: 3px;
+  --gap: 10px;
+  --cut: 18px;
+  --u: min(1px, 100vw / 390); /* 人物和格子的尺寸單位：比 390 px 窄的手機等比例縮小 */
+  display: grid;
+  gap: var(--gap);
+  overflow: hidden; /* 人物放大後超出格子，不裁的話視窗會變成可以左右捲 */
+  max-width: 480px; /* 單欄時不要太寬（平板直放），不然每一格都很高 */
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+  color: var(--ink);
+  font-family: 'NMLE Comic', system-ui, -apple-system, 'Segoe UI', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif;
+  font-size: clamp(0.875rem, 4.36vw, 1.0625rem);
+  line-height: 1.45;
+}
+
+/* .guide p、.guide ul（styles.css）的外距和縮排在漫畫裡都不要；:where 不加權重，下面各自的樣式才蓋得過去 */
+.guide .comic :where(p, ul) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  .guide .comic {
+    --frame: #f1ede6;
+  }
+}
+
+/* ---------- 格子 ---------- */
+
+.cp {
+  --tl: 0px; /* 上緣左、右各往下多少 */
+  --tr: 0px;
+  --bl: 0px; /* 下緣左、右各往上多少 */
+  --br: 0px;
+  --lt: 0px; /* 左緣上、下各往右多少 */
+  --lb: 0px;
+  --rt: 0px; /* 右緣上、下各往左多少 */
+  --rb: 0px;
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  /* 斜邊切掉的角落不放字 */
+  padding: calc(12px + max(var(--tl), var(--tr)) * 0.75) calc(13px + max(var(--rt), var(--rb)) * 0.75)
+    calc(12px + max(var(--bl), var(--br)) * 0.75) calc(13px + max(var(--lt), var(--lb)) * 0.75);
+}
+
+.cp-frame,
+.cp-art {
+  position: absolute;
+  inset: 0;
+  clip-path: polygon(
+    var(--lt) var(--tl),
+    calc(100% - var(--rt)) var(--tr),
+    calc(100% - var(--rb)) calc(100% - var(--br)),
+    var(--lb) calc(100% - var(--bl))
+  );
+}
+
+.cp-frame {
+  z-index: -3;
+  background: var(--frame);
+}
+
+.cp-art {
+  inset: var(--stroke);
+}
+
+/* 人物的頭可以超出格子上緣，其他三邊照格子裁 */
+.cp-cast {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  clip-path: polygon(
+    calc(var(--lt) + var(--stroke)) -60px,
+    calc(100% - var(--rt) - var(--stroke)) -60px,
+    calc(100% - var(--rb) - var(--stroke)) calc(100% - var(--br) - var(--stroke)),
+    calc(var(--lb) + var(--stroke)) calc(100% - var(--bl) - var(--stroke))
+  );
+}
+
+/* --s：立繪放多寬；--x、--y：胸像的左上角放在格子的哪裡 */
+.cp-fig {
+  position: absolute;
+  top: calc(var(--y) - var(--by) * var(--s));
+  left: calc(var(--x) - var(--bx) * var(--s));
+  width: var(--s);
+  max-width: none;
+}
+
+/* 只露出臉：外面的框裁掉其餘部分 */
+.cp-face-img {
+  display: block;
+  width: calc(100% / var(--bw));
+  max-width: none;
+  margin-top: calc(-100% * var(--by) / var(--bw));
+  margin-left: calc(-100% * var(--bx) / var(--bw));
+}
+
+.cp-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ---------- 字 ---------- */
+
+/* 選擇器都以 .guide 開頭，才蓋得過上面歸零的規則 */
+
+/* 旁白：直角的框，和對話框分得出來 */
+.guide .cp-note {
+  padding: 4px 10px;
+  border: 2px solid var(--ink);
+  background: #fff;
+  font-size: 0.88em;
+  white-space: pre-line;
+}
+
+.guide .cp-say {
+  position: relative;
+  max-width: 15em;
+  padding: 1.05em 1.5em 0.95em;
+  border: 2.5px solid var(--ink);
+  border-radius: 46% 44% 48% 42% / 50% 46% 54% 48%;
+  background: #fff;
+  text-align: center;
+  white-space: pre-line;
+}
+
+.guide .cp-who {
+  position: absolute;
+  top: -0.85em;
+  left: 1.2em;
+  padding: 0 0.6em;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--char) 72%, #000);
+  color: #fff;
+  font-size: max(0.75rem, 0.765em);
+  line-height: 1.6;
+}
+
+.guide .cp-tail {
+  position: absolute;
+  width: 44px;
+  height: 40px;
+  overflow: visible;
+}
+
+.guide .cp-tail path {
+  fill: #fff;
+  stroke: var(--ink);
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+}
+
+.guide .tail-down .cp-tail {
+  bottom: -36px;
+  left: calc(50% - 38px);
+}
+
+.guide .tail-right .cp-tail {
+  right: 12%;
+  bottom: -30px;
+}
+
+.guide .tail-left .cp-tail {
+  bottom: -30px;
+  left: 12%;
+  transform: scaleX(-1);
+}
+
+/* ---------- 一、五個人 ---------- */
+
+.guide .cp-open {
+  --br: var(--cut);
+  min-height: calc(500 * var(--u));
+}
+
+.guide .cp-open .cp-art {
+  background: radial-gradient(ellipse 62% 44% at 50% 68%, #fff 25%, #ff9dba);
+}
+
+.guide .cp-rays {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: var(--ink);
+}
+
+/* 五個人合成一張圖，比格子寬一點：多出來的裁掉，寬一點的手機就多露一些 */
+.guide .cp-group {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  height: calc(256 * var(--u));
+  transform: translateX(-50%);
+}
+
+.guide .cp-open .cp-say {
+  align-self: center;
+  margin-top: 8px;
+  font-size: 1.18em;
+}
+
+/* ---------- 二、地圖 ---------- */
+
+.guide .cp-map {
+  --tl: var(--cut);
+  --bl: var(--cut);
+  aspect-ratio: 832 / 1216;
+  margin-top: calc(-1 * var(--cut));
+}
+
+.guide .cp-campus {
+  position: absolute;
+  inset: var(--stroke);
+  z-index: -2;
+  clip-path: polygon(
+    var(--lt) var(--tl),
+    calc(100% - var(--rt)) var(--tr),
+    calc(100% - var(--rb)) calc(100% - var(--br)),
+    var(--lb) calc(100% - var(--bl))
+  );
+}
+
+/* 直式地圖照原本的比例放，標記才對得準 */
+.guide .cp-campus > div {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  aspect-ratio: 832 / 1216;
+}
+
+.guide .cp-campus > div > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* 標記底部對準地點。左右照百分比平移：靠邊的標記不會超出格子 */
+.guide .cp-pin {
+  position: absolute;
+  top: calc(var(--py) * 1%);
+  left: calc(var(--px) * 1%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform: translate(calc(var(--px) * -1%), -100%);
+}
+
+.guide .cp-face {
+  width: calc(46 * var(--u));
+  height: calc(46 * var(--u));
+  overflow: hidden;
+  border: 2.5px solid var(--char);
+  border-radius: 50%;
+  background: #fff;
+}
+
+.guide .cp-tag {
+  margin-top: -6px;
+  padding: 1px 7px 2px;
+  border: 1.5px solid var(--ink);
+  border-radius: var(--r-s);
+  background: #fff;
+  font-size: max(0.75rem, 0.765em);
+  line-height: 1.3;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.guide .cp-tag strong {
+  display: block;
+  color: color-mix(in srgb, var(--char) 70%, #000);
+  font-weight: 400;
+}
+
+.guide .cp-map .cp-say {
+  margin-top: auto;
+  margin-bottom: 26px;
+}
+
+.guide .cp-map .cp-fig {
+  --s: calc(470 * var(--u));
+  --x: calc(100% - 150 * var(--u));
+  --y: calc(100% - 175 * var(--u));
+}
+
+/* ---------- 三、作答 ---------- */
+
+.guide .cp-answer {
+  --tr: var(--cut);
+  --br: var(--cut);
+  min-height: calc(400 * var(--u));
+  margin-top: calc(-1 * var(--cut));
+}
+
+/* 網點：右下角密、左上角淡掉 */
+.guide .cp-answer .cp-art {
+  background:
+    linear-gradient(128deg, #fff 38%, rgb(255 255 255 / 0) 85%),
+    radial-gradient(circle, #e88a92 2.2px, transparent 2.6px) 0 0 / 9px 9px,
+    #ffe3e1;
+}
+
+.guide .cp-quiz {
+  width: min(19.5em, 100%);
+  padding: 8px 10px 10px;
+  border: 2px solid var(--ink);
+  border-radius: var(--r-m);
+  background: #fff;
+  box-shadow: 4px 4px 0 var(--ink);
+  font-family: system-ui, -apple-system, 'Segoe UI', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif;
+  font-size: 0.88em;
+  transform: rotate(-1.5deg);
+}
+
+.guide .cp-source {
+  color: #5d5a66;
+  font-size: 0.75rem;
+}
+
+.guide .cp-quiz ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.guide .cp-quiz li {
+  position: relative;
+  padding: 3px 8px;
+  border: 1px solid #cfcad3;
+  border-radius: var(--r-s);
+}
+
+.guide .cp-quiz .right {
+  border-color: #27743f;
+  background: #e6f4ea;
+}
+
+.guide .cp-quiz .wrong {
+  border-color: #b23a27;
+  background: #fbe9e5;
+}
+
+.guide .cp-more {
+  width: fit-content;
+  margin: 8px 0 0 auto;
+  padding: 1px 10px;
+  border: 1px solid #cfcad3;
+  border-radius: var(--r-s);
+  font-size: 0.8125rem;
+}
+
+.guide .cp-mark {
+  position: absolute;
+  top: 3px;
+  right: 8px;
+  font-weight: 700;
+}
+
+.guide .right .cp-mark {
+  color: #27743f;
+}
+
+.guide .wrong .cp-mark {
+  color: #b23a27;
+}
+
+.guide .cp-answer .cp-say {
+  margin-top: auto;
+  margin-bottom: 30px;
+}
+
+.guide .cp-answer .cp-fig {
+  --s: calc(560 * var(--u));
+  --x: calc(100% - 172 * var(--u));
+  --y: calc(100% - 215 * var(--u));
+}
+
+/* ---------- 四、圖書館 ---------- */
+
+.guide .cp-review {
+  --tl: var(--cut);
+  --bl: var(--cut);
+  min-height: calc(330 * var(--u));
+  margin-top: calc(-1 * var(--cut));
+  align-items: flex-end;
+}
+
+.guide .cp-review .cp-say {
+  margin-top: 14px;
+}
+
+.guide .cp-review .cp-fig {
+  --s: calc(540 * var(--u));
+  --x: calc(-6 * var(--u));
+  --y: calc(82 * var(--u));
+}
+
+.guide .cp-days {
+  display: flex;
+  gap: 6px;
+  margin-top: auto;
+}
+
+.guide .cp-days li {
+  padding: 2px 8px;
+  border: 2px solid var(--ink);
+  background: #d9f0df;
+  font-size: 0.82em;
+}
+
+/* ---------- 五、咖啡廳 ---------- */
+
+.guide .cp-close {
+  --tr: var(--cut);
+  --br: var(--cut);
+  min-height: calc(350 * var(--u));
+  margin-top: calc(-1 * var(--cut));
+}
+
+.guide .cp-close .cp-say {
+  margin: 12px 0 24px;
+}
+
+.guide .cp-close .cp-fig {
+  --s: calc(540 * var(--u));
+  --x: calc(100% - 158 * var(--u));
+  --y: calc(92 * var(--u));
+}
+
+.guide .cp-stages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: auto;
+}
+
+.guide .cp-stages li {
+  padding: 1px 8px;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: #fff;
+  font-size: max(0.75rem, 0.765em);
+}
+
+/* ---------- 六、換你選 ---------- */
+
+.guide .cp-end {
+  --tl: var(--cut);
+  min-height: calc(280 * var(--u));
+  margin-top: calc(-1 * var(--cut));
+}
+
+.guide .cp-slices {
+  position: absolute;
+  inset: 0;
+  display: flex;
+}
+
+/* 每人一條斜的色塊，彼此疊 --slant，中間露出的墨線一樣寬 */
+.guide .cp-slices > div {
+  --slant: 20px;
+  position: relative;
+  flex: 1;
+  margin-left: calc(3px - var(--slant));
+  background: radial-gradient(circle at 50% 45%, color-mix(in srgb, var(--char) 35%, #fff), var(--char) 78%);
+  clip-path: polygon(var(--slant) 0, 100% 0, calc(100% - var(--slant)) 100%, 0 100%);
+}
+
+.guide .cp-slices > div:first-child {
+  margin-left: calc(-1 * var(--slant));
+}
+
+.guide .cp-slices > div:last-child {
+  margin-right: calc(-1 * var(--slant));
+}
+
+.guide .cp-slices .cp-fig {
+  --s: calc(500 * var(--u));
+  --x: calc(50% - var(--bw) * var(--s) / 2);
+  --y: calc(112 * var(--u));
+}
+
+.guide .cp-end .cp-say {
+  align-self: center;
+  font-size: 1.18em;
+}
+
+/* 說話的是以晴（左邊第二條） */
+.guide .cp-end .cp-tail {
+  left: 17%;
+}
+
+.guide .cp-aside {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  padding: 1px 8px;
+  border: 2px solid var(--ink);
+  background: #fff;
+  font-size: 0.82em;
+  transform: rotate(-3deg);
+}
+
+/* ---------- 寬螢幕：中間四格排兩欄，直的白邊也斜 ---------- */
+
+@media (min-width: 720px) {
+  .guide .comic {
+    --cut: 26px;
+    --half: calc(var(--cut) / 2);
+    --lean: 22px; /* 直的白邊斜多少 */
+    grid-template-columns: 1fr 1fr;
+    max-width: none;
+  }
+
+  .guide .cp-group {
+    width: 108.4%;
+    height: auto;
+  }
+
+  .guide .cp-open,
+  .guide .cp-end {
+    grid-column: 1 / -1;
+  }
+
+  .guide .cp-open {
+    min-height: calc(430 * var(--u));
+  }
+
+  /* 旁白在左、對話框在右，排在同一排；以晴在正中間，尾巴往左下 */
+  .guide .cp-open .cp-say {
+    position: absolute;
+    top: 14px;
+    left: calc(50% - 10px);
+    margin: 0;
+  }
+
+  .guide .cp-open .cp-tail {
+    bottom: -31px;
+    left: 16%;
+    transform: scaleX(-1);
+  }
+
+  .guide .cp-map {
+    --tl: var(--cut);
+    --tr: var(--half);
+    --bl: var(--cut);
+    --br: var(--half);
+    --rb: var(--lean);
+  }
+
+  .guide .cp-answer {
+    --tl: var(--half);
+    --tr: 0px;
+    --bl: var(--half);
+    --br: 0px;
+    --lt: var(--lean);
+    margin-left: calc(-1 * var(--lean));
+  }
+
+  .guide .cp-answer .cp-fig {
+    --s: calc(760 * var(--u));
+    --x: calc(100% - 226 * var(--u));
+    --y: calc(100% - 268 * var(--u));
+  }
+
+  .guide .cp-review {
+    --tl: 0px;
+    --tr: var(--half);
+    --bl: 0px;
+    --br: var(--half);
+    --rt: var(--lean);
+    min-height: calc(360 * var(--u));
+  }
+
+  .guide .cp-close {
+    --tl: var(--half);
+    --tr: var(--cut);
+    --bl: var(--half);
+    --br: var(--cut);
+    --lb: var(--lean);
+    margin-left: calc(-1 * var(--lean));
+  }
+
+  .guide .cp-slices > div {
+    --slant: 34px;
+  }
+
+  .guide .cp-slices .cp-fig {
+    --s: calc(620 * var(--u));
+    --y: calc(84 * var(--u));
+  }
+}

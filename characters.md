@@ -487,6 +487,7 @@ red hair, medium hair, side braid, red eyes, tsurime, red scrubs, scrub top, scr
 **目前的檔案**
 - 角色基本資料：`data/characters.json`（`enabled` 為 `false` 的角色網站不顯示）。
 - 台詞：`data/lines/yiqing.json`、`data/lines/fei.json`、`data/lines/jingcheng.json`、`data/lines/zhixun.json`、`data/lines/ying.json`。葉縈有 `jealous`（吃醋）台詞，觸發條件見 `docs/design.md`「好感度與劇情」。答對、答錯的台詞是從同一情境抽的；帶醫學知識的台詞要加 `keywords`，只在題目對到時出現（見上面「台詞寫法」的「挑台詞的規則」）。10/25 五位的知識台詞都加了 `keywords`。`affection_min` 1 以上的台詞，好感度到了才會出現；`affection_max`、`rare` 的用法也在「台詞寫法」。
+- 漫畫版說明（「怎麼玩」）的台詞在 `web/src/comicText.ts`，做法見 `docs/design.md`「漫畫版說明」。
 - 劇情：`data/stories/<角色 id>.json`，五位角色都有初識到告白前夕五段。
 - `mock_high`：角色模式下模擬考 70 分以上，交卷後由這份考卷裡負責學科得分率最高的角色說（得分率一樣時選題數多的）。例如醫學(一) 解剖、胚胎、組織考得最好，就是沈靜澄。
 - 立繪：`data/characters/<角色 id>/<表情 id>.webp`，用 `art/portraits.ipynb` 產生。去背方式見 `docs/design.md`「美術與內容」；重做去背用 `art/recut.py`（需要把 Drive 上的原圖下載到 `art/<角色>/<seed>/`）。缺少某個表情時會改用 `normal`，連 `normal` 都沒有就顯示代表色的佔位圖。

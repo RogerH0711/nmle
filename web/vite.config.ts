@@ -85,6 +85,11 @@ const pwa = VitePWA({
         options: { cacheName: 'nmle-supabase', expiration: { maxEntries: 2 } }, // 檔名帶著內容雜湊；多留一版給還沒關掉的舊分頁
       },
       {
+        urlPattern: ({ url, sameOrigin }) => sameOrigin && /\/assets\/[^/]+\.woff2$/.test(url.pathname),
+        handler: 'CacheFirst',
+        options: { cacheName: 'nmle-fonts', expiration: { maxEntries: 2 } }, // 漫畫字型（comic.css），看漫畫時才會下載
+      },
+      {
         urlPattern: ({ url, sameOrigin }) => sameOrigin && url.pathname.endsWith('.json'),
         handler: 'CacheFirst',
         options: { cacheName: 'nmle-data', expiration: { maxEntries: 200, maxAgeSeconds: 60 * 24 * 3600 }, plugins: [versionedData] },

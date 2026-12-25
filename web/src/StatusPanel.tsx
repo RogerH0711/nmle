@@ -8,20 +8,7 @@ import { useDialog } from './dialog'
 import { questionIdsOf, subtopicAbilities, type SubtopicAbility, type SubtopicData } from './subtopics'
 import { pickRound } from './run'
 import { studyCard, type ShareCard } from './shareCard'
-
-// 雷達圖上的學科簡稱（全名太長放不下）
-const SHORT: Record<string, string> = {
-  anatomy: '解剖',
-  embryology: '胚胎',
-  histology: '組織',
-  physiology: '生理',
-  biochemistry: '生化',
-  microbiology: '微免',
-  parasitology: '寄生蟲',
-  pharmacology: '藥理',
-  pathology: '病理',
-  public_health: '公衛',
-}
+import { SHORT_SUBJECTS } from './subjectNames'
 
 interface Props {
   characters: Character[]
@@ -277,7 +264,7 @@ function Radar({
             className="radar-label"
             style={{ fill: colorOf(s) }}
           >
-            {SHORT[s] ?? s}
+            {SHORT_SUBJECTS[s] ?? s}
             <tspan className="radar-value">{a?.rate === null || !a ? ' ?' : ` ${a.rate}`}</tspan>
           </text>
         )

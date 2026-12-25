@@ -27,6 +27,7 @@ import { DevPanel } from './DevPanel'
 import { CampusMap } from './CampusMap'
 import { StatusPanel } from './StatusPanel'
 import { Guide, guideSeen } from './Guide'
+import { preloadComic } from './GuideComic'
 import { TitleScreen, titleSeen } from './TitleScreen'
 import { DEFAULT_PLAYER, loadPlayer, savePlayer, type PlayerTitle } from './player'
 import { PlayerChoice } from './PlayerChoice'
@@ -131,17 +132,20 @@ export default function App() {
   const [statusOpen, setStatusOpen] = useState(false) // 狀態面板（能力值）
   const [titleOpen, setTitleOpen] = useState(() => !titleSeen() && !bankStart) // 開頭畫面（封面）：每次打開網站先顯示；從題庫網址進來的不擋
   const closeTitle = useCallback(() => setTitleOpen(false), [])
-  const [guideOpen, setGuideOpen] = useState(() => !guideSeen() && !bankStart) // 使用說明：第一次打開網站時自動顯示
+  // 使用說明：'first' 是第一次打開網站時自動顯示（只有漫畫），'menu' 是從標題列的「說明」打開
+  const [guideOpen, setGuideOpen] = useState<false | 'first' | 'menu'>(() => !guideSeen() && !bankStart && 'first')
+  useEffect(() => {
+    if (titleOpen && guideOpen) preloadComic()
+  }, [titleOpen, guideOpen])
   const [loginOpen, setLoginOpen] = useState(false)
   const [player, setPlayer] = useState<PlayerTitle | null>(loadPlayer) // 學姊們叫你學弟還是學妹；null 是還沒選
   const [playerOpen, setPlayerOpen] = useState(false) // 從地圖下方打開「稱呼」
   const PLAYER = player ?? DEFAULT_PLAYER
   const [onMap, setOnMap] = useState(true) // 角色模式的首頁是校園地圖；開始讀書後切到題目畫面
-  // 封面的「直接刷題」：不看說明、不選稱呼、不進地圖，一下就看到題目（接續上次，第一次是最新的考卷）
+  // 漫畫最後的「直接刷題」：不選稱呼、不進地圖，馬上看到題目（第一次是最新的考卷）
   const quickStart = () => {
     setGuideOpen(false)
     setOnMap(false)
-    setTitleOpen(false)
   }
   const [messages, setMessages] = useState<Message[]>(() => loadMessages()) // 學姊傳的訊息（存在這台裝置）
   const [messagesOpen, setMessagesOpen] = useState<string | null | false>(false) // false：關著；null：訊息列表；字串：那位學姊的對話
@@ -733,13 +737,13 @@ export default function App() {
   useBack(messagesOpen !== false, () => setMessagesOpen(false))
   useBack(goalOpen, () => setGoalOpen(false))
   useBack(!!share, () => setShare(null))
-  useBack(guideOpen, () => setGuideOpen(false))
+  useBack(!!guideOpen, () => setGuideOpen(false))
   useBack(loginOpen, () => setLoginOpen(false))
   useBack(playerOpen && !!player, () => setPlayerOpen(false)) // 第一次選稱呼是必選的，不能返回
   useBack(!!story, () => closeStory())
 
   // 開頭畫面蓋在最前面，題庫在後面照常載入（點開始時通常已經載好）
-  if (titleOpen) return <TitleScreen onStart={closeTitle} onQuick={quickStart} />
+  if (titleOpen) return <TitleScreen onStart={closeTitle} />
   if (failed)
     return (
       <div className="app">
@@ -886,7 +890,7 @@ export default function App() {
             排行榜
           </button>
           <SoundSettings />
-          <button className="ghost small" onClick={() => setGuideOpen(true)}>
+          <button className="ghost small" onClick={() => setGuideOpen('menu')}>
             說明
           </button>
           <Account
@@ -1111,7 +1115,15 @@ export default function App() {
       )}
       {loginOpen && <LoginDialog onClose={() => setLoginOpen(false)} />}
       {guideOpen && (
-        <Guide characters={characters} subjects={index.subjects} roundSize={ROUND_SIZE} onClose={() => setGuideOpen(false)} />
+        <Guide
+          characters={characters}
+          papers={index.papers}
+          roundSize={ROUND_SIZE}
+          first={guideOpen === 'first'}
+          characterMode={characterMode}
+          onQuick={quickStart}
+          onClose={() => setGuideOpen(false)}
+        />
       )}
       {goalOpen && (
         <GoalDialog

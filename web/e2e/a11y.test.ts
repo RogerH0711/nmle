@@ -77,13 +77,19 @@ for (const [variant, options] of Object.entries(VARIANTS)) {
         await page.locator('.title-start').click()
         const guide = page.getByRole('dialog', { name: '怎麼玩' })
         await guide.waitFor()
+        await check(page, '第一次的漫畫說明')
+        await guide.getByRole('button', { name: '去找學姊' }).click()
+        const player = page.getByRole('dialog', { name: '選擇稱呼' })
+        await player.waitFor()
+        await check(page, '選稱呼')
+        await player.getByRole('button', { name: '學弟' }).click()
+        await player.getByRole('button', { name: '開始' }).click()
+        await player.waitFor({ state: 'detached' })
+        await page.getByRole('button', { name: '說明' }).click()
         for (const tab of await guide.getByRole('tab').all()) {
           await tab.click()
           await check(page, `說明：${await tab.innerText()}`)
         }
-        await guide.getByRole('button', { name: '開始讀書' }).click()
-        await page.getByRole('dialog', { name: '選擇稱呼' }).waitFor()
-        await check(page, '選稱呼')
         await ctx.close()
       })(),
       (async () => {

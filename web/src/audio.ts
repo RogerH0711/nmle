@@ -118,9 +118,9 @@ function applyVolumes() {
 // 語音 24 句。丟掉的再用到時重新下載、解碼：原始檔在 service worker 的快取裡，不走網路，解碼一首約零點幾秒
 const KEEP = { bgm: 2, voice: 24 }
 const buffers = { bgm: new Map<string, Promise<AudioBuffer | null>>(), voice: new Map<string, Promise<AudioBuffer | null>>() }
-function loadBuffer(kind: keyof typeof KEEP, path: string) {
+function loadBuffer(kind: keyof typeof KEEP, path: string, version?: string) {
   return keepRecent(buffers[kind], path, KEEP[kind], () =>
-    fetch(dataUrl(`audio/${path}`))
+    fetch(dataUrl(`audio/${path}`, version))
       .then((r) => (r.ok ? r.arrayBuffer() : Promise.reject(new Error(String(r.status)))))
       .then((b) => ctx!.decodeAudioData(b))
       .catch(() => null),
@@ -225,6 +225,15 @@ export function stopVoice() {
   applyVolumes()
 }
 
+/** 每個語音檔的內容雜湊。載不到就用沒有雜湊的網址，一樣播得出來，只是不會存進離線快取 */
+async function voiceVersions(): Promise<Record<string, string>> {
+  try {
+    return (await import('./voiceVersions')).default
+  } catch {
+    return {}
+  }
+}
+
 /**
  * 播這句台詞的語音（有的話）。同時只有一句，新的會打斷舊的。
  * 播完（或被打斷）時 resolve true；沒有語音、聲音關著、下載途中被換掉時 resolve false。劇情的自動播放用來等語音念完
@@ -235,7 +244,7 @@ export async function playVoice(lineId: string | null, player: PlayerTitle): Pro
   if (!lineId || !running()) return false
   const key = voiceKeys(lineId, player).find((k) => manifest.voice.includes(k))
   if (!key) return false
-  const buffer = await loadBuffer('voice', `voice/${key}.mp3`)
+  const buffer = await loadBuffer('voice', `voice/${key}.mp3`, (await voiceVersions())[key])
   if (!buffer || !running() || request !== voiceRequest) return false
   const source = ctx!.createBufferSource()
   source.buffer = buffer

@@ -6,7 +6,7 @@ const papers = new Map<string, Promise<ExamFile>>()
 // 部署時的 commit（GitHub Actions 帶入 VITE_BUILD），寫在回報、使用統計和錯誤訊息裡，知道是哪一版
 export const BUILD = (import.meta.env.VITE_BUILD as string | undefined)?.slice(0, 7) ?? 'dev'
 
-// data/ 每個檔案的內容雜湊，build 時由 vite.config.ts 填入；開發伺服器是空的
+// data/ 每個檔案的內容雜湊（語音除外，見 voiceVersions.ts），build 時由 vite.config.ts 填入；開發伺服器是空的
 declare const __DATA_VERSIONS__: Record<string, string>
 const VERSIONS = __DATA_VERSIONS__
 
@@ -14,7 +14,7 @@ const VERSIONS = __DATA_VERSIONS__
  * 資料檔網址（相對於網站根目錄），加上內容雜湊：檔案有改才換網址，沒改的部署後不用重新下載。
  * 不加的話，GitHub Pages 讓瀏覽器快取每個檔案 10 分鐘，剛部署完可能新程式配到舊的題庫或角色設定。
  */
-export const dataUrl = (path: string) => `${BASE}${path}?v=${VERSIONS[path] ?? BUILD}`
+export const dataUrl = (path: string, version = VERSIONS[path]) => `${BASE}${path}?v=${version ?? BUILD}`
 
 export function loadIndex(): Promise<Index> {
   return fetch(dataUrl('index.json')).then((r) => {

@@ -95,6 +95,12 @@ const pwa = VitePWA({
         options: { cacheName: 'nmle-data', expiration: { maxEntries: 200, maxAgeSeconds: 60 * 24 * 3600 }, plugins: [versionedData] },
       },
       {
+        // 語音有幾百個，和圖片分開放：聽多了才不會把題目附圖、立繪擠出快取，離線時看不到
+        urlPattern: ({ url, sameOrigin }) => sameOrigin && /\/audio\/voice\/[^/]+\.mp3$/.test(url.pathname),
+        handler: 'CacheFirst',
+        options: { cacheName: 'nmle-voice', expiration: { maxEntries: 800, maxAgeSeconds: 60 * 24 * 3600 }, plugins: [versionedData] },
+      },
+      {
         urlPattern: ({ url, sameOrigin }) => sameOrigin && /\.(webp|png|jpe?g|mp3)$/.test(url.pathname),
         handler: 'CacheFirst',
         options: { cacheName: 'nmle-media', expiration: { maxEntries: 500, maxAgeSeconds: 60 * 24 * 3600 }, plugins: [versionedData] },
@@ -103,11 +109,16 @@ const pwa = VitePWA({
   },
 })
 
+/** bank.ts 的 dataUrl、voiceVersions.ts 用；開發時檔案隨時會改，不算雜湊 */
+function versionDefines(build: boolean) {
+  const { data, voice } = build ? dataVersions(DATA) : { data: {}, voice: {} }
+  return { __DATA_VERSIONS__: JSON.stringify(data), __VOICE_VERSIONS__: JSON.stringify(voice) }
+}
+
 // 題庫 JSON 和圖片放在 repo 根目錄的 data/，直接當成靜態檔案一起部署
 export default defineConfig(({ command }) => ({
   plugins: [react(), site, csp, pwa],
-  // bank.ts 的 dataUrl 用；開發時檔案隨時會改，不算雜湊
-  define: { __DATA_VERSIONS__: JSON.stringify(command === 'build' ? dataVersions(DATA) : {}) },
+  define: versionDefines(command === 'build'),
   publicDir: '../data',
   base: './',
   build: {

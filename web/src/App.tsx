@@ -60,6 +60,7 @@ import { Summary } from './Summary'
 import { GoalDialog, GoalStatus } from './GoalDialog'
 import { daysLeft, goalLines, loadGoal, saveGoal } from './goal'
 import { MoveNotice } from './MoveNotice'
+import { BrowserNotice } from './BrowserNotice'
 import { ShareDialog } from './ShareDialog'
 import type { ShareCard } from './shareCard'
 
@@ -901,6 +902,7 @@ export default function App() {
         </div>
       </header>
       <MoveNotice signedIn={!!user} onLogin={() => setLoginOpen(true)} />
+      {!user && <BrowserNotice key={`${view}/${onMap}/${run.pos}`} answers={answers.records.length} onLogin={() => setLoginOpen(true)} />}
 
       <main>
       {view === 'leaderboard' ? (

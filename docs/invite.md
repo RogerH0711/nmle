@@ -6,11 +6,13 @@
 
 12/23 更新題庫範圍和功能（還沒重新發送）。
 
+12/25 網址後面加上 `?openExternalBrowser=1`：在 LINE 裡點，會用手機平常的瀏覽器打開，不會卡在不能用 Google 登入、紀錄也帶不走的 LINE 瀏覽器。貼到別的地方不影響，不加也可以。
+
 ---
 
 嗨！我做了一個醫師一階刷題網站，想請你幫忙試用 🙏
 
-👉 https://rogerh0711.github.io/nmle/
+👉 https://rogerh0711.github.io/nmle/?openExternalBrowser=1
 
 題庫是考選部 105–115 年的一階歷屆試題，全部 42 份考卷、約 4,200 題，作答後馬上看正解和 AI 詳解。手機、電腦都能用。
 

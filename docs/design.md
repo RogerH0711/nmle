@@ -424,6 +424,13 @@ Supabase（登入、進度、排行榜）← GitHub Pages 做不到的部分
   - 慢速 4G 量過：和學姊讀書 2 秒（從 17 份考卷抽題，約 300 KB）、隨機組卷 2.5 秒，以前這段時間畫面沒有任何變化。現在超過 0.3 秒會顯示「題目載入中」。等的時候又按了別的，最後按的算數（以前先按的比較晚載入完會蓋掉後按的）。
   - 離線時沒有新版的檔案就用舊版：網站在背景更新後，下次剛好在沒網路的地方打開，新版要的題庫檔（`?v=` 變了）都還沒下載過，整個網站打不開；用當時的線上版換新版重現過。`vite.config.ts` 的 `versionedData` 加上 `handlerDidError`，連不上時拿存著的舊版。所以**資料檔的格式改到新程式讀不懂舊檔時，要換檔名**。
   - 寫 e2e 要注意：Playwright 的 `waitForFunction` 拿到 Promise 就當作成立，條件寫成 async 等於沒有等（原本有四處）。要等快取這類非同步的狀態，用 `helpers.ts` 的 `waitUntil`。
+- App 內建瀏覽器與 Safari 的提醒（12/25，`web/src/BrowserNotice.tsx`，判斷在 `browserRules.ts`）：沒登入的人紀錄會不見、或登入不了的兩種情況，各提醒一次，按「知道了」就不再出現。已登入、或搬家公告出現時不顯示。
+  - **App 內建的瀏覽器**（在 LINE、Dcard 裡點連結打開）：儲存空間和 Safari、Chrome 分開，寫的紀錄換過去就看不到；Google 也不准在裡面登入（`disallowed_useragent`，[Google 公告](https://developers.googleblog.com/2021/06/upcoming-security-changes-to-googles-oauth-2.0-authorization-endpoint.html)）。一打開就建議換到平常的瀏覽器，登入對話框也把 Google 按鈕換成說明，留著帳號密碼。
+  - LINE 看到網址有 `openExternalBrowser=1` 會改用外部瀏覽器打開（[LINE 文件](https://developers.line.biz/en/docs/line-login/using-line-url-scheme/)），所以傳連結到 LINE 時直接用帶參數的網址最省事。文件沒寫從內建瀏覽器裡點這種連結有沒有效，所以旁邊一定有「複製網址」；點了還在 LINE 裡的話，那個連結就不再出現。
+  - **Safari**：使用 Safari 的日子累計七天都沒打開網站，它會刪掉網站用程式存的所有資料，包含 localStorage 和離線題庫（[WebKit 2020 年的說明](https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/)，之後有沒有改沒查到）。沒登入、寫了 20 題以上才提醒，可以直接登入或下載備份檔。
+  - 提醒只在換題、換畫面時才會冒出來：作答後突然出現會把正在看的詳解往下推，Safari 又不會自動補捲動。
+  - 不建議大家用「加到主畫面」保存紀錄：主畫面的 App 和 Safari 的儲存空間是分開的（推論，沒有實機測），已經寫的紀錄不會跟過去。
+  - Dcard App 用哪一種內建瀏覽器查不到，要用實機看有沒有出現提醒。
 - 對話框（11/16，`web/src/dialog.ts`）：商店、說明、登入、訊息、能力值、稱呼、劇情清單共用 `useDialog`：打開時焦點移到對話框本體（不直接跳到輸入框，免得手機彈出鍵盤）、Tab 只在對話框裡循環（含 Turnstile 的 iframe）、Esc 只關最上面那個、關掉後焦點回到原本的按鈕。沒有改用原生 `<dialog>`：它的 top layer 會蓋過現有的 z-index 疊放（訊息通知、劇情），要整套重排 CSS。劇情畫面維持自己的鍵盤處理。
 - 確認與通知（11/20，`web/src/ConfirmDialog.tsx`）：取代 `window.confirm／alert／prompt`，因為 Dcard、LINE 這類 App 內建的瀏覽器可能擋掉原生對話框（刪除帳號要輸入「刪除」的 prompt 會變成永遠刪不掉）。`await ask({...})` 回傳有沒有按確定，`tell()` 是只有「知道了」的通知；`<ConfirmHost />` 掛在 `main.tsx`，同時只有一個請求。Esc、點外面、手機返回鍵都等於取消；刪除這類動作用紅色按鈕，可以要求先輸入一段文字。原生 confirm 開著時整頁的 JavaScript 是停住的，換成網頁裡的對話框後要自己處理：作答和模擬考的全頁快捷鍵看 `dialogOpen()`，對話框開著時不作用；模擬考畫面關掉（時間到自動交卷）時 `dismiss()` 關掉還開著的「確定要交卷嗎」。e2e 把任何原生對話框都當成失敗。
 - 畫面出錯（11/16，`web/src/ErrorBoundary.tsx`）：render 丟出例外時顯示說明、重新整理按鈕和可複製的錯誤訊息（版本、網址、瀏覽器、stack），不再整頁白屏。錯誤會自動回報，見下一項。

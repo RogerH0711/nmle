@@ -7,7 +7,7 @@ import { keysToClearOnDelete } from './localData'
 import { keepUnsyncedMocks, switchMockUser } from './mockStore'
 import { keepUnsyncedMarks, switchMarksUser } from './marksStore'
 import { switchOutfitUser } from './outfits'
-import { loadSupabase } from './supabase'
+import { forgetSession, loadSignedIn, loadSupabase } from './supabase'
 
 function switchToAnon() {
   // 這幾個函式切換擁有者的部分是同步執行的，不用等
@@ -18,17 +18,18 @@ function switchToAnon() {
   switchOutfitUser(null)
 }
 
+const SIGN_OUT_WAIT_MS = 5000 // 訊號差時 supabase-js 會一直重試，不要讓人等
+
 /**
  * 登出：這個帳號在這台裝置上只留還沒同步的紀錄（共用電腦的下一個人看不到），下次登入再從雲端拉下來。
- * 離線時登不出伺服器，至少登出這台裝置。
+ * 離線或連不上伺服器時沒辦法通知伺服器，但這台裝置一定會登出。
  */
 export async function signOut(userId: string) {
-  const supabase = await loadSupabase()
-  const { error } = await supabase.auth.signOut()
-  if (error) {
-    const local = await supabase.auth.signOut({ scope: 'local' })
-    if (local.error) throw new Error(local.error.message)
+  if (navigator.onLine) {
+    const server = loadSupabase().then((supabase) => supabase.auth.signOut()).catch(() => {})
+    await Promise.race([server, new Promise((resolve) => setTimeout(resolve, SIGN_OUT_WAIT_MS))])
   }
+  forgetSession()
   switchToAnon()
   keepUnsyncedAnswers(userId)
   keepUnsyncedMocks(userId)
@@ -41,7 +42,7 @@ export async function signOut(userId: string) {
  * 再清掉這台裝置上這個帳號的紀錄和作答進度（localData.ts）。不可復原，呼叫前要先讓使用者確認。
  */
 export async function deleteAccount(userId: string) {
-  const supabase = await loadSupabase()
+  const supabase = await loadSignedIn()
   const { error } = await supabase.rpc('delete_my_account')
   if (error) throw new Error(error.message)
   await supabase.auth.signOut({ scope: 'local' }) // 帳號已經不存在，只清這台裝置的登入狀態

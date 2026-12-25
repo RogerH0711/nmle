@@ -1,7 +1,7 @@
 import { useSyncExternalStore } from 'react'
 import { dataUrl } from './bank'
 import { reportError } from './errorReport'
-import { fetchAllPages, loadSupabase } from './supabase'
+import { fetchAllPages, loadSignedIn, onReconnect } from './supabase'
 import type { GiftCatalog, GiftRecord } from './shop'
 import { mergeRecords } from './merge'
 
@@ -101,7 +101,7 @@ export async function syncGifts() {
   const owner = state.owner
   if (owner === ANON || !navigator.onLine) return
   try {
-    const supabase = await loadSupabase()
+    const supabase = await loadSignedIn()
     const data = await fetchAllPages<Omit<GiftRecord, 'synced'>>((from, to) =>
       supabase.from('gifts').select('id, character_id, gift_id, price, stage, line_id, given_at').order('given_at').order('id').range(from, to),
     )
@@ -131,7 +131,7 @@ export async function syncGifts() {
   }
 }
 
-window.addEventListener('online', () => {
+onReconnect(() => {
   if (state.owner !== ANON) void syncGifts()
 })
 

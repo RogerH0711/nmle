@@ -1,7 +1,7 @@
-import type { AuthChangeEvent, Session, SupabaseClient } from '@supabase/supabase-js'
+import type { AuthChangeEvent, SupabaseClient, User } from '@supabase/supabase-js'
 import { reportError } from './errorReport'
 import { usernameEmail } from './login'
-import { needsSupabase, SESSION_KEY } from './session'
+import { needsSupabase, SESSION_KEY, userOf } from './session'
 import { SUPABASE_KEY, SUPABASE_URL } from './supabaseConfig'
 
 // supabase-js（gzip 約 55 KB）只有登入的人用得到，所以用到時才下載：
@@ -44,30 +44,96 @@ function storedSession(): string | null {
 /** 這個瀏覽器有登入紀錄。權杖可能過期了，能不能用要等 supabase-js 確認 */
 export const hasSession = () => storedSession() !== null
 
+/**
+ * 這個瀏覽器登入的是誰。登入權杖一小時就過期，離線時換不到新的，但紀錄還是這個人的，所以過期也算。
+ * 真的失效（在別的裝置登出、帳號刪了）時，supabase-js 連上線會把登入紀錄刪掉
+ */
+export const storedUser = () => userOf(storedSession())
+
 function loadIfNeeded() {
-  if (needsSupabase(storedSession(), window.location.search)) loadSupabase().catch(() => {}) // 失敗就先當作沒登入
+  // 離線時先不載入：換不到新的權杖，而且 supabase-js 失敗後一分鐘內不會再試，連上網路也要多等。畫面先用 storedUser()
+  if (!navigator.onLine) return
+  if (needsSupabase(storedSession(), window.location.search)) loadSupabase().catch(() => {}) // 連上網路時再試一次
 }
 
+const signedOut = new Set<() => void>() // 登入紀錄不見了，supabase-js 卻可能還沒載入、不會通知的情況
+
 loadIfNeeded()
-window.addEventListener('online', loadIfNeeded) // 離線時載入失敗的，連上網路再試一次
+window.addEventListener('online', loadIfNeeded)
 window.addEventListener('storage', (e) => {
-  if (e.key === SESSION_KEY && e.newValue) loadIfNeeded() // 在別的分頁登入了
+  if (e.key !== SESSION_KEY) return
+  if (e.newValue) loadIfNeeded() // 在別的分頁登入了
+  else signedOut.forEach((f) => f())
 })
 
-/** 登入狀態改變時呼叫 listener。沒登入時不會載入 supabase-js，也就不會呼叫。回傳取消的函式 */
-export function onAuthStateChange(listener: (event: AuthChangeEvent, session: Session | null) => void): () => void {
+/** 只清掉這台裝置的登入紀錄，不用連伺服器。supabase-js 每次都從 localStorage 讀，刪掉就是登出了 */
+export function forgetSession() {
+  try {
+    localStorage.removeItem(SESSION_KEY)
+  } catch {
+    // 讀不到瀏覽器儲存空間，也就沒有登入紀錄
+  }
+  signedOut.forEach((f) => f())
+}
+
+/**
+ * 登入的人改變時呼叫 listener，回傳取消的函式。有登入紀錄時馬上先用它呼叫一次（STORED），不等 supabase-js 載入和確認，
+ * 離線打開才看得到自己的紀錄。沒登入時不會載入 supabase-js，也就不會呼叫。
+ */
+export function onUserChange(listener: (event: AuthChangeEvent | 'STORED', user: User | null) => void): () => void {
   let cancelled = false
   let unsubscribe = () => {}
+  const stored = storedUser()
+  if (stored) listener('STORED', stored)
+  const removed = () => listener('SIGNED_OUT', null)
+  signedOut.add(removed)
   void client.then(async (c) => {
     await c.auth.initialize() // 等它讀完登入紀錄再訂閱，否則同一次登入會收到 SIGNED_IN 和 INITIAL_SESSION 兩個事件
     if (cancelled) return
-    const { data } = c.auth.onAuthStateChange(listener)
+    const { data } = c.auth.onAuthStateChange((event, session) => {
+      // 連不上伺服器、換不到新的權杖時，supabase-js 也會說沒有登入，但登入紀錄還在
+      listener(event, session?.user ?? storedUser())
+      if (session) resume()
+    })
     unsubscribe = () => data.subscription.unsubscribe()
   })
   return () => {
     cancelled = true
+    signedOut.delete(removed)
     unsubscribe()
   }
+}
+
+/** 登入權杖過期，又連不上伺服器換新的。不算同步失敗，換到之後會自動再同步（onReconnect） */
+export class SessionPendingError extends Error {
+  name = 'SessionPendingError'
+}
+
+/**
+ * 要用登入身分送請求時用這個。supabase-js 換不到新的權杖時會默默改用沒登入的身分送：拉紀錄拿到空的、
+ * 上傳被拒絕、改暱稱沒改到也不說。所以先確認有能用的權杖，沒有就丟出 SessionPendingError。
+ */
+export async function loadSignedIn(): Promise<SupabaseClient> {
+  const c = await loadSupabase()
+  const { data } = await c.auth.getSession()
+  if (data.session) return c
+  waiting = true
+  throw new SessionPendingError('登入權杖過期，連上線才能換新的')
+}
+
+let waiting = false // 有事情因為換不到新的權杖而沒做
+const reconnected = new Set<() => void>()
+
+/** 又能用登入身分連線時呼叫：瀏覽器連上網路，或過期的權杖換到新的了 */
+export function onReconnect(listener: () => void) {
+  window.addEventListener('online', listener)
+  reconnected.add(listener)
+}
+
+function resume() {
+  if (!waiting) return
+  waiting = false
+  setTimeout(() => reconnected.forEach((f) => f()), 0) // supabase 文件提醒不要在登入事件裡直接呼叫其他 supabase API
 }
 
 export async function signInWithGoogle() {
@@ -110,13 +176,13 @@ export async function fetchAllPages<T>(
 }
 
 export async function getDisplayName(userId: string): Promise<string | null> {
-  const supabase = await loadSupabase()
+  const supabase = await loadSignedIn()
   const { data } = await supabase.from('profiles').select('display_name').eq('id', userId).maybeSingle()
   return (data?.display_name as string | undefined) ?? null
 }
 
 export async function setDisplayName(userId: string, name: string) {
-  const supabase = await loadSupabase()
+  const supabase = await loadSignedIn()
   const { error } = await supabase.from('profiles').update({ display_name: name }).eq('id', userId)
   if (error) throw new Error(error.message)
 }
@@ -141,14 +207,14 @@ export const WEEKLY_MIN_ANSWERS = 50
 export const STREAK_MIN_DAILY = 10
 
 export async function fetchWeekly(): Promise<WeeklyRow[]> {
-  const supabase = await loadSupabase()
+  const supabase = await loadSignedIn()
   const { data, error } = await supabase.rpc('leaderboard_weekly', { min_answers: WEEKLY_MIN_ANSWERS })
   if (error) throw new Error(error.message)
   return (data as WeeklyRow[]).map((r) => ({ ...r, accuracy: Number(r.accuracy) }))
 }
 
 export async function fetchStreaks(): Promise<StreakRow[]> {
-  const supabase = await loadSupabase()
+  const supabase = await loadSignedIn()
   const { data, error } = await supabase.rpc('leaderboard_streaks', { min_daily: STREAK_MIN_DAILY })
   if (error) throw new Error(error.message)
   return data as StreakRow[]
@@ -166,7 +232,7 @@ export interface MockRow {
 
 /** paper 為 null：每人取各考卷第一次模擬考中最好的一次 */
 export async function fetchMock(paper: string | null): Promise<MockRow[]> {
-  const supabase = await loadSupabase()
+  const supabase = await loadSignedIn()
   const { data, error } = await supabase.rpc('leaderboard_mock', { paper })
   if (error) throw new Error(error.message)
   return data as MockRow[]

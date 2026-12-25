@@ -33,6 +33,14 @@ test('連不上網路、取消的請求、不准自動播放聲音：不送', ()
   }
   assert.equal(toEntry('promise', fail('The user aborted a request.', undefined, 'AbortError'), ASSETS), null)
   assert.equal(toEntry('promise', fail('play() failed', undefined, 'NotAllowedError'), ASSETS), null)
+  assert.equal(toEntry('sync', fail('登入權杖過期，連上線才能換新的', undefined, 'SessionPendingError'), ASSETS), null)
+})
+
+test('載入不了 supabase-js：載入時回報一次就好，同步時不重複', () => {
+  for (const m of [`Failed to fetch dynamically imported module: ${ASSETS}a.js`, 'Importing a module script failed.', `error loading dynamically imported module: ${ASSETS}a.js`]) {
+    assert.ok(toEntry('load', fail(m), ASSETS), m)
+    assert.equal(toEntry('sync', fail(m), ASSETS), null, m)
+  }
 })
 
 test('部署後找不到舊檔案、題庫檔案 404、資料庫拒絕：要送', () => {

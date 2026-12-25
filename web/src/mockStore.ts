@@ -1,6 +1,6 @@
 import { useSyncExternalStore } from 'react'
 import { reportError } from './errorReport'
-import { fetchAllPages, loadSupabase } from './supabase'
+import { fetchAllPages, loadSignedIn, onReconnect } from './supabase'
 import type { MockRecord, MockSession } from './mock'
 import { mergeRecords } from './merge'
 
@@ -100,7 +100,7 @@ export async function syncMocks() {
   const owner = state.owner
   if (owner === ANON || !navigator.onLine) return
   try {
-    const supabase = await loadSupabase()
+    const supabase = await loadSignedIn()
     const data = await fetchAllPages<Omit<MockRecord, 'synced'>>((from, to) =>
       supabase.from('mock_exams').select('id, paper_id, started_at, submitted_at, picks').order('started_at').order('id').range(from, to),
     )
@@ -132,7 +132,7 @@ export async function syncMocks() {
   }
 }
 
-window.addEventListener('online', () => {
+onReconnect(() => {
   if (state.owner !== ANON) void syncMocks()
 })
 

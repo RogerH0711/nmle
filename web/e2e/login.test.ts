@@ -6,7 +6,7 @@ import { readdirSync, readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import type { BrowserContext, Page } from 'playwright'
 import { FakeSupabase } from './fakeSupabase.ts'
-import { answerCount, downloads, newContext, open, problems, replaced, SITE, waitForCount, WEBKIT } from './helpers.ts'
+import { answerCount, downloads, newContext, open, problems, replaced, SITE, waitForCachedQuestions, waitForCount, waitUntil, WEBKIT } from './helpers.ts'
 
 const PASSWORD = 'correct-horse'
 const SESSION_KEY = 'sb-gppcwxkhkzfogdfudebu-auth-token' // supabase-js 存登入狀態的鍵
@@ -72,7 +72,7 @@ async function withServiceWorker(page: Page) {
   await page.evaluate(() => navigator.serviceWorker.ready)
   await page.reload()
   await page.locator('button.option').first().waitFor()
-  await page.waitForFunction(async () => (await (await caches.open('nmle-data')).keys()).some((r) => r.url.includes('/questions/')))
+  await waitForCachedQuestions(page)
 }
 
 /** 連著網路卻載入不了 supabase-js：要回報給 Roger。確認後清掉，最後的總檢查不算這一筆 */
@@ -294,7 +294,7 @@ test('離線打開：supabase-js 從快取來，還是登入的', async () => {
   await answerOne(page)
   await waitForCount(page, 1, user.id)
   await withServiceWorker(page)
-  await page.waitForFunction(async () => (await (await caches.open('nmle-supabase')).keys()).length === 1)
+  await waitUntil(page, async () => (await (await caches.open('nmle-supabase')).keys()).length === 1)
 
   await goOffline(ctx, db, true)
   await page.reload()
@@ -370,6 +370,8 @@ test('模擬考、收藏在登入時一起併進帳號；排行榜、改暱稱',
   await page.getByRole('button', { name: '模擬考', exact: true }).click()
   await page.getByRole('row').getByRole('button', { name: '開始' }).first().click()
   await page.getByRole('alertdialog').getByRole('button', { name: '開始' }).click()
+  await page.locator('.mock-bar').waitFor()
+  await page.waitForTimeout(100) // 第一題停留的時間要大於 0
   await page.locator('.mock-bar').getByRole('button', { name: '交卷' }).click()
   await page.getByRole('alertdialog').getByRole('button', { name: '交卷' }).click()
   await page.locator('.mock-result').waitFor()
@@ -385,6 +387,9 @@ test('模擬考、收藏在登入時一起併進帳號；排行榜、改暱稱',
   await page.waitForFunction((o) => localStorage.getItem(`nmle.mocks.v1.${o}`)?.includes('"synced":true'), user.id)
   await page.waitForFunction((o) => localStorage.getItem(`nmle.marks.v1.${o}`)?.includes('"synced":true'), user.id)
   assert.equal(db.tables.mock_exams.length, 1)
+  // 每題花的時間不上傳（資料庫沒有這個欄位），同步後這台裝置上的還在
+  assert.equal('times' in db.tables.mock_exams[0], false)
+  assert.match((await page.evaluate((o) => localStorage.getItem(`nmle.mocks.v1.${o}`), user.id)) ?? '', /"times":\{"\d{6}_[12]_001":\d+\}/)
   assert.deepEqual(db.tables.question_marks.map((m) => [m.user_id, m.favorite]), [[user.id, true]])
 
   await nameButton(page, '小明').click()

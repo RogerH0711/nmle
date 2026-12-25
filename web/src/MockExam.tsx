@@ -3,8 +3,8 @@ import type { User } from '@supabase/supabase-js'
 import type { ExamFile, Index, Letter, Question } from './types'
 import { dataUrl, loadPaper, paperLabel, paperOf } from './bank'
 import {
-  deadline, firstAttempts, formatClock, isMockCorrect, MIN_RANKED_MINUTES, MOCK_MINUTES, PASS_SCORE, RANDOM_PAPERS, randomLabel, scoreMock,
-  tooQuick,
+  addTime, deadline, firstAttempts, formatClock, isMockCorrect, MIN_RANKED_MINUTES, MOCK_MINUTES, PASS_SCORE, RANDOM_PAPERS, randomLabel, scoreMock,
+  timeStats, tooQuick,
   type MockRecord, type MockSession,
 } from './mock'
 import { CharacterStage } from './CharacterStage'
@@ -163,11 +163,12 @@ export function MockRunner(props: {
   label: string
   questions: Question[] // 排好順序的可作答題目
   onChange: (s: MockSession) => void
-  onSubmit: () => void
+  onSubmit: (s: MockSession) => void
 }) {
   const { session, label, questions, onChange, onSubmit } = props
   const [now, setNow] = useState(() => Date.now())
   const submitted = useRef(false)
+  const since = useRef<number | null>(null) // 目前這題從什麼時候開始看；分頁沒開著時是 null，不計時
 
   useEffect(() => {
     const t = setInterval(() => setNow(Date.now()), 1000)
@@ -177,11 +178,22 @@ export function MockRunner(props: {
     }
   }, [])
 
+  const pos = Math.min(session.pos, questions.length - 1)
+  const q = questions[pos]
+
+  // 改答案、換題、離開畫面、交卷時，順便把目前這題停留的時間記進去
+  const update = (patch: Partial<MockSession> = {}) => {
+    const from = since.current
+    since.current = document.hidden ? null : Date.now()
+    const timed = q && from !== null ? addTime(session, q.id, from) : session
+    return { ...timed, ...patch }
+  }
+
   const left = deadline(session.startedAt) - now
   const submit = () => {
     if (submitted.current) return
     submitted.current = true
-    onSubmit()
+    onSubmit(update())
   }
 
   // 時間到自動交卷（包含關掉分頁、時間過了才打開的情況）
@@ -189,8 +201,6 @@ export function MockRunner(props: {
     if (left <= 0) submit()
   })
 
-  const pos = Math.min(session.pos, questions.length - 1)
-  const q = questions[pos]
   // 隨機組卷的題目來自不同考卷，題號改成第幾題；出處交卷後檢討時才看得到
   const numberOf = (i: number) => (session.questions ? i + 1 : questions[i].number)
   const picked = q ? session.picks[q.id] : undefined
@@ -202,12 +212,12 @@ export function MockRunner(props: {
     const picks = { ...session.picks }
     if (picks[q.id] === letter) delete picks[q.id] // 再按一次同一個選項就取消
     else picks[q.id] = letter
-    onChange({ ...session, picks })
+    onChange(update({ picks }))
   }
-  const go = (i: number) => onChange({ ...session, pos: Math.max(0, Math.min(questions.length - 1, i)) })
+  const go = (i: number) => onChange(update({ pos: Math.max(0, Math.min(questions.length - 1, i)) }))
   const toggleFlag = () => {
     if (!q) return
-    onChange({ ...session, flags: flagged ? session.flags.filter((id) => id !== q.id) : [...session.flags, q.id] })
+    onChange(update({ flags: flagged ? session.flags.filter((id) => id !== q.id) : [...session.flags, q.id] }))
   }
 
   const confirmSubmit = () => {
@@ -220,8 +230,19 @@ export function MockRunner(props: {
   }
 
   // 鍵盤：1–4 或 A–D 選答案（再按一次取消），←／→ 換題，Enter 下一題，F 標記
-  const keyRef = useRef({ pick, go, toggleFlag, pos })
-  keyRef.current = { pick, go, toggleFlag, pos }
+  const leave = () => onChange(update())
+  const keyRef = useRef({ pick, go, toggleFlag, leave, pos })
+  keyRef.current = { pick, go, toggleFlag, leave, pos }
+  // 切到別的分頁、關掉網頁：先把時間存起來，回來再從頭算
+  useEffect(() => {
+    const onVisibility = () => {
+      if (document.hidden) keyRef.current.leave()
+      else since.current = Date.now()
+    }
+    if (!document.hidden) since.current = Date.now()
+    document.addEventListener('visibilitychange', onVisibility)
+    return () => document.removeEventListener('visibilitychange', onVisibility)
+  }, [])
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (dialogOpen() || e.ctrlKey || e.metaKey || e.altKey) return // 「確定要交卷嗎」開著時不要動到題目
@@ -328,13 +349,15 @@ export function MockResult(props: {
   counted: boolean // 是否列入排行榜（每份考卷的第一次）
   user: User | null
   stage: Reaction | null
-  onReview: (onlyWrong: boolean) => void
+  onReview: (which: 'all' | 'wrong' | string[], startAt?: string) => void
   onShare: (card: ShareCard) => void
   onBack: () => void
 }) {
   const { record, label, questions, subjects, counted, user, stage, onReview, onShare, onBack } = props
   const s = scoreMock(questions, record.picks)
   const wrong = questions.filter((q) => q.valid && !isMockCorrect(q, record.picks[q.id])).length
+  const time = timeStats(questions, record.times)
+  const numberOf = (q: Question) => (record.questions ? record.questions.indexOf(q.id) + 1 : q.number)
 
   return (
     <div className={stage ? 'play has-stage' : 'play'}>
@@ -366,6 +389,7 @@ export function MockResult(props: {
               <th>學科</th>
               <th>得分</th>
               <th>正確率</th>
+              {time && <th>平均每題</th>}
             </tr>
           </thead>
           <tbody>
@@ -376,10 +400,42 @@ export function MockResult(props: {
                   {r.correct} / {r.total}
                 </td>
                 <td>{Math.round((r.correct / r.total) * 100)}%</td>
+                {time && <td>{time.bySubject.has(key) ? formatClock(time.bySubject.get(key)!) : '—'}</td>}
               </tr>
             ))}
           </tbody>
         </table>
+        {time && (
+          <>
+            <h3>花最久的題目</h3>
+            <p className="score-meta">
+              平均每題 {formatClock(time.average)}，正式考試每題有 {formatClock((MOCK_MINUTES * 60_000) / 100)}
+            </p>
+            <table>
+              <thead>
+                <tr>
+                  <th>題目</th>
+                  <th>用時</th>
+                  <th>結果</th>
+                </tr>
+              </thead>
+              <tbody>
+                {time.slowest.map((q) => (
+                  <tr key={q.id}>
+                    <td>
+                      <button className="link" onClick={() => onReview(time.slowest.map((x) => x.id), q.id)}>
+                        第 {numberOf(q)} 題
+                      </button>
+                      {subjects[q.subject ?? ''] ?? '未分類'}
+                    </td>
+                    <td>{formatClock(record.times![q.id])}</td>
+                    <td>{!record.picks[q.id] ? '沒作答' : isMockCorrect(q, record.picks[q.id]) ? '答對' : '答錯'}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </>
+        )}
         <nav className="nav">
           <button className="ghost" onClick={onBack}>
             回到模擬考
@@ -388,10 +444,10 @@ export function MockResult(props: {
             <button className="ghost" onClick={() => onShare(mockCard(label, record, s, subjects))}>
               分享成績
             </button>
-            <button className="ghost" onClick={() => onReview(false)}>
+            <button className="ghost" onClick={() => onReview('all')}>
               檢討全部
             </button>
-            <button className="primary" onClick={() => onReview(true)} disabled={wrong === 0}>
+            <button className="primary" onClick={() => onReview('wrong')} disabled={wrong === 0}>
               檢討錯題（{wrong}）
             </button>
           </span>

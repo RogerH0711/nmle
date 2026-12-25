@@ -19,6 +19,7 @@ export interface MockSession {
   flags: string[] // 標記「等一下再看」的題目 id
   pos: number
   questions?: string[] // 只有隨機組卷：抽到的題目，順序就是出題順序
+  times?: Record<string, number> // 每題在畫面上停留幾毫秒（addTime）
 }
 
 /** 交卷後的紀錄（正式考卷的會同步到 Supabase 的 mock_exams） */
@@ -30,6 +31,7 @@ export interface MockRecord {
   picks: Record<string, Letter>
   synced: boolean
   questions?: string[] // 只有隨機組卷；這種紀錄只存在這台裝置，不同步（mockStore.ts）
+  times?: Record<string, number> // 每題在畫面上停留幾毫秒；只存在這台裝置，不同步
 }
 
 export interface MockScore {
@@ -76,6 +78,26 @@ export function deadline(startedAt: string) {
 /** 交卷時間：時間到之後才交（例如關掉分頁、隔天才打開）就算在時間到的那一刻 */
 export function submitTime(startedAt: string, now = Date.now()) {
   return new Date(Math.min(now, deadline(startedAt))).toISOString()
+}
+
+/** 把這題從 since 到現在停留的時間加進去。時間到之後的不算（例如電腦睡眠、隔天才打開） */
+export function addTime(s: MockSession, id: string, since: number, now = Date.now()): MockSession {
+  const ms = Math.min(now, deadline(s.startedAt)) - since
+  return ms > 0 ? { ...s, times: { ...s.times, [id]: (s.times?.[id] ?? 0) + ms } } : s
+}
+
+const SLOWEST = 5
+
+/** 每題花的時間：平均、各科平均、花最久的幾題。沒有紀錄（這個功能之前考的、在別台裝置考的）回傳 null */
+export function timeStats(questions: Question[], times: Record<string, number> = {}) {
+  const seen = questions.filter((q) => q.valid && times[q.id] > 0)
+  if (!seen.length) return null
+  const average = (qs: Question[]) => qs.reduce((ms, q) => ms + times[q.id], 0) / qs.length
+  return {
+    average: average(seen),
+    bySubject: new Map([...new Set(seen.map((q) => q.subject))].map((s) => [s ?? 'unknown', average(seen.filter((q) => q.subject === s))])),
+    slowest: [...seen].sort((a, b) => times[b.id] - times[a.id]).slice(0, SLOWEST),
+  }
 }
 
 /** 1:05:09、4:59 */

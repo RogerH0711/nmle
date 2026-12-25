@@ -446,6 +446,7 @@ html:has(.mock-bar) {
 .summary th:not(:first-child),
 .summary td:not(:first-child) {
   text-align: right;
+  white-space: nowrap; /* 窄螢幕上讓學科名稱換行，「6 / 31」不要斷開 */
 }
 
 /* ---------- 角色 ---------- */
@@ -762,7 +763,8 @@ button.link:hover {
   font-size: 1.1rem;
 }
 
-.mock-home h3 {
+.mock-home h3,
+.mock-result h3 {
   margin: 20px 0 4px;
   font-size: 1rem;
 }
@@ -792,6 +794,20 @@ button.link:hover {
   text-align: right;
   font-variant-numeric: tabular-nums;
   font-size: 0.9rem;
+}
+
+/* 表格裡的分數、題號：看得出可以按，按的範圍和整列一樣高 */
+.mock-status .link,
+.mock-result td .link {
+  margin-block: -8px;
+  padding-block: 8px;
+  color: var(--accent-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.mock-result td .link {
+  margin-right: 10px;
 }
 
 .mock-history tr.clickable {

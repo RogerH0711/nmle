@@ -9,6 +9,7 @@ import { mergeRecords } from './merge'
 // - 交卷後的紀錄先存本機，登入後和 Supabase 的 mock_exams 雙向同步；紀錄只增不改。
 // - 隨機組卷（有 questions 的）只存在這台裝置：資料庫只收正式考卷的代號。每題作答照樣寫進作答紀錄，會同步。
 //   synced 一直是 false，所以登出時會留著，下次登入同一個帳號還看得到。
+// - 每題花的時間（times）也只存在這台裝置，資料庫沒有這個欄位；拉雲端的紀錄回來時要留著這台記的。
 
 const ANON = 'anon'
 const SESSION_KEY = 'nmle.mock.session.v1'
@@ -108,7 +109,8 @@ export async function syncMocks() {
     // 資料庫回傳的時間格式是 +00:00，統一成前端的 ISO 格式，才能直接比較字串
     const iso = (t: string) => new Date(t).toISOString()
     for (const r of data) {
-      known.set(r.id, { ...r, started_at: iso(r.started_at), submitted_at: iso(r.submitted_at), synced: true })
+      const times = known.get(r.id)?.times
+      known.set(r.id, { ...r, started_at: iso(r.started_at), submitted_at: iso(r.submitted_at), synced: true, ...(times && { times }) })
     }
     setState({ records: [...known.values()].sort((a, b) => a.started_at.localeCompare(b.started_at)), error: null })
 
@@ -117,7 +119,7 @@ export async function syncMocks() {
     const { error: pushError } = await supabase
       .from('mock_exams')
       .upsert(
-        pending.map(({ synced: _, questions: _q, ...r }) => r), // questions 不是資料庫的欄位
+        pending.map(({ synced: _, questions: _q, times: _t, ...r }) => r), // questions、times 不是資料庫的欄位
         { onConflict: 'id', ignoreDuplicates: true },
       )
     if (pushError) throw new Error(pushError.message)

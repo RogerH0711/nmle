@@ -21,9 +21,17 @@
 - **封面**：12/23 換成新畫風，電腦版、手機版、分享預覽。中間檔在 `art/bakeoff/`，不進 repo，只有家裡 Windows 有（「美術與內容」的「封面」）。
 - **帳號與安全**：Google 登入、帳號密碼登入、刪除帳號、備份檔、離線與 PWA、security review 修正（「技術架構」、`reports/security-review.md`）。
 
+還沒上線（在家裡 Windows，等 Roger 說好才 commit、push）：
+
+- 網站改善（返回鍵、封面說明與「直接刷題」、題庫搜尋加速、無障礙）、登入套件用到才下載、模擬考記每題花的時間。
+- 題庫：52 處黏在一起的英文、3 題上下標、6 篇混進英文思考過程的詳解。pipeline 加了自動測試和原始 PDF 的雜湊。
+
 ## 做到一半（12/25）
 
-- **配音（`art/voice_*.py`，還沒 commit）**：改成整句一次念完，**等 Roger 聽 `cast2.html`**（`.venv/Scripts/python.exe -X utf8 art/voice_server.py`，開 `http://localhost:8765/cast2.html`）選聲音，說可以才量產四位。顏緋的收禮台詞也用同樣做法重錄中。`fei-gift-joined.html`、`cast.html` 是舊的分段做法，不用再聽。
+- **配音（`art/voice_*.py`，還沒 commit）**：四位改成整句一次念完、重挑了聲音（捲舌輕但要有），顏緋的收禮台詞也用同樣做法重念。**等 Roger 聽完選聲音**：
+  - 手機：claude.ai 的 artifact「學姊配音試聽」（只有 Roger 看得到，選了自動存檔）。用 `art/bakeoff/voice/phone/build.py` 從下面兩頁產生。
+  - 家裡 Windows：先開 `.venv/Scripts/python.exe -X utf8 art/voice_server.py`，再開 `http://localhost:8765/cast2.html`、`fei-gift-line.html`。
+  - 選完：參考文字寫進 `voice_breezy.py` 的 `REF_TEXT`，`voice_line.py <角色> <聲音> --all --takes 8` 念、`voice_line_pick.py` 挑，四位約 3 小時，再匯出。12/25 先用目前排第一的聲音把全部台詞試念一輪，找會念錯的句子。
 - 暫存腳本和封面對照圖備份在 `art/bakeoff/scratch-1224/`（只有家裡 Windows 有）。
 
 ## 待辦
@@ -33,7 +41,7 @@
 1. **配音**：狀態見上面「做到一半」。顏緋的收禮台詞（`{gift}` 兩句 × 15 種禮物）在網站上還沒有聲音，Roger 聽過重錄的版本才匯出；其他四位選好聲音後量產（「其他四位的配音」）。
 2. **台詞與劇情**：11/06 五位都照「台詞寫法」改寫完，等 Roger 和同學看過再決定要不要調整。
 3. **全面檢查剩下的項目**（`reports/improvement-review.md`，狀態在開頭的表）：
-   - 可以直接做：`useRun` 等 hook（9）、記每題花的時間（31 的後半）。
+   - 可以直接做：`useRun` 等 hook（9）。
    - 先問 Roger 要不要：一般模式的能力值（32）、匿名計數（36）。
 4. **之後再說**：好感度門檻與書籤賺法（等實際升階速度的資料）、劇情 CG（要先訓練 LoRA）。
 
@@ -43,7 +51,7 @@
 - **看線上錯誤**：每次部署隔天、還有每週備份時，照 `supabase/README.md`「查線上錯誤」查一次。
 - 部署 Supabase 延後載入那版之後，在電腦和 iPhone 各登入、登出一次（真的 Google 和 Turnstile 沒辦法自動測）。
 - 公開前的步驟照 `docs/launch.md`，Google 登入的「發布應用程式」現在就能做。
-- 聽 `cast2.html` 選四位的聲音。
+- 聽「學姊配音試聽」選四位的聲音、顏緋 comeback-005 和收禮台詞用哪一版。
 - 清掉測試送進線上的假統計（`dev`，查詢本來就排除，不急）：Supabase 的 SQL Editor 執行 `delete from public.usage_daily where build = 'dev';`。
 - 台詞改版、配音做完後再發一次通知（10/25 發過一次）。
 - 看五位學姊的劇本、調整語氣（10/25：之後再說）。

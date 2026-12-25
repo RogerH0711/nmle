@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import { useDialog } from './dialog'
 import { COMEBACK_DAYS, type Character } from './characters'
-import { LOCATION_NAMES } from './CampusMap'
 import { GOALS } from './affection'
 import { INTERVALS } from './review'
 import { MIN_ANSWERS, RECENT } from './abilities'
@@ -10,6 +9,8 @@ import { EARN, GIFT_BONUS } from './shop'
 import { reload } from './backStack'
 import { countAnswers, downloadBackup, importBackup, parseBackup } from './backup'
 import { ask } from './ConfirmDialog'
+import { GuideComic } from './GuideComic'
+import type { PaperInfo } from './types'
 
 const SEEN_KEY = 'nmle.guide.seen.v1'
 
@@ -30,7 +31,7 @@ function markSeen() {
   }
 }
 
-// 11/15 Roger：說明字太多，使用者會直接跳過。第一頁只放「快速開始」，其他照主題分頁，想知道再點
+// 11/15 Roger：說明字太多，使用者會直接跳過。第一頁是學姊們的漫畫（GuideComic.tsx），其他照主題分頁，想知道再點
 const TABS = [
   ['start', '快速開始'],
   ['answer', '作答與題庫'],
@@ -43,19 +44,27 @@ type Tab = (typeof TABS)[number][0]
 
 /**
  * 使用說明（怎麼玩）。數字盡量從程式的設定值讀，改門檻時說明會跟著變。
+ * first：第一次打開網站時自動跳出來。只有漫畫，沒有其他分頁；最後可以選去找學姊或直接刷題。
+ * characterMode：關掉角色模式的人不想看到立繪，打開時先停在文字的分頁，漫畫要自己點。
  */
 export function Guide({
   characters,
-  subjects,
+  papers,
   roundSize,
+  first,
+  characterMode,
+  onQuick,
   onClose,
 }: {
   characters: Character[]
-  subjects: Record<string, string>
+  papers: PaperInfo[]
   roundSize: number
+  first: boolean
+  characterMode: boolean
+  onQuick: () => void // 不選學姊、不進地圖，馬上看到題目
   onClose: () => void
 }) {
-  const [tab, setTab] = useState<Tab>('start')
+  const [tab, setTab] = useState<Tab>(first || characterMode ? 'start' : 'answer')
   const close = () => {
     markSeen()
     onClose()
@@ -66,41 +75,28 @@ export function Guide({
   return (
     <div className="modal-backdrop" onClick={close}>
       <div className="modal guide" role="dialog" aria-modal="true" aria-label="怎麼玩" ref={dialogRef} tabIndex={-1} onClick={(e) => e.stopPropagation()}>
-        <h2>怎麼玩</h2>
-        <div className="guide-tabs" role="tablist" aria-label="說明的主題">
-          {TABS.map(([id, label]) => (
-            <button key={id} role="tab" aria-selected={tab === id} className={tab === id ? 'active' : ''} onClick={() => setTab(id)}>
-              {label}
-            </button>
-          ))}
+        <div className="guide-head">
+          <h2>怎麼玩</h2>
+          <button className="ghost small" onClick={close}>
+            {first ? '跳過' : '關閉'}
+          </button>
         </div>
+        {!first && (
+          <div className="guide-tabs" role="tablist" aria-label="說明的主題">
+            {TABS.map(([id, label]) => (
+              <button key={id} role="tab" aria-selected={tab === id} className={tab === id ? 'active' : ''} onClick={() => setTab(id)}>
+                {label}
+              </button>
+            ))}
+          </div>
+        )}
 
         {tab === 'start' && (
-          <section role="tabpanel">
-            <p className="guide-lead">用 105–115 年的醫師一階歷屆試題刷題，五位學姊各帶幾科陪你讀。免費，不登入也能用。</p>
-            <ol className="guide-steps">
-              <li>
-                <strong>圖書館</strong>：先清掉今天到期的錯題。
-              </li>
-              <li>
-                <strong>點一位學姊</strong>：和她一起讀 {roundSize} 題她負責的科目，好感度升階就有新劇情。
-              </li>
-              <li>
-                <strong>依考卷刷題</strong>：想照整份考卷寫，按地圖下方的按鈕。
-              </li>
-            </ol>
-            <table className="guide-cast">
-              <tbody>
-                {characters.map((c) => (
-                  <tr key={c.id} style={{ '--char': c.color } as React.CSSProperties}>
-                    <th>{c.name}</th>
-                    <td>{c.subjects.map((s) => subjects[s] ?? s).join('、')}</td>
-                    <td className="guide-place">{LOCATION_NAMES[c.location ?? ''] ?? ''}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-            <p className="guide-small">其他細節在上面的分頁。之後隨時可以從標題列的「說明」打開。</p>
+          <section role={first ? undefined : 'tabpanel'}>
+            <GuideComic characters={characters} papers={papers} roundSize={roundSize} />
+            <p className="guide-small">
+              想照整份考卷寫，按地圖下方的「依考卷刷題」。題庫、模擬考、排行榜在標題列{first && '，更多說明也在標題列的「說明」'}。
+            </p>
           </section>
         )}
 
@@ -216,8 +212,19 @@ export function Guide({
         <p className="guide-note">非官方題庫，正解以考選部公告（含更正答案）為準。題目由程式從 PDF 解析，可能有誤。立繪、音樂與配音為 AI 生成。</p>
 
         <button className="primary" onClick={close}>
-          開始讀書
+          {first ? '去找學姊' : '開始讀書'}
         </button>
+        {first && (
+          <button
+            className="ghost guide-quick"
+            onClick={() => {
+              markSeen()
+              onQuick()
+            }}
+          >
+            直接刷題
+          </button>
+        )}
       </div>
     </div>
   )

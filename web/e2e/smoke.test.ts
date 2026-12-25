@@ -129,6 +129,7 @@ test('對話框：焦點移進去、Tab 不跑出去、Esc 關掉後焦點回到
   await page.getByRole('button', { name: '說明' }).focus()
   await page.keyboard.press('Enter')
   await page.locator('.guide').waitFor()
+  assert.equal(await page.locator('.comic').count(), 0, '關掉角色模式：不要一打開就是漫畫')
   assert.ok(await inDialog(), '打開後焦點在對話框裡')
   for (let i = 0; i < 20; i++) {
     await page.keyboard.press('Tab')

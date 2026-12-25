@@ -2445,10 +2445,53 @@ button.danger {
 /* ---------- 使用說明 ---------- */
 
 .modal.guide {
-  width: min(640px, 100%);
-  padding: 20px;
+  width: min(760px, 100%);
+  padding: 0 20px 20px;
   border-top-color: var(--accent);
   line-height: 1.7;
+}
+
+/* 漫畫比一個畫面長：標題和「跳過」固定在上面，隨時可以離開 */
+.guide-head {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 -20px 10px;
+  padding: 10px 20px;
+  background: var(--card);
+}
+
+.guide-head h2 {
+  margin: 0;
+}
+
+.guide-quick {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.guide .comic + .guide-small {
+  margin-top: 14px;
+}
+
+/* 手機：旁邊少留一點空間，漫畫才大張 */
+@media (max-width: 599px) {
+  .modal-backdrop:has(> .guide) {
+    padding: 8px;
+  }
+
+  .modal.guide {
+    padding-inline: 12px;
+  }
+
+  .guide-head {
+    margin-inline: -12px;
+    padding-inline: 12px;
+  }
 }
 
 .guide h3 {
@@ -2465,35 +2508,6 @@ button.danger {
 .guide ul,
 .guide ol {
   padding-left: 1.4em;
-}
-
-.guide-lead {
-  color: var(--muted);
-}
-
-.guide-cast {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 0.9rem;
-}
-
-.guide-cast th,
-.guide-cast td {
-  padding: 4px 6px;
-  border-bottom: 1px solid var(--line);
-  text-align: left;
-  vertical-align: top;
-}
-
-.guide-cast th {
-  white-space: nowrap;
-  color: var(--char-text);
-  border-left: 4px solid var(--char);
-}
-
-.guide-place {
-  white-space: nowrap;
-  color: var(--muted);
 }
 
 .guide-tabs {
@@ -2521,10 +2535,6 @@ button.danger {
 
 .guide section[role='tabpanel'] {
   min-height: 220px;
-}
-
-.guide-steps li {
-  margin-bottom: 6px;
 }
 
 .guide-stages {
@@ -3456,41 +3466,17 @@ button.danger {
   height: 100%;
 }
 
-.title-menu {
+.title-start {
   position: absolute;
   right: 3%;
-  bottom: 3.5%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.55em;
-  font-size: clamp(1.05rem, calc(var(--frame-w) * 0.0125), 1.6rem);
-}
-
-/* 一句話說明這是什麼網站。底下是圖，用半透明的深色底襯著，白字在最亮的地方也有 7:1 */
-.title-note {
-  margin: 0;
-  padding: 0.3em 1em;
-  border-radius: 999px;
-  background: rgb(27 34 68 / 0.78);
-  color: #fff;
-  font-size: max(0.875rem, 0.78em);
-  font-weight: 600;
-  line-height: 1.5;
-}
-
-.title-note span {
-  white-space: nowrap;
-}
-
-.title-start {
+  bottom: 5%;
   min-width: 8.5em;
   padding: 0.55em 1.8em;
   border: 3px solid #1b2244;
   border-radius: 999px;
   background: linear-gradient(180deg, #ffffff 0%, #ffe0ea 100%);
   color: #1b2244;
-  font-size: 1em;
+  font-size: clamp(1.05rem, calc(var(--frame-w) * 0.0125), 1.6rem);
   font-weight: 800;
   letter-spacing: 0.3em;
   box-shadow: 0 4px 0 #1b2244, 0 0 18px rgb(255 143 177 / 0.6);
@@ -3503,27 +3489,8 @@ button.danger {
   background: linear-gradient(180deg, #ffffff 0%, #ffc2d4 100%);
 }
 
-/* 不看說明、不進地圖，馬上寫題目 */
-.title-quick {
-  min-height: 36px;
-  padding: 0.25em 1.4em;
-  border: 2px solid #1b2244;
-  border-radius: 999px;
-  background: rgb(255 255 255 / 0.88);
-  color: #1b2244;
-  font-size: max(0.95rem, 0.82em);
-  font-weight: 700;
-  cursor: pointer;
-}
-
-.title-quick:hover,
-.title-quick:focus-visible {
-  background: #fff;
-}
-
 /* 用 Tab 選到時的框：Safari 預設是方的，改成貼著按鈕的形狀 */
-.title-start:focus-visible,
-.title-quick:focus-visible {
+.title-start:focus-visible {
   outline: 3px solid #1b2244;
   outline-offset: 2px;
 }
@@ -3537,41 +3504,6 @@ button.danger {
 @media (prefers-reduced-motion: reduce) {
   .title-start {
     animation: none;
-  }
-}
-
-/* 手機橫放：Logo 右邊只剩圖寬的四分之一，說明分兩行、按鈕縮小，才不會蓋到 Logo */
-@media (min-aspect-ratio: 1/1) and (max-height: 500px) {
-  .title-menu {
-    right: 2%;
-    gap: 6px;
-    font-size: 1rem;
-  }
-
-  .title-note {
-    padding: 4px 10px;
-    border-radius: var(--r-m);
-    font-size: 0.8rem;
-    text-align: center;
-  }
-
-  .title-note span {
-    display: block;
-  }
-
-  .title-note .title-dot {
-    display: none;
-  }
-
-  .title-start {
-    min-width: 0;
-    padding: 0.4em 1.6em;
-  }
-
-  .title-quick {
-    min-height: 32px;
-    padding: 0.15em 1.1em;
-    font-size: 0.875rem;
   }
 }
 
@@ -3590,22 +3522,11 @@ button.danger {
     aspect-ratio: 1080 / 2340;
   }
 
-  .title-menu {
-    right: 0;
-    left: 0;
-    bottom: 3%;
+  .title-start {
+    right: 50%;
+    bottom: 7%;
+    transform: translateX(50%);
     font-size: clamp(1.15rem, calc(var(--frame-w) * 0.05), 1.6rem);
-  }
-
-  /* 說明放在 Logo 下面的天空（圖上 Logo 底下到頭髮之間，約是圖寬的 0.40–0.50） */
-  .title-note {
-    position: fixed;
-    top: calc(max(0px, (100dvh - var(--frame-w) * 2340 / 1080) / 2) + var(--frame-w) * 0.41);
-    left: 50%;
-    width: max-content;
-    max-width: calc(100% - 16px);
-    font-size: clamp(0.8rem, calc(var(--frame-w) * 0.036), 1.15rem);
-    transform: translateX(-50%);
   }
 }
 
@@ -3627,28 +3548,9 @@ button.danger {
     object-position: top;
   }
 
-  .title-menu {
-    bottom: max(2.5%, calc(env(safe-area-inset-bottom) + 10px));
-    font-size: 1.25rem;
-  }
-
-  /* 滿版時圖的寬度：寬的手機等於螢幕寬，瘦長的手機照高度放大 */
-  .title-note {
-    --cover-w: max(100vw, calc(100dvh * 1080 / 2340));
-    top: calc(var(--cover-w) * 0.405);
-    font-size: clamp(0.8rem, calc(var(--cover-w) * 0.036), 1rem);
-  }
-}
-
-/* 矮的手機：按鈕縮小一點，不要碰到以晴的下巴 */
-@media (max-aspect-ratio: 13/20) and (max-height: 620px) {
-  .title-menu {
-    gap: 6px;
-    font-size: 1.1rem;
-  }
-
   .title-start {
-    padding-block: 0.4em;
+    bottom: max(7%, calc(env(safe-area-inset-bottom) + 16px));
+    font-size: 1.25rem;
   }
 }
 

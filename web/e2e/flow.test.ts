@@ -20,11 +20,20 @@ const inSite = (page: Page) => assert.ok(page.url().startsWith(SITE), `離開網
 const question = (page: Page) => page.locator('button.option').first()
 const map = (page: Page) => page.locator('.pin, .spot-main').first()
 
-test('第一次打開：封面說明這是什麼網站，「直接刷題」按一下就看到題目', async () => {
+test('第一次打開：封面只有「開始」，接著是學姊們的漫畫說明，可以直接刷題', async () => {
   const ctx = await firstVisit(PHONE)
   const page = await open(ctx)
-  assert.match(await page.locator('.title-note').innerText(), /歷屆試題[\s\S]*免費[\s\S]*不用登入/)
-  await page.getByRole('button', { name: '直接刷題' }).click()
+  assert.deepEqual(await page.locator('.title-screen button').allInnerTexts(), ['開始'])
+  await page.getByRole('button', { name: '開始' }).click()
+  const guide = page.getByRole('dialog', { name: '怎麼玩' })
+  await guide.waitFor()
+  assert.equal(await guide.getByRole('tab').count(), 0, '第一次只有漫畫，沒有其他分頁')
+  const panels = guide.getByRole('list', { name: '漫畫' }).locator('> li')
+  assert.equal(await panels.count(), 6)
+  assert.match(await panels.first().innerText(), /歷屆試題[\s\S]*免費，不用登入/)
+  // 人物放大後超出格子，視窗不能因此變成可以左右捲
+  assert.equal(await guide.evaluate((el) => el.scrollWidth - el.clientWidth), 0)
+  await guide.getByRole('button', { name: '直接刷題' }).click()
   await question(page).waitFor()
   assert.equal(await page.getByRole('dialog').count(), 0, '不應該跳出說明或選稱呼')
   await question(page).click()
@@ -33,6 +42,10 @@ test('第一次打開：封面說明這是什麼網站，「直接刷題」按�
   await page.goBack()
   await map(page).waitFor()
   await page.getByRole('dialog', { name: '選擇稱呼' }).waitFor()
+  // 只有第一次會自動跳出來
+  await page.reload()
+  await page.getByRole('dialog', { name: '選擇稱呼' }).waitFor()
+  assert.equal(await guide.count(), 0)
   await ctx.close()
 })
 
@@ -56,7 +69,7 @@ test('只用鍵盤：從封面、說明、選稱呼、地圖、劇情一路走�
   await page.locator('.title-start').waitFor()
   await page.keyboard.press('Enter') // 還沒選任何按鈕時，Enter 就是「開始」
   await page.getByRole('dialog', { name: '怎麼玩' }).waitFor()
-  await tabTo(/^開始讀書$/)
+  await tabTo(/^去找學姊$/)
   await page.getByRole('dialog', { name: '選擇稱呼' }).waitFor()
   await tabTo(/^學弟$/)
   await tabTo(/^開始$/)

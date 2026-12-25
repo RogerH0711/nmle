@@ -23,7 +23,8 @@
 
 已經 commit、還沒上線（在家裡 Windows，等 Roger `git push`）：
 
-- 網站改善（返回鍵、封面說明與「直接刷題」、題庫搜尋加速、無障礙）、登入套件用到才下載、模擬考記每題花的時間。
+- 「怎麼玩」改成學姊們的漫畫，第一次打開網站才會自動出現；封面維持只有「開始」（「漫畫版說明」）。
+- 網站改善（返回鍵、題庫搜尋加速、無障礙）、登入套件用到才下載、模擬考記每題花的時間。
 - 題庫：52 處黏在一起的英文、3 題上下標、6 篇混進英文思考過程的詳解。pipeline 加了自動測試和原始 PDF 的雜湊。
 - 斷線與慢網路：載入失敗留在原本的畫面、可以再試一次；更新後第一次離線打開不會整個打不開。
 - 在 LINE、Dcard 裡打開時建議換瀏覽器；Safari 沒登入、寫了 20 題以上，提醒紀錄可能被清掉。
@@ -31,10 +32,12 @@
 
 ## 做到一半（12/25）
 
-- **配音（`art/voice_*.py`，還沒 commit）**：四位改成整句一次念完、重挑了聲音（捲舌輕但要有），顏緋的收禮台詞也用同樣做法重念。**等 Roger 聽完選聲音**：
-  - 手機：claude.ai 的 artifact「學姊配音試聽」（只有 Roger 看得到，選了自動存檔）。用 `art/bakeoff/voice/phone/build.py` 從下面兩頁產生。
-  - 家裡 Windows：先開 `.venv/Scripts/python.exe -X utf8 art/voice_server.py`，再開 `http://localhost:8765/cast2.html`、`fei-gift-line.html`。
-  - 選完：參考文字寫進 `voice_breezy.py` 的 `REF_TEXT`，`voice_line.py <角色> <聲音> --all --takes 8` 念、`voice_line_pick.py` 挑，四位約 3 小時，再匯出。12/25 先用目前排第一的聲音把全部台詞試念一輪，找會念錯的句子。
+- **配音（`art/voice_*.py`，還沒 commit）**：四位改成整句一次念完、重挑了聲音（捲舌輕但要有）。Roger 12/25 早上在手機選好了，選擇存在 `art/voice_picks.json`；錄好的都先不放上網站，等他說定案。
+  - 溫芷薰：A_s3，112 段念完，檢查、補念中。夏以晴：I_s9，量產中。
+  - 葉縈：I_s16，英文太慢，做了「快一點」「再快一點」兩種，等 Roger 在 `cast3.html` 選。
+  - 沈靜澄：背後的雜訊來自參考音檔，先降噪再重念，三個聲音等 Roger 在 `cast3.html` 選。
+  - 顏緋「傳訊息也沒回」用他選的那一次；收禮台詞（`fei-gift-line.html`）他還沒選。
+  - 試聽頁：家裡 Windows 開 `.venv/Scripts/python.exe -X utf8 art/voice_server.py`，再開 `http://localhost:8765/<頁面>.html`；手機用 Tailscale 的網址。
 - 暫存腳本和封面對照圖備份在 `art/bakeoff/scratch-1224/`（只有家裡 Windows 有）。
 
 ## 待辦
@@ -54,14 +57,13 @@
 - **看線上錯誤**：每次部署隔天、還有每週備份時，照 `supabase/README.md`「查線上錯誤」查一次。
 - 部署 Supabase 延後載入那版之後，在電腦和 iPhone 各登入、登出一次（真的 Google 和 Turnstile 沒辦法自動測）。
 - 公開前的步驟照 `docs/launch.md`，Google 登入的「發布應用程式」現在就能做。
-- 聽「學姊配音試聽」選四位的聲音、顏緋 comeback-005 和收禮台詞用哪一版。
+- 配音：聽 `cast3.html`，沈靜澄選聲音、葉縈選英文的速度；顏緋的收禮台詞（`fei-gift-line.html`）選一版。
 - 清掉測試送進線上的假統計（`dev`，查詢本來就排除，不急）：Supabase 的 SQL Editor 執行 `delete from public.usage_daily where build = 'dev';`。
 - 台詞改版、配音做完後再發一次通知（10/25 發過一次）。
 - 看五位學姊的劇本、調整語氣（10/25：之後再說）。
 
 **等 Roger 決定**
 
-- 第一次按「開始」時自動跳出的「怎麼玩」要不要拿掉（12/24 查的設計建議是盡量不要先看教學；標題列一直有「說明」，封面也有「直接刷題」）。
 - 什麼時候公開、什麼時候切換到 `nmle.me`。公告已經做好（12/23），決定日期後改 `web/src/site.ts` 的 `MOVE` 就會出現；要掛一到兩週才切換，理由見 `docs/launch.md`。
 
 ## 公開前要完成

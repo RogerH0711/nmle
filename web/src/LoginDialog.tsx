@@ -76,7 +76,7 @@ export function LoginDialog({ onClose }: { onClose: () => void }) {
     if (!(await load())) return setBusy(false)
     try {
       await (mode === 'signup' ? signUpWithUsername(name, password, captcha) : signInWithUsername(name, password, captcha))
-      onClose() // 登入後的同步由 App 的 onAuthStateChange 處理
+      onClose() // 登入後的同步由 App 的 onUserChange 處理
     } catch (e) {
       setError(authErrorText(e as { code?: string; message: string }, mode))
       setBusy(false)

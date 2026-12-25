@@ -314,6 +314,43 @@ test('Google 登入：從 Google 轉回來就登入，網址不留 code；登入
   await ctx.close()
 })
 
+// 從 Google 轉回來卻沒登入成功。Supabase 把錯誤同時放在 ? 和 # 後面。verifier：按登入時存在瀏覽器裡的驗證碼還在
+const FAILED_LOGINS = [
+  { how: '在 Google 按了取消：不打擾', url: '?error=access_denied&error_description=x#error=access_denied&error_description=x&sb=' },
+  {
+    how: '伺服器拒絕：附上錯誤代碼', url: '?error=server_error&error_code=unexpected_failure#error=server_error&error_code=unexpected_failure&sb=',
+    text: /帳號密碼.*unexpected_failure/, reported: 'unexpected_failure',
+  },
+  { how: '在別的瀏覽器按的登入：請他用同一個瀏覽器', url: '?code=3f0c1a5e', text: /同一個瀏覽器/, reported: 'other_browser' },
+  { how: 'code 過期：附上錯誤代碼', url: '?code=3f0c1a5e', verifier: true, text: /帳號密碼.*flow_state_not_found/, reported: 'flow_state_not_found' },
+  { how: '連不上伺服器：不用回報', url: '?code=3f0c1a5e', verifier: true, offline: true, text: /連不上伺服器/ },
+]
+for (const { how, url, text, reported, verifier, offline } of FAILED_LOGINS) test(`從 Google 轉回來沒登入成功，${how}；網址清乾淨，照樣能刷題`, async () => {
+  const { ctx, db } = await setup({ serviceWorkers: false })
+  db.offline = !!offline
+  if (verifier) await ctx.addInitScript((key) => {
+    if (location.protocol !== 'about:') localStorage.setItem(key, JSON.stringify('v'.repeat(56)))
+  }, `${SESSION_KEY}-code-verifier`)
+  const page = await open(ctx, url)
+  await page.waitForFunction((site) => location.href === site, SITE)
+  const dialog = page.getByRole('alertdialog', { name: '登入沒有成功' })
+  if (text) {
+    await dialog.waitFor()
+    assert.match(await dialog.innerText(), text)
+    await dialog.getByRole('button', { name: '知道了' }).click()
+  } else await page.waitForTimeout(300)
+  assert.equal(await dialog.count(), 0)
+  await loginButton(page).waitFor()
+  await answerOne(page)
+  await waitForCount(page, 1)
+
+  const reports = () => db.to('/rest/v1/rpc/report_error').map((c) => (c.body as { message: string }).message)
+  if (reported) await until(() => reports().length > 0)
+  assert.deepEqual(reports(), reported ? [`Google 登入失敗：${reported}`] : [])
+  db.calls.length = 0 // 故意弄壞的，最後的總檢查不算
+  await ctx.close()
+})
+
 test('離線打開：還是登入的，看得到自己的紀錄', async () => {
   // 和下一個測試有重疊，但 service worker 接手後不用連 Supabase，WebKit 也測得到
   const { ctx, db, user } = await signedIn({ serviceWorkers: true })

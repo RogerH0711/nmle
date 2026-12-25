@@ -37,6 +37,13 @@ export function usernameOf(email: string | undefined): string | null {
   return email?.endsWith(suffix) ? email.slice(0, -suffix.length) : null
 }
 
+/** 從 Google 登入頁轉回來卻沒登入成功時的說明。reason 是 supabase.ts 的 finishLogin 給的 */
+export function loginReturnText(reason: string): string {
+  if (reason === 'network') return '連不上伺服器，請確認網路連線後再登入一次。'
+  if (reason === 'other_browser') return '登入要在同一個瀏覽器裡完成。請用平常的瀏覽器（Safari 或 Chrome）打開網站，再登入一次。'
+  return `請再試一次。一直不行的話，可以改用帳號密碼登入。（錯誤代碼：${reason}）`
+}
+
 /** Supabase Auth 的錯誤代碼轉成給使用者看的訊息 */
 export function authErrorText(error: { code?: string; message: string }, mode: 'signin' | 'signup'): string {
   switch (error.code) {

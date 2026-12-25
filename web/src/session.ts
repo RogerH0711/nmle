@@ -12,6 +12,21 @@ export const SESSION_KEY = `sb-${new URL(SUPABASE_URL).hostname.split('.')[0]}-a
 export const needsSupabase = (session: string | null, search: string) =>
   session !== null || new URLSearchParams(search).has('code')
 
+/**
+ * 從 Google 登入頁轉回來的網址帶著什麼：code 要換成登入狀態，cancelled 是自己按了取消，error 是沒登入成功的原因。
+ * 不是從登入頁轉回來就是 null。Supabase 把錯誤同時放在 ? 和 # 後面，這裡看 ? 的
+ */
+export function loginReturn(search: string): 'code' | 'cancelled' | { error: string } | null {
+  const params = new URLSearchParams(search)
+  if (params.has('code')) return 'code'
+  const error = params.get('error')
+  if (!error) return null
+  // 按取消是 Google 給的 access_denied。Supabase 自己拒絕的（不開放註冊、帳號被封鎖）也是 access_denied，但會多帶 error_code
+  const reason = params.get('error_code') ?? (error === 'access_denied' ? null : error)
+  if (!reason) return 'cancelled'
+  return { error: /^[a-z0-9_]{1,60}$/.test(reason) ? reason : 'unknown' } // 會顯示在畫面上，不像代碼的不要照抄
+}
+
 /** 登入紀錄是誰的，不管權杖有沒有過期；沒有登入紀錄或看不懂就是 null */
 export function userOf(session: string | null): User | null {
   try {

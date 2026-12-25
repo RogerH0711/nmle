@@ -24,10 +24,11 @@ from voice_pick import SCRIPT, STYLE  # noqa: E402
 
 IDS = [c for c in VOICES if c != 'fei']  # 顏緋的已經定案（B_s1）
 REFS = OUT / 'refs.json'
-DECIDED = {'zhixun': 'A_s3', 'jingcheng': 'G_s3', 'yiqing': 'G_s2', 'ying': 'C_s9'}  # 12/23 Roger 選的，挑選頁不再列
+# 12/23 Roger 選的，挑選頁不再列。當時選的沈靜澄 G_s3、夏以晴 G_s2、葉縈 C_s9 在 12/24 重挑（不捲舌、葉縈要換），改用 voice_cast.py 的頁面
+DECIDED = {'zhixun': 'A_s3'}
 # Roger 聽過判不行的描述（開頭字母），不再列給他。12/23：沈靜澄「太像大陸腔，聲音太老」；
 # 夏以晴「有大舌頭，發音不標準，也不像台灣年輕人說話的口音」——都是 Qwen 生成的
-REJECTED = {'jingcheng': 'AB', 'yiqing': 'ABCDEF'}
+REJECTED = {'jingcheng': 'AB', 'yiqing': 'ABCDEF', 'ying': 'C'}  # 葉縈的 C 是 12/24 聽過 C_s9 後說「換新的聲音」
 # 第幾輪：判過「都不行」的換一個存檔的 key，新的一輪才不會帶出舊的答案
 ROUND = {'jingcheng': 2, 'yiqing': 2}
 WORST = 0.25  # 醫學名詞的同音字辨識常寫錯（肽聚醣、尺神經），門檻放寬一點

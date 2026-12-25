@@ -33,8 +33,8 @@ TEST_LINES = {
             'fei-streak-001', 'fei-gift_liked-001', 'fei-finish-006'],
 }
 
-# 要配音的情境（docs/design.md「聲音」）：當面的反應、模擬考高分、收禮、收到服裝。學姊傳的訊息（msg_*）是文字，不配音
-VOICED = {'story', 'start', 'correct', 'wrong', 'streak', 'finish', 'comeback', 'gift', 'gift_liked', 'mock_high', 'outfit'}
+# 要配音的情境（docs/design.md「聲音」）：當面的反應（包括吃醋）、模擬考高分、收禮、收到服裝。學姊傳的訊息（msg_*）是文字，不配音
+VOICED = {'story', 'start', 'correct', 'wrong', 'streak', 'finish', 'comeback', 'gift', 'gift_liked', 'mock_high', 'outfit', 'jealous'}
 PLAYER = {'m': '學弟', 'f': '學妹'}
 
 # 參考音檔實際念的內容（Breeze-ASR-25 辨識，10/25）。voice_design.py 的原文是「不是在誇你喔！你、你……」，
@@ -76,19 +76,29 @@ def gift_names():
     return {g['id']: g['name'] for g in json.loads((DATA.parent / 'gifts.json').read_text(encoding='utf-8'))['gifts']}
 
 
+def rival_names(cid):
+    """{其他角色 id: 吃醋時怎麼稱呼}：第一個學科去掉「學」再加「那位」（解剖那位），和網站 App.tsx 的 rivalName 一樣"""
+    subjects = json.loads((DATA.parent / 'index.json').read_text(encoding='utf-8'))['subjects']
+    chars = json.loads((DATA.parent / 'characters.json').read_text(encoding='utf-8'))['characters']
+    return {c['id']: re.sub('學$', '', subjects[c['subjects'][0]]) + '那位' for c in chars if c['id'] != cid}
+
+
 def expand(line_id, text):
-    """一句台詞要錄的 (語音 key, 文字)：{player} 分學弟（.m）、學妹（.f）；{gift} 每種禮物一版（.<禮物 id>，11/15 Roger 決定每種各錄）。
+    """一句台詞要錄的 (語音 key, 文字)：{player} 分學弟（.m）、學妹（.f）；{gift} 每種禮物一版（.<禮物 id>，11/15 Roger 決定每種各錄）；
+    {rival} 每位對手一版（.<對手的角色 id>）。
     網站播的時候 key 的組法見 web/src/audioRules.ts 的 voiceKeys"""
     out = [(line_id, text)]
     if '{gift}' in text:
         out = [(f'{k}.{gid}', t.replace('{gift}', name)) for k, t in out for gid, name in gift_names().items()]
+    if '{rival}' in text:
+        out = [(f'{k}.{rid}', t.replace('{rival}', name)) for k, t in out for rid, name in rival_names(line_id.split('-')[0]).items()]
     if '{player}' in text:
         out = [(f'{k}.{p}', t.replace('{player}', v)) for k, t in out for p, v in PLAYER.items()]
     return out
 
 
 def voice_items(lines, ids=None):
-    """(語音 key, 要念的文字)：有 {player}、{gift} 的展開（expand）；有其他代入欄位（{hours}）的沒辦法事先錄，跳過"""
+    """(語音 key, 要念的文字)：有 {player}、{gift}、{rival} 的展開（expand）；有其他代入欄位（{hours}）的沒辦法事先錄，跳過"""
     items = []
     for l in lines:
         if ids is not None and l['id'] not in ids:
@@ -96,7 +106,7 @@ def voice_items(lines, ids=None):
         if ids is None and l.get('situation') not in VOICED:
             continue
         text = l['text']
-        if re.search(r'\{(?!player\}|gift\})', text):
+        if re.search(r'\{(?!player\}|gift\}|rival\})', text):
             continue
         items += expand(l['id'], text)
     return items

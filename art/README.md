@@ -17,12 +17,14 @@
 | 封面 | `cover_restyle.py`；Logo 是 `cover_logo.html` |
 | 網站圖示 | `icons.py` |
 | BGM | `bgm.py` 生成 → `bgm_listen.py` 試聽頁 → `bgm_loop.py` 切循環點、匯出 |
-| 配音：挑參考聲音 | `voice_design.py`（Qwen）、`voice_design_breeze.py`（Breeze）生成候選，`voice_ref_pick.py`（篩選、試念後的挑選頁） |
-| 配音：量產前聽一遍 | `voice_cast.py`（五位定案的聲音放在同一頁） |
-| 配音：念台詞 | `voice_breeze2.py`（Breeze TTS 2）、`voice_rounds2.sh`（量產）、`voice_say.py`（縮寫、數字的念法） |
-| 配音：檢查 | `voice_check.py`（語音辨識）、`voice_prosody.py`（音量、語氣） |
+| 配音：抽參考聲音 | `voice_design.py`（聲音描述；Qwen 生成）、`voice_design_breeze.py`（Breeze 生成）→ `voice_ref_accent.py`（篩捲舌、台灣讀音、念錯率）→ `voice_denoise.py`（參考聲音有雜訊時先降噪） |
+| 配音：挑聲音、量產前聽一遍 | `voice_cast.py`、`voice_cast3.py`、`voice_cast4.py`（一頁聽完，分別是第二、三、四輪）；`voice_ref_pick.py` 是 12/23 的挑選頁，音高等函式仍在使用 |
+| 配音：念台詞 | `voice_line.py`（Breeze TTS 2，整句一次念完、一批 32 個版本）、`voice_say.py`（縮寫、數字、同音換字）、`voice_tempo.py`（只把英文念快一點） |
+| 配音：檢查、挑最好的一次、補停頓 | `voice_line_pick.py`，用到 `voice_check.py`（語音辨識）、`voice_phone.py`（逐字的聲調、停頓、捲舌）、`voice_tw.py`（台灣讀音表）；`voice_hush.py`（停頓、句尾的雜音改成安靜）；`voice_prosody.py`（音量、語氣） |
 | 配音：給 Roger 挑 | `voice_pick.py`（挑選頁）、`voice_server.py`（本機伺服器），結果存在 `voice_picks.json` |
-| 配音：收禮台詞 | `voice_gift_splice.py`（禮物名稱和後半句分開挑再接） |
+| 配音：整位念完的總覽頁 | `voice_full.py`（每句放挑好的那次，勾「要改」） |
+| 配音：收禮台詞 | `voice_line.py` 整句念，`voice_gift_line.py`（顏緋，每種禮物挑一次的試聽頁）、`voice_gift_all.py`（其他四位）；`voice_gift_splice.py` 是 11/19 名稱和後半句分開挑再接的舊做法 |
+| 配音：上線後重念，新舊對照 | `voice_fix.py` |
 | 配音：匯出 | `voice_export.py` |
 | GPU 速度基準 | `gpu_bench.py`，結果在 `gpu_bench.md` |
 
@@ -34,5 +36,6 @@
 | --- | --- |
 | `cover.py` | 10/22 的封面流程，現在用 `cover_restyle.py` |
 | `cover_qwen.py`、`cover_colab.py` | 10/25 的舊封面流程（Qwen-Image-Edit）；`cover_qwen.py` 的 ComfyUI 工作流程仍給 `cover_restyle.py`、`portrait_props.py` 用 |
+| `voice_breeze2.py`、`voice_rounds2.sh` | 分段念再接，接縫聽得出來（12/24），改用 `voice_line.py`；顏緋已上線的音檔是它念的，收禮台詞和一些函式仍在使用 |
 | `voice_breezy.py`、`voice_rounds.sh` | BreezyVoice，音檔已換成 Breeze TTS 2；`voice_breezy.py` 的台詞清單仍在使用 |
 | `voice_compare.py` | 比較不同配音設定的試聽頁，選定 Breeze TTS 2 後沒再用 |

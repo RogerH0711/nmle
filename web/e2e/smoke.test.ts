@@ -6,87 +6,18 @@
 // 本機沒有下載的話可以用系統的 Edge 或 Chrome：E2E_CHANNEL=msedge npm run e2e（PowerShell：$env:E2E_CHANNEL='msedge'; npm run e2e）
 // Safari 的引擎：npx playwright install webkit 之後 E2E_BROWSER=webkit npm run e2e，手機版的測試會模擬 iPhone。
 // 和 iPhone 上的 Safari 不完全一樣（聲音、分享選單、加到主畫面測不到），那些還是要用實機看。
-// 同時跑兩份要錯開連接埠：E2E_PORT=4175
 //
 // Supabase 和 Turnstile 的請求全部擋掉：測的是沒登入的使用情境，不碰線上資料庫。
-import { after, before, test } from 'node:test'
+import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
 import { mkdtempSync, readFileSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { preview, type PreviewServer } from 'vite'
-import { chromium, devices, webkit, type Browser, type BrowserContext, type LaunchOptions, type Page } from 'playwright'
+import { devices, type BrowserContext, type Page } from 'playwright'
 import { contentHash } from '../scripts/data-versions.ts'
-
-const WEBKIT = process.env.E2E_BROWSER === 'webkit'
-const PORT = Number(process.env.E2E_PORT ?? 4174)
-const SITE = `http://localhost:${PORT}/`
-let server: PreviewServer
-let browser: Browser
-const problems: string[] = [] // 所有頁面的 CSP 違規、未處理的例外和原生對話框，最後一起檢查
-const dataRequests = new Set<string>() // 所有頁面讀過的資料檔網址，最後檢查版本
-
-before(async () => {
-  server = await preview({ root: fileURLToPath(new URL('..', import.meta.url)), preview: { port: PORT, strictPort: true }, logLevel: 'warn' })
-  // 除了測試的網站，瀏覽器一律連不到外面：proxy 指向測試用的伺服器，它不會轉送。newContext 也會擋 Supabase，
-  // 但 WebKit 的網頁歸 service worker 管之後，Playwright 攔不到請求，只靠它會把測試資料送進線上的使用統計
-  const options: LaunchOptions = { proxy: { server: SITE, bypass: 'localhost' } }
-  browser = WEBKIT ? await webkit.launch(options) : await chromium.launch({ ...options, channel: process.env.E2E_CHANNEL })
-})
-
-after(async () => {
-  await browser?.close()
-  await new Promise<void>((resolve) => server?.httpServer.close(() => resolve()))
-})
-
-/** 新的瀏覽器環境（乾淨的 localStorage、沒有 service worker）。characterMode：角色模式；預設關掉，直接是題目畫面 */
-async function newContext({ characterMode = false, mobile = false, serviceWorkers = true } = {}): Promise<BrowserContext> {
-  const ctx = await browser.newContext({
-    ...(mobile ? (WEBKIT ? devices['iPhone 15'] : { viewport: { width: 390, height: 844 } }) : {}),
-    serviceWorkers: serviceWorkers ? 'allow' : 'block', // 要攔截資料檔的測試關掉：service worker 發的請求攔不到
-  })
-  await ctx.route(/supabase\.co|challenges\.cloudflare\.com/, (r) => r.abort())
-  await ctx.addInitScript((mode: boolean) => {
-    if (location.protocol === 'about:') return
-    sessionStorage.setItem('nmle.title.seen.v1', '1') // 跳過封面
-    localStorage.setItem('nmle.guide.seen.v1', '1') // 跳過第一次的說明
-    localStorage.setItem('nmle.player.v1', '學弟')
-    if (localStorage.getItem('nmle.characterMode') === null) localStorage.setItem('nmle.characterMode', mode ? '1' : '0')
-  }, characterMode)
-  return ctx
-}
-
-async function open(ctx: BrowserContext, path = ''): Promise<Page> {
-  const page = await ctx.newPage()
-  page.on('console', (m) => {
-    if (m.type() === 'error' && /Content Security Policy|Refused to/.test(m.text())) problems.push(`CSP：${m.text()}`)
-  })
-  page.on('request', (r) => {
-    const url = r.url()
-    if (url.startsWith(SITE) && /\.(json|webp|png|jpe?g|mp3)(\?|$)/.test(url) && !url.includes('/icons/')) dataRequests.add(url)
-  })
-  page.on('pageerror', (e) => {
-    // WebKit 把取消的連線也寫成例外：newContext 故意擋掉的，和重新整理時還在下載的。網頁本身不會收到錯誤，不是網站的問題
-    if (/(supabase\.co|challenges\.cloudflare\.com|localhost:\d+)\S* due to access control checks/.test(e.message)) return
-    problems.push(`例外：${e.message}`)
-  })
-  // 原生的 confirm／alert／prompt 在 App 內建的瀏覽器可能被擋，網站一律用 ConfirmDialog.tsx
-  page.on('dialog', (d) => {
-    problems.push(`原生對話框：${d.message()}`)
-    void d.dismiss()
-  })
-  await page.goto(SITE + path)
-  return page
-}
-
-const answerCount = (page: Page) =>
-  page.evaluate(() => (localStorage.getItem('nmle.answers.v2.anon') ?? '').split('\n').filter(Boolean).length)
-
-async function waitForCount(page: Page, n: number) {
-  await page.waitForFunction((n) => (localStorage.getItem('nmle.answers.v2.anon') ?? '').split('\n').filter(Boolean).length === n, n)
-}
+import { answerCount, browser, dataRequests, newContext, open, problems, SITE, waitForCount } from './helpers.ts'
 
 test('作答會存起來；兩個分頁輪流作答不會互相蓋掉', async () => {
   const ctx = await newContext()

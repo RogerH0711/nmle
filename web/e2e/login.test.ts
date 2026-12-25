@@ -1,0 +1,466 @@
+// supabase-js 用到時才載入，以及登入、同步、登出、刪除帳號的端對端測試。跑法同 smoke.test.ts。
+// 用假的 Supabase（fakeSupabase.ts），不碰線上資料庫，也不用真的帳號；Google 登入頁是假的，但 PKCE 照樣核對。
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { readdirSync, readFileSync } from 'node:fs'
+import { fileURLToPath } from 'node:url'
+import type { BrowserContext, Page } from 'playwright'
+import { FakeSupabase } from './fakeSupabase.ts'
+import { answerCount, downloads, newContext, open, problems, replaced, SITE, waitForCount, WEBKIT } from './helpers.ts'
+
+const PASSWORD = 'correct-horse'
+const SESSION_KEY = 'sb-gppcwxkhkzfogdfudebu-auth-token' // supabase-js 存登入狀態的鍵
+const DIST = fileURLToPath(new URL('../dist/', import.meta.url))
+const SUPABASE_JS = `/assets/${readdirSync(`${DIST}assets`).find((f) => /^supabase-.*\.js$/.test(f))}`
+const timesLoaded = () => downloads.filter((d) => d === SUPABASE_JS).length // 所有測試合計，比較前後的差
+const fakes: FakeSupabase[] = []
+
+// WebKit 的網頁歸 service worker 管之後，Playwright 攔不到請求，假的 Supabase 就回應不了。所以在 WebKit 預設不用
+// service worker，需要它又要連 Supabase 的測試就略過
+const NEEDS_BOTH = WEBKIT && 'Playwright 在 WebKit 攔不到 service worker 接手後的請求'
+
+async function setup(options?: Parameters<typeof newContext>[0]) {
+  const ctx = await newContext({ serviceWorkers: !WEBKIT, ...options })
+  const db = new FakeSupabase()
+  await db.install(ctx)
+  fakes.push(db)
+  return { ctx, db }
+}
+
+/** 已經登入的瀏覽器：直接放好登入狀態，不走登入畫面。expiresIn 是權杖還有幾秒過期 */
+async function signedIn(options?: Parameters<typeof newContext>[0], expiresIn = 3600) {
+  const { ctx, db } = await setup(options)
+  const user = db.addUser('roger_test@users.invalid', PASSWORD, '小明')
+  await ctx.addInitScript(
+    ([key, session]) => {
+      if (location.protocol === 'about:' || sessionStorage.getItem('e2e.seeded')) return
+      sessionStorage.setItem('e2e.seeded', '1') // 只放一次：之後登出、更新權杖的結果要留著
+      localStorage.setItem(key, session)
+    },
+    [SESSION_KEY, JSON.stringify(db.session(user, expiresIn))] as const,
+  )
+  return { ctx, db, user }
+}
+
+const account = (page: Page) => page.locator('header .account')
+const nameButton = (page: Page, name: string) => account(page).getByRole('button', { name })
+const loginButton = (page: Page) => account(page).getByRole('button', { name: '登入', exact: true })
+const status = (page: Page, text: string) => account(page).getByText(text, { exact: true })
+
+async function answerOne(page: Page) {
+  await page.locator('button.option:not([disabled])').first().click()
+}
+
+/** 等到條件成立，30 秒等不到就失敗（和 Playwright 的等待一樣） */
+async function until(condition: () => boolean) {
+  const deadline = Date.now() + 30_000
+  while (!condition()) {
+    if (Date.now() > deadline) throw new Error(`等不到：${condition}`)
+    await new Promise((resolve) => setTimeout(resolve, 20))
+  }
+}
+
+async function fillLogin(page: Page, name: string, password: string) {
+  const dialog = page.getByRole('dialog', { name: '登入' })
+  await dialog.getByLabel('帳號名稱').fill(name)
+  await dialog.getByLabel('密碼', { exact: true }).fill(password)
+  return dialog
+}
+
+/** 讓 service worker 裝好並接手（第一次造訪的頁面還不歸它管，重新整理後才是），等到題庫也進了快取，離線才打得開 */
+async function withServiceWorker(page: Page) {
+  await page.evaluate(() => navigator.serviceWorker.ready)
+  await page.reload()
+  await page.locator('button.option').first().waitFor()
+  await page.waitForFunction(async () => (await (await caches.open('nmle-data')).keys()).some((r) => r.url.includes('/questions/')))
+}
+
+/** 連著網路卻載入不了 supabase-js：要回報給 Roger。確認後清掉，最後的總檢查不算這一筆 */
+async function expectLoadError(db: FakeSupabase) {
+  const errors = () => db.to('/rest/v1/rpc/report_error').map((c) => (c.body as { kind: string }).kind)
+  await until(() => errors().length > 0)
+  assert.deepEqual(errors(), ['load'])
+  db.calls.length = 0
+}
+
+async function goOffline(ctx: BrowserContext, db: FakeSupabase, offline: boolean) {
+  db.offline = offline
+  await ctx.setOffline(offline)
+}
+
+test('沒登入不會下載 supabase-js，打開登入對話框才下載；使用統計照樣送，不帶登入身分', async () => {
+  const before = timesLoaded()
+  const { ctx, db } = await setup({ serviceWorkers: true })
+  const page = await open(ctx)
+  await answerOne(page)
+  await waitForCount(page, 1)
+  await page.evaluate(() => navigator.serviceWorker.ready) // 背景預先快取的檔案也都下載好了
+  await page.evaluate(() => {
+    Object.defineProperty(document, 'visibilityState', { value: 'hidden' }) // 切走分頁：馬上送出作答題數
+    document.dispatchEvent(new Event('visibilitychange'))
+  })
+  await until(() => db.to('/rest/v1/rpc/ping_usage').some((c) => (c.body as { answered: number }).answered === 1))
+  assert.ok(db.to('/rest/v1/rpc/ping_usage').every((c) => (c.body as { signed_in: boolean }).signed_in === false))
+  assert.ok(downloads.includes('/sw.js'))
+  assert.equal(timesLoaded(), before)
+
+  await loginButton(page).click()
+  await until(() => timesLoaded() === before + 1)
+  await ctx.close()
+})
+
+test('來過的人登入：supabase-js 會存進快取，之後離線打開也是登入的', { skip: NEEDS_BOTH }, async () => {
+  const { ctx, db } = await setup()
+  const user = db.addUser('roger_test@users.invalid', PASSWORD, '小明')
+  const page = await open(ctx)
+  await withServiceWorker(page)
+  await loginButton(page).click()
+  const dialog = await fillLogin(page, 'roger_test', PASSWORD)
+  await dialog.getByRole('button', { name: '登入', exact: true }).click()
+  await answerOne(page)
+  await waitForCount(page, 1, user.id)
+  await status(page, '已同步').waitFor()
+
+  await goOffline(ctx, db, true)
+  await page.reload()
+  await status(page, '離線，連線後自動同步').waitFor()
+  assert.equal(await answerCount(page, user.id), 1)
+  await ctx.close()
+})
+
+test('登入的人打開時 supabase-js 沒載入成功：連上網路自動補上，這段時間的作答併進帳號', async () => {
+  const { ctx, db, user } = await signedIn({ serviceWorkers: false })
+  replaced.set(SUPABASE_JS, null)
+  const page = await open(ctx)
+  await loginButton(page).waitFor()
+  await answerOne(page)
+  await waitForCount(page, 1)
+  await expectLoadError(db)
+
+  replaced.delete(SUPABASE_JS)
+  await page.evaluate(() => window.dispatchEvent(new Event('online')))
+  await nameButton(page, '小明').waitFor()
+  await account(page).getByText('已把這台裝置上沒登入時寫的 1 題併進帳號').waitFor()
+  await status(page, '已同步').waitFor()
+  assert.deepEqual(db.tables.answers.map((r) => r.user_id), [user.id])
+  await ctx.close()
+})
+
+for (const visitor of ['來過的人', '第一次造訪的人']) test(`網站更新過，舊版登入要的檔案不見了（${visitor}）：說明原因，按一下就換成新版`, async () => {
+  const ctx = await newContext()
+  const page = await open(ctx)
+  if (visitor === '來過的人') await withServiceWorker(page)
+  else await page.evaluate(() => navigator.serviceWorker.ready) // 舊版的 service worker 裝好了，但還沒接手這一頁
+  const version = () =>
+    page.evaluate(() => new Promise<string>((resolve) => {
+      const { port1, port2 } = new MessageChannel()
+      port1.onmessage = (e) => resolve(e.data as string)
+      setTimeout(() => resolve('舊版'), 500) // 舊版不會回應
+      navigator.serviceWorker.controller!.postMessage('哪一版', [port2])
+    }))
+  if (visitor === '來過的人') assert.equal(await version(), '舊版')
+
+  // 部署新版：sw.js 換了，舊版的檔案從伺服器上消失
+  replaced.set('/sw.js', `${readFileSync(`${DIST}sw.js`, 'utf8')}\nself.addEventListener('message', (e) => e.data === '哪一版' && e.ports[0].postMessage('新版'))`)
+  replaced.set(SUPABASE_JS, null)
+  await loginButton(page).click()
+  const dialog = page.getByRole('dialog', { name: '登入' })
+  await dialog.getByText('登入功能載入失敗').waitFor()
+  replaced.delete(SUPABASE_JS) // 新版要的檔案在
+  const reloaded = page.waitForEvent('load')
+  await dialog.getByRole('button', { name: '重新整理網頁' }).click()
+  await reloaded
+  replaced.clear()
+  assert.equal(await version(), '新版')
+  const before = timesLoaded()
+  await loginButton(page).click()
+  await until(() => timesLoaded() > before)
+  assert.equal(await dialog.getByText('登入功能載入失敗').count(), 0)
+  await ctx.close()
+})
+
+test('登入要的檔案暫時下載不到：登入對話框開著時按「重新整理網頁」，之後就能登入', async () => {
+  const { ctx, db } = await setup({ serviceWorkers: false })
+  const page = await open(ctx)
+  replaced.set(SUPABASE_JS, null)
+  await loginButton(page).click()
+  const dialog = page.getByRole('dialog', { name: '登入' })
+  await dialog.getByText('登入功能載入失敗').waitFor()
+  await expectLoadError(db)
+  replaced.delete(SUPABASE_JS)
+  const reloaded = page.waitForEvent('load')
+  await dialog.getByRole('button', { name: '重新整理網頁' }).click()
+  await reloaded
+  await dialog.waitFor({ state: 'detached' })
+  const before = timesLoaded()
+  await loginButton(page).click()
+  await until(() => timesLoaded() > before)
+  assert.equal(await dialog.getByRole('alert').count(), 0)
+  await ctx.close()
+})
+
+test('離線打開登入對話框：說明要連線；連上網路後直接登入，不用重新整理', async () => {
+  const { ctx, db } = await setup({ serviceWorkers: false })
+  db.addUser('roger_test@users.invalid', PASSWORD, '小明')
+  const page = await open(ctx)
+  await page.locator('button.option').first().waitFor()
+  await ctx.setOffline(true)
+  await loginButton(page).click()
+  const dialog = page.getByRole('dialog', { name: '登入' })
+  await dialog.getByText('連不上網路，登入要連線才能用').waitFor()
+  await ctx.setOffline(false)
+  await fillLogin(page, 'roger_test', PASSWORD)
+  await dialog.getByRole('button', { name: '登入', exact: true }).click()
+  await nameButton(page, '小明').waitFor()
+  await ctx.close()
+})
+
+test('帳號密碼登入：登入前的作答併進帳號並上傳；重新整理後還是登入的；登出後這台裝置不留紀錄', async () => {
+  const { ctx, db } = await setup()
+  const user = db.addUser('roger_test@users.invalid', PASSWORD, '小明')
+  const page = await open(ctx)
+  await answerOne(page)
+  await waitForCount(page, 1)
+
+  await loginButton(page).click()
+  const dialog = await fillLogin(page, 'Roger_Test ', 'wrong-password')
+  await dialog.getByRole('button', { name: '登入', exact: true }).click()
+  await dialog.getByText('帳號名稱或密碼不對').waitFor()
+  await fillLogin(page, 'Roger_Test ', PASSWORD)
+  await dialog.getByRole('button', { name: '登入', exact: true }).click()
+  await dialog.waitFor({ state: 'detached' })
+
+  await nameButton(page, '小明').waitFor()
+  await account(page).getByText('已把這台裝置上沒登入時寫的 1 題併進帳號').waitFor()
+  await status(page, '已同步').waitFor()
+  assert.equal(await answerCount(page), 0)
+  assert.equal(await answerCount(page, user.id), 1)
+  assert.deepEqual(db.tables.answers.map((r) => r.user_id), [user.id])
+
+  await page.reload()
+  await nameButton(page, '小明').waitFor()
+  await page.getByRole('button', { name: '下一題 →' }).click()
+  await answerOne(page)
+  await waitForCount(page, 2, user.id)
+  await status(page, '已同步').waitFor()
+  await page.waitForFunction((o) => !localStorage.getItem(`nmle.answers.v2.${o}`)?.includes(',0\n') && !localStorage.getItem(`nmle.answers.v2.${o}`)?.endsWith(',0'), user.id)
+  assert.equal(db.tables.answers.length, 2)
+
+  await account(page).getByRole('button', { name: '登出' }).click()
+  await loginButton(page).waitFor()
+  await page.waitForFunction((o) => localStorage.getItem(`nmle.answers.v2.${o}`) === null, user.id)
+  assert.equal(await page.evaluate((k) => localStorage.getItem(k), SESSION_KEY), null)
+  assert.equal(db.to('/auth/v1/logout').length, 1)
+  await page.reload()
+  await loginButton(page).waitFor()
+  await ctx.close()
+})
+
+test('註冊新帳號：直接登入', async () => {
+  const { ctx, db } = await setup()
+  const page = await open(ctx)
+  await loginButton(page).click()
+  const dialog = page.getByRole('dialog', { name: '登入' })
+  await dialog.getByRole('tab', { name: '註冊新帳號' }).click()
+  await fillLogin(page, 'new_user', PASSWORD)
+  await dialog.getByLabel('再輸入一次密碼').fill(PASSWORD)
+  await dialog.getByRole('button', { name: '註冊並登入' }).click()
+  await nameButton(page, '同學test').waitFor()
+  assert.deepEqual(db.users.map((u) => u.email), ['new_user@users.invalid'])
+  await ctx.close()
+})
+
+test('Google 登入：從 Google 轉回來就登入，網址不留 code；登入前的作答併進帳號', async () => {
+  const { ctx, db } = await setup()
+  const user = db.addUser('ming@gmail.com', null, '阿明')
+  const page = await open(ctx)
+  await answerOne(page)
+  await waitForCount(page, 1)
+  await loginButton(page).click()
+  await page.getByRole('button', { name: '用 Google 登入' }).click()
+  await nameButton(page, '阿明').waitFor()
+  assert.equal(page.url().replace(/#.*/, ''), SITE)
+  await status(page, '已同步').waitFor()
+  assert.deepEqual(db.tables.answers.map((r) => r.user_id), [user.id])
+  assert.equal(db.to('/auth/v1/token').length, 1)
+  await ctx.close()
+})
+
+test('離線打開：supabase-js 從快取來，還是登入的', async () => {
+  // 和下一個測試有重疊，但 service worker 接手後不用連 Supabase，WebKit 也測得到
+  const { ctx, db, user } = await signedIn({ serviceWorkers: true })
+  const page = await open(ctx)
+  await nameButton(page, '小明').waitFor()
+  await answerOne(page)
+  await waitForCount(page, 1, user.id)
+  await withServiceWorker(page)
+  await page.waitForFunction(async () => (await (await caches.open('nmle-supabase')).keys()).length === 1)
+
+  await goOffline(ctx, db, true)
+  await page.reload()
+  await status(page, '離線，連線後自動同步').waitFor()
+  assert.equal(await answerCount(page, user.id), 1)
+  await ctx.close()
+})
+
+test('離線打開：登入的人看得到自己的紀錄，離線的作答連上網路後補傳', { skip: NEEDS_BOTH }, async () => {
+  const { ctx, db, user } = await signedIn()
+  const page = await open(ctx)
+  await nameButton(page, '小明').waitFor()
+  await withServiceWorker(page)
+  await nameButton(page, '小明').waitFor()
+  await answerOne(page)
+  await waitForCount(page, 1, user.id)
+  await status(page, '已同步').waitFor()
+
+  await goOffline(ctx, db, true)
+  await page.reload()
+  await status(page, '離線，連線後自動同步').waitFor()
+  assert.equal(await answerCount(page, user.id), 1)
+  await page.getByRole('button', { name: '下一題 →' }).click()
+  await answerOne(page)
+  await waitForCount(page, 2, user.id)
+  assert.equal(await answerCount(page), 0) // 沒有記到「沒登入」那邊
+
+  await goOffline(ctx, db, false)
+  await status(page, '已同步').waitFor()
+  await page.waitForFunction((o) => !localStorage.getItem(`nmle.answers.v2.${o}`)?.endsWith(',0'), user.id)
+  assert.equal(db.tables.answers.length, 2)
+  await ctx.close()
+})
+
+test('登入權杖過期：打開網站時自動更新；在別的裝置登出過就變回沒登入', async () => {
+  const { ctx, db } = await signedIn({}, -60)
+  const page = await open(ctx)
+  await nameButton(page, '小明').waitFor()
+  await status(page, '已同步').waitFor()
+  assert.deepEqual(db.to('/auth/v1/token').map((c) => c.query.grant_type), ['refresh_token'])
+  await ctx.close()
+
+  const other = await signedIn({}, -60)
+  other.db.revokeAll()
+  const page2 = await open(other.ctx)
+  await page2.waitForFunction((k) => localStorage.getItem(k) === null, SESSION_KEY)
+  await loginButton(page2).waitFor()
+  await other.ctx.close()
+})
+
+test('開著兩個分頁：一個登入或登出，另一個跟著變', async () => {
+  const { ctx, db } = await setup()
+  db.addUser('roger_test@users.invalid', PASSWORD, '小明')
+  const a = await open(ctx)
+  const b = await open(ctx)
+  await loginButton(b).waitFor()
+  await loginButton(a).click()
+  const dialog = await fillLogin(a, 'roger_test', PASSWORD)
+  await dialog.getByRole('button', { name: '登入', exact: true }).click()
+  await nameButton(a, '小明').waitFor()
+  await nameButton(b, '小明').waitFor()
+  await account(b).getByRole('button', { name: '登出' }).click()
+  await loginButton(b).waitFor()
+  await loginButton(a).waitFor()
+  await ctx.close()
+})
+
+test('模擬考、收藏在登入時一起併進帳號；排行榜、改暱稱', async () => {
+  const { ctx, db } = await setup()
+  const user = db.addUser('roger_test@users.invalid', PASSWORD, '小明')
+  const page = await open(ctx)
+  await page.getByRole('button', { name: '收藏這題' }).click()
+  await page.getByRole('button', { name: '模擬考', exact: true }).click()
+  await page.getByRole('row').getByRole('button', { name: '開始' }).first().click()
+  await page.getByRole('alertdialog').getByRole('button', { name: '開始' }).click()
+  await page.locator('.mock-bar').getByRole('button', { name: '交卷' }).click()
+  await page.getByRole('alertdialog').getByRole('button', { name: '交卷' }).click()
+  await page.locator('.mock-result').waitFor()
+  await page.reload()
+
+  await page.getByRole('button', { name: '排行榜' }).click()
+  await page.getByText('登入後才能看排行榜').waitFor()
+  await page.locator('.board').getByRole('button', { name: '登入' }).click()
+  const dialog = await fillLogin(page, 'roger_test', PASSWORD)
+  await dialog.getByRole('button', { name: '登入', exact: true }).click()
+  await page.locator('.board-table').getByText('小明').waitFor() // 登入後排行榜直接出現，不用重開
+
+  await page.waitForFunction((o) => localStorage.getItem(`nmle.mocks.v1.${o}`)?.includes('"synced":true'), user.id)
+  await page.waitForFunction((o) => localStorage.getItem(`nmle.marks.v1.${o}`)?.includes('"synced":true'), user.id)
+  assert.equal(db.tables.mock_exams.length, 1)
+  assert.deepEqual(db.tables.question_marks.map((m) => [m.user_id, m.favorite]), [[user.id, true]])
+
+  await nameButton(page, '小明').click()
+  await account(page).getByLabel('暱稱').fill('夜讀中')
+  await account(page).getByRole('button', { name: '儲存' }).click()
+  await nameButton(page, '夜讀中').waitFor()
+  assert.equal(user.displayName, '夜讀中')
+  await ctx.close()
+})
+
+test('刪除帳號：雲端和這台裝置的紀錄都清掉', async () => {
+  const { ctx, db, user } = await signedIn()
+  const page = await open(ctx)
+  await nameButton(page, '小明').waitFor()
+  await answerOne(page)
+  await waitForCount(page, 1, user.id)
+  await nameButton(page, '小明').click()
+  await account(page).getByRole('button', { name: '刪除帳號' }).click()
+  const confirm = page.getByRole('alertdialog')
+  await confirm.getByRole('textbox').fill('刪除')
+  await confirm.getByRole('button', { name: '永久刪除' }).click()
+  await page.getByText('帳號已刪除').waitFor()
+  const reloaded = page.waitForEvent('load')
+  await page.getByRole('button', { name: '知道了' }).click()
+  await reloaded
+  await loginButton(page).waitFor()
+  assert.deepEqual(db.users, [])
+  const left = await page.evaluate(() => Object.keys(localStorage))
+  assert.deepEqual(left.filter((k) => k.includes(user.id) || k.startsWith('sb-')), [])
+  await ctx.close()
+})
+
+test('回報疑義：沒登入匿名送出，登入時算在帳號上；離線時先留著', async () => {
+  const report = async (page: Page) => {
+    await page.getByRole('button', { name: '回報疑義' }).click()
+    await page.getByRole('button', { name: '送出回報' }).click()
+    await page.getByText('已回報這題').waitFor()
+  }
+  const before = timesLoaded()
+  const { ctx, db } = await setup()
+  const page = await open(ctx)
+  await report(page)
+  assert.deepEqual(db.tables.reports.map((r) => r.user_id), [null])
+  assert.equal(timesLoaded(), before)
+  await goOffline(ctx, db, true)
+  await answerOne(page)
+  await page.getByRole('button', { name: '下一題 →' }).click()
+  await report(page)
+  await page.getByText('還沒送出，之後會自動重送').waitFor()
+  await goOffline(ctx, db, false)
+  await page.getByText('還沒送出，之後會自動重送').waitFor({ state: 'detached' })
+  assert.deepEqual(db.tables.reports.map((r) => r.user_id), [null, null])
+  await ctx.close()
+
+  const me = await signedIn()
+  const page2 = await open(me.ctx)
+  await nameButton(page2, '小明').waitFor()
+  await report(page2)
+  assert.deepEqual(me.db.tables.reports.map((r) => r.user_id), [me.user.id])
+  await me.ctx.close()
+})
+
+test('全站正確率：沒登入也看得到', async () => {
+  const { ctx, db } = await setup()
+  const page = await open(ctx)
+  const saved = await page.waitForFunction(() => (JSON.parse(localStorage.getItem('nmle.run.v2') ?? '{}') as { queue?: string[] }).queue?.[0])
+  const id = await saved.jsonValue()
+  db.tables.question_stats.push({ question_id: id, answered: 12, correct: 9 })
+  await answerOne(page)
+  await page.getByText('全站 12 人寫過，75% 第一次就答對').waitFor()
+  await ctx.close()
+})
+
+test('登入流程沒有意外的請求、同步錯誤、CSP 違規或沒處理的例外；使用統計不帶登入身分', () => {
+  assert.deepEqual(fakes.flatMap((f) => f.unexpected), [])
+  assert.deepEqual(fakes.flatMap((f) => f.to('/rest/v1/rpc/ping_usage').filter((c) => c.headers.authorization)), [])
+  assert.deepEqual(fakes.flatMap((f) => f.to('/rest/v1/rpc/report_error').map((c) => c.body)), [])
+  assert.deepEqual(problems, [])
+})

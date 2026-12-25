@@ -1,6 +1,6 @@
 import { useSyncExternalStore } from 'react'
 import { reportError } from './errorReport'
-import { fetchAllPages, supabase } from './supabase'
+import { fetchAllPages, loadSupabase } from './supabase'
 import { mergeMarks, setMark, type Mark, type MarkPatch, type Marks } from './marks'
 
 // 收藏、不確定、筆記的本機儲存與同步（規則在 marks.ts）。做法同 giftStore.ts：
@@ -102,6 +102,7 @@ export async function syncMarks() {
   const owner = state.owner
   if (owner === ANON || !navigator.onLine) return
   try {
+    const supabase = await loadSupabase()
     const rows = await fetchAllPages<RemoteMark>((from, to) =>
       supabase.from('question_marks').select('question_id, favorite, unsure, note, updated_at').order('question_id').range(from, to),
     )

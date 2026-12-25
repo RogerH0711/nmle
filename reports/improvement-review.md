@@ -22,6 +22,7 @@
 | 7 | 16、18（重算速度、部署後不用整批重新下載） | 已做（12/23） |
 | 8 | 46、47（文件整理） | 已做（12/23），`art/` 的檔案沒有搬動 |
 | 9 | 28、29、30、31、37、39（新功能、首頁靜態介紹） | 已做（12/23）；第 31 項的「記每題花的時間」沒做，第 29 項的 migration 12/23 已 `db:push` |
+| 10 | 22、42、43、44（Supabase 延後載入、pipeline 測試、PDF 雜湊、dependabot） | 已做（12/25） |
 
 每項做完在這裡改狀態，細節寫進 `docs/design.md` 對應段落。
 
@@ -162,6 +163,8 @@ CLAUDE.md 寫了「開發伺服器沒有 CSP，本機測不出來」。加一個
 
 ### 22. Supabase 套件一開始就載入
 
+**狀態**：已做（12/25）。一開始載入的 JS 從 gzip 190.7 KB 降到約 138 KB，做法見 `docs/design.md`「技術架構」的載入速度。
+
 gzip 55 KB，對沒登入的多數人也一開始就載入。可以改成有 session 或打開登入對話框才動態載入，`ping_usage` 改用 `fetch`。效益中等、複雜度不低，排後面。
 
 ### 23. 自訂網域後考慮前面加 Cloudflare
@@ -204,9 +207,9 @@ gzip 55 KB，對沒登入的多數人也一開始就載入。可以改成有 ses
 ## 八、資料庫與 CI
 
 41. 加測試自動檢查 public 的每張表都開了 RLS（現在靠人記）。**已做（11/20）**：`db.test.js`「資料庫的整體安全設定」檢查每張表都開 RLS、view 要 `security_invoker`、不用 materialized view；另外檢查 `security definer` 函式的執行權限（Postgres 預設所有人都能執行新函式，PostgREST 會把它開成 API），沒登入能呼叫的只有 `ping_usage`。故意加沒開 RLS 的表、沒收回權限的函式試過，都抓得到。
-42. pipeline 沒有測試、`requirements.txt` 沒鎖版本：鎖版本，並挑十幾題難解析的題目做 pytest 固定比對。**11/20**：版本已鎖（PyMuPDF 1.28.2 重跑 110–115 年和 repo 一致）；pytest 還沒做。
-43. 在 `exams.json` 記每份原始 PDF 的 SHA-256。
-44. 加 `.github/dependabot.yml`。
+42. pipeline 沒有測試、`requirements.txt` 沒鎖版本：鎖版本，並挑十幾題難解析的題目做 pytest 固定比對。**11/20**：版本已鎖（PyMuPDF 1.28.2 重跑 110–115 年和 repo 一致）；pytest **已做（12/25）**。
+43. 在 `exams.json` 記每份原始 PDF 的 SHA-256。**已做（12/25）**。
+44. 加 `.github/dependabot.yml`。**已做（12/25）**。
 45. 用 `supabase gen types` 產生型別，取代 `as WeeklyRow[]`（Roger 執行）。
 
 ## 九、文件與 repo

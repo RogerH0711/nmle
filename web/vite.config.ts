@@ -36,11 +36,13 @@ const onlyMatchingContent = {
 
 // 離線與加到主畫面（PWA）：service worker 和 web manifest。開發伺服器不啟用。做法見 docs/design.md「技術架構」的離線。
 // - 預先快取的只有網站程式（index.html、JS、CSS、圖示），不含題庫和美術（data/ 有 50 MB）。
+//   supabase-js 也不含：登入的人才需要，用到時才快取（supabase.ts）。
 // - 題庫、台詞、立繪、音檔用到時才快取（CacheFirst）。這些檔案的網址帶著內容雜湊 ?v=（bank.ts 的 dataUrl），
 //   同一個網址的內容不會變；部署新版後，沒改過的檔案網址不變，快取繼續能用（離線也是）。
 // - 只有首頁（/ 或 /nmle/）由 service worker 回應，離線才打得開。其他頁面直接連網路：SEO 靜態頁（q/）、隱私權政策，
 //   還有打錯的網址，GitHub Pages 才能回 404 頁（以前全部接去首頁，來過的人看不到 404）。
-// - 新版部署後，打開網站時背景下載新的 service worker，裝好就自動重新整理（autoUpdate）。
+// - 新版部署後，打開網站時在背景下載新版，下載好就接手（skipWaiting），下次打開或重新整理就是新版。不會自己重新整理，
+//   免得打斷作答。沒有 skipWaiting 的話要等網站的分頁全部關掉，一直開著分頁的人會停在舊版（12/25 修）。
 const pwa = VitePWA({
   registerType: 'autoUpdate',
   injectRegister: 'script', // 外部的 registerSW.js；'inline' 會被 CSP 擋下
@@ -62,10 +64,17 @@ const pwa = VitePWA({
   },
   workbox: {
     globPatterns: ['index.html', 'assets/*.{js,css}', 'icons/*.png'],
+    globIgnores: ['assets/supabase-*.js'],
+    skipWaiting: true,
     navigateFallback: 'index.html',
     navigateFallbackAllowlist: [/^\/(nmle\/)?(index\.html)?(\?|$)/],
     cleanupOutdatedCaches: true,
     runtimeCaching: [
+      {
+        urlPattern: ({ url, sameOrigin }) => sameOrigin && /\/assets\/supabase-[^/]+\.js$/.test(url.pathname),
+        handler: 'CacheFirst',
+        options: { cacheName: 'nmle-supabase', expiration: { maxEntries: 2 } }, // 檔名帶著內容雜湊；多留一版給還沒關掉的舊分頁
+      },
       {
         urlPattern: ({ url, sameOrigin }) => sameOrigin && url.pathname.endsWith('.json'),
         handler: 'CacheFirst',
@@ -90,11 +99,14 @@ export default defineConfig(({ command }) => ({
   build: {
     // 線上錯誤回報的位置靠它還原成原始碼（scripts/stack.ts）。repo 本來就公開；只有打開開發者工具才會下載
     sourcemap: true,
+    // 用到才載入的檔案（supabase.ts）不要先插 <link rel="modulepreload">：Safari 會記住它失敗的結果，
+    // 連上網路後在同一頁再試也不會重新下載。index.html 裡的照舊
+    modulePreload: { resolveDependencies: (_, deps, { hostType }) => (hostType === 'html' ? deps : []) },
     rollupOptions: {
       output: {
         // 套件和網站程式分開打包：套件很少更新，部署新版時瀏覽器可以沿用快取，只重新下載網站程式
         manualChunks(id) {
-          if (id.includes('node_modules/@supabase')) return 'supabase'
+          if (id.includes('node_modules/@supabase')) return 'supabase' // 用到時才載入（supabase.ts）
           if (id.includes('node_modules/react') || id.includes('node_modules/scheduler')) return 'react'
         },
       },

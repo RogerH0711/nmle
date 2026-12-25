@@ -6,7 +6,7 @@ import { reportError } from './errorReport'
 import { useSubtopics } from './subtopics'
 import { recordAnswer, recordAnswers, switchUser, useAnswers } from './answers'
 import { dayOf, localDate, reviewStates, reviewSummary } from './review'
-import { getDisplayName, setDisplayName, supabase } from './supabase'
+import { getDisplayName, onAuthStateChange, setDisplayName } from './supabase'
 import { LoginDialog } from './LoginDialog'
 import { Leaderboard } from './Leaderboard'
 import {
@@ -229,7 +229,7 @@ export default function App() {
   // 登入狀態：切換本機紀錄的擁有者並同步。
   // supabase 文件提醒不要在 onAuthStateChange 裡直接呼叫其他 supabase API，所以延後執行。
   useEffect(() => {
-    const { data } = supabase.auth.onAuthStateChange((event, session) => {
+    return onAuthStateChange((event, session) => {
       setUser(session?.user ?? null)
       setTimeout(() => {
         void switchUser(session?.user.id ?? null)
@@ -242,7 +242,6 @@ export default function App() {
         window.history.replaceState(window.history.state, '', window.location.pathname) // 拿掉 OAuth 回傳的 ?code=
       }
     })
-    return () => data.subscription.unsubscribe()
   }, [])
 
   // 讓一回合的題目都載入後再開始

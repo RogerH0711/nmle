@@ -1,7 +1,8 @@
 import { useSyncExternalStore } from 'react'
-import { supabase } from './supabase'
+import { hasSession, loadSupabase } from './supabase'
 import { BUILD } from './bank'
 import { deviceId } from './device'
+import { anonRequest } from './rest'
 import type { Letter } from './types'
 
 // 回報疑義：送到 Supabase 的 reports 表，Roger 在 Dashboard 處理。沒登入也能回報。
@@ -34,6 +35,8 @@ interface PendingReport {
 
 /** 現在登入的帳號；讀的是瀏覽器裡的登入狀態，不用連網路 */
 async function currentUserId(): Promise<string | null> {
+  if (!hasSession()) return null // 沒登入的人回報時，不用下載 supabase-js
+  const supabase = await loadSupabase()
   const { data } = await supabase.auth.getSession()
   return data.session?.user.id ?? null
 }
@@ -85,7 +88,7 @@ export function useReports() {
 
 /** 送出回報。回傳 true 代表已經上傳；false 代表先存著，之後會自動重送。 */
 export async function submitReport(questionId: string, reason: ReportReason, note: string, picked: Letter | null) {
-  const owner = await currentUserId()
+  const owner = await currentUserId().catch(() => null) // supabase-js 載入不了，畫面上也是沒登入
   pending = [
     ...pending,
     {
@@ -108,29 +111,41 @@ let flushing: Promise<boolean> | null = null
 
 /** 把還沒上傳的回報送出去；全部送出回傳 true */
 export function flushReports(): Promise<boolean> {
-  flushing ??= (async () => {
-    try {
-      while (pending.length) {
-        if (!navigator.onLine) return false
-        const { owner, ...r } = pending[0]
-        const user = await currentUserId()
-        const { error } = await supabase.from('reports').insert({
-          ...r,
-          device_id: deviceId('report'), // 舊版存著還沒送的，用的是和使用統計相同的代碼
-          user_id: owner && owner === user ? user : null,
-        })
-        // 23xxx：同一個 id 已經送過（重送），或資料不合法；42501：權限不符。這些重送也沒用，從佇列拿掉，
-        // 免得卡住後面的回報。回報太頻繁（觸發器擋下）或網路錯誤就留著，之後再送
-        if (error && !error.code?.startsWith('23') && error.code !== '42501') return false
-        pending = pending.slice(1)
-        changed()
-      }
-      return true
-    } finally {
-      flushing = null
-    }
-  })()
+  flushing ??= sendPending()
+    .catch(() => false) // 連不上：留著，之後再送
+    .finally(() => (flushing = null))
   return flushing
+}
+
+async function sendPending(): Promise<boolean> {
+  while (pending.length) {
+    if (!navigator.onLine) return false
+    const { owner, ...r } = pending[0]
+    const user = owner ? await currentUserId() : null
+    try {
+      await upload({
+        ...r,
+        device_id: deviceId('report'), // 舊版存著還沒送的，用的是和使用統計相同的代碼
+        user_id: owner && owner === user ? user : null,
+      })
+    } catch (e) {
+      // 23xxx：同一個 id 已經送過（重送），或資料不合法；42501：權限不符。這些重送也沒用，從佇列拿掉，
+      // 免得卡住後面的回報。回報太頻繁（觸發器擋下）或網路錯誤就留著，之後再送
+      const code = (e as { code?: string }).code ?? ''
+      if (!code.startsWith('23') && code !== '42501') return false
+    }
+    pending = pending.slice(1)
+    changed()
+  }
+  return true
+}
+
+/** 送出一筆。算在帳號上的要帶登入身分，匿名的不用 */
+async function upload(row: Omit<PendingReport, 'owner'> & { user_id: string | null }) {
+  if (!row.user_id) return void (await anonRequest('reports', row))
+  const supabase = await loadSupabase()
+  const { error } = await supabase.from('reports').insert(row)
+  if (error) throw error
 }
 
 window.addEventListener('online', () => void flushReports())

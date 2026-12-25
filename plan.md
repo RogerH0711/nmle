@@ -23,7 +23,6 @@
 
 ## 做到一半（12/25）
 
-- **工程工作（`.claude/worktrees/` 裡的副本，還沒搬回來）**：pytest、PDF 雜湊、dependabot 寫好；Supabase 延後載入在 Edge 過了，WebKit 的「載入失敗後再試」還在查。搬回主資料夾時，`helpers.ts`、`smoke.test.ts` 用副本那份，`reload.ts` 最後要改用 `backStack.ts` 的 `reload()`。
 - **配音（`art/voice_*.py`，還沒 commit）**：改成整句一次念完，**等 Roger 聽 `cast2.html`**（`.venv/Scripts/python.exe -X utf8 art/voice_server.py`，開 `http://localhost:8765/cast2.html`）選聲音，說可以才量產四位。顏緋的收禮台詞也用同樣做法重錄中。`fei-gift-joined.html`、`cast.html` 是舊的分段做法，不用再聽。
 - 暫存腳本和封面對照圖備份在 `art/bakeoff/scratch-1224/`（只有家裡 Windows 有）。
 
@@ -34,7 +33,7 @@
 1. **配音**：狀態見上面「做到一半」。顏緋的收禮台詞（`{gift}` 兩句 × 15 種禮物）在網站上還沒有聲音，Roger 聽過重錄的版本才匯出；其他四位選好聲音後量產（「其他四位的配音」）。
 2. **台詞與劇情**：11/06 五位都照「台詞寫法」改寫完，等 Roger 和同學看過再決定要不要調整。
 3. **全面檢查剩下的項目**（`reports/improvement-review.md`，狀態在開頭的表）：
-   - 可以直接做：`useRun` 等 hook（9）、Supabase 延後載入（22）、記每題花的時間（31 的後半）、pipeline 的 pytest（42）、原始 PDF 的雜湊（43）、dependabot（44）。
+   - 可以直接做：`useRun` 等 hook（9）、記每題花的時間（31 的後半）。
    - 先問 Roger 要不要：一般模式的能力值（32）、匿名計數（36）。
 4. **之後再說**：好感度門檻與書籤賺法（等實際升階速度的資料）、劇情 CG（要先訓練 LoRA）。
 
@@ -42,6 +41,7 @@
 
 - **線上資料備份**：12/23 跑過第一次（存在家裡 Windows 的 `~/nmle-backups`）。之後每週一次、`db:push` 有新 migration 之前也跑（`supabase/README.md`「備份線上資料」）。
 - **看線上錯誤**：每次部署隔天、還有每週備份時，照 `supabase/README.md`「查線上錯誤」查一次。
+- 部署 Supabase 延後載入那版之後，在電腦和 iPhone 各登入、登出一次（真的 Google 和 Turnstile 沒辦法自動測）。
 - 公開前的步驟照 `docs/launch.md`，Google 登入的「發布應用程式」現在就能做。
 - 聽 `cast2.html` 選四位的聲音。
 - 清掉測試送進線上的假統計（`dev`，查詢本來就排除，不急）：Supabase 的 SQL Editor 執行 `delete from public.usage_daily where build = 'dev';`。
@@ -74,7 +74,7 @@
 
 ## 開工時注意
 
-- 改 pipeline 後重跑 `pipeline/build_exam.py --years 105 115`，確認每份考卷的自動檢查都通過，並和改之前的輸出比對差異；正解有變動就重跑 `pipeline/export_keys.py`，再請 Roger 執行 `npm run db:push`；最後跑 `npm --prefix web run topics` 更新常考排行。
+- 改 pipeline 後先跑 `python -m pytest pipeline`（要有原始 PDF，會列出哪些題目變了），都符合預期再重跑 `pipeline/build_exam.py --years 105 115`，確認每份考卷的自動檢查都通過；正解有變動就重跑 `pipeline/export_keys.py`，再請 Roger 執行 `npm run db:push`；最後跑 `npm --prefix web run topics` 更新常考排行。
 - 資料庫變更：`supabase/migrations/` 新檔案加 `supabase/tests/` 的測試（`npm run test:db`），每張新表開 RLS；推送後從外部測一次未登入的讀寫。流程見 `supabase/README.md`。
 - 有 migration 的 PR：合併前先在 branch 上 `npm run db:push`，確認線上舊版前端正常再合併（合併就會自動部署前端）。所以 migration 要寫成和舊版前端相容。
 - push 到 main 後 GitHub Actions 先跑測試，沒過不部署。

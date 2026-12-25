@@ -36,8 +36,8 @@
 - **配音（`art/voice_*.py`，還沒 commit）**：四位改成整句一次念完、重挑了聲音（捲舌輕但要有）。Roger 12/25 早上在手機選好了，選擇存在 `art/voice_picks.json`；錄好的都先不放上網站，等他說定案。
   - 溫芷薰：A_s3，112 段都念完、檢查完。
   - 夏以晴：I_s9，108 個語音第一輪念完，94 個至少一次全對。聲調比其他人不穩（9.7% 的字有疑慮，其他人約 2%），正在試同一個聲音換一段更清楚的參考，有效的話做新舊對照給 Roger 聽。
-  - 葉縈：I_s16，英文太慢，做了「快一點」「再快一點」兩種，等 Roger 在 `cast3.html` 選。
-  - 沈靜澄：背後的雜訊來自參考音檔，先降噪再重念，三個聲音等 Roger 在 `cast3.html` 選。
+  - 葉縈：I_s16，英文用「快一點」的寫法（Roger 在 `cast3.html` 選的），量產中。ying-wrong-010「補體」的「體」要重念。
+  - 沈靜澄：R_s1c（參考音檔先降噪，Roger 選的 A），量產中。jingcheng-comeback-005「拜託」的「託」要重念。
   - 顏緋「傳訊息也沒回」用他選的那一次；收禮台詞（`fei-gift-line.html`）他還沒選。
   - 試聽頁：家裡 Windows 開 `.venv/Scripts/python.exe -X utf8 art/voice_server.py`，再開 `http://localhost:8765/<頁面>.html`；手機用 Tailscale 的網址。
 - 暫存腳本和封面對照圖備份在 `art/bakeoff/scratch-1224/`（只有家裡 Windows 有）。
@@ -59,7 +59,7 @@
 - **看線上錯誤**：每次部署隔天、還有每週備份時，照 `supabase/README.md`「查線上錯誤」查一次。
 - 部署 Supabase 延後載入那版之後，在電腦和 iPhone 各登入、登出一次（真的 Google 和 Turnstile 沒辦法自動測）。
 - 公開前的步驟照 `docs/launch.md`，Google 登入的「發布應用程式」現在就能做。
-- 配音：聽 `cast3.html`，沈靜澄選聲音、葉縈選英文的速度；顏緋的收禮台詞（`fei-gift-line.html`）選一版。
+- 配音：顏緋的收禮台詞（`fei-gift-line.html`）每種禮物選一版，沒選的用第一個。
 - 登出要不要改成只登出這台裝置：現在會連其他裝置一起登出（supabase-js 的預設值）。
 - 清掉測試送進線上的假統計（`dev`，查詢本來就排除，不急）：Supabase 的 SQL Editor 執行 `delete from public.usage_daily where build = 'dev';`。
 - 台詞改版、配音做完後再發一次通知（10/25 發過一次）。

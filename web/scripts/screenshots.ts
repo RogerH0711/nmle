@@ -1,0 +1,255 @@
+// 重拍 README 的截圖（docs/screenshots/）。畫面改了就重跑，先 build：
+//   npm run build --prefix web && npm run screenshots --prefix web      # 本機沒裝 Chromium 就在前面加 E2E_CHANNEL=msedge
+// 作答紀錄和排行榜是下面編的示範資料，Supabase 是假的（e2e/fakeSupabase.ts），不會碰到線上資料庫。
+import { readFileSync, writeFileSync } from 'node:fs'
+import type { AddressInfo } from 'node:net'
+import { fileURLToPath } from 'node:url'
+import { chromium, type BrowserContextOptions, type Locator, type Page } from 'playwright'
+import { preview } from 'vite'
+import { FakeSupabase } from '../e2e/fakeSupabase.ts'
+import { encodeAnswers, type StoredAnswer } from '../src/answerStorage.ts'
+import type { MockRecord } from '../src/mock.ts'
+import { SESSION_KEY } from '../src/session.ts'
+import type { ExamFile, Index, Letter, Question } from '../src/types.ts'
+
+const path = (p: string) => fileURLToPath(new URL(p, import.meta.url))
+const read = <T>(file: string): T => JSON.parse(readFileSync(path(`../../data/${file}`), 'utf-8'))
+const LETTERS: Letter[] = ['A', 'B', 'C', 'D']
+
+// ---------- 示範資料 ----------
+// 每位學姊：答對、答錯幾題，另外幾題答錯後按時複習了兩次。數字要讓五位的好感度不一樣（門檻見 src/affection.ts）
+const PROGRESS = [
+  { subjects: ['anatomy', 'embryology', 'histology'], right: 96, wrong: 24, reviewed: 8 }, // 沈靜澄：心動
+  { subjects: ['physiology', 'biochemistry'], right: 52, wrong: 18, reviewed: 6 }, // 夏以晴：在意
+  { subjects: ['microbiology', 'parasitology'], right: 38, wrong: 12, reviewed: 2 }, // 葉縈：熟識
+  { subjects: ['pharmacology'], right: 45, wrong: 9, reviewed: 3 }, // 溫芷薰：熟識
+  { subjects: ['pathology', 'public_health'], right: 21, wrong: 7, reviewed: 0 }, // 顏緋：初識
+]
+const SEEN = ['jingcheng-0', 'jingcheng-1', 'jingcheng-2', 'yiqing-0', 'yiqing-1', 'yiqing-2', 'ying-0', 'zhixun-0', 'zhixun-1', 'fei-0'] // 看過的劇情
+const DAYS = 14
+
+const index = read<Index>('index.json')
+const all = index.papers.flatMap((p) => read<ExamFile>(p.file).questions.filter((q) => q.valid))
+const bank = all.filter((q) => !q.free_point && q.answers.length === 1)
+const wrongPick = (q: Question) => LETTERS.find((l) => l !== q.answers[0])!
+
+function demoAnswers(): StoredAnswer[] {
+  const records: (StoredAnswer & { at: number })[] = []
+  const now = Date.now()
+  const add = (q: Question, daysAgo: number, correct: boolean) => {
+    const at = now - daysAgo * 86_400_000 - (1 + (records.length % 40)) * 60_000
+    const picked = correct ? q.answers[0] : wrongPick(q)
+    records.push({ id: `demo-${records.length}`, question_id: q.id, picked, correct, answered_at: new Date(at).toISOString(), synced: false, at })
+  }
+  for (const { subjects, right, wrong, reviewed } of PROGRESS) {
+    const mine = bank.filter((q) => q.subject && subjects.includes(q.subject))
+    const total = right + wrong + reviewed
+    const pick = (i: number) => mine[Math.floor((i * mine.length) / total)] // 平均分散在各份考卷，不會重複
+    let n = 0
+    for (let i = 0; i < reviewed; i++, n++) {
+      add(pick(n), 12, false)
+      add(pick(n), 10, true)
+      add(pick(n), 5, true)
+    }
+    for (let i = 0; i < right; i++, n++) add(pick(n), (i * 3) % DAYS, true)
+    for (let i = 0; i < wrong; i++, n++) add(pick(n), 1 + ((i * 5) % (DAYS - 1)), false)
+  }
+  return records.sort((a, b) => a.at - b.at).map(({ at: _, ...r }) => r)
+}
+
+/** 考過一次的模擬考。每科答對的比例不一樣，每題花的時間有長有短 */
+function demoMock(): MockRecord {
+  const paper = index.papers[0]
+  const rate: Record<string, number> = { anatomy: 78, embryology: 60, histology: 80, physiology: 74, biochemistry: 66 }
+  const picks: Record<string, Letter> = {}
+  const times: Record<string, number> = {}
+  for (const q of all.filter((q) => q.id.startsWith(`${paper.id}_`))) {
+    picks[q.id] = (q.number * 37 + 11) % 100 < (rate[q.subject ?? ''] ?? 70) ? (q.answers[0] ?? 'A') : wrongPick(q)
+    times[q.id] = 1000 * (28 + ((q.number * 53) % 61) + (q.number % 17 === 0 ? 60 + ((q.number * 7) % 50) : 0))
+  }
+  const spent = Object.values(times).reduce((a, b) => a + b, 0)
+  const end = Date.now() - 3 * 3_600_000
+  return {
+    id: 'demo-mock', paper_id: paper.id, picks, times, synced: false,
+    started_at: new Date(end - spent).toISOString(), submitted_at: new Date(end).toISOString(),
+  }
+}
+
+const LEADERBOARD = [
+  ['凌晨三點的解剖', 412, 341], ['學弟', 228, 176], ['藥理背不完', 305, 226], ['克氏循環騎士', 160, 113], ['寄生蟲圖鑑', 96, 64], ['只想睡覺', 31, 25],
+].map(([display_name, answered, correct]) => ({
+  display_name, answered, correct, accuracy: (100 * Number(correct)) / Number(answered), qualified: Number(answered) >= 50, is_me: display_name === '學弟',
+}))
+
+// ---------- 網站和瀏覽器 ----------
+const server = await preview({ root: path('..'), preview: { port: 0 }, logLevel: 'warn' })
+const SITE = `http://localhost:${(server.httpServer.address() as AddressInfo).port}/`
+const browser = await chromium.launch({ channel: process.env.E2E_CHANNEL, proxy: { server: SITE, bypass: 'localhost' } }) // 除了這個網站都連不到
+const converter = await browser.newPage()
+
+/** 存成 webp。瀏覽器只會截 PNG，所以在空白頁面用 canvas 轉 */
+async function save(name: string, target: Page | Locator) {
+  const png = (await target.screenshot({ animations: 'disabled' })).toString('base64')
+  const webp = await converter.evaluate(async (data) => {
+    const image = await createImageBitmap(await (await fetch(`data:image/png;base64,${data}`)).blob())
+    const canvas = new OffscreenCanvas(image.width, image.height)
+    canvas.getContext('2d')!.drawImage(image, 0, 0)
+    const blob = await canvas.convertToBlob({ type: 'image/webp', quality: 0.86 })
+    return new Promise<string>((resolve) => {
+      const reader = new FileReader()
+      reader.onload = () => resolve((reader.result as string).split(',')[1])
+      reader.readAsDataURL(blob)
+    })
+  }, png)
+  const bytes = Buffer.from(webp, 'base64')
+  writeFileSync(path(`../../docs/screenshots/${name}.webp`), bytes)
+  console.log(`docs/screenshots/${name}.webp  ${(bytes.length / 1024).toFixed(0)} KB`)
+}
+
+/** 有示範紀錄的瀏覽器。signedIn：登入的人（排行榜要登入才看得到），他沒有這台裝置上的紀錄 */
+async function visit(options: BrowserContextOptions, { signedIn = false, stories = SEEN, mocks = [] as MockRecord[] } = {}): Promise<Page> {
+  const ctx = await browser.newContext({ colorScheme: 'dark', ...options })
+  const db = new FakeSupabase()
+  await db.install(ctx)
+  await ctx.route(/rpc\/leaderboard_weekly/, (r) => r.fulfill({ json: LEADERBOARD, headers: { 'access-control-allow-origin': '*' } }))
+  const user = db.addUser('demo@users.invalid', 'demo-password', '學弟')
+  await ctx.addInitScript(
+    ([answers, session, stories, mocks]) => {
+      if (localStorage.getItem('nmle.player.v1')) return
+      let seed = 20 // 抽到的題目、台詞每次都一樣
+      Math.random = () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646
+      sessionStorage.setItem('nmle.title.seen.v1', '1')
+      localStorage.setItem('nmle.guide.seen.v1', '1')
+      localStorage.setItem('nmle.player.v1', '學弟')
+      localStorage.setItem('nmle.shuffleOptions', '0')
+      localStorage.setItem('nmle.story.seen.v1', stories)
+      localStorage.setItem('nmle.answers.v2.anon', answers)
+      localStorage.setItem('nmle.mocks.v1.anon', mocks)
+      if (session) localStorage.setItem(session[0], session[1])
+    },
+    [
+      signedIn ? '' : encodeAnswers(demoAnswers()),
+      signedIn ? [SESSION_KEY, JSON.stringify(db.session(user))] : null,
+      JSON.stringify(stories),
+      JSON.stringify(mocks),
+    ] as const,
+  )
+  const page = await ctx.newPage()
+  await page.goto(SITE)
+  return page
+}
+
+const settle = (page: Page) => page.waitForLoadState('networkidle').then(() => page.waitForTimeout(400)) // 立繪淡入、進度條動完
+const pin = (page: Page, name: string) => page.locator('.pin, .spot-main').filter({ hasText: name }).first()
+
+/** 這題的詳解是「已比對」 */
+const checked = (q: Question) =>
+  read<{ questions: Record<string, { level: string }> }>(`explanations/${q.id.slice(0, q.id.lastIndexOf('_'))}.json`).questions[q.number]?.level === 'checked'
+
+/** 作答到一題適合當範例的：題目短、沒有圖、詳解比對過。回傳那一題 */
+async function answerNice(page: Page) {
+  for (let i = 0; i < 20; i++) {
+    await page.locator('button.option:not([disabled])').first().waitFor()
+    const id = await page.evaluate(() => {
+      const run = JSON.parse(localStorage.getItem('nmle.run.v2')!) as { queue: string[]; index?: number; pos?: number }
+      return run.queue[run.index ?? run.pos ?? 0]
+    })
+    const q = all.find((b) => b.id === id)!
+    const nice = !q.images.length && q.stem.length < 60 && q.options.every((o) => o.length < 45) && checked(q)
+    await page.locator('button.option').nth(LETTERS.indexOf(q.answers[0] ?? 'A')).click()
+    if (nice) return q
+    await page.getByRole('button', { name: '下一題 →' }).click()
+  }
+  throw new Error('這一回合沒有適合當範例的題目，換一個 seed')
+}
+
+const DESKTOP = { viewport: { width: 1080, height: 980 } }
+const WIDE = { viewport: { width: 1080, height: 900 } }
+const PHONE = { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true }
+
+const shots: Record<string, () => Promise<void>> = {
+  async story() {
+    const page = await visit({ viewport: { width: 1440, height: 900 } })
+    await pin(page, '沈靜澄').click()
+    const scene = page.locator('.story')
+    await scene.waitFor()
+    for (let i = 0; i < 40 && !(await scene.innerText()).includes('不要一直看'); i++) await page.keyboard.press('ArrowRight')
+    await page.locator('.story-more').waitFor() // 字打完才會出現
+    await settle(page)
+    await save('story', page)
+  },
+
+  async mapAndShop() {
+    const page = await visit(DESKTOP)
+    await settle(page)
+    await page.getByRole('button', { name: '關閉通知' }).click() // 會蓋住下面的按鈕；手機那張留著，看得到學姊會傳訊息
+    await save('map', page)
+
+    await page.getByRole('button', { name: /^商店/ }).click()
+    const shop = page.locator('.shop')
+    for (const name of ['溫芷薰', '服裝', /草帽與長裙/]) await shop.getByRole('button', { name }).or(shop.getByRole('tab', { name })).first().click()
+    await settle(page)
+    await save('shop', shop)
+  },
+
+  async quiz() {
+    const page = await visit(DESKTOP, { stories: [...SEEN, 'jingcheng-3'] })
+    await pin(page, '沈靜澄').click()
+    console.log(`刷題的範例題目：${(await answerNice(page)).id}`)
+    await page.getByRole('button', { name: '看詳解（AI 生成）' }).click()
+    await settle(page)
+    await page.evaluate(() => window.scrollTo(0, 0))
+    await save('quiz', page)
+  },
+
+  async mock() {
+    const page = await visit(WIDE, { mocks: [demoMock()] })
+    await page.getByRole('button', { name: '模擬考', exact: true }).click()
+    await page.locator('.mock-status .link').first().click()
+    await page.locator('.mock-result').waitFor()
+    await settle(page)
+    await save('mock', page)
+  },
+
+  async topics() {
+    const page = await visit(WIDE)
+    await page.getByRole('button', { name: '題庫', exact: true }).click()
+    await page.getByRole('button', { name: '常考排行' }).click()
+    await page.locator('.topics').waitFor()
+    await settle(page)
+    await save('topics', page)
+  },
+
+  async leaderboard() {
+    const page = await visit({ viewport: { width: 1080, height: 560 } }, { signedIn: true })
+    await page.getByRole('button', { name: '排行榜' }).click()
+    await page.locator('.board-table').waitFor()
+    await settle(page)
+    await save('leaderboard', page)
+  },
+
+  async phoneMapAndGuide() {
+    const page = await visit(PHONE)
+    await settle(page)
+    await save('mobile_map', page)
+    await page.getByRole('button', { name: '說明' }).click()
+    await page.getByRole('dialog', { name: '怎麼玩' }).waitFor()
+    await settle(page)
+    await save('mobile_guide', page)
+  },
+
+  async phoneQuiz() {
+    const page = await visit(PHONE, { stories: [...SEEN, 'jingcheng-3'] })
+    await pin(page, '沈靜澄').click()
+    await answerNice(page)
+    await settle(page)
+    await save('mobile_quiz', page)
+  },
+}
+
+try {
+  await Promise.all(Object.values(shots).map((shoot) => shoot())) // 各自一個瀏覽器視窗，同時拍
+} finally {
+  await browser.close()
+  await new Promise<void>((resolve) => server.httpServer.close(() => resolve()))
+}

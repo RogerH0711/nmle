@@ -86,6 +86,19 @@ export async function open(ctx: BrowserContext, path = ''): Promise<Page> {
   return page
 }
 
+/** 等到頁面裡的條件成立，條件可以是 async。Playwright 的 waitForFunction 拿到 Promise 就當作成立，等於沒有等 */
+export async function waitUntil(page: Page, condition: (arg: string) => Promise<boolean>, arg = '') {
+  const start = Date.now()
+  while (!(await page.evaluate(condition, arg))) {
+    if (Date.now() - start > 10_000) throw new Error(`等了 10 秒還沒成立：${condition}`)
+    await new Promise((resolve) => setTimeout(resolve, 50))
+  }
+}
+
+/** 等到題庫進了 service worker 的快取，離線才打得開 */
+export const waitForCachedQuestions = (page: Page) =>
+  waitUntil(page, async () => (await (await caches.open('nmle-data')).keys()).some((r) => r.url.includes('/questions/')))
+
 /** 存在瀏覽器裡的作答有幾題。owner：帳號 id，沒登入是 anon */
 export const answerCount = (page: Page, owner = 'anon') =>
   page.evaluate((o) => (localStorage.getItem(`nmle.answers.v2.${o}`) ?? '').split('\n').filter(Boolean).length, owner)

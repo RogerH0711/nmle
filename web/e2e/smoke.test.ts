@@ -17,12 +17,13 @@ import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { devices, type BrowserContext, type Page } from 'playwright'
 import { contentHash } from '../scripts/data-versions.ts'
-import { answerCount, browser, dataRequests, newContext, open, problems, SITE, waitForCount } from './helpers.ts'
+import { answerCount, browser, dataRequests, newContext, open, problems, SITE, waitForCachedQuestions, waitForCount, waitUntil } from './helpers.ts'
 
 test('作答會存起來；兩個分頁輪流作答不會互相蓋掉', async () => {
   const ctx = await newContext()
   const a = await open(ctx)
   const b = await open(ctx)
+  await b.locator('button.option').first().waitFor() // B 要在 A 作答前載入完，不然會接續 A 的進度，第一題已經答過了
   await a.locator('button.option').first().click()
   await waitForCount(a, 1)
   await b.locator('button.option').first().click()
@@ -174,10 +175,7 @@ test('離線：打開過的網站重新整理還能作答', async () => {
   await page.evaluate(() => navigator.serviceWorker.ready)
   await page.reload() // 讓 service worker 接手，這次載入的題庫才會進快取
   await page.locator('button.option').first().waitFor()
-  await page.waitForFunction(() => caches.keys().then(async (keys) => {
-    for (const k of keys) if ((await (await caches.open(k)).keys()).some((r) => r.url.includes('/questions/'))) return true
-    return false
-  }))
+  await waitForCachedQuestions(page)
   await ctx.setOffline(true)
   await page.reload()
   await page.locator('button.option').first().waitFor({ timeout: 10_000 })
@@ -194,7 +192,7 @@ test('資料檔快取：內容和網址的雜湊一致才存，剛部署完抓�
   const stale = 'gifts.json?v=0123456789' // 網址是別的版本，伺服器卻回傳目前的內容
   const status = await page.evaluate((urls) => Promise.all(urls.map((u) => fetch(u).then((r) => r.status))), [stale, good])
   assert.deepEqual(status, [200, 200], '內容不一致時這一次還是能用')
-  await page.waitForFunction((u) => caches.match(new URL(u, location.href).href).then((r) => !!r), good) // 存進快取是背景進行的
+  await waitUntil(page, async (u) => !!(await caches.match(new URL(u, location.href).href)), good) // 存進快取是背景進行的
   assert.equal(await page.evaluate((u) => caches.match(new URL(u, location.href).href).then((r) => !!r), stale), false)
   await ctx.close()
 })
@@ -322,7 +320,7 @@ test('考試倒數與每日目標：設定後顯示倒數和進度，重新整�
   await ctx.close()
 })
 
-test('隨機組卷：100 題、題號 1–100，重新整理接著考；交卷後可以檢討、分享成績', async () => {
+test('隨機組卷：100 題、題號 1–100，重新整理接著考；交卷後看得到花最久的題目，可以檢討、分享成績', async () => {
   const ctx = await newContext({ mobile: true })
   const page = await open(ctx)
   await page.locator('button.option').first().waitFor()
@@ -339,6 +337,10 @@ test('隨機組卷：100 題、題號 1–100，重新整理接著考；交卷�
   await cells.first().waitFor()
   assert.equal(await page.locator('.stem').textContent(), stem, '重新整理後題目順序不變')
   assert.match((await page.locator('.mock-count').textContent()) ?? '', /已答 1 \/ 100/)
+  await cells.nth(6).click() // 第 7 題停最久
+  const slowest = await page.locator('.stem').textContent()
+  await page.waitForTimeout(3000)
+  await cells.first().click()
 
   await page.locator('.mock-bar').getByRole('button', { name: '交卷' }).click()
   await page.getByRole('alertdialog').getByRole('button', { name: '交卷' }).click()
@@ -355,6 +357,15 @@ test('隨機組卷：100 題、題號 1–100，重新整理接著考；交卷�
   assert.match((await file).suggestedFilename(), /^nmle-\d{4}-\d{2}-\d{2}\.png$/)
   await page.goBack() // 返回鍵只關掉分享圖
   await preview.waitFor({ state: 'detached' })
+
+  // 沒看過的題目不列，所以只有看過的這兩題
+  const times = page.getByRole('table').filter({ hasText: '用時' }).last().locator('tbody tr')
+  assert.equal(await times.count(), 2)
+  assert.match((await times.first().textContent()) ?? '', /^第 7 題.*0:0[3-9]沒作答$/)
+  await times.first().getByRole('button', { name: '第 7 題' }).click()
+  await page.locator('button.option').first().waitFor()
+  assert.equal(await page.locator('.stem').textContent(), slowest)
+  await page.getByRole('button', { name: '模擬考', exact: true }).click()
 
   await page.getByRole('button', { name: '檢討全部' }).click()
   await page.locator('button.option').first().waitFor()

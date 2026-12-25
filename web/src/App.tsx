@@ -641,8 +641,7 @@ export default function App() {
     }
   }
 
-  const submitMock = () => {
-    if (!session) return
+  const submitMock = (session: MockSession) => {
     const all = mockQuestionsOf(session.paperId, session.questions)
     const qs = all.filter((q) => q.valid)
     const submittedAt = submitTime(session.startedAt)
@@ -650,6 +649,7 @@ export default function App() {
     addMock({
       id: session.id, paper_id: session.paperId, started_at: session.startedAt, submitted_at: submittedAt, picks,
       ...(session.questions && { questions: session.questions }),
+      ...(session.times && { times: session.times }),
     })
     // 每題也寫進作答紀錄：答錯的進錯題複習，也算進週榜
     recordAnswers(
@@ -664,18 +664,19 @@ export default function App() {
     setView('mock')
   }
 
-  // 檢討：交卷時的答案預先填好，沒作答的題目可以當場作答
-  const reviewMock = async (recordId: string, onlyWrong: boolean) => {
+  // 檢討：交卷時的答案預先填好，沒作答的題目可以當場作答。which 是陣列時只看那幾題，startAt 是從哪一題開始
+  const reviewMock = async (recordId: string, which: 'all' | 'wrong' | string[], startAt?: string) => {
     const r = mocks.records.find((x) => x.id === recordId)
     if (!index || !r) return
     try {
       const byId = r.questions
         ? await loadQuestions(index, r.questions)
         : new Map((await loadPaper(index, r.paper_id)).questions.map((q) => [q.id, q]))
-      const queue = (r.questions?.filter((id) => byId.get(id)?.valid) ?? mockQueue([...byId.values()]))
-        .filter((id) => !onlyWrong || !isMockCorrect(byId.get(id)!, r.picks[id]))
+      const all = r.questions?.filter((id) => byId.get(id)?.valid) ?? mockQueue([...byId.values()])
+      const queue = Array.isArray(which) ? which : which === 'all' ? all : all.filter((id) => !isMockCorrect(byId.get(id)!, r.picks[id]))
       setStreak(0)
-      await startRun(index, { kind: 'mock', paperId: r.questions ? null : r.paper_id, subject: 'all', order: 'seq', queue, pos: 0, picks: { ...r.picks } })
+      const pos = startAt ? Math.max(0, queue.indexOf(startAt)) : 0
+      await startRun(index, { kind: 'mock', paperId: r.questions ? null : r.paper_id, subject: 'all', order: 'seq', queue, pos, picks: { ...r.picks } })
       setView('quiz')
       setOnMap(false) // 檢討模擬考直接看題目，不回地圖
     } catch {
@@ -839,7 +840,7 @@ export default function App() {
       counted={firstAttempts(mocks.records).has(mockRecord.id)}
       user={user}
       stage={mockStage?.key === mockRecord.id ? mockStage : null}
-      onReview={(onlyWrong) => void reviewMock(mockRecord.id, onlyWrong)}
+      onReview={(which, startAt) => void reviewMock(mockRecord.id, which, startAt)}
       onShare={(card) => setShare({ card, character: characterMode ? bestCharacter(mockQuestions, mockRecord.picks, characters) : undefined })}
       onBack={() => setMockResultId(null)}
     />
@@ -873,7 +874,7 @@ export default function App() {
             className={view === 'mock' ? 'primary small' : 'ghost small'}
             onClick={() => {
               setView(view === 'mock' ? 'quiz' : 'mock')
-              setMockResultId(null)
+              if (run?.kind !== 'mock') setMockResultId(null) // 正在檢討模擬考的話，回到那次的成績
             }}
           >
             模擬考

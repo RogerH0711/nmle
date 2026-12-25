@@ -2,8 +2,9 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import {
-  bestCharacter, drawRandom, fillRandom, firstAttempts, formatClock, mockQueue, randomLabel, randomPlan, scoreMock, submitTime, tooQuick,
-  type MockRecord,
+  addTime, bestCharacter, drawRandom, fillRandom, firstAttempts, formatClock, mockQueue, randomLabel, randomPlan, scoreMock, submitTime,
+  timeStats, tooQuick,
+  type MockRecord, type MockSession,
 } from './mock.ts'
 import type { Letter, Question } from './types.ts'
 
@@ -55,6 +56,31 @@ test('交卷時間：時間到之後才交，算在時間到的那一刻', () =>
   const start = '2026-10-15T01:00:00.000Z'
   assert.equal(submitTime(start, Date.parse('2026-10-15T02:30:00Z')), '2026-10-15T02:30:00.000Z')
   assert.equal(submitTime(start, Date.parse('2026-10-16T09:00:00Z')), '2026-10-15T03:00:00.000Z')
+})
+
+test('每題花的時間：累加、不改到原本的紀錄，時間到之後的不算', () => {
+  const at = (iso: string) => Date.parse(iso)
+  const s: MockSession = { id: 'a', paperId: '115090_1', startedAt: '2026-12-25T01:00:00.000Z', picks: {}, flags: [], pos: 0 }
+  const once = addTime(s, 'q1', at('2026-12-25T01:00:00Z'), at('2026-12-25T01:01:00Z'))
+  const twice = addTime(addTime(once, 'q2', at('2026-12-25T01:01:00Z'), at('2026-12-25T01:01:05Z')), 'q1', at('2026-12-25T01:01:05Z'), at('2026-12-25T01:01:35Z'))
+  assert.deepEqual(twice.times, { q1: 90_000, q2: 5_000 })
+  assert.equal(s.times, undefined)
+  // 開著睡著，隔天才打開：只算到時間到的那一刻；時間到之後才打開的不算
+  assert.equal(addTime(s, 'q1', at('2026-12-25T02:50:00Z'), at('2026-12-26T01:00:00Z')).times?.q1, 600_000)
+  assert.equal(addTime(s, 'q1', at('2026-12-26T01:00:00Z'), at('2026-12-26T01:00:01Z')), s)
+})
+
+test('每題花的時間：各科平均、花最久的 5 題；沒有紀錄的模擬考不顯示', () => {
+  const qs = [1, 2, 3, 4, 5, 6, 7].map((n) => q(n, n <= 3 ? 'anatomy' : 'physiology', ['A']))
+  const id = (n: number) => qs[n - 1].id
+  const times = { [id(1)]: 60_000, [id(2)]: 120_000, [id(4)]: 30_000, [id(5)]: 40_000, [id(6)]: 50_000, [id(7)]: 10_000 } // 第 3 題沒看過
+  const t = timeStats(qs, times)
+  assert.ok(t)
+  assert.deepEqual([...t.bySubject], [['anatomy', 90_000], ['physiology', 32_500]])
+  assert.deepEqual(t.slowest.map((x) => x.number), [2, 1, 6, 5, 4])
+  assert.equal(Math.round(t.average), 51_667)
+  assert.equal(timeStats(qs), null)
+  assert.equal(timeStats(qs, {}), null)
 })
 
 test('倒數顯示', () => {

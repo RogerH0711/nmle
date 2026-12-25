@@ -272,7 +272,7 @@ test('註冊新帳號：直接登入', async () => {
 
 test('Google 登入：從 Google 轉回來就登入，網址不留 code；登入前的作答併進帳號', async () => {
   const { ctx, db } = await setup()
-  const user = db.addUser('ming@gmail.com', null, '阿明')
+  const user = db.addUser('ming@example.com', null, '阿明')
   const page = await open(ctx)
   await answerOne(page)
   await waitForCount(page, 1)

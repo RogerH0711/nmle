@@ -1079,7 +1079,7 @@
       "stem": "關於男性陰莖（penis）結構的敘述，何者正確？",
       "options": [
         "由疏鬆結締組織的白膜（tunica albuginea）包覆陰莖海綿體（corpora cavernosa）",
-        "陰莖海綿體（corpora cavernosa）中具有許多不規則的血管腔，血管腔外圍有平滑肌束（smooth musclebundle）",
+        "陰莖海綿體（corpora cavernosa）中具有許多不規則的血管腔，血管腔外圍有平滑肌束（smooth muscle bundle）",
         "血管組成都是由小動脈（arteriole）至微血管（capillary）後，再連接小靜脈（venule）",
         "陰莖龜頭（glans penis）的皮下組織含有豐富的脂肪組織"
       ],
@@ -1802,7 +1802,7 @@
         "一分子的配體與蛋白質上的結合位點（binding site）結合後，會影響第二個相同的配體分子結合到同一位點上",
         "一分子的配體與蛋白質上的結合位點（binding site）結合後，會影響該蛋白質其他配體結合位點與配體的結合能力",
         "二個不同的配體能與同一個蛋白質結合位點（binding site）結合",
-        "配體與蛋白質結合位點（binding site）結合後，不會造成該蛋白質其他部分的結構變化（conformationalchange）"
+        "配體與蛋白質結合位點（binding site）結合後，不會造成該蛋白質其他部分的結構變化（conformational change）"
       ],
       "answers": [
         "B"
@@ -2325,7 +2325,7 @@
       "number": 97,
       "subject": "biochemistry",
       "subject_status": "range",
-      "stem": "在phosphatidylinositol 3-kinase（PI-3K）訊息傳遞路徑中，下列何者可經由與PIP₃（3,4,5-phosphatidylinositoltrisphosphate）的結合而被活化？",
+      "stem": "在phosphatidylinositol 3-kinase（PI-3K）訊息傳遞路徑中，下列何者可經由與PIP₃（3,4,5-phosphatidylinositol trisphosphate）的結合而被活化？",
       "options": [
         "cGMP",
         "protein kinase B",

@@ -45,6 +45,19 @@ jobs:
           npm run lint --prefix web
           npm run typecheck --prefix web
 
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.14'
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+
+      # 解析規則，以及 data/ 裡難解析的題目有沒有被改壞。考選部的原始 PDF 沒進 repo，
+      # 重新解析 PDF 的比對在這裡會略過，改 pipeline 時要在本機跑
+      - name: 題庫 pipeline 測試
+        run: |
+          pip install -r pipeline/requirements.txt
+          python -m pytest pipeline
+
   build:
     needs: test
     runs-on: ubuntu-latest

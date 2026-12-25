@@ -2,17 +2,21 @@
 
 用法：
     python pipeline/build_exam.py --exam 115090 --subject 0101   # 單一份
-    python pipeline/build_exam.py --years 110 115                # 依 pipeline/exams.json 批次處理
+    python pipeline/build_exam.py --years 105 115                # 依 pipeline/exams.json 批次處理
 
-流程：下載試題(Q)、答案(S)、更正答案(M) PDF → 抽文字切題 → 對答案並套用更正
+流程：下載試題(Q)、答案(S)、更正答案(M) PDF → 核對雜湊 → 抽文字切題 → 對答案並套用更正
 → 裁切圖片題 → 自動檢查 → 輸出 data/questions/<exam>_<1|2>.json
 
 科目代號每幾年會換（0101/11/55 都是醫學(一)），所以輸出檔名用醫學(一)/(二) 的 1、2 編號。
+PDF 放在 raw/（不進 repo）；放在別的地方時用環境變數 NMLE_RAW_DIR 指定。
+改解析規則後跑 python -m pytest pipeline，確認沒有改壞別的題目。
 """
 import argparse
 import bisect
+import hashlib
 import itertools
 import json
+import os
 import re
 import sys
 import unicodedata
@@ -22,7 +26,7 @@ import pymupdf
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
-RAW_DIR = ROOT / "raw"
+RAW_DIR = Path(os.environ.get("NMLE_RAW_DIR") or ROOT / "raw")
 DATA_DIR = ROOT / "data"
 FILE_URL = "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t={t}&code={exam}&c={cls}&s={subject}&q=1"
 
@@ -51,6 +55,56 @@ def download(exam: str, subject: str) -> dict:
             path.write_bytes(r.content)
         paths[t] = path
     return paths
+
+
+PDF_KINDS = {"Q": "試題", "S": "標準答案", "M": "更正答案"}
+
+
+def check_pdfs(entry, paths):
+    """核對一份考卷的 PDF 和 exams.json 記的 SHA-256，回傳（問題說明, 新記下的類型）。
+
+    沒記過的檔案（新的考卷、後來才公布的更正答案）直接記進 entry。
+    """
+    recorded = entry.get("sha256", {})
+    current = {t: hashlib.sha256(path.read_bytes()).hexdigest() for t, path in paths.items()}
+    problems = []
+    for t, old in recorded.items():
+        if t not in current:
+            # download() 拿到的不是 PDF 就當成沒有這個檔案；少了更正答案，正解會悄悄變回更正前的
+            problems.append(f"{PDF_KINDS[t]} PDF 以前有，這次卻下載不到")
+        elif current[t] != old:
+            problems.append(f"{PDF_KINDS[t]} PDF 和 exams.json 記的不是同一份：{paths[t]}\n"
+                            f"    記錄的 SHA-256：{old}\n    現在的 SHA-256：{current[t]}")
+    new = [t for t in current if t not in recorded]
+    if new:
+        entry["sha256"] = {**recorded, **{t: current[t] for t in new}}
+    return problems, new
+
+
+def verify_pdfs(exams, paths):
+    """核對這次要解析的 PDF，回傳和記錄不同的考卷；新的雜湊寫回 exams.json。
+
+    raw/ 不進 repo，兩台電腦各自下載；考選部換了檔案時，不核對的話只會看到題庫莫名其妙變了。
+    exams 是 exams.json 的內容，paths 是 {(考試代碼, 科目代號): download() 的結果}。
+    """
+    changed, recorded = set(), False
+    for e in exams:
+        job = (e["exam"], e["subject"])
+        if job not in paths:
+            continue
+        problems, new = check_pdfs(e, paths[job])
+        if new:
+            recorded = True
+            print(f"{e['exam']} {e['paper']}：記下{'、'.join(PDF_KINDS[t] for t in new)} PDF 的雜湊")
+        for p in problems:
+            changed.add(job)
+            print(f"[PDF 不一致] {e['exam']} {e['paper']}：{p}")
+    if recorded:
+        EXAMS_FILE.write_text(json.dumps(exams, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n")
+    if changed:
+        print("上面這幾份這次不解析。考選部可能換了檔案，也可能是下載不完整：打開 PDF 確認沒問題後，"
+              "刪掉 exams.json 裡那份考卷 sha256 的那一項再跑一次，就會記下新的雜湊。\n")
+    return changed
 
 
 # ---------- 試題 ----------
@@ -278,6 +332,7 @@ def reading_order(lines):
 
 
 WORD = re.compile(r"[A-Za-z0-9]+")
+WORDS_FILE = Path(__file__).resolve().parent / "words.txt"  # 字彙裡查不到、要另外補的字
 _vocab = None
 
 
@@ -285,7 +340,8 @@ def vocab():
     """所有已下載考卷裡「沒有被斷行切到」的英文字（每行頭尾的字可能是半截，不算）。"""
     global _vocab
     if _vocab is None:
-        _vocab = set()
+        lines = WORDS_FILE.read_text(encoding="utf-8").split("\n")
+        _vocab = {w.strip() for w in lines if w.strip() and not w.startswith("#")}
         for path in RAW_DIR.glob("*/*_Q.pdf"):
             with pymupdf.open(path) as doc:
                 for _, text, _ in iter_lines(doc):
@@ -293,20 +349,23 @@ def vocab():
     return _vocab
 
 
-def join_text(parts):
+def join_text(parts, unsure=None):
     """把斷行接回來。
 
     中文直接相接。英文斷行有兩種：在字中間斷（「tota|l oxygen」）和在字與字之間斷
     （「of pituitary|gland」），PDF 上看不出差別，所以查字彙：接起來是一個字就直接接，
-    兩邊各自是字才補空白。
+    兩邊各自是字才補空白。都不是就直接接，並記進 unsure（可能是兩個字黏住了，要對原卷）。
     """
     text = ""
     for p in parts:
         p = p.rstrip("\n")
         if text and text[-1].isascii() and text[-1].isalnum() and p[:1].isascii() and p[:1].isalnum():
             a, b = WORD.findall(text)[-1].lower(), WORD.match(p).group(0).lower()
-            if a + b not in vocab() and a in vocab() and b in vocab():
-                text += " "
+            if a + b not in vocab():
+                if a in vocab() and b in vocab():
+                    text += " "
+                elif unsure is not None:
+                    unsure.append(f"{a}|{b}")
         text += p
     return fix_cjk(re.sub(r"[ \t\u3000]+", " ", text).strip())
 
@@ -357,8 +416,9 @@ def parse_questions(doc):
                 (cur["stem"] if field == "stem" else cur["options"][field]).append(text)
 
     for q in questions:
-        q["stem"] = join_text(q["stem"])
-        q["options"] = [join_text(q["options"].get(l, [])) for l in LETTERS]
+        q["unsure_joins"] = []
+        q["stem"] = join_text(q["stem"], q["unsure_joins"])
+        q["options"] = [join_text(q["options"].get(l, []), q["unsure_joins"]) for l in LETTERS]
     return questions
 
 
@@ -495,6 +555,7 @@ def apply_overrides(questions, key):
     """套用 pipeline/overrides/<key>.json 的人工修正。
 
     格式：{"62": {"stem": "...", "options": {"B": "..."}, "reason": "..."}}
+    看過原卷、決定不出的題目加 "withheld": true，之後就不列為需要處理。
     """
     path = Path(__file__).resolve().parent / "overrides" / f"{key}.json"
     if not path.exists():
@@ -508,6 +569,7 @@ def apply_overrides(questions, key):
         for letter, text in fix.get("options", {}).items():
             q["options"][LETTERS.index(letter)] = text
         q["override_reason"] = fix.get("reason")
+        q["withheld"] = fix.get("withheld", False)
 
 
 SUBJECTS = {
@@ -609,8 +671,7 @@ def read_header(doc):
     return session, paper_no, m.group(1) if m else None
 
 
-def build(exam: str, subject: str):
-    paths = download(exam, subject)
+def build(exam: str, subject: str, paths: dict):
     if "Q" not in paths or "S" not in paths:
         print(f"{exam} {subject} 找不到試題或答案 PDF：{sorted(paths)}")
         return False
@@ -666,7 +727,8 @@ def build(exam: str, subject: str):
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n")
 
-    invalid = [q for q in out["questions"] if not q["valid"]]
+    invalid = [q for q in questions if not q["valid"]]
+    unsure = [q for q in questions if q["unsure_joins"]]
     noted = [q for q in out["questions"] if q["answer_note"]]
     with_img = [q for q in out["questions"] if q["images"]]
     print(f"{key}  {year} 年第 {session} 次  {out['exam']['paper']}")
@@ -676,8 +738,11 @@ def build(exam: str, subject: str):
     for q in noted:
         print(f"  [更正] {q['answer_note']} → {q['answers']}")
     for q in invalid:
-        print(f"  [題目 {q['number']}] {'；'.join(q['issues'])}")
-    return not problems and not invalid
+        note = f"（已知，不出題：{q['override_reason']}）" if q.get("withheld") else ""
+        print(f"  [題目 {q['number']}] {'；'.join(q['issues'])}{note}")
+    for q in unsure:
+        print(f"  [題目 {q['number']}] 換行處接成沒見過的字，對原卷後寫進 pipeline/words.txt：{'、'.join(q['unsure_joins'])}")
+    return not problems and not unsure and all(q.get("withheld") for q in invalid)
 
 
 if __name__ == "__main__":
@@ -687,10 +752,10 @@ if __name__ == "__main__":
     ap.add_argument("--years", nargs=2, type=int, metavar=("FROM", "TO"), help="依 exams.json 批次處理的民國年範圍")
     args = ap.parse_args()
 
+    exams = json.loads(EXAMS_FILE.read_text(encoding="utf-8"))
     if args.years:
         lo, hi = args.years
-        jobs = [(e["exam"], e["subject"]) for e in json.loads(EXAMS_FILE.read_text(encoding="utf-8"))
-                if lo <= e["year"] <= hi]
+        jobs = [(e["exam"], e["subject"]) for e in exams if lo <= e["year"] <= hi]
     elif args.exam and args.subject:
         jobs = [(args.exam, args.subject)]
     else:
@@ -698,13 +763,17 @@ if __name__ == "__main__":
 
     # 先把所有 PDF 下載好再解析：英文斷行要不要補空白是查所有考卷的字彙（vocab），
     # 邊下載邊解析的話，前面幾份查到的字彙不完整，第一次在新電腦上跑會和之後的結果不同
-    for exam, subject in jobs:
-        download(exam, subject)
+    paths = {job: download(*job) for job in jobs}
+
+    changed = verify_pdfs(exams, paths)
 
     failed = []
     for exam, subject in jobs:
+        if (exam, subject) in changed:
+            failed.append(f"{exam} {subject}（PDF 不一致）")
+            continue
         try:
-            if not build(exam, subject):
+            if not build(exam, subject, paths[exam, subject]):
                 failed.append(f"{exam} {subject}")
         except Exception as e:  # 一份壞掉不要擋住其他份
             print(f"{exam} {subject} 發生錯誤：{e!r}")

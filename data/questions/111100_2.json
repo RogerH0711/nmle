@@ -142,7 +142,7 @@
       "stem": "有關無乳鏈球菌（Streptococcus agalactiae）的敘述，下列何者錯誤？",
       "options": [
         "屬於 B 群鏈球菌（Group B streptococci）",
-        "血清學鑑定的三個主要標誌為 Lancefield group B 抗原（antigen）、型特異性莢膜多醣體（type-specific capsularpolysaccharides）、表面蛋白質（surface proteins）",
+        "血清學鑑定的三個主要標誌為 Lancefield group B 抗原（antigen）、型特異性莢膜多醣體（type-specific capsular polysaccharides）、表面蛋白質（surface proteins）",
         "主要棲居在人體上呼吸道",
         "此菌可經由產婦生產時感染嬰兒"
       ],
@@ -1537,7 +1537,7 @@
       "number": 64,
       "subject": "pharmacology",
       "subject_status": "range",
-      "stem": "治療慢性心衰竭時，若病人沒有水腫或嚴重腎衰竭，下列何種藥物能有效減緩心室擴大（ventriculardilation）？",
+      "stem": "治療慢性心衰竭時，若病人沒有水腫或嚴重腎衰竭，下列何種藥物能有效減緩心室擴大（ventricular dilation）？",
       "options": [
         "angiotensin-converting enzyme inhibitors",
         "natriuretic peptide",
@@ -2406,7 +2406,7 @@
       "number": 100,
       "subject": "pathology",
       "subject_status": "range",
-      "stem": "眼睛的惡性黑色素瘤（Malignant melanoma）發生於下列何處時，通常會有較慢的發展進程（indolentcourse）？",
+      "stem": "眼睛的惡性黑色素瘤（Malignant melanoma）發生於下列何處時，通常會有較慢的發展進程（indolent course）？",
       "options": [
         "虹膜（iris）",
         "視網膜（retina）",

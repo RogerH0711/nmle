@@ -29,6 +29,25 @@ MODEL_NAME = "Qwen3.6-27B"
 EN_PAREN = re.compile(r"(?<=[一-鿿])\s*[（(]\s*([A-Za-z][A-Za-z0-9 ,.'\-]{2,70}?)\s*[)）]")
 
 
+# 生成時寫壞的名詞，整份看過再加。藥名只留英文（docs/design.md「專有名詞以英文為準」）
+FIXES = {
+    "奧昔メタ唑啉（oxymetazoline）": "oxymetazoline ",  # 111100_2 #65，混了日文假名
+    "苯並[ghi]䓛（Benzo[ghi]perylene, BghiP）": "Benzo[ghi]perylene（BghiP）",  # 105020_1 #90，䓛是 chrysene
+}
+
+
+def clean(text):
+    """拿掉不是詳解的部分：模型偶爾把英文的思考過程一起寫進答案（正式的詳解在 </think> 後面），或在最後加一行字數檢查。
+
+    要在 drop_repeated_english 之前做，不然思考過程出現過的英文名詞，正式的詳解裡就被當成重複拿掉了。
+    """
+    text = text.rsplit("</think>", 1)[-1]
+    text = "\n".join(line for line in text.split("\n") if not re.match(r"\s*[（(]?\s*count\b", line, re.I))
+    for wrong, right in FIXES.items():
+        text = text.replace(wrong, right)
+    return text.strip()
+
+
 def drop_repeated_english(text):
     """模型每次提到名詞都附英文，只留第一次出現的，其餘的括號拿掉。"""
     seen = set()
@@ -73,7 +92,7 @@ def export(exam_id, args):
             # 名詞檢查是逐處標記，同一個名詞出現幾次就有幾筆；網站只需要列一次
             wrong.setdefault(t["en"].lower(), {k: t[k] for k in ("en", "correct") if k in t})
         wrong = list(wrong.values())
-        item = {"text": drop_repeated_english(g["text"]), "level": level_of(checks.get(key), wrong)}
+        item = {"text": drop_repeated_english(clean(g["text"])), "level": level_of(checks.get(key), wrong)}
         if wrong:
             item["terms"] = wrong
         questions[key] = item

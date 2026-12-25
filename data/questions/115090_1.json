@@ -815,7 +815,7 @@
       "options": [
         "一開始右側開始膨大，之後左側前方發育快於後方，因而產生胃大彎（greater curvature）",
         "發育時會逆時針旋轉 180 度，使頭端移至右下側，而尾端移至左下側",
-        "原始背側胃繫膜（primordial dorsal mesogastrium）因胃旋轉被帶至左側，形成網膜囊（omentalbursa）",
+        "原始背側胃繫膜（primordial dorsal mesogastrium）因胃旋轉被帶至左側，形成網膜囊（omental bursa）",
         "胃部發育不正常很普遍，常見於女嬰，且多為幽門閉鎖（pyloric atresia）的症狀"
       ],
       "answers": [
@@ -1610,7 +1610,7 @@
       "stem": "關於甲狀腺素的合成，下列敘述何者最不適當？",
       "options": [
         "血液中的碘離子透過彭氏蛋白（pendrin）的主動運輸送入甲狀腺囊泡細胞（follicle cell）內",
-        "碘離子經過氧化氫酶（peroxidase）作用後，接在甲狀球蛋白（thyroglobulin）的酪胺酸殘基（tyrosineresidue），形成單碘酪胺酸（monoiodotyrosine）或雙碘酪胺酸（diiodotyrosine）",
+        "碘離子經過氧化氫酶（peroxidase）作用後，接在甲狀球蛋白（thyroglobulin）的酪胺酸殘基（tyrosine residue），形成單碘酪胺酸（monoiodotyrosine）或雙碘酪胺酸（diiodotyrosine）",
         "兩個雙碘酪胺酸（diiodotyrosine）結合會形成四碘甲狀腺素（thyroxine）",
         "甲狀腺素分泌需要溶小體（lysosome）的功能"
       ],
@@ -2279,7 +2279,7 @@
       "number": 95,
       "subject": "biochemistry",
       "subject_status": "range",
-      "stem": "細胞合成前列腺素（prostaglandins）時，組織或細胞主要以下列何種方式提供花生四烯酸（arachidonicacid）作為前列腺素合成的原料？",
+      "stem": "細胞合成前列腺素（prostaglandins）時，組織或細胞主要以下列何種方式提供花生四烯酸（arachidonic acid）作為前列腺素合成的原料？",
       "options": [
         "運用細胞長鏈脂肪合成代謝作用所製造出的花生四烯酸",
         "由周圍脂肪細胞提供儲存的花生四烯酸",

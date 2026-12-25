@@ -1818,7 +1818,7 @@
       "number": 76,
       "subject": "biochemistry",
       "subject_status": "range",
-      "stem": "將Michaelis-Menten equation轉型作成的雙倒數圖（double reciprocal plot），稱為Lineweaver-Burkplot，其方程式：1/V₀=K_m/(V_max[S])+1/V_max，由此雙倒數圖要如何求得K_m？",
+      "stem": "將Michaelis-Menten equation轉型作成的雙倒數圖（double reciprocal plot），稱為Lineweaver-Burk plot，其方程式：1/V₀=K_m/(V_max[S])+1/V_max，由此雙倒數圖要如何求得K_m？",
       "options": [
         "X軸的截距為其K_m",
         "X軸截距的倒數為其K_m",

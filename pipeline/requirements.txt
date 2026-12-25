@@ -1,4 +1,7 @@
 # 版本鎖住：PyMuPDF 換版本可能改變抽文字的結果（斷行、上下標、字框位置），題庫就會跟著變。
-# 11/20 用 PyMuPDF 1.28.2 重跑 110–115 年，和 repo 裡的題庫完全一致。要升級時重跑 --years 105 115 並比對差異。
+# 12/24 用 PyMuPDF 1.28.2 重跑 105–115 年，和 repo 裡的題庫完全一致。要升級時在有原始 PDF 的電腦跑 python -m pytest pipeline，
+# 會重新解析全部考卷和題庫比對。CI 沒有 PDF、測不出來，所以 .github/dependabot.yml 也跳過它。
 pymupdf==1.28.2
 requests==2.34.2
+# 測試用
+pytest==9.2.0

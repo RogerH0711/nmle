@@ -1899,7 +1899,7 @@
       "subject_status": "range",
       "stem": "關於過敏性疾病的敘述，下列何者最適當？",
       "options": [
-        "鼻瘜肉（nasal polyp）一般被認為與IgE媒介所引發的外因性過敏性鼻炎或鼻竇炎（atopic allergic rhinitis orsinusitis）有關",
+        "鼻瘜肉（nasal polyp）一般被認為與IgE媒介所引發的外因性過敏性鼻炎或鼻竇炎（atopic allergic rhinitis or sinusitis）有關",
         "運動引發的過敏一般被認為主要是與T_H2細胞的過度反應有關",
         "發炎性腸道疾病（inflammatory bowel disease）一般被認為主要與T_H2細胞的過度反應有關",
         "全身過敏性反應（systemic anaphylaxis）的臨床症狀一般被認為與被活化的肥大細胞（mast cells）釋放一些引起血管活化調節物質有關"
@@ -2281,7 +2281,7 @@
       "number": 95,
       "subject": "pathology",
       "subject_status": "range",
-      "stem": "下列有關人類乳突狀病毒（human papillomavirus）與子宮頸癌或鱗狀前驅病灶（squamous cervical precursorlesions）的敘述，何者最不適當？",
+      "stem": "下列有關人類乳突狀病毒（human papillomavirus）與子宮頸癌或鱗狀前驅病灶（squamous cervical precursor lesions）的敘述，何者最不適當？",
       "options": [
         "大部分的鱗狀上皮內病灶（squamous intraepithelial lesion）不論是低度（low-grade）或高度（high-grade）都與人類乳突狀病毒的感染有關",
         "大部分的低度鱗狀上皮內病灶與低危險性人類乳突狀病毒（low-risk human papillomavirus）的感染有關",

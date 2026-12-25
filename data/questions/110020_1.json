@@ -959,7 +959,7 @@
         "角膜上皮（corneal epithelium）由約5層非角質化複層扁平上皮細胞所組成，厚約 50μm",
         "Bowman氏膜（Bowman's membrane）呈現過碘酸–雪夫氏（periodic acid-Schiff, PAS）反應，厚約 50μm",
         "Descemet氏膜（Descemet's membrane）是一均質、微纖維的板層，厚約 40μm",
-        "角膜基質（corneal stroma）由約30層薄板（thin lamellae）組成，每層含交錯的網狀微纖維束（reticularfibrils）"
+        "角膜基質（corneal stroma）由約30層薄板（thin lamellae）組成，每層含交錯的網狀微纖維束（reticular fibrils）"
       ],
       "answers": [
         "A"
@@ -1578,7 +1578,7 @@
       "number": 66,
       "subject": "physiology",
       "subject_status": "range",
-      "stem": "以低濃度的對胺基馬尿酸（para-aminohippuric acid; PAH）測定腎血流量（renal blood flow），發現PAH的清除率（clearance）為630 mL/min，受測者血比容（hematocrit）為50%。若設定PAH的萃取比率（extractionratio）為90%，則腎血流量最接近多少mL/min？",
+      "stem": "以低濃度的對胺基馬尿酸（para-aminohippuric acid; PAH）測定腎血流量（renal blood flow），發現PAH的清除率（clearance）為630 mL/min，受測者血比容（hematocrit）為50%。若設定PAH的萃取比率（extraction ratio）為90%，則腎血流量最接近多少mL/min？",
       "options": [
         "1134",
         "1400",

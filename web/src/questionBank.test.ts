@@ -180,6 +180,11 @@ test('data/explanations/ 的題號都對得到可出題的題目，詳解寫的�
       const head = /^\*\*答案：([^*\n]+)\*\*/.exec(e.text)
       assert.ok(head, `${q.id} 詳解沒有答案那行`)
       assert.deepEqual([...new Set(head[1].match(/[A-D]/g))].sort(), q.answers, `${q.id} 詳解的答案和正解不同`)
+      // 模型把思考過程一起寫進來的話，會有第二份答案、整行英文或 </think>（12/25 有 6 篇這樣上線過）
+      assert.equal(e.text.split('**答案').length, 2, `${q.id} 詳解裡有兩份答案`)
+      const leftover = e.text.split('\n').find((l) => /<\/?think|count check/i.test(l) || (l.length > 40 && !/\p{Script=Han}/u.test(l)))
+      assert.equal(leftover, undefined, `${q.id} 詳解裡有生成過程的殘留`)
+      assert.doesNotMatch(e.text, /[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}\p{Script=Cyrillic}\ufffd]/u, `${q.id} 詳解裡有別的文字系統的字`)
     }
   }
 })

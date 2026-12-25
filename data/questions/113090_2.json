@@ -1748,7 +1748,7 @@
       "number": 73,
       "subject": "pharmacology",
       "subject_status": "range",
-      "stem": "請排序下列抗憂鬱藥物（antidepressants）的分類，依序為selective serotonin reuptake inhibitor、serotonin-norepinephrine reuptake inhibitor、tricyclic antidepressant及unicyclicantidepressant：",
+      "stem": "請排序下列抗憂鬱藥物（antidepressants）的分類，依序為selective serotonin reuptake inhibitor、serotonin-norepinephrine reuptake inhibitor、tricyclic antidepressant及unicyclic antidepressant：",
       "options": [
         "citalopram、duloxetine、imipramine、bupropion",
         "duloxetine、citalopram、bupropion、imipramine",

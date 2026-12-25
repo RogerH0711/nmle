@@ -4308,7 +4308,7 @@ ul.login-note {
 }
 
 /* 搬網域的公告（MoveNotice.tsx） */
-.move-notice {
+.site-notice {
   margin-bottom: 12px;
   padding: 12px;
   background: var(--card);
@@ -4317,23 +4317,25 @@ ul.login-note {
   border-radius: var(--r-m);
 }
 
-.move-notice p {
+.site-notice p {
   margin: 4px 0 10px;
   font-size: 0.9rem;
   color: var(--muted);
 }
 
-.move-notice p[role='status'] {
+.site-notice p[role='status'] {
+  order: 1; /* 排在按鈕後面，不會把「知道了」擠到下一行 */
+  flex-basis: 100%;
   margin: 10px 0 0;
 }
 
-.move-actions {
+.site-notice-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
 }
 
-.move-link {
+.button-link {
   display: inline-flex;
   align-items: center;
   min-height: 36px;

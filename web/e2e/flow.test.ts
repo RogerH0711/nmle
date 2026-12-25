@@ -4,6 +4,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import type { BrowserContext, Page } from 'playwright'
+import { encodeAnswers } from '../src/answerStorage.ts'
 import { browser, newContext, open, problems, replaced, SITE, WEBKIT } from './helpers.ts'
 
 const PHONE = { viewport: { width: 390, height: 664 }, hasTouch: true, isMobile: true }
@@ -179,6 +180,69 @@ test('來過的人：首頁由 service worker 打開，其他網址直接連網�
   await page.goto(`${SITE}404.html`)
   await page.getByRole('link', { name: /首頁|開始刷題/ }).first().waitFor()
   await ctx.close()
+})
+
+const IPHONE = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko)'
+
+test('在 LINE 裡點連結打開：建議換到平常的瀏覽器，連到同一個畫面；登入時不給 Google', async () => {
+  const ctx = await firstVisit({ ...PHONE, userAgent: `${IPHONE} Mobile/15E148 Safari Line/14.20.0` })
+  await ctx.addInitScript(() => {
+    navigator.clipboard.writeText = (text) => Promise.resolve(void ((window as unknown as { copied: string }).copied = text))
+  })
+  const page = await open(ctx, '#/bank/115090_1/56') // 別人分享的一題
+  const notice = page.getByRole('region', { name: '換到平常的瀏覽器' })
+  await notice.getByText('現在是 LINE 內建的瀏覽器').waitFor()
+  assert.equal(await notice.getByRole('link', { name: '用瀏覽器打開' }).getAttribute('href'), `${SITE}?openExternalBrowser=1#/bank/115090_1/56`)
+  await notice.getByRole('button', { name: '複製網址' }).click()
+  await notice.getByText('已複製').waitFor()
+  assert.equal(await page.evaluate(() => (window as unknown as { copied: string }).copied), `${SITE}#/bank/115090_1/56`)
+
+  await page.getByRole('button', { name: '登入', exact: true }).click()
+  const login = page.getByRole('dialog', { name: '登入' })
+  await login.getByText('這裡不能用 Google 登入').waitFor()
+  assert.equal(await login.getByRole('button', { name: '用 Google 登入' }).count(), 0)
+  assert.equal(await login.getByLabel('帳號名稱').count(), 1)
+  await page.keyboard.press('Escape')
+
+  await notice.getByRole('button', { name: '知道了' }).click()
+  await page.reload()
+  await page.locator('.bank-item').first().waitFor()
+  assert.equal(await notice.count(), 0, '按過「知道了」就不再提醒')
+
+  await page.evaluate(() => localStorage.removeItem('nmle.notice.app.v1'))
+  await page.goto(`${SITE}?openExternalBrowser=1#/bank/115090_1/56`) // 點了連結卻還在 LINE 裡
+  await notice.getByRole('button', { name: '複製網址' }).waitFor()
+  assert.equal(await notice.getByRole('link', { name: '用瀏覽器打開' }).count(), 0)
+  await ctx.close()
+})
+
+test('Safari 沒登入寫了 20 題：換題時才提醒紀錄可能不見，可以直接登入', async () => {
+  const ctx = await newContext()
+  const safari = await browser.newContext({ ...PHONE, userAgent: `${IPHONE} Version/18.2 Mobile/15E148 Safari/604.1`, storageState: await ctx.storageState() })
+  await ctx.close()
+  await safari.route(/supabase\.co|challenges\.cloudflare\.com/, (r) => r.abort())
+  const answers = encodeAnswers(
+    Array.from({ length: 19 }, (_, i) => ({
+      id: `aaaaaaaa-0000-4000-8000-${String(i).padStart(12, '0')}`, question_id: `105020_1_${String(i + 1).padStart(3, '0')}`,
+      picked: 'A' as const, correct: true, answered_at: new Date(Date.now() - i * 60_000).toISOString(), synced: false,
+    })),
+  )
+  await safari.addInitScript((data) => {
+    sessionStorage.setItem('nmle.title.seen.v1', '1')
+    localStorage.setItem('nmle.guide.seen.v1', '1')
+    localStorage.setItem('nmle.characterMode', '0')
+    if (!localStorage.getItem('nmle.answers.v2.anon')) localStorage.setItem('nmle.answers.v2.anon', data)
+  }, answers)
+  const page = await open(safari)
+  const notice = page.getByRole('region', { name: '紀錄可能會不見' })
+  await question(page).click() // 第 20 題
+  await page.locator('.feedback').waitFor()
+  assert.equal(await notice.count(), 0, '看詳解時不能突然把畫面往下推')
+  await page.getByRole('button', { name: '下一題 →' }).click()
+  await notice.getByText('你寫的 20 題').waitFor()
+  await notice.getByRole('button', { name: '登入', exact: true }).click()
+  await page.getByRole('dialog', { name: '登入' }).getByRole('button', { name: '用 Google 登入' }).waitFor()
+  await safari.close()
 })
 
 // 以前新的 service worker 要等網站的分頁全部關掉才接手，一直開著分頁的人重新整理也還是舊版

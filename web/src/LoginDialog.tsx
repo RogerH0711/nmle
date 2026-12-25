@@ -6,6 +6,7 @@ import {
 import { loadSupabase, signInWithGoogle, signInWithUsername, signUpWithUsername } from './supabase'
 import { useDialog } from './dialog'
 import { reloadToLatest } from './reload'
+import { IN_APP, OpenInBrowser } from './BrowserNotice'
 
 type Mode = 'signin' | 'signup'
 
@@ -125,14 +126,26 @@ export function LoginDialog({ onClose }: { onClose: () => void }) {
           </p>
         )}
 
-        <button className="primary small login-google" disabled={busy} onClick={() => void google()}>
-          用 Google 登入
-        </button>
-        <p className="login-note">
-          網站只會收到你的 Email、Google 名稱和大頭貼網址，用來認出你的帳號，不會顯示給其他人。看不到你的信件，也拿不到 Google 密碼。
-        </p>
+        {IN_APP ? (
+          <div className="site-notice">
+            <strong>這裡不能用 Google 登入</strong>
+            <p>Google 不開放在 App 內建的瀏覽器登入。換到平常用的瀏覽器就可以，或用下面的帳號密碼。</p>
+            <div className="site-notice-actions">
+              <OpenInBrowser />
+            </div>
+          </div>
+        ) : (
+          <>
+            <button className="primary small login-google" disabled={busy} onClick={() => void google()}>
+              用 Google 登入
+            </button>
+            <p className="login-note">
+              網站只會收到你的 Email、Google 名稱和大頭貼網址，用來認出你的帳號，不會顯示給其他人。看不到你的信件，也拿不到 Google 密碼。
+            </p>
+          </>
+        )}
 
-        <h3 className="login-divider">不想用 Google？用帳號密碼（不用 Email）</h3>
+        <h3 className="login-divider">{IN_APP ? '用帳號密碼（不用 Email）' : '不想用 Google？用帳號密碼（不用 Email）'}</h3>
         <div className="tabs" role="tablist">
           <button role="tab" aria-selected={mode === 'signin'} className={mode === 'signin' ? 'tab active' : 'tab'} onClick={() => switchMode('signin')}>
             登入

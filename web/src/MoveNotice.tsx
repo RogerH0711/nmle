@@ -40,7 +40,7 @@ export function MoveNotice({ signedIn, onLogin }: { signedIn: boolean; onLogin?:
   }
 
   return (
-    <section className="move-notice" aria-label="網站搬家公告">
+    <section className="site-notice" aria-label="網站搬家公告">
       <strong>{phase === 'after' ? `網站已經搬到 ${site}` : `${moveDate(MOVE.date)}網站會搬到 ${site}`}</strong>
       <p>
         {phase === 'after' && '你看到的是這台裝置存下來的舊版，不會再更新。'}
@@ -48,9 +48,9 @@ export function MoveNotice({ signedIn, onLogin }: { signedIn: boolean; onLogin?:
           ? '在新網址登入同一個帳號，作答、模擬考、禮物、收藏和筆記都會回來；看過的劇情、服裝和設定要用備份檔搬。'
           : `沒登入的紀錄只存在這裡，不會自動搬過去。${phase === 'before' ? '請先登入，或下載備份檔，搬家後到新網址匯入。' : '請下載備份檔，到新網址匯入。'}`}
       </p>
-      <div className="move-actions">
+      <div className="site-notice-actions">
         {phase === 'after' && (
-          <a className="move-link" href={MOVE.url}>
+          <a className="button-link" href={MOVE.url}>
             前往 {site}
           </a>
         )}

@@ -22,7 +22,7 @@ export interface Backup {
   data: Record<string, string> // localStorage 的鍵 → 原本存的字串
 }
 
-const EXCLUDED = ['nmle.device.v1', 'nmle.device.report.v1', 'nmle.usage.v1', 'nmle.errors.v1', 'nmle.move.seen.v1']
+const EXCLUDED = ['nmle.device.v1', 'nmle.device.report.v1', 'nmle.usage.v1', 'nmle.errors.v1', 'nmle.move.seen.v1', 'nmle.notice.app.v1', 'nmle.notice.safari.v1']
 const EXCLUDED_PREFIX = ['nmle.answers.cursor.']
 
 export function exportable(key: string) {

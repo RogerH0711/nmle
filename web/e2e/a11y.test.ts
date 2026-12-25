@@ -15,6 +15,8 @@ const OPTIONS: RunOptions = {
   rules: { 'target-size': { enabled: true } }, // 點擊範圍至少 24×24（WCAG 2.2），axe 預設沒開
 }
 
+const LINE = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Safari Line/14.20.0'
+
 // 手機和電腦的版面、淺色和深色的配色。電腦淺色沒有另外測：版面同電腦深色、配色同手機淺色
 const VARIANTS = {
   手機淺色: { viewport: { width: 390, height: 700 }, hasTouch: true, isMobile: true, colorScheme: 'light' },
@@ -25,9 +27,10 @@ const VARIANTS = {
 for (const [variant, options] of Object.entries(VARIANTS)) {
   const found: string[] = []
 
-  const context = async ({ characterMode = true, skipIntro = true, serviceWorkers = true } = {}): Promise<BrowserContext> => {
+  const context = async ({ characterMode = true, skipIntro = true, serviceWorkers = true, userAgent = undefined as string | undefined } = {}): Promise<BrowserContext> => {
     const ctx = await browser.newContext({
       ...options,
+      userAgent,
       reducedMotion: 'reduce', // 動畫播到一半的顏色不算
       serviceWorkers: serviceWorkers ? 'allow' : 'block', // 要攔截資料檔的測試關掉（helpers.ts）
     })
@@ -150,6 +153,16 @@ for (const [variant, options] of Object.entries(VARIANTS)) {
         await confirm.getByRole('button', { name: '交卷' }).click()
         await page.locator('.mock-result').waitFor()
         await check(page, '模擬考成績')
+        await ctx.close()
+      })(),
+      (async () => {
+        const ctx = await context({ characterMode: false, userAgent: LINE })
+        const page = await open(ctx)
+        await page.getByText('現在是 LINE 內建的瀏覽器').waitFor()
+        await check(page, '內建瀏覽器的提醒')
+        await page.getByRole('button', { name: '登入', exact: true }).click()
+        await page.getByText('這裡不能用 Google 登入').waitFor()
+        await check(page, '在內建瀏覽器登入')
         await ctx.close()
       })(),
       (async () => {

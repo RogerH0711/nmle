@@ -904,7 +904,7 @@ Roger 想要的劇情畫面接近一般 galgame。參考的是三款遊戲的截
 - 去背模型 `bria-rmbg`（rembg 下載的是 RMBG-2.0，CC BY-NC 4.0）：在 README 和網站標示出處，網站維持不收費；要商業化再換模型或買授權（10/20）。
 - commit 作者 email 是學校信箱：維持不改，也不改寫歷史（10/21）。
 - 搬到 `nmle.me` 時不做跨網域交接頁：搬家前在舊網站公告「請先登入保存紀錄」，沒登入的人用備份檔。有登入的人只會掉穿哪套服裝、看過的劇情、訊息、稱呼、設定（11/05）。網域要長期續約，過期會被別人註冊走。
-- README 截圖（`docs/screenshots/`，10/22）：本機網站塞示範作答紀錄、攔下所有 Supabase 請求，排行榜是虛構暱稱；介面大改時重拍。
+- README 截圖（`docs/screenshots/`）：介面大改時跑 `npm run screenshots --prefix web` 重拍（12/25 改成腳本 `web/scripts/screenshots.ts`，約 15 秒）。作答紀錄、排行榜暱稱都是編的，Supabase 用 e2e 那個假的，不會碰到線上資料庫；亂數固定，同一版題庫每次抽到同一題。
 - GitHub 帳號：放在 RogerH0711（公開 repo），作為作品集的一部分。
 - 是否公開：先給朋友用，確認有成效後公開（見「公開與作品集」）。
 - AI 生圖模型：Animagine XL 4.0 Opt（CreativeML Open RAIL++-M 授權）。公開前再讀一次授權條款的使用限制。

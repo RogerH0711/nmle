@@ -24,22 +24,36 @@
   </tr>
   <tr>
     <td valign="top">
+      <img src="docs/screenshots/mock.webp" alt="模擬考成績">
+      <p><b>模擬考</b>：一份考卷 100 題、限時 2 小時，和正式考試一樣。交卷後看各科得分，以及花最久的是哪幾題。</p>
+    </td>
+    <td valign="top">
+      <img src="docs/screenshots/topics.webp" alt="常考排行">
+      <p><b>常考排行</b>：105–115 年各科的次主題平均每次考幾題，點一列就看得到那些題目，可以直接刷。</p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
       <img src="docs/screenshots/shop.webp" alt="服裝商店">
       <p><b>商店</b>：答對新題目、按時複習錯題就能賺書籤，買禮物或服裝送學姊。換上的服裝在地圖和刷題時都看得到。</p>
     </td>
     <td valign="top">
       <img src="docs/screenshots/leaderboard.webp" alt="排行榜">
-      <p><b>排行榜</b>：本週正確率、連續作答天數、模擬考成績，只顯示暱稱。（截圖的暱稱是示範資料）</p>
+      <p><b>排行榜</b>：本週正確率、連續作答天數、模擬考成績，只顯示暱稱。</p>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="docs/screenshots/mobile_map.webp" width="260" alt="手機版校園地圖與學姊傳來的訊息">
+  <img src="docs/screenshots/mobile_guide.webp" width="240" alt="手機版的漫畫說明，由夏以晴開場">
   &nbsp;
-  <img src="docs/screenshots/mobile_quiz.webp" width="260" alt="手機版刷題">
+  <img src="docs/screenshots/mobile_map.webp" width="240" alt="手機版校園地圖與學姊傳來的訊息">
+  &nbsp;
+  <img src="docs/screenshots/mobile_quiz.webp" width="240" alt="手機版刷題">
 </p>
-<p align="center">手機也能用。學姊會傳訊息：錯題到期、連續作答幾天、有新劇情。</p>
+<p align="center">手機也能用。第一次打開時，學姊們用漫畫說明怎麼玩；之後會傳訊息：錯題到期、連續作答幾天、有新劇情。</p>
+
+截圖裡的作答紀錄和暱稱都是示範資料，用 `npm run screenshots --prefix web` 重拍。
 
 ## 功能
 
@@ -63,8 +77,8 @@ flowchart TD
     P -->|題庫 JSON、圖片| R[(GitHub repo)]
     P -->|正解 seed| DB
     G[詳解 pipeline<br>Colab A100 + vLLM<br>Qwen3.6-27B] -->|分級後的詳解 JSON| R
-    R -->|push 觸發| CI[GitHub Actions<br>資料庫測試、前端測試、build]
-    CI -->|全部通過才部署| GP[GitHub Pages<br>React SPA + 靜態題庫]
+    R -->|push 觸發| CI[GitHub Actions<br>前端、資料庫、解析測試<br>build 後用瀏覽器測主要流程]
+    CI -->|測試通過才部署| GP[GitHub Pages<br>React SPA + 靜態題庫]
     GP --> B[瀏覽器<br>localStorage 先存]
     B <-->|登入、同步、排行榜| DB[(Supabase<br>PostgreSQL + RLS)]
 ```
@@ -82,6 +96,9 @@ flowchart TD
 
 **資料庫測試跑真的 migration**
 用 PGlite（編譯成 WebAssembly 的 Postgres）模擬 Supabase 的 auth schema 與角色，依序套用所有 migration 和正解 seed，再以不同身分測試讀寫權限、判分、排行榜、刪除帳號。CI 沒過就不部署。
+
+**部署前用真的瀏覽器測**
+CI 對 build 出來的網站跑 Playwright：內容安全政策（CSP）有沒有擋到該載入的東西、離線能不能用、返回鍵、多分頁、登入與同步（用模擬的 Supabase）、網路很慢或斷線，以及 axe 無障礙掃描。這些在開發伺服器上測不出來，因為它沒有 CSP 也沒有 service worker。Chromium 沒過就不部署，另外再用 Safari 的引擎（WebKit）跑一次。
 
 **題庫 pipeline**
 從考選部 PDF 解析題幹、選項、圖片與答案（含更正答案、送分、一題多解）。每份考卷自動檢查題數、選項與答案，有問題的題目先不出題。人工修正寫成 override 並註明原因，不直接改產出的 JSON。
@@ -118,6 +135,7 @@ npm ci && npm ci --prefix web       # 安裝
 npm --prefix web run dev            # 本機網站 http://localhost:5173
 npm test                            # 資料庫測試 + 前端測試
 npm run build --prefix web          # 型別檢查 + build
+npm run e2e --prefix web            # build 之後：真的瀏覽器測主要流程（本機沒裝 Chromium 就加 E2E_CHANNEL=msedge）
 ```
 
 解析考卷（需要 Python 與 `pipeline/requirements.txt`）：

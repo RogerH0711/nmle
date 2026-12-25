@@ -35,6 +35,21 @@ VOICES = {
                       '聲音年輕、清冷乾淨，中音偏低，冷靜溫和，語速從容，咬字清楚。',
             'text': '你來了。今天先看上肢，骨頭、肌肉、神經寫在一起，比較好記。錯的地方我都有幫你畫起來。謝謝你每天都來，明天我也在這裡。',
         },
+        # 12/24 Roger：「台灣口音雖然捲舌音不多，但不至於到完全不捲舌」。G、H 寫了 light and soft pronunciation，量出來捲舌、平舌幾乎一樣
+        #（voice_phone.py sibilant）。I、J 改寫成輕捲舌但分得出來，念捲舌、平舌字多的句子；R 是原本的聲音重念、挑分得比較清楚的
+        'I': {
+            'breeze': 'A 24-year-old Taiwanese woman, a graduate student, '
+                      'speaking the modern Taiwanese Mandarin of educated young people in Taipei: natural and relaxed, clear consonants, zh, ch and sh pronounced with a light but audible curl of the tongue and kept distinct from z, c and s; no erhua, no Beijing accent, no rural accent. '
+                      'Cool, calm and composed, a clear youthful medium-low voice, quiet and gentle, unhurried.',
+            'text': '這張圖是上肢的神經，從這裡開始看。手指會痠、會麻，就先查是哪一條。次序記住了，做題的時候才不會錯。',
+        },
+        'J': {
+            'breeze': '一位24歲的台灣女生，研究生，'
+                      '說話是現在台北年輕人的台灣口音，自然不做作，咬字清楚，ㄓㄔㄕ輕輕捲舌、和ㄗㄘㄙ分得出來，沒有兒化音，不是北京腔，也沒有鄉音。'
+                      '聲音年輕、清冷乾淨，中音偏低，冷靜溫和，語速從容。',
+            'text': '這張圖是上肢的神經，從這裡開始看。手指會痠、會麻，就先查是哪一條。次序記住了，做題的時候才不會錯。',
+        },
+        'R': {'text': '這張圖是上肢的神經，從這裡開始看。手指會痠、會麻，就先查是哪一條。次序記住了，做題的時候才不會錯。'},
     },
     'yiqing': {
         'person': '24歲的醫學系女學生，田徑隊，開朗有活力。',
@@ -73,6 +88,21 @@ VOICES = {
                       '聲音明亮、爽朗，中音，笑著跟朋友說話，咬字清楚。',
             'text': '答對了！你看，你明明就會嘛。今天的狀態很好，我們再多寫一回合。謝謝你等我練完跑，明天也要一起讀書喔！',
         },
+        # 12/24 Roger：「台灣口音雖然捲舌音不多，但不至於到完全不捲舌」。G、H 寫了 light and soft pronunciation，量出來捲舌、平舌幾乎一樣
+        #（voice_phone.py sibilant）。I、J 改寫成輕捲舌但分得出來，念捲舌、平舌字多的句子；R 是原本的聲音重念、挑分得比較清楚的
+        'I': {
+            'breeze': 'A 23-year-old Taiwanese woman, a university student on the track team, '
+                      'speaking the modern Taiwanese Mandarin of educated young people in Taipei: natural and relaxed, clear consonants, zh, ch and sh pronounced with a light but audible curl of the tongue and kept distinct from z, c and s; no erhua, no Beijing accent, no rural accent. '
+                      'Bright, friendly and energetic, a clear medium-pitched voice, smiling as she talks to a friend.',
+            'text': '這次真的很順耶！剛剛那十題，你只錯了三題。走，先去操場走走，順便吃早餐。等一下再從這裡開始，我們一起衝！',
+        },
+        'J': {
+            'breeze': '一位23歲的台灣女生，大學田徑隊，'
+                      '說話是現在台北年輕人的台灣口音，自然不做作，咬字清楚，ㄓㄔㄕ輕輕捲舌、和ㄗㄘㄙ分得出來，沒有兒化音，不是北京腔，也沒有鄉音。'
+                      '聲音明亮、爽朗，中音，笑著跟朋友說話。',
+            'text': '這次真的很順耶！剛剛那十題，你只錯了三題。走，先去操場走走，順便吃早餐。等一下再從這裡開始，我們一起衝！',
+        },
+        'R': {'text': '這次真的很順耶！剛剛那十題，你只錯了三題。走，先去操場走走，順便吃早餐。等一下再從這裡開始，我們一起衝！'},
     },
     'ying': {
         'person': '25歲的女研究助理，輕聲細語、溫柔，但愛得有點太重。',
@@ -96,6 +126,21 @@ VOICES = {
                       '聲音甜美溫柔、很平靜，中音偏高，用正常音量說話，不要氣音，咬字清楚。',
             'text': '答對了呢，我就知道你最聰明了。錯了也沒關係喔，錯的題目我都幫你記下來了。謝謝你今天也來陪我，明天也要來喔。',
         },
+        # 12/24 Roger：「台灣口音雖然捲舌音不多，但不至於到完全不捲舌」。G、H 寫了 light and soft pronunciation，量出來捲舌、平舌幾乎一樣
+        #（voice_phone.py sibilant）。I、J 改寫成輕捲舌但分得出來，念捲舌、平舌字多的句子；R 是原本的聲音重念、挑分得比較清楚的
+        'I': {
+            'breeze': 'A 25-year-old Taiwanese woman, a research assistant, '
+                      'speaking the modern Taiwanese Mandarin of educated young people in Taipei: natural and relaxed, clear consonants, zh, ch and sh pronounced with a light but audible curl of the tongue and kept distinct from z, c and s; no erhua, no Beijing accent, no rural accent. '
+                      'Sweet, gentle and very calm, a clear youthful medium-high voice at normal volume, not whispering.',
+            'text': '這是我自己整理的，從第一章到最後一章都在這裡。有三題你上次寫錯，我用紫色的筆圈起來了。慢慢做就好，我會在這裡等你。',
+        },
+        'J': {
+            'breeze': '一位25歲的台灣女生，研究助理，'
+                      '說話是現在台北年輕人的台灣口音，自然不做作，咬字清楚，ㄓㄔㄕ輕輕捲舌、和ㄗㄘㄙ分得出來，沒有兒化音，不是北京腔，也沒有鄉音。'
+                      '聲音甜美溫柔、很平靜，中音偏高，用正常音量說話，不要氣音。',
+            'text': '這是我自己整理的，從第一章到最後一章都在這裡。有三題你上次寫錯，我用紫色的筆圈起來了。慢慢做就好，我會在這裡等你。',
+        },
+        'R': {'text': '這是我自己整理的，從第一章到最後一章都在這裡。有三題你上次寫錯，我用紫色的筆圈起來了。慢慢做就好，我會在這裡等你。'},
     },
     'zhixun': {
         'person': '27歲的女臨床藥師，溫柔包容、成熟的大姊姊，喜歡逗學弟。',

@@ -37,11 +37,12 @@
 
 ## 做到一半（12/25）
 
-- **配音（`art/voice_*.py`，還沒 commit）**：四位改成整句一次念完、重挑了聲音（捲舌輕但要有）。全部錄完、檢查完了，等 Roger 聽過說可以，可以的那位先放上網站。選擇存在 `art/voice_picks.json`。
+- **配音**：四位改成整句一次念完、重挑了聲音（捲舌輕但要有）。全部錄完、檢查完了，等 Roger 聽過說可以，可以的那位先放上網站。選擇存在 `art/voice_picks.json`。
+  12/25 晚上 Roger 聽夏以晴到「答錯」為止（「連對十題」以後還沒聽），標了 8 句：停頓和句尾有雜音、「曲線」要念三聲、「沒事沒事」太趕。都改好了，五位的雜音也都清過一次，聲調不對的 17 句重念過。
 
   | 角色 | 設定 | Roger 要聽的頁面 |
   | --- | --- | --- |
-  | 夏以晴 | `line-I_s9b-curl`（選了 B，只有「曲線」的「曲」要換） | `full-yiqing.html`（10 分鐘），最上面先選「曲線」 |
+  | 夏以晴 | `line-I_s9b-curl`（選了 B） | `full-yiqing.html`（10 分鐘），最上面是他標的 8 句，「沒事沒事」要選一個；再按「從「連對十題」接著播」 |
   | 沈靜澄 | `line-R_s1c` | `full-jingcheng.html`（9 分鐘） |
   | 葉縈 | `line-I_s16-fast` | `full-ying.html`（13 分鐘），最上面是後來補錄的吃醋台詞 |
   | 溫芷薰 | `line-A_s3` | `full-zhixun.html`（11 分鐘） |
@@ -56,7 +57,7 @@
 
 **Claude**
 
-1. **配音**：狀態見上面「做到一半」。全部定案後，把做法寫進 `docs/design.md`（草稿在 `art/bakeoff/scratch-1225/design-voice-draft.md`）、更新 `art/README.md`，commit `art/`。
+1. **配音**：狀態見上面「做到一半」。工具和做法已經寫進 `art/README.md`、`docs/design.md`。
 2. **台詞與劇情**：11/06 五位都照「台詞寫法」改寫完，等 Roger 和同學看過再決定要不要調整。
 3. **全面檢查剩下的項目**（`reports/improvement-review.md`，狀態在開頭的表）：
    - 可以直接做：`useRun` 等 hook（9）。

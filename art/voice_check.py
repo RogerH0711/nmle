@@ -65,24 +65,31 @@ def gaps(wav, sr, floor_db=-35, min_secs=0.12):
 def load_asr():
     import torch
     from transformers import pipeline
+    # device_map：權重直接放到顯示卡。用 device= 會先在主記憶體轉成 float16 再搬，多占 2.9 GB
     return pipeline('automatic-speech-recognition', model='MediaTek-Research/Breeze-ASR-25',
-                    torch_dtype=torch.float16, device='cuda:0')
+                    torch_dtype=torch.float16, device_map='cuda:0')
 
 
-def check(asr, items):
-    """items：[(音檔路徑, 原文)]，回傳每個音檔的 (路徑, 秒數, 最長停頓, CER, 辨識結果)"""
+def check(asr, items, batch=8):
+    """items：[(音檔路徑, 原文)]，回傳每個音檔的 (路徑, 秒數, 最長停頓, CER, 辨識結果)。
+    一次辨識 batch 個，每多一個約多用 0.25 GB 顯示記憶體。12/24 以前是一個一個來、beam 5（pipeline 的預設），每個約 3 秒；
+    改成 beam 1 一次 8 個是 0.35 秒，32 個裡 26 個結果一樣，其他大多差一兩個字（beam 5 有一個漏掉整個後半句）"""
     import soxr
-    rows = []
+    rows, audio = [], []
     for path, ref in items:
         wav, sr = sf.read(path, dtype='float32')
         if wav.ndim > 1:
             wav = wav.mean(axis=1)
         # Whisper 要 16 kHz；自己先轉，pipeline 才能正確判斷有沒有超過 30 秒
-        audio = soxr.resample(wav, sr, 16000)
-        hyp = asr(audio, generate_kwargs={'language': 'zh', 'task': 'transcribe'},
-                  return_timestamps=len(audio) > 30 * 16000)['text']
-        rows.append((path, len(wav) / sr, longest_pause(wav, sr), cer(ref, hyp), hyp))
-    return rows
+        audio.append(soxr.resample(wav, sr, 16000))
+        rows.append((path, len(wav) / sr, longest_pause(wav, sr), ref))
+    opts = {'generate_kwargs': {'language': 'zh', 'task': 'transcribe', 'num_beams': 1}}
+    long = [i for i, a in enumerate(audio) if len(a) > 30 * 16000]  # 超過 30 秒的要分段辨識，不能和別的放同一批
+    short = sorted((i for i in range(len(audio)) if i not in long), key=lambda i: len(audio[i]))  # 長度差不多的一起，字數接近才不會互相等
+    heard = {i: asr(audio[i], return_timestamps=True, **opts)['text'] for i in long}
+    if short:
+        heard.update(zip(short, (r['text'] for r in asr([audio[i] for i in short], batch_size=batch, return_timestamps=False, **opts))))
+    return [(path, secs, pause, cer(ref, heard[i]), heard[i]) for i, (path, secs, pause, ref) in enumerate(rows)]
 
 
 PASS = 0.10  # 試聽頁只放錯字率在這以下的候選

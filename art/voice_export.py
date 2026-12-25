@@ -2,6 +2,8 @@
 #
 #   art/ace-step/.venv/Scripts/python.exe -X utf8 art/voice_export.py fei B_s1-final
 #   art/ace-step/.venv/Scripts/python.exe -X utf8 art/voice_export.py fei B_s1-final --todo   # 只印還不完美的台詞 id（給 voice_rounds.sh 重念）
+#   .venv-tts/Scripts/python.exe -X utf8 art/voice_export.py zhixun line-A_s3 --dry-run   # 整句念的（voice_line.py）；--dry-run 只列出會匯出哪些、缺哪些，不寫 data/
+# 設定是 line- 開頭的，讀 voice_line_pick.py 挑好的 final/，只寫入全對或 Roger 選過的句子，其他句子現有的音檔不動。以下說明是舊的分段念法
 # 先跑 voice_breezy.py（念）和 voice_check.py breezy（辨識，寫 results.json）。這個環境有 soundfile（能寫 mp3）和 pyloudnorm。
 # 需要 pypinyin：uv pip install --python art/ace-step/.venv/Scripts/python.exe pypinyin
 # 輸出：data/audio/voice/<語音 key>.mp3、manifest.json 的 voice；試聽頁 art/bakeoff/voice/breezy/<角色>-<設定>.html（不進 repo）
@@ -21,11 +23,13 @@ from pathlib import Path
 import numpy as np
 import pyloudnorm
 import soundfile as sf
+from scipy.ndimage import minimum_filter1d, uniform_filter1d
 from pypinyin import Style, lazy_pinyin, load_phrases_dict, load_single_dict
 
 # pypinyin 預設是大陸讀音，原文要用台灣讀音比對，不然念成大陸讀音的也算對（11/13：「乾酪」念成 qián lào、「學姊」念成 zǐ 都是 0%）
 load_single_dict({ord('姊'): 'jiě'})
-load_phrases_dict({'乾酪': [['gān'], ['lào']], '一階': [['yì'], ['jiē']]})  # 一接一聲字念四聲
+load_phrases_dict({'乾酪': [['gān'], ['lào']], '一階': [['yì'], ['jiē']],  # 一接一聲字念四聲
+                   '擊掌': [['jí'], ['zhǎng']]})
 
 ART = Path(__file__).parent
 ROOT = ART.parent
@@ -65,6 +69,8 @@ PICK = {
     ('fei', 'breeze2-seg-B_s1-v3lv', 'fei-wrong-010'): 2,
     ('fei', 'breeze2-seg-B_s1-v3lv', 'fei-wrong-013'): 9,
 }
+# Roger 說整句一次念完的不行、要用之前那一版的：{語音 key: 音檔}（12/25 收禮台詞：「便利貼跟草莓蛋糕用上次的」）
+KEEP = {f'fei-gift-004.{g}': BREEZY / 'fei' / 'breeze2-seg-B_s1-v5' / f'fei-gift-004.{g}_t1.wav' for g in ('sticky_notes', 'strawberry_cake')}
 LUFS = -18.0  # 播放時 BGM 降到四成，語音預設音量 0.8，比 BGM（-20 LUFS）稍大聲
 PEAK = 10 ** (-1 / 20)
 PAD = 0.08  # 裁空白時頭尾各留 80ms，不要切到氣音
@@ -92,8 +98,11 @@ def syllables(text):
                        errors=lambda s: list(s.lower()))
 
 
-def misread(ref, heard):
+def misread(ref, heard, sandhi=False):
+    """sandhi=True：兩個三聲相連，前一個當成二聲再比（「筆組」辨識成同音的「鼻祖」不算錯）"""
     a, b = syllables(chinese_numbers(ref)), syllables(chinese_numbers(heard))
+    if sandhi:
+        a, b = ([x[:-1] + '2' if x[-1] == '3' == y[-1:] else x for x, y in zip(s, [*s[1:], ''])] for s in (a, b))
     prev = list(range(len(b) + 1))
     for i, x in enumerate(a, 1):
         cur = [i]
@@ -150,13 +159,23 @@ def trim(y, sr, floor_db=-40):
     return y[a:b]
 
 
+def limit(y, sr):
+    """超過 PEAK 的幾毫秒單獨壓低，前後 10 毫秒平順地接回去。以前是整句跟著變小聲，有一個字特別大聲的那句會比別句小 2–4 dB"""
+    n = int(0.01 * sr) | 1  # 奇數，兩次濾波才對得齊
+    need = np.minimum(1, PEAK / np.maximum(np.abs(y), 1e-9))
+    return y * uniform_filter1d(minimum_filter1d(need, n), n) if need.min() < 1 else y
+
+
 def save_mp3(wav, mp3):
     """裁掉頭尾空白、統一響度，壓成網站用的 mp3"""
     y, sr = sf.read(wav, dtype='float64')
-    y = trim(y if y.ndim == 1 else y.mean(1), sr)
+    y = trim(y if y.ndim == 1 else y.mean(1), sr).copy()
+    ramp = np.linspace(0, 1, int(0.004 * sr))  # 模型有時一開檔就有聲音，直接開始會「啵」一聲
+    y[:len(ramp)] *= ramp
+    y[-len(ramp):] *= ramp[::-1]
     meter = pyloudnorm.Meter(sr, block_size=min(0.4, len(y) / sr))
-    gain = min(10 ** ((LUFS - meter.integrated_loudness(y)) / 20), PEAK / np.abs(y).max())
-    sf.write(mp3, (y * gain).astype(np.float32), sr, format='MP3', subtype='MPEG_LAYER_III')
+    y = limit(y * 10 ** ((LUFS - meter.integrated_loudness(y)) / 20), sr)
+    sf.write(mp3, y.astype(np.float32), sr, format='MP3', subtype='MPEG_LAYER_III')
 
 
 def best_takes(cid, cfg, max_take=None):
@@ -187,9 +206,76 @@ def best_takes(cid, cfg, max_take=None):
     return rows
 
 
+def tidy(wav, out):
+    """分段念的舊錄音沒有對齊結果，停頓直接看哪裡安靜：停頓中間和前後的雜音清掉（voice_hush.py），字不動"""
+    from voice_hush import HOP, hush, levels, segments
+    y, sr = sf.read(wav, dtype='float32')
+    y = y if y.ndim == 1 else y.mean(1)
+    loud = [(a * HOP, b * HOP) for a, b in segments(levels(y, sr) > -30)]  # 說話的段落
+    gaps = [{'at': b, 'secs': c - b} for (_, b), (c, _) in zip([(0, 0), *loud], [*loud, (len(y) / sr, 0)]) if c - b > 0.15]
+    sf.write(out, hush(y, sr, {'gaps': gaps})[0], sr, subtype='PCM_16')
+    return out
+
+
+def line_rows(cid, cfg):
+    """整句念的每一句：[(語音 key, 台詞, pick.json 的結果, 要匯出的 wav, 不匯出的原因)]，原因是空字串就匯出"""
+    from voice_breezy import DATA, story_lines, voice_items
+    from voice_line_pick import choose, clean, render
+    picks = choose(cid, cfg, quiet=True)
+    chosen = json.loads(PICKS_FILE.read_text(encoding='utf-8')).get(cid, {}) if PICKS_FILE.exists() else {}
+    rows = []
+    for key, text in voice_items(json.loads((DATA / f'{cid}.json').read_text(encoding='utf-8'))['lines'] + story_lines(cid)):
+        p, wav = picks.get(key), BREEZY / cid / cfg / 'final' / f'{key}.wav'
+        other = chosen.get('line2', {}).get(key, {}).get('take')  # 在 voice_cast.py 的頁面選的：'設定:第幾次'，可能是別的設定念的
+        if other and ':' in str(other):
+            wav, p = render(cid, *other.rsplit(':', 1), key)
+        if key in KEEP and p:
+            wav, p = tidy(KEEP[key], BREEZY / cid / cfg / 'final' / f'{key}-keep.wav'), {**p, 'by': 'roger', 'verdict': True}
+        why = ('還沒念' if not p else '台詞改過，要重念' if p['raw'] != text else 'Roger 說不行' if p.get('verdict') is False
+               else '' if p['by'] == 'roger' or clean(p) else '沒有一次全對')
+        rows.append((key, text, p, wav, why))
+    return rows
+
+
+def export_lines(cid, cfg, dry):
+    from voice_line_pick import explain
+    rows = line_rows(cid, cfg)
+    manifest_path = AUDIO / 'manifest.json'
+    manifest = json.loads(manifest_path.read_text(encoding='utf-8'))
+    go = [r for r in rows if not r[4]]
+    old = [r[0] for r in go if (AUDIO / 'voice' / f'{r[0]}.mp3').exists()]
+    print(f"{cid} {cfg}：{'會' if dry else ''}匯出 {len(go)}/{len(rows)} 句（Roger 選的 {sum(r[2]['by'] == 'roger' for r in go)}、自動挑的 {sum(r[2]['by'] != 'roger' for r in go)}），"
+          f'其中 {len(old)} 句覆蓋現有的音檔')
+    print('  ' + ' '.join(f'{r[0]}.mp3' for r in go))
+    for why in dict.fromkeys(r[4] for r in rows if r[4]):
+        some = [r for r in rows if r[4] == why]
+        print(f'{why} {len(some)} 句' + ('' if why == '還沒念' else '，現有的音檔不動') + '：')
+        if why == '還沒念':  # 禮物名稱展開成很多句，只列台詞 id
+            count = {}
+            for r in some:
+                count[r[0].split('.')[0]] = count.get(r[0].split('.')[0], 0) + 1
+            print('  ' + ' '.join(k + (f'（{n} 種）' if n > 2 else '') for k, n in count.items()))
+        else:
+            for key, text, p, _, _ in some:
+                print(f"  {key}（{p['n']} 次）{text}\n    最好的一次：{'；'.join(explain(text, p)) or '電腦聽起來都對'}")
+    if dry:
+        return
+    for key, _, _, wav, _ in go:
+        save_mp3(wav, AUDIO / 'voice' / f'{key}.mp3')
+    manifest['voice'] = sorted({*manifest['voice'], *(r[0] for r in go)})
+    manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
+
+
 def main():
     cid, cfg = sys.argv[1], sys.argv[2]
+    if cfg.startswith('line-'):
+        return export_lines(cid, cfg, '--dry-run' in sys.argv[3:])
     rows = best_takes(cid, cfg)
+    if '--dry-run' in sys.argv[3:]:
+        go = [r[0] for r in rows if live(r[2])]
+        print(f'{cid} {cfg}：會匯出 {len(go)}/{len(rows)} 句\n  ' + ' '.join(f'{k}.mp3' for k in go))
+        print('不會上線（現有的音檔會刪掉）：' + (' '.join(r[0] for r in rows if not live(r[2])) or '無'))
+        return
     if '--todo' in sys.argv[3:]:
         print(' '.join(sorted({key.split('.')[0] for key, _, b, _ in rows if not live(b) or b['misread'] or b['extra']})))
         return

@@ -12,9 +12,7 @@ import sys
 from pathlib import Path
 
 ART = Path(__file__).resolve().parent
-REPO = Path.home() / 'code' / 'breeze-tts'
-CKPT = Path.home() / 'code' / 'breeze-tts-2'
-sys.path[:0] = [str(ART), str(REPO)]
+sys.path.insert(0, str(ART))
 
 from voice_design import OUT, VOICES, text_of  # noqa: E402
 
@@ -28,33 +26,22 @@ def main():
     args = ap.parse_args()
     first, last = map(int, args.seeds.split('-'))
 
-    import numpy as np
     import soundfile as sf
-    import torch
-    from breeze_infer.runtime import load_runtime, set_all_seeds, update_generation_config_for_breeze
-    from breeze_infer.templates import get_template, prepare_inputs, select_template_name
-    from models.fast_streaming import FastBreezeStreamingRuntime, FastStreamingConfig
-
-    tokenizer, model, audio_tokenizer = load_runtime(CKPT, device='cuda:0', attn_implementation='eager')
-    update_generation_config_for_breeze(model)
-    runtime = FastBreezeStreamingRuntime(model, audio_tokenizer, FastStreamingConfig(
-        max_new_tokens=1500, max_seq_len=2048, fast_all=False, fast_text_encoder=False, fast_backbone_prefill=False,
-        fast_backbone_decode=False, fast_depth_decoder=False, fast_codec=False, repetition_penalty=1.1), tokenizer=tokenizer)
+    from voice_line import Speaker
+    speaker = Speaker()
     for cid in args.ids:
         for name, v in VOICES[cid].items():
             if not isinstance(v, dict) or 'breeze' not in v or (args.only and name not in args.only):
                 continue
-            for seed in range(first, last + 1):
-                path = OUT / cid / f'{name}_s{seed}.wav'
-                if path.exists():
-                    continue
-                set_all_seeds(seed)
-                req = {'id': f'{cid}-{name}-{seed}', 'text': text_of(cid, name), 'speaker': 'S0', 'instruction': v['breeze']}
-                inputs = prepare_inputs(tokenizer, audio_tokenizer, model, [req], get_template(select_template_name(req)),
-                                        guidance_scale=args.cfg_scale, guidance_scale_ref=None, guidance_scale_ins=None)
-                y = np.concatenate([c.audio for c in runtime.iter_audio_chunks(inputs, request_id=req['id'], seed=seed)])
-                sf.write(path, y, runtime.sample_rate, subtype='PCM_16')
-                print(f'{cid}/{path.stem} {len(y) / runtime.sample_rate:.1f} 秒  peak GPU {torch.cuda.max_memory_allocated() / 2**30:.2f} GiB', flush=True)
+            todo = [k for k in range(first, last + 1) if not (OUT / cid / f'{name}_s{k}.wav').exists()]
+            while todo:  # 一次生成 8 個（12/24 以前是一次一個）
+                ks, todo = todo[:8], todo[8:]
+                request = {'id': f'{cid}-{name}', 'text': text_of(cid, name), 'speaker': 'S0', 'instruction': v['breeze']}
+                ys, cut = speaker.say([request] * len(ks), ks[0], args.cfg_scale, 25)
+                for k, y, c in zip(ks, ys, cut):
+                    if not c:
+                        sf.write(OUT / cid / f'{name}_s{k}.wav', y, 24000, subtype='PCM_16')
+                print(f"{cid} {name} {ks[0]}–{ks[-1]}：{'/'.join(f'{len(y) / 24000:.1f}' for y in ys)} 秒", flush=True)
 
 
 if __name__ == '__main__':

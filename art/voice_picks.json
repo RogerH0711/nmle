@@ -273,6 +273,121 @@
    "fei-gift-004.bouquet.head": {
     "take": 2
    }
+  },
+  "cast": {
+   "voice": {
+    "take": null,
+    "note": "傳訊息也沒回，這句沒念好"
+   }
+  },
+  "line2": {
+   "fei-comeback-005": {
+    "take": "line-B_s1-emo:2"
+   },
+   "fei-gift-001": {
+    "take": "ok"
+   },
+   "fei-gift-004": {
+    "take": "ok",
+    "note": "便利貼跟草莓蛋糕用上次的，現在禮物跟下一句話之間偶爾會出現雜音，尤其是熟悉之後有幾句很明顯，比如說蒸汽眼罩的2"
+   }
+  },
+  "line-B_s1": {
+   "fei-gift-001.latte": {
+    "take": 13
+   },
+   "fei-gift-001.sticky_notes": {
+    "take": 10
+   },
+   "fei-gift-001.pudding": {
+    "take": 13
+   },
+   "fei-gift-001.highlighter": {
+    "take": 9
+   },
+   "fei-gift-001.sports_drink": {
+    "take": 7
+   },
+   "fei-gift-001.wristband": {
+    "take": 4
+   },
+   "fei-gift-001.glasses_cloth": {
+    "take": 2
+   },
+   "fei-gift-001.sketchbook": {
+    "take": 14
+   },
+   "fei-gift-001.ribbon": {
+    "take": 16
+   },
+   "fei-gift-001.microbe_plush": {
+    "take": 14
+   },
+   "fei-gift-001.chamomile": {
+    "take": 10
+   },
+   "fei-gift-001.hand_cream": {
+    "take": 14
+   },
+   "fei-gift-001.strawberry_cake": {
+    "take": 13
+   },
+   "fei-gift-001.eye_mask": {
+    "take": 14
+   },
+   "fei-gift-001.bouquet": {
+    "take": 12
+   },
+   "fei-gift-004.latte": {
+    "take": 3
+   },
+   "fei-gift-004.sticky_notes": {
+    "take": null
+   },
+   "fei-gift-004.pudding": {
+    "take": 8
+   },
+   "fei-gift-004.highlighter": {
+    "take": 5
+   },
+   "fei-gift-004.sports_drink": {
+    "take": 6
+   },
+   "fei-gift-004.wristband": {
+    "take": 3
+   },
+   "fei-gift-004.glasses_cloth": {
+    "take": 6
+   },
+   "fei-gift-004.sketchbook": {
+    "take": 7
+   },
+   "fei-gift-004.ribbon": {
+    "take": 13
+   },
+   "fei-gift-004.microbe_plush": {
+    "take": 13
+   },
+   "fei-gift-004.chamomile": {
+    "take": 13
+   },
+   "fei-gift-004.hand_cream": {
+    "take": 14
+   },
+   "fei-gift-004.eye_mask": {
+    "take": 11
+   },
+   "fei-gift-004.strawberry_cake": {
+    "take": null
+   },
+   "fei-gift-004.bouquet": {
+    "take": 5
+   }
+  },
+  "final": {
+   "gift": {
+    "take": "ok"
+   }
   }
  },
  "yiqing": {
@@ -283,6 +398,63 @@
    },
    "ref2": {
     "take": "G_s2"
+   },
+   "ref3": {
+    "take": "I_s9"
+   }
+  },
+  "cast": {
+   "voice": {
+    "take": "ok"
+   }
+  },
+  "cast4": {
+   "voice": {
+    "take": "line-I_s9b-curl",
+    "note": "聲音很好，只有「曲」線的聲音有問題喔"
+   }
+  },
+  "line-I_s9b-curl": {},
+  "line-I_s9b-curl/1225": {
+   "yiqing-correct-012": {
+    "take": null,
+    "heard": 10,
+    "note": "曲線是三聲"
+   },
+   "yiqing-comeback-002": {
+    "take": null,
+    "heard": 2,
+    "note": "最後面有雜音"
+   },
+   "yiqing-correct-003": {
+    "take": null,
+    "heard": 8,
+    "note": "最後面有雜音"
+   },
+   "yiqing-correct-009": {
+    "take": null,
+    "heard": 1,
+    "note": "最後面有雜音"
+   },
+   "yiqing-wrong-002": {
+    "take": null,
+    "heard": 4,
+    "note": "最後面有雜音"
+   },
+   "yiqing-wrong-006": {
+    "take": null,
+    "heard": 2,
+    "note": "看正解後面有雜音才接下一句"
+   },
+   "yiqing-wrong-007": {
+    "take": null,
+    "heard": 3,
+    "note": "「一次」跟「好不好」之間有雜音"
+   },
+   "yiqing-wrong-009": {
+    "take": null,
+    "heard": 16,
+    "note": "「沒事沒事」的發音有問題"
    }
   }
  },
@@ -294,6 +466,21 @@
    },
    "ref2": {
     "take": "G_s3"
+   },
+   "ref3": {
+    "take": null,
+    "note": "他講話的時候會有一種雜訊在背後干擾的感覺，聲音不是很乾淨，講話的人聲沒問題了"
+   }
+  },
+  "cast": {
+   "voice": {
+    "take": "ok"
+   }
+  },
+  "cast3": {
+   "voice": {
+    "take": "R_s1c",
+    "note": "A可以，但有一句拜「託」沒念好"
    }
   }
  },
@@ -301,6 +488,22 @@
   "reference": {
    "ref": {
     "take": "C_s9"
+   },
+   "ref3": {
+    "take": null,
+    "note": "用D但英文講得太慢"
+   }
+  },
+  "cast": {
+   "voice": {
+    "take": null,
+    "note": "換新的聲音"
+   }
+  },
+  "cast3": {
+   "voice": {
+    "take": "line-I_s16-fast",
+    "note": "補「體」 C3b這個體唸錯了"
    }
   }
  },
@@ -308,6 +511,14 @@
   "reference": {
    "ref": {
     "take": "A_s3"
+   }
+  },
+  "cast": {
+   "voice": {
+    "take": "ok"
+   },
+   "line": {
+    "take": "ok"
    }
   }
  }

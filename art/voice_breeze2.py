@@ -23,7 +23,7 @@ CKPT = Path.home() / 'code' / 'breeze-tts-2'
 sys.path[:0] = [str(ART), str(REPO)]
 
 from voice_breezy import DATA, OUT, REF_TEXT, TEST_LINES, story_lines, voice_items  # noqa: E402
-from voice_say import read_aloud  # noqa: E402
+from voice_say import closer, read_aloud  # noqa: E402
 
 # 試念的台詞：voice_breezy 的 TEST_LINES，加上 11/12 B_s1 念不好的（停頓、醫學名詞、語氣詞）
 EVAL_LINES = {
@@ -52,13 +52,20 @@ LINE_SAY = {'fei-wrong-003': [('研究', '研就')], 'fei-correct-014': [('研�
             # 11/14 Roger：「台灣人會把賄賂說成會洛」；wrong-004 的「腫脹」30 次都念成「腫孩」；wrong-006「下一題」語氣沒接上，併成同一段念（第 31 次以後）
             'fei-gift-002': [('賄賂', '會洛')], 'fei-wrong-004': [('腫脹', '腫帳')], 'fei-wrong-006': [('樣子。下一題', '樣子，下一題')], 'fei-streak-006': [('學姊', '學姐')],
             'fei-correct-009': [('干酪', '干烙')],
+            # 夏以晴 I_s9 這三句 8 次都把「姊」念成「子」
+            'yiqing-finish-002': [('學姊', '學姐')], 'yiqing-streak-004': [('學姊', '學姐')], 'yiqing-wrong-002': [('學姊', '學姐')],
             # 劇情（11/14）：數字和英文縮寫照台灣的念法寫出來
             'fei-story-0-07': [('第 82 題', '第八十二題')], 'fei-story-2-02': [('H&E', 'H and E'),
                                # 11/15 Roger：「每一句都像不同人說的」（分段念，三段各自生成）。第 31 次以後併成一段
                                ('染色。', '染色，'), ('粉紅色。先認', '粉紅色，先認')],
             'fei-story-4-02': [('0.05', '零點零五')],
             # 11/18 禮物（每種禮物各一版）：第 13 次以後。運動飲料的「飲」12 次都念成一聲（同 streak-005）；拭鏡布 12 次都聽成「試進步」，鏡改寫成同音的敬
-            'fei-gift-001': [('飲料', '引料'), ('拭鏡布', '拭敬布')], 'fei-gift-004': [('飲料', '引料'), ('拭鏡布', '拭敬布'), ('抽屜', '抽替')],
+            # 12/25 整句重念，把 11/19 Roger 分段挑定的寫法也放進來：細菌念成一聲（換細郡）、緞帶念成「盾戴」（換段帶）。
+            # 第 9 次以後「東西」換東溪：gift-001 的 120 次裡，「西」只有 23 次念成一聲
+            'fei-gift-001': [('飲料', '引料'), ('拭鏡布', '拭敬布'), ('細菌', '細郡'), ('緞帶', '段帶'), ('東西', '東溪')],
+            # 12/25 重念上線過的四句：早期的期要念二聲、東西的西要念一聲
+            'fei-wrong-013': [('早期', '早其')], 'fei-story-1-05': [('東西', '東溪')],
+            'fei-gift-004': [('飲料', '引料'), ('拭鏡布', '拭敬布'), ('細菌', '細郡'), ('緞帶', '段帶'), ('抽屜', '抽替'), ('東西', '東溪')],
             # 劇情第一輪辨識（第 13 次以後）：學長姊念成學長子、乾酪念成乾瘦（照 correct-009 換干烙）、一階念成一屆
             'fei-story-1-01': [('學長姊', '學長姐')], 'fei-story-2-03': [('干酪', '干烙')],  # Roger 挑了第 20 次
             # 2-01「圖片題」的片：原字、圖騙、圖篇各念 12–24 次都念錯，11/15 Roger 決定台詞改成「看圖題」，不用換字
@@ -67,9 +74,26 @@ LINE_SAY = {'fei-wrong-003': [('研究', '研就')], 'fei-correct-014': [('研�
             # 11/15 Roger：1-03「一階的一是四聲，不是一聲」（一接一聲字要變四聲，模型念成一聲）。4-06 第 25 次以後也用意街
             'fei-story-1-03': [('一階', '意階')],
             # 11/15 收禮台詞每種禮物一版：gift-004 第 1–6 次 15 版裡「抽屜」都被念成「抽羊」，第 7 次以後換字
-            'fei-streak-005': [('飲料', '引料')]}
+            'fei-streak-005': [('飲料', '引料')],
+            # 12/25 Roger：「拜託的託沒念好」：8 次有 6 次念成 te、另外兩次念成四聲；寫成拜拖，8 次都是 tuo 一聲。葉縈的「劃掉」6 次都念成花掉、滑掉
+            'jingcheng-comeback-005': [('拜託', '拜拖')], 'ying-comeback-004': [('劃掉', '畫掉')],
+            # 葉縈第一輪 8 次都念錯的：「別的學姊」都念成學子；模型不認得蟯（8 次聽成喬、床、羅、搓、蕎）、醃（燃、圓、樣、安）；「菌按」連在一起聽成 gene
+            'ying-gift-003': [('學姊', '學姐')], 'ying-streak-003': [('學姊', '學姐')], 'ying-streak-006': [('學姊', '學姐')],
+            'ying-story-2-04': [('蟯蟲', '饒蟲')], 'ying-wrong-013': [('生醃', '生淹')], 'ying-story-0-08': [('菌按', '菌，按')],
+            # 夏以晴 I_s9b-curl 第一輪：「頁欸」16 次都連成「頁」；訊息的息 6 次念成大陸的一聲；「哎唷」8 次有 7 次沒念出來
+            'yiqing-story-1-01': [('頁欸', '頁耶')], 'yiqing-finish-005': [('訊息', '訊習')], 'yiqing-wrong-009': [('哎唷。沒事沒事', '哎喲！梅事，梅事')],  # 12/25 Roger：「沒事沒事的發音有問題」，四個字擠在 0.66 秒、「沒」沒有往上揚；換同音的梅、中間加逗號
+            # 12/24 姊姊念成「集集」「自己」。11/13 Roger 說全部換成姐「大陸腔有點變重」，所以只換念錯的這幾句
+            # （12/25 全部台詞試念：0-01、3-05、comeback-003、start-001、start-008 的「姊」8 次都念成「自己」「學子」；其他 38 句都有念對的，不換）
+            'zhixun-story-3-04': [('姊姊', '姐姐')], 'zhixun-story-4-06': [('姊姊', '姐姐')],
+            'zhixun-story-0-01': [('姊姊', '姐姐')], 'zhixun-story-3-05': [('學姊', '學姐')],
+            'zhixun-comeback-003': [('姊姊', '姐姐')], 'zhixun-start-001': [('姊姊', '姐姐')], 'zhixun-start-004': [('姊姊', '姐姐')], 'zhixun-start-008': [('姊姊', '姐姐')],
+            # 12/25 量韻母（voice_line_pick.py 的 off）：這幾句挑最好的，「姊」還是比較像 ㄐㄧ（其他次聽成子姬、自己、幾幾、子集）
+            **{f'zhixun-{k}': [('姊姊', '姐姐')] for k in (
+                'correct-012', 'correct-013', 'wrong-009', 'story-2-07', 'start-003', 'streak-004', 'streak-006', 'finish-003', 'finish-005', 'mock_high-002',
+                'gift-001', 'gift-004', 'outfit-001')}}
 # 11/13 Roger：「有咳或是有嗯的通常發音都發不好」。「咳」換成 Breeze 的語氣標記（官方列的中文標記：[笑] [咳嗽] [清嗓子] [叹气]）。--tags 才套用
-TAGS = [('咳。', '[清嗓子]'), ('咳', '[清嗓子]')]
+# 只換單獨的咳：溫芷薰 wrong-006 的「乾咳」一度也被換掉，聽起來是「乾」加清喉嚨（12/24）
+TAG_COUGH = re.compile(r'(?<![乾干])咳(?!嗽)。?')
 
 # 劇情裡情緒比較重的句子，逐句給語氣指示（英文、只講情緒，cfg 1.5；和 direct-emo 一樣不講口音）。
 # 11/15 Roger 聽劇情第一輪：第四幕「心動」（逃生梯、她剛哭過）的 3-03、3-06、3-07、3-08「情緒不對」，3-01 要再多試
@@ -215,12 +239,26 @@ def split_pieces(y, sr, min_gap=0.38):  # 插入的靜音至少 0.4 秒
     return list(zip(starts.tolist(), ends.tolist()))
 
 
+# 只有某一位念錯的字，同樣換成同音字
+VOICE_SAY = {
+    # 夏以晴 I_s9（12/25 原字和換字各念 8 次，數字是全對的次數）：韌帶念成肉帶 0→2、社辦念成社班 0→4、檸檬念成聯盟 1→4、
+    # 突然的突念成一聲 0→4、可惜 0→5、C 結合念成聯合 0→4、細胞質和基質 1→5、訊息念成消息 0→5、飲料的飲念成一聲（8 次→3 次）。
+    # 曲線不換：原字本來就念成三聲，12/25 Roger 說三聲才對（字典是一聲，之前特地換成「區線」是錯的）
+    'yiqing': [('韌帶', '認帶'), ('社辦', '社半'), ('檸檬', '寧檬'), ('突然', '圖然'), ('可惜', '可席'), ('珍惜', '珍席'), ('C 結合', 'C 節合'),
+               ('細胞質', '細胞直'), ('基質', '基直'), ('訊息', '訓息'), ('飲料', '引料')],
+}
+
+
 def spoken(key, text, say=False, tags=False, replace=()):
     """實際送進模型的文字（換字、語氣標記）"""
-    for a, b in (SAY + LINE_SAY.get(key.split('.')[0], []) if say else []) + (TAGS if tags else []) + [r.split('=', 1) for r in replace]:
+    if tags:
+        text = TAG_COUGH.sub('[清嗓子]', text)
+    for a, b in (SAY + LINE_SAY.get(key.split('.')[0], []) + VOICE_SAY.get(key.split('-')[0], []) if say else []) + [r.split('=', 1) for r in replace]:
         text = text.replace(a, b)
     # 英文縮寫、數字的念法（voice_say.py）。顏緋的已經定案，照原本的 LINE_SAY，不套用
-    return read_aloud(text) if say and not key.startswith('fei-') else text
+    if not say or key.startswith('fei-'):
+        return text
+    return closer(read_aloud(text)) if key.startswith('ying-') else read_aloud(text)
 
 
 ACCENT = '台灣人說的國語，捲舌音輕、不帶兒化音，語尾助詞自然。'
@@ -249,7 +287,7 @@ def main():
     ap.add_argument('--en', action='store_true', help='direct 的指示用英文（DIRECTION_EN）')
     ap.add_argument('--emo', action='store_true', help='direct 的指示只講語氣、不講口音（EMOTION_EN）')
     ap.add_argument('--say', action='store_true', help='套用 SAY 的換字')
-    ap.add_argument('--tags', action='store_true', help='套用 TAGS（語氣詞換成 Breeze 的語氣標記）')
+    ap.add_argument('--tags', action='store_true', help='單獨的「咳」（語氣詞換成 Breeze 的語氣標記）')
     ap.add_argument('--merge-short', action='store_true', help='seg：太短的段接到下一段')
     # 11/14 Roger：「研究」的「究」台灣念四聲（ㄐㄧㄡˋ），模型念成一聲（大陸讀音）。試同音、大陸也念四聲的字，例如 --replace 研究=研就
     # 11/14 Roger：mock_high-002 疑問句尾音不上揚，30 次「完全不行」。試直接下指示（cfg 1.5，和 direct-emo 一樣）

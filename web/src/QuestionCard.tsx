@@ -8,6 +8,7 @@ import { shownQuestion, toShown, type Order as OptionOrder } from './options'
 import { isCorrect } from './run'
 import { FavoriteButton, NoteEditor, UnsureToggle } from './MarkControls'
 import { SiteStat } from './SiteStat'
+import { RichText } from './RichText'
 
 // 一題：題幹、選項、作答後的回饋（正解、詳解、問 AI）、上一題／下一題、回報疑義
 
@@ -63,7 +64,9 @@ export function QuestionCard(props: {
         <FavoriteButton questionId={q.id} />
       </div>
 
-      <p className="stem">{q.stem}</p>
+      <p className="stem">
+        <RichText text={q.stem} />
+      </p>
       {q.images.map((src) => (
         <img key={src} className="figure" src={dataUrl(src)} alt={`第 ${q.number} 題附圖`} />
       ))}
@@ -80,7 +83,9 @@ export function QuestionCard(props: {
             <li key={letter}>
               <button className={`option ${state}`} onClick={() => onPick(letter)} disabled={!!picked}>
                 <span className="key">{letter}</span>
-                <span className="text">{text}</span>
+                <span className="text">
+                  <RichText text={text} />
+                </span>
               </button>
             </li>
           )

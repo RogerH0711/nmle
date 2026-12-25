@@ -313,6 +313,13 @@ html:has(.mock-bar) {
   white-space: pre-wrap;
 }
 
+/* 上下標不要把那一行撐高 */
+sub,
+sup {
+  font-size: 0.75em;
+  line-height: 0;
+}
+
 .figure {
   display: block;
   max-width: 100%;
@@ -3753,6 +3760,12 @@ ul.login-note {
   padding: 0;
   display: grid;
   gap: 12px;
+}
+
+/* 一次列 30 張，看不到的先不排版：慢手機打開題庫、每打一個字都要重新排。高度先用估的，看過的記住實際高度 */
+.bank-item {
+  content-visibility: auto;
+  contain-intrinsic-height: auto 360px; /* 不能用 contain-intrinsic-size：一個值會連寬度也設，窄螢幕會左右捲 */
 }
 
 .bank-item .qnum .link {

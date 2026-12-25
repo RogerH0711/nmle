@@ -342,6 +342,10 @@
 "水樣液"
 ],
 [
+"arachidonic acid",
+"花生四烯酸"
+],
+[
 "arginine",
 "精胺酸"
 ],
@@ -2078,10 +2082,6 @@
 "大翼"
 ],
 [
-"ground substance",
-"基質"
-],
-[
 "growth factors",
 "生長因子"
 ],
@@ -2498,10 +2498,6 @@
 [
 "interferons",
 "干擾素"
-],
-[
-"interior",
-"內部"
 ],
 [
 "interleukins",
@@ -3519,10 +3515,6 @@
 [
 "peptidoglycan",
 "肽聚糖"
-],
-[
-"performance",
-"表現"
 ],
 [
 "pericranium",
@@ -4880,16 +4872,8 @@
 "管狀腺瘤"
 ],
 [
-"tunica adventitia",
-"外膜"
-],
-[
 "tunica albuginea",
 "白膜"
-],
-[
-"tunica intima",
-"內膜"
 ],
 [
 "tunica media",

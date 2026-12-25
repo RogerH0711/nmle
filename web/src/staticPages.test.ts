@@ -31,6 +31,17 @@ test('題目頁：內容跳脫、相對路徑回到網站根目錄、正解和�
   assert.ok(!html.includes('{root}'))
 })
 
+test('上下標：內文用標籤，標題、摘要、JSON-LD 用純文字', () => {
+  const exp = { model: 'Qwen', questions: { '1': { text: '**K_M** 不變', level: 'checked' as const } } }
+  const html = questionPage(q(1, { stem: '下列何者使 V_max 下降？', options: ['K_M<1', '乙', '丙', '丁'] }), paper, index, exp)
+  assert.ok(html.includes('<p class="stem">下列何者使 V<sub>max</sub> 下降？</p>') && html.includes('<span>K<sub>M</sub>&lt;1</span>'))
+  assert.ok(html.includes('<strong>K<sub>M</sub></strong> 不變'), '詳解')
+  assert.ok(/<title>[^<]*Vmax 下降/.test(html) && /<meta name="description" content="[^"]*Vmax 下降[^"]*KM&lt;1/.test(html))
+  const [d] = jsonLd(html)
+  assert.equal(d.hasPart[0].text, '下列何者使 Vmax 下降？')
+  assert.ok(!html.includes('V_max') && !html.includes('K_M'))
+})
+
 test('考卷頁：只列可出題的題目', () => {
   const file: ExamFile = { exam: { id: '113020_1', year: 113, session: 1, paper: '醫學(一)' }, problems: [], questions: [q(1), q(2, { valid: false })] }
   const html = paperPage(file, paper, index)

@@ -592,8 +592,8 @@
   {
    "name": "革蘭氏陰性菌",
    "query": "革蘭氏陰性菌",
-   "total": 126,
-   "recent": 38
+   "total": 128,
+   "recent": 40
   },
   {
    "name": "抗生素",
@@ -608,16 +608,16 @@
    "recent": 32
   },
   {
-   "name": "RNA病毒",
-   "query": "RNA病毒",
-   "total": 100,
-   "recent": 29
-  },
-  {
    "name": "DNA病毒",
    "query": "DNA病毒",
    "total": 100,
    "recent": 27
+  },
+  {
+   "name": "RNA病毒",
+   "query": "RNA病毒",
+   "total": 98,
+   "recent": 28
   },
   {
    "name": "抗癌藥",
@@ -640,7 +640,7 @@
   {
    "name": "原蟲",
    "query": "原蟲",
-   "total": 58,
+   "total": 59,
    "recent": 17
   },
   {
@@ -782,6 +782,12 @@
    "recent": 6
   },
   {
+   "name": "降血糖藥",
+   "query": "降血糖藥",
+   "total": 21,
+   "recent": 8
+  },
+  {
    "name": "抗代謝藥",
    "query": "抗代謝藥",
    "total": 21,
@@ -798,12 +804,6 @@
    "query": "抗巴金森藥",
    "total": 21,
    "recent": 6
-  },
-  {
-   "name": "降血糖藥",
-   "query": "降血糖藥",
-   "total": 19,
-   "recent": 8
   },
   {
    "name": "苯二氮平",
@@ -1028,6 +1028,12 @@
    "recent": 4
   },
   {
+   "name": "SGLT2抑制劑",
+   "query": "SGLT2抑制劑",
+   "total": 7,
+   "recent": 4
+  },
+  {
    "name": "sulfonylurea",
    "query": "sulfonylurea",
    "total": 7,
@@ -1070,10 +1076,10 @@
    "recent": 0
   },
   {
-   "name": "SGLT2抑制劑",
-   "query": "SGLT2抑制劑",
+   "name": "DPP-4抑制劑",
+   "query": "DPP-4抑制劑",
    "total": 5,
-   "recent": 4
+   "recent": 2
   },
   {
    "name": "酪胺酸激酶抑制劑",
@@ -1110,12 +1116,6 @@
    "query": "氫離子幫浦抑制劑",
    "total": 4,
    "recent": 0
-  },
-  {
-   "name": "DPP-4抑制劑",
-   "query": "DPP-4抑制劑",
-   "total": 3,
-   "recent": 1
   }
  ]
 }

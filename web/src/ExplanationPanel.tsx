@@ -3,6 +3,7 @@ import { parseExplanation } from './explanationText'
 import { LEVELS, loadExplanation, type Explanation } from './explanations'
 import { LoadError } from './LoadError'
 import { relabelExplanation, type Order } from './options'
+import { RichText } from './RichText'
 
 /**
  * 作答後的「看詳解」：AI 生成，預設收合，按了才展開。
@@ -58,7 +59,7 @@ export function ExplanationPanel({ questionId, number, order }: { questionId: st
             </ul>
           )}
           {parseExplanation(order ? relabelExplanation(item.text, order) : item.text).map((b, i) => {
-            const parts = b.parts.map((p, j) => (p.bold ? <strong key={j}>{p.text}</strong> : p.text))
+            const parts = b.parts.map((p, j) => (p.bold ? <strong key={j}><RichText text={p.text} /></strong> : <RichText key={j} text={p.text} />))
             if (b.kind === 'heading') return <h3 key={i}>{parts}</h3>
             return b.kind === 'item' ? (
               <p key={i} className="explanation-item">

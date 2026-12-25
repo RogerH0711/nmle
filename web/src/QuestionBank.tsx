@@ -11,21 +11,24 @@ import { useMarks } from './marksStore'
 import { subtopicName, subtopicOf, type SubtopicData } from './subtopics'
 import { TopicRanking } from './TopicRanking'
 import { SiteStat } from './SiteStat'
+import { Script } from './RichText'
 import {
-  bankHash, buildExpansions, expandTerms, highlight, inScope, parseQuery, prepareSearch, searchable, searchBank,
-  type BankRoute, type Expansions, type Searchable,
+  bankHash, expandTerms, expansionSteps, highlighter, inScope, inSlices, parseQuery, prepareSearch, searchable, searchBank, searchNotes,
+  type BankRoute, type Expansions, type MarkedPiece, type Searchable,
 } from './search'
 
 const LETTERS: Letter[] = ['A', 'B', 'C', 'D']
 const PAGE = 30 // 一次列幾題，往下按「再顯示」
 const LISTED = 6 // 「也找了」先列幾個名稱
 
+type Mark = (text: string) => MarkedPiece[]
+
 // 同義詞與上位概念（約 60 KB），第一次開題庫時載入；載入失敗就只用原本的字搜
 let expansionsPromise: Promise<Expansions | null> | null = null
 function loadExpansions() {
   const json = (path: string) => fetch(dataUrl(path)).then((r) => (r.ok ? r.json() : Promise.reject(new Error(path))))
   expansionsPromise ??= Promise.all([json('search/concepts.json'), json('search/synonyms.json')])
-    .then(([c, s]) => buildExpansions(c.concepts, s.groups))
+    .then(([c, s]) => new Promise<Expansions>((resolve) => inSlices(expansionSteps(c.concepts, s.groups), resolve)))
     .catch(() => null)
   return expansionsPromise
 }
@@ -78,16 +81,20 @@ export function QuestionBank(props: {
     let cancel: (() => void) | undefined
     setQuestions(null)
     setError(false)
-    Promise.all(paperIds.map((id) => loadPaper(index, id)))
-      .then((files) => {
-        if (!alive) return
-        const list = files.flatMap((f) => f.questions)
-        setQuestions(list)
-        cancel = prepareSearch(list)
-      })
-      .catch(() => alive && setError(true))
+    // 先讓畫面出現再下載：一次發出 42 份考卷的請求，慢手機要 0.1 秒
+    const timer = setTimeout(() => {
+      Promise.all(paperIds.map((id) => loadPaper(index, id)))
+        .then((files) => {
+          if (!alive) return
+          const list = files.flatMap((f) => f.questions)
+          setQuestions(list)
+          cancel = inSlices(prepareSearch(list))
+        })
+        .catch(() => alive && setError(true))
+    })
     return () => {
       alive = false
+      clearTimeout(timer)
       cancel?.()
     }
   }, [index, paperIds, attempt])
@@ -112,8 +119,8 @@ export function QuestionBank(props: {
   }, [paperIds, withExplanations])
 
   const groups = useMemo(() => expandTerms(parseQuery(query), expansions ?? undefined), [query, expansions])
-  const terms = useMemo(() => groups.flat(), [groups]) // 標示用：原本的字和展開的寫法都標
   const abbreviations = expansions?.abbreviations
+  const mark = useMemo(() => highlighter(groups.flat(), abbreviations), [groups, abbreviations]) // 原本的字和展開的寫法都標
   const hits = useMemo(() => {
     if (!questions) return []
     const all = searchBank(questions, { scope: route.scope, subject: route.subject, groups, abbreviations }, explanations ?? undefined)
@@ -122,9 +129,7 @@ export function QuestionBank(props: {
     return route.number === null ? shown : shown.filter((h) => h.q.number === route.number)
   }, [questions, route.scope, route.subject, route.number, route.topic, groups, abbreviations, explanations, onlyFavorites, marks, subtopics])
   // 「抗生素」也找了 gentamicin、vancomycin…：讓人知道為什麼會出現沒有這個字的題目
-  const expanded = groups
-    .filter((g) => g.length > 1)
-    .map(([t, ...alts]) => ({ term: t, alts: alts.map((a) => expansions?.labels.get(a) ?? a) }))
+  const notes = useMemo(() => searchNotes(query, expansions ?? undefined), [query, expansions])
 
   const update = (patch: Partial<BankRoute>) => {
     setRoute((r) => ({ ...r, number: null, ranking: false, ...patch }))
@@ -242,10 +247,10 @@ export function QuestionBank(props: {
         )}
       </div>
       {route.number === null &&
-        expanded.map(({ term, alts }) => (
-          <p className="hint" key={term} title={alts.join('、')}>
-            「{expansions?.labels.get(term) ?? term}」也找了 {alts.slice(0, LISTED).join('、')}
-            {alts.length > LISTED && ` 等 ${alts.length} 個名稱`}
+        notes.map(({ term, names }) => (
+          <p className="hint" key={term} title={names.join('、')}>
+            「{term}」也找了 {names.slice(0, LISTED).join('、')}
+            {names.length > LISTED && ` 等 ${names.length} 個名稱`}
           </p>
         ))}
       {route.subject !== 'all' && route.number === null && (
@@ -261,8 +266,7 @@ export function QuestionBank(props: {
             q={h.q}
             index={index}
             topic={subtopics ? subtopicName(subtopics, h.q.subject, subtopicOf(subtopics, h.q.id)) : null}
-            terms={terms}
-            abbreviations={abbreviations}
+            mark={mark}
             inExplanation={h.inExplanation}
             open={route.number !== null}
             onPermalink={() => update({ scope: h.q.id.slice(0, h.q.id.lastIndexOf('_')), number: h.q.number, query: '', subject: 'all' })}
@@ -276,9 +280,9 @@ export function QuestionBank(props: {
       )}
       {questions && hits.length === 0 && !error && (
         <p className="center-note">
-          {onlyFavorites && !terms.length
+          {onlyFavorites && !groups.length
             ? '還沒有收藏的題目。按題目右上角的 ☆ 收藏，之後可以在這裡或圖書館一起刷。'
-            : <>找不到符合的題目。{!withExplanations && terms.length > 0 && '可以勾「也搜詳解」，或換成英文、中文的另一種寫法再試試。'}</>}
+            : <>找不到符合的題目。{!withExplanations && groups.length > 0 && '可以勾「也搜詳解」，或換成英文、中文的另一種寫法再試試。'}</>}
         </p>
       )}
         </>
@@ -287,10 +291,12 @@ export function QuestionBank(props: {
   )
 }
 
-function Marked({ text, terms, abbreviations }: { text: string; terms: string[]; abbreviations?: ReadonlySet<string> }) {
+/** 題目的文字：符合關鍵字的標起來，上下標照原卷顯示 */
+function Marked({ text, mark }: { text: string; mark: Mark }) {
+  const pieces = useMemo(() => mark(text), [text, mark])
   return (
     <>
-      {highlight(text, terms, abbreviations).map((p, i) => (p.mark ? <mark key={i}>{p.text}</mark> : p.text))}
+      {pieces.map((p, i) => (p.mark ? <mark key={i}><Script piece={p} /></mark> : <Script key={i} piece={p} />))}
     </>
   )
 }
@@ -299,13 +305,12 @@ function BankItem(props: {
   q: Question
   index: Index
   topic: string | null // 次主題名稱
-  terms: string[]
-  abbreviations?: ReadonlySet<string>
+  mark: Mark
   inExplanation: boolean
   open: boolean // 單題網址：直接展開正解
   onPermalink: () => void
 }) {
-  const { q, index, topic, terms, abbreviations, inExplanation, onPermalink } = props
+  const { q, index, topic, mark, inExplanation, onPermalink } = props
   const [revealed, setRevealed] = useState(props.open)
   const paper = index.papers.find((p) => q.id.startsWith(p.id + '_'))
 
@@ -330,7 +335,7 @@ function BankItem(props: {
       </div>
 
       <p className="stem">
-        <Marked text={q.stem} terms={terms} abbreviations={abbreviations} />
+        <Marked text={q.stem} mark={mark} />
       </p>
       {q.images.map((src) => (
         <img key={src} className="figure" src={dataUrl(src)} alt={`第 ${q.number} 題附圖`} loading="lazy" />
@@ -341,7 +346,7 @@ function BankItem(props: {
           <li key={i} className={revealed && !q.free_point && q.answers.includes(LETTERS[i]) ? 'is-answer' : undefined}>
             <span className="key">{LETTERS[i]}</span>
             <span>
-              <Marked text={text} terms={terms} abbreviations={abbreviations} />
+              <Marked text={text} mark={mark} />
             </span>
           </li>
         ))}

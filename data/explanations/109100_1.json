@@ -345,7 +345,7 @@
       "level": "unchecked"
     },
     "76": {
-      "text": "**答案：C**\n\n**關鍵觀念**\nMichaelis-Menten 動力學 (Kinetics) 描述酵素 (Enzyme) 反應速率與受質 (Substrate) 濃度的關係。\n其基本方程式為 $v = \\frac{V_{max} [S]}{K_m + [S]}$。\n其中 $v$ 為初速度 (Initial reaction rate)。\n$V_{max}$ 為最大反應速率 (Maximum reaction rate)。\n$K_m$ 稱為米氏常數 (Michaelis constant)。\n它代表酵素與受質親和力的指標。\n當已知反應速率比例時，可代入方程式反推受質濃度，此為國考常見計算題型。\n學生應熟記此數值關係以節省考試時間。\n\n**選項解析**\n- (A) 若受質濃度為 2 K_m，代入公式得 $v = \\frac{2}{3} V_{max}$，約為 0.67 V_max，不符題目條件。\n- (B) 若受質濃度為 3 K_m，代入公式得 $v = \\frac{3}{4} V_{max}$，即 0.75 V_max，亦非正確答案。\n- (C) 當受質濃度為 4 K_m 時，計算結果為 $v = \\frac{4}{5} V_{max}$，正好等於 0.8 V_max，符合題意。\n- (D) 若受質濃度為 5 K_m，反應速率將達 $\\frac{5}{6} V_{max}$，約為 0.83 V_max，高於題目要求。",
+      "text": "**答案：C**\n\n**關鍵觀念**\nMichaelis-Menten 動力學 (Kinetics) 描述酵素 (Enzyme) 反應速率與受質 (Substrate) 濃度的關係。\n其基本方程式為 v = (V_{max} [S])/(K_m + [S])。\n其中 v 為初速度 (Initial reaction rate)。\nV_{max} 為最大反應速率 (Maximum reaction rate)。\nK_m 稱為米氏常數 (Michaelis constant)。\n它代表酵素與受質親和力的指標。\n當已知反應速率比例時，可代入方程式反推受質濃度，此為國考常見計算題型。\n學生應熟記此數值關係以節省考試時間。\n\n**選項解析**\n- (A) 若受質濃度為 2 K_m，代入公式得 v = 2/3 V_{max}，約為 0.67 V_max，不符題目條件。\n- (B) 若受質濃度為 3 K_m，代入公式得 v = 3/4 V_{max}，即 0.75 V_max，亦非正確答案。\n- (C) 當受質濃度為 4 K_m 時，計算結果為 v = 4/5 V_{max}，正好等於 0.8 V_max，符合題意。\n- (D) 若受質濃度為 5 K_m，反應速率將達 5/6 V_{max}，約為 0.83 V_max，高於題目要求。",
       "level": "unchecked"
     },
     "77": {

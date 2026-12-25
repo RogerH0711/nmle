@@ -239,6 +239,17 @@ function webpSize(buf: Buffer): [number, number] {
   throw new Error(`不認得的 webp 格式：${kind}`)
 }
 
+test('校園地圖兩種版面都標了每位學姊的地點、圖書館和試衣間（沒標的會疊在正中間）', () => {
+  const map = JSON.parse(readFileSync(new URL('map.json', data), 'utf-8')) as Record<string, { spots: Record<string, [number, number]> }>
+  const characters = (JSON.parse(readFileSync(new URL('characters.json', data), 'utf-8')) as { characters: { location: string }[] }).characters
+  for (const layout of ['wide', 'tall']) {
+    for (const spot of [...characters.map((c) => c.location), 'library', 'fitting_room']) {
+      const at = map[layout].spots[spot]
+      assert.ok(at && at.every((n) => n > 0 && n < 100), `${layout} 少了 ${spot}`)
+    }
+  }
+})
+
 test('校園地圖的 width、height 和圖片的實際尺寸一樣（瀏覽器下載前先照這個比例留位置）', () => {
   const map = JSON.parse(readFileSync(new URL('map.json', data), 'utf-8')) as Record<string, { image: string; width: number; height: number }>
   for (const layout of ['wide', 'tall']) {

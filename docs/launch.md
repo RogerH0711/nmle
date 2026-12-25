@@ -57,6 +57,7 @@ Dcard 擋自動讀取，下面幾頁要自己打開看。把內容貼給 Claude 
 - [ ] [商業內容規範](https://www.dcard.tw/f/announcement/p/234243656)：免費、沒有廣告的個人作品算不算宣傳
 - [ ] 醫師板的板規：能不能貼自己做的網站、要不要先問板主
 - [ ] 貼文說明是個人作品、非官方，立繪、配音和詳解是 AI 生成
+- [ ] 配圖用造型當賣點（12/25 Roger）：第一張放 `docs/screenshots/outfits.webp`（17 套造型），再放試衣間（`mobile_fitting.webp`）和刷題畫面。改了服裝就用 `npm run screenshots --prefix web` 重拍
 - [ ] 發文前先用 Dcard App 點一次自己的連結，看上面有沒有出現「現在是 App 內建的瀏覽器」。沒出現就跟 Claude 說，要補判斷規則。那裡不能用 Google 登入，貼文可以提醒大家用 Safari 或 Chrome 打開
 
 ## 其他

@@ -1,0 +1,729 @@
+/* 試衣間（FittingRoom.tsx）。
+   簾子用學姊的顏色，打開時收在兩側，剛好當操作區：左邊選人、右邊掛衣服（手機），中間留給全身立繪。
+   拉上、拉開是把布簾橫向拉伸，摺子跟著變寬變窄，像真的在拉簾子。
+   拉開後她站在簾子前面，裙襬、袖子比較寬的衣服才不會被簾子遮住。 */
+
+.fitting {
+  --velvet: color-mix(in oklab, var(--char) 72%, #1d1028);
+  --velvet-dark: color-mix(in oklab, var(--char) 38%, #150b1d);
+  --velvet-light: color-mix(in oklab, var(--char) 82%, #fff);
+  --brass: #ffd166;
+  --col: 64px; /* 兩側操作區的寬度 */
+  --open: 0.34; /* 簾子收起來時的寬度，剛好蓋住操作區 */
+  position: relative;
+  display: grid;
+  grid-template: auto minmax(0, 1fr) auto / var(--col) minmax(0, 1fr) var(--col);
+  grid-template-areas:
+    'head head head'
+    'who . items'
+    'panel panel panel';
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  background: #1f1929;
+  color: #fff;
+}
+
+.fitting:focus {
+  outline: none;
+}
+
+.modal-backdrop.fitting-backdrop {
+  padding: 0;
+}
+
+.fitting .ghost {
+  border-color: rgb(255 255 255 / 0.35);
+  color: #fff;
+}
+
+/* ---------- 上方 ---------- */
+
+.fit-head {
+  grid-area: head;
+  z-index: 3;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: max(8px, env(safe-area-inset-top)) 12px 8px;
+  background: #1f1929;
+}
+
+.fit-head h2 {
+  margin: 0;
+  font-size: 1.15rem;
+  letter-spacing: 1px;
+}
+
+.fit-head .shop-balance {
+  margin-right: auto;
+}
+
+.fit-head p {
+  display: none; /* 手機沒有位置，改用台上的提示 */
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+/* ---------- 台上 ---------- */
+
+.fit-stage {
+  position: relative;
+  grid-column: 1 / -1;
+  grid-row: 2;
+  overflow: hidden;
+  background: radial-gradient(
+    ellipse 75% 62% at 50% 42%,
+    #fff7ea 0%,
+    color-mix(in oklab, var(--char) 14%, #ecdfce) 48%,
+    color-mix(in oklab, var(--char) 40%, #8d7a6c) 100%
+  );
+  cursor: zoom-in;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.fit-stage.near {
+  cursor: zoom-out;
+}
+
+/* 木地板和圓台，她站在上面 */
+.fit-floor {
+  position: absolute;
+  inset: auto 0 0;
+  height: 13%;
+  background: linear-gradient(color-mix(in oklab, var(--char) 18%, #6d4f3e), #35241f);
+}
+
+.fit-floor::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: -14px;
+  width: min(64%, 340px);
+  height: 46px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at 50% 35%, #fff3df, color-mix(in oklab, var(--char) 22%, #d8c1a5) 70%);
+  box-shadow: 0 7px 0 color-mix(in oklab, var(--char) 30%, #7d6250), 0 16px 18px rgb(0 0 0 / 0.4);
+  transform: translateX(-50%);
+}
+
+/* 腳下的影子 */
+.fit-floor::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 2px;
+  width: min(34%, 190px);
+  height: 20px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, rgb(50 25 30 / 0.45), transparent 70%);
+  transform: translateX(-50%);
+}
+
+/* 站在簾子前面：拉上時從兩邊往中間收起來，拉開時跟著露出來。
+   要收、要露的範圍比簾子移動的距離大，所以拉上時快一點、拉開時慢一點，邊緣才會貼著簾子走。
+   上下留負的，近看放大時才不會在台子下緣被切一刀 */
+.fit-figure {
+  position: absolute;
+  z-index: 1;
+  inset: 14px 0 calc(13% - 22px);
+  display: flex;
+  justify-content: center;
+  clip-path: inset(-14px 0 -200px);
+  transition: clip-path 0.7s cubic-bezier(0.3, 0, 0.15, 1);
+}
+
+.closed .fit-figure {
+  clip-path: inset(-14px 50% -200px);
+  transition: clip-path 0.25s cubic-bezier(0.4, 0, 0.6, 1);
+}
+
+.fit-figure .portrait {
+  flex: none;
+  height: 100%;
+  overflow: visible;
+}
+
+/* 全身：不裁胸像。拉近時以臉為中心放大（胸像範圍 --bx、--by、--bw 是照圖寬 832 算的，高是 1216） */
+.fit-figure .portrait img {
+  width: auto;
+  height: 100%;
+  margin: 0;
+  transform-origin: calc((var(--bx, 0.35) + var(--bw, 0.3) / 2) * 100%) calc(var(--by, 0.04) * 68.4%);
+  transition: transform 0.35s cubic-bezier(0.3, 0, 0.2, 1);
+}
+
+.near .fit-figure .portrait img {
+  transform: scale(2.1);
+}
+
+/* ---------- 簾子 ---------- */
+
+.fit-curtain {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 51%;
+  background: linear-gradient(rgb(0 0 0 / 0.42), transparent 14%, transparent 80%, rgb(0 0 0 / 0.45)),
+    repeating-linear-gradient(
+      90deg,
+      var(--velvet-dark) 0,
+      var(--velvet) 7%,
+      var(--velvet-light) 12%,
+      var(--velvet) 17%,
+      var(--velvet-dark) 25%
+    );
+  box-shadow: 0 0 18px rgb(0 0 0 / 0.45);
+  transition: transform 0.5s cubic-bezier(0.3, 0, 0.15, 1);
+}
+
+.fit-curtain.left {
+  left: 0;
+  transform: scaleX(var(--open));
+  transform-origin: left;
+}
+
+.fit-curtain.right {
+  right: 0;
+  transform: scaleX(var(--open));
+  transform-origin: right;
+}
+
+.closed .fit-curtain {
+  transform: none;
+  transition: transform 0.28s cubic-bezier(0.4, 0, 0.6, 1);
+}
+
+/* 掛簾子的桿子 */
+.fit-rod {
+  position: absolute;
+  z-index: 1;
+  inset: 0 0 auto;
+  height: 7px;
+  background: linear-gradient(#fff3c4, var(--brass) 40%, #a5782b);
+  box-shadow: 0 2px 5px rgb(0 0 0 / 0.45);
+}
+
+.fit-hint,
+.fit-speech {
+  position: absolute;
+  z-index: 1;
+  right: 12px;
+  bottom: 12px;
+  left: 12px;
+  margin: 0 auto;
+  width: fit-content;
+}
+
+.fit-hint {
+  padding: 3px 12px;
+  border-radius: 999px;
+  background: rgb(31 25 41 / 0.82);
+  font-size: 0.8rem;
+}
+
+.fit-speech {
+  max-width: 30em;
+  padding: 8px 14px;
+  border-left: 4px solid var(--char);
+  border-radius: var(--r-m);
+  background: rgb(255 255 255 / 0.95);
+  color: #22201d;
+  box-shadow: 0 4px 14px rgb(0 0 0 / 0.3);
+}
+
+/* ---------- 左邊：幫誰換 ---------- */
+
+.fit-who,
+.fit-items {
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-height: 0;
+  margin: 0;
+  padding: 14px 0 6px;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+
+.fit-who {
+  grid-area: who;
+}
+
+.fit-who button {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  padding: 3px 0 2px;
+  border: 0;
+  background: none;
+  color: #fff;
+  font-size: 0.72rem;
+  line-height: 1.3;
+  text-shadow: 0 1px 3px #000, 0 0 2px #000;
+  cursor: pointer;
+}
+
+.fit-who .status-avatar {
+  width: 42px;
+  height: 42px;
+  opacity: 0.85;
+}
+
+.fit-who [aria-selected='true'] {
+  font-weight: 700;
+}
+
+.fit-who [aria-selected='true'] .status-avatar {
+  opacity: 1;
+  border-color: var(--brass);
+  box-shadow: 0 0 0 2px var(--brass);
+}
+
+/* ---------- 右邊：掛著的衣服 ---------- */
+
+.fit-items {
+  grid-area: items;
+  padding-inline: 5px;
+  list-style: none;
+}
+
+.fit-items li {
+  flex: none;
+}
+
+.fit-items button {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 0;
+  border: 2px solid rgb(255 255 255 / 0.4);
+  border-radius: var(--r-s);
+  background: #f4f0ea;
+  color: #fff;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.fit-items [aria-pressed='true'] {
+  border-color: var(--brass);
+  box-shadow: 0 0 0 1px var(--brass), 0 0 12px rgb(255 209 102 / 0.55);
+}
+
+/* 縮小的全身圖 */
+.fit-mini {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+}
+
+.fit-mini .portrait {
+  height: 100%;
+}
+
+.fit-mini .portrait img {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  object-fit: contain;
+}
+
+.fit-items .fit-mini {
+  height: 62px;
+}
+
+.fit-items .fit-mini img {
+  transform: scale(1.12);
+}
+
+/* 手機放不下名字（看下面的說明），只留給螢幕閱讀器 */
+.fit-items .fit-name {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.fit-tag {
+  width: 100%;
+  padding: 1px 0 2px;
+  background: #2a2137;
+  color: var(--brass);
+  font-size: 0.7rem;
+  line-height: 1.35;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.fit-items .locked .fit-tag {
+  color: #e6e0ee;
+}
+
+/* ---------- 下方：這套的說明和按鈕 ---------- */
+
+.fit-panel {
+  grid-area: panel;
+  z-index: 3;
+  padding: 10px 14px max(12px, env(safe-area-inset-bottom));
+  background: linear-gradient(#2a2137, #1f1929);
+  border-top: 2px solid var(--char);
+}
+
+.fit-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.fit-title h3 {
+  flex: 1;
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.3;
+}
+
+.fit-desc {
+  min-height: 2.9em; /* 兩行的高度：換衣服時按鈕不會上下跳 */
+  margin: 4px 0 8px;
+  font-size: 0.875rem;
+  line-height: 1.45;
+  color: rgb(255 255 255 / 0.85);
+}
+
+.fit-act,
+.fit-need {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 62px;
+}
+
+.fit-act button,
+.fit-need > button {
+  min-height: 46px;
+  padding: 0 18px;
+  cursor: pointer;
+}
+
+.fit-act > span {
+  flex: 1;
+  font-weight: 600;
+}
+
+.fit-act .wide,
+.fit-act .ghost:first-child,
+.fit-act .ghost:first-child + .primary {
+  flex: 1;
+}
+
+.fit-act .primary:disabled {
+  background: rgb(255 255 255 / 0.14);
+  color: rgb(255 255 255 / 0.85);
+  cursor: default;
+}
+
+.fit-need > div {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.fit-need > button {
+  flex: none;
+}
+
+.fit-need strong {
+  color: var(--brass);
+}
+
+.fit-need small {
+  font-size: 0.75rem;
+  opacity: 0.85;
+}
+
+.fit-need .affection {
+  color: rgb(255 255 255 / 0.85);
+}
+
+.fit-need .affection-bar {
+  background: rgb(255 255 255 / 0.18);
+}
+
+.fitting .hearts {
+  color: var(--char);
+  filter: brightness(1.4);
+}
+
+.fit-bar {
+  display: block;
+  height: 6px;
+  margin: 2px 0;
+  border-radius: var(--r-xs);
+  background: rgb(255 255 255 / 0.18);
+  overflow: hidden;
+}
+
+.fit-bar > span {
+  display: block;
+  height: 100%;
+  background: #ffd166;
+}
+
+/* ---------- 電腦、平板、橫放的手機：左邊是台，右邊一欄 ---------- */
+
+@media (min-width: 760px), (orientation: landscape) and (max-height: 520px) {
+  .modal-backdrop.fitting-backdrop {
+    padding: 16px;
+  }
+
+  .fitting {
+    --col: 84px;
+    --open: 0.27;
+    grid-template: auto minmax(0, 1fr) auto / var(--col) minmax(0, 1fr) minmax(280px, 360px);
+    grid-template-areas:
+      'who . head'
+      'who . items'
+      'who . panel';
+    width: min(1060px, 100%);
+    height: min(800px, 100%);
+    border-radius: var(--r-l);
+    box-shadow: 0 10px 40px rgb(0 0 0 / 0.5);
+  }
+
+  .fit-stage {
+    grid-column: 1 / 3;
+    grid-row: 1 / -1;
+  }
+
+  .fit-head {
+    padding: 14px 16px 10px;
+  }
+
+  .fit-head p {
+    display: block;
+  }
+
+  .fit-who {
+    padding-top: 20px;
+  }
+
+  .fit-who .status-avatar {
+    width: 52px;
+    height: 52px;
+  }
+
+  .fit-who button {
+    padding: 5px 0;
+    font-size: 0.8rem;
+  }
+
+  .fit-items {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-content: start;
+    gap: 10px;
+    padding: 4px 16px 12px;
+    scrollbar-width: thin;
+  }
+
+  .fit-items .fit-mini {
+    height: 150px;
+  }
+
+  .fit-items .fit-mini img {
+    transform: none;
+  }
+
+  .fit-items .fit-name {
+    position: static;
+    width: 100%;
+    height: auto;
+    padding: 4px 4px 0;
+    clip-path: none;
+    background: #2a2137;
+    font-size: 0.875rem;
+    text-align: center;
+  }
+
+  .fit-tag {
+    padding-bottom: 5px;
+    font-size: 0.78rem;
+  }
+
+  .fit-panel {
+    padding: 12px 16px 16px;
+  }
+}
+
+/* 橫放的手機：高度不夠，衣服改回小張、右邊整欄可以捲 */
+@media (orientation: landscape) and (max-height: 520px) {
+  .modal-backdrop.fitting-backdrop {
+    padding: 0;
+  }
+
+  .fitting {
+    width: 100%;
+    height: 100%;
+    border-radius: 0;
+  }
+
+  .fit-head p,
+  .fit-hint {
+    display: none;
+  }
+
+  .fit-items .fit-name {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    clip-path: inset(50%);
+  }
+
+  .fit-items {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .fit-items .fit-mini {
+    height: 58px;
+  }
+
+  .fit-who .status-avatar {
+    width: 36px;
+    height: 36px;
+  }
+
+  .fit-desc {
+    min-height: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fit-curtain,
+  .closed .fit-curtain,
+  .fit-figure,
+  .closed .fit-figure,
+  .fit-figure .portrait img {
+    transition: none;
+  }
+}
+
+/* ---------- 地圖、商店的入口 ---------- */
+
+.hanger-icon {
+  width: 1.5em;
+  height: 1.5em;
+}
+
+.pin-fitting .pin-icon {
+  background: linear-gradient(#ffe29a, #ffc845);
+  color: #3a2410;
+}
+
+.pin-fitting .hanger-icon {
+  width: 32px;
+  height: 32px;
+}
+
+.shop-fitting {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  margin-top: 12px;
+  padding: 10px 14px;
+  border: 1px solid #ffd166;
+  border-radius: var(--r-m);
+  background: rgb(255 209 102 / 0.12);
+  color: #fff;
+  text-align: left;
+  cursor: pointer;
+}
+
+.shop-fitting:hover {
+  background: rgb(255 209 102 / 0.2);
+}
+
+.shop-fitting .hanger-icon {
+  flex: none;
+  width: 30px;
+  height: 30px;
+  color: #ffd166;
+}
+
+.shop-fitting small {
+  display: block;
+  font-size: 0.8rem;
+  opacity: 0.85;
+}
+
+/* ---------- 回合結束：她的下一套衣服 ---------- */
+
+.next-outfit {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  margin-top: 14px;
+  padding: 0 12px 0 0;
+  border: 1px solid color-mix(in srgb, var(--char) 55%, transparent);
+  border-radius: var(--r-m);
+  background: linear-gradient(100deg, color-mix(in srgb, var(--char) 22%, var(--card)), var(--card) 70%);
+  text-align: left;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.next-outfit .fit-mini {
+  flex: none;
+  width: 72px;
+  height: 100px;
+  background: color-mix(in srgb, var(--char) 20%, #f4f0ea);
+}
+
+.next-outfit-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  font-size: 0.85rem;
+}
+
+.next-outfit-text strong {
+  font-size: 1rem;
+}
+
+.next-outfit .fit-bar {
+  max-width: 260px;
+  background: var(--line);
+}
+
+.next-outfit .fit-bar > span {
+  background: var(--char);
+}
+
+.next-outfit-go {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: center;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--char-text);
+}

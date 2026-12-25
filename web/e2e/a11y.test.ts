@@ -99,6 +99,7 @@ for (const [variant, options] of Object.entries(VARIANTS)) {
         await check(page, '校園地圖')
         for (const [name, button] of [
           ['商店', page.getByRole('button', { name: /^商店/ })],
+          ['試衣間', page.locator('.pin-fitting, .spot-fitting .spot-main').first()],
           ['訊息', page.getByRole('button', { name: /^訊息/ })],
           ['能力值', page.getByRole('button', { name: '能力值' })],
           ['圖書館', page.locator('.pin-review, .spot-review .spot-main').first()],

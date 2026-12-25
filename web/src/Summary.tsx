@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, type ReactNode } from 'react'
 import type { Question } from './types'
 import { sfx } from './audio'
 import { isCorrect, type Run } from './run'
@@ -13,6 +13,7 @@ export function Summary(props: {
   restartLabel: string
   onRetryWrong: () => void
   unlock?: { text: string; onPlay?: () => void } // 這回合好感度升階
+  extra?: ReactNode // 角色回合：她的下一套衣服（FittingRoom.tsx）
 }) {
   const { run, questions, subjects, onRestart, restartLabel, onRetryWrong, unlock } = props
   const unlocked = !!unlock
@@ -78,6 +79,7 @@ export function Summary(props: {
           重做錯題（{wrong}）
         </button>
       </nav>
+      {props.extra}
     </div>
   )
 }

@@ -2,6 +2,7 @@ import { useEffect, useState, type ReactNode } from 'react'
 import { dataUrl } from './bank'
 import type { Character } from './characters'
 import { WornPortrait } from './CharacterStage'
+import { HangerIcon } from './FittingRoom'
 import type { Affection } from './affection'
 import { AffectionMeter } from './Story'
 import { backgroundUrl } from './stories'
@@ -20,6 +21,7 @@ export const LOCATION_NAMES: Record<string, string> = {
 }
 
 const REVIEW_LOCATION = 'library' // 錯題複習在圖書館
+const FITTING_LOCATION = 'fitting_room' // 試衣間：幫學姊換衣服
 
 // ---------- 地圖設定（data/map.json） ----------
 
@@ -101,6 +103,8 @@ interface Props {
   onStatus: () => void
   balance: number | null // 書籤餘額；禮物清單還沒載入時是 null，不顯示按鈕
   onShop: () => void
+  fitting: { note: string; ready: boolean } | null // 試衣間標記上的小字；ready：有書籤夠送的衣服。服裝清單還沒載入時是 null
+  onFitting: () => void
   unreadMessages: number
   onMessages: () => void
   player: string // 學姊們怎麼叫你
@@ -108,7 +112,8 @@ interface Props {
 }
 
 /**
- * 角色模式的首頁：校園地圖。每位學姊待在自己的地點，點她就一起讀書；圖書館是錯題複習和不確定、收藏清單。
+ * 角色模式的首頁：校園地圖。每位學姊待在自己的地點，點她就一起讀書；圖書館是錯題複習和不確定、收藏清單；
+ * 試衣間（FittingRoom.tsx）幫她們換衣服。
  * 參考 galgame 的「地圖型」選擇（見 docs/design.md「遊戲介面方向」）。
  * 有校園俯視圖（data/map.json）時，地點是圖上的標記；圖還沒做好時，地點排成格子。
  */
@@ -233,6 +238,19 @@ function SpotGrid(props: Props) {
           </span>
         </button>
       </div>
+
+      {props.fitting && (
+        <div className="spot spot-review spot-fitting">
+          <button className="spot-main" onClick={props.onFitting}>
+            <span className="spot-place">試衣間</span>
+            <HangerIcon />
+            <span className="spot-info">
+              <strong>幫學姊換衣服</strong>
+              <span className="spot-count">{props.fitting.note}</span>
+            </span>
+          </button>
+        </div>
+      )}
     </div>
   )
 }
@@ -277,6 +295,18 @@ function MapView(props: Props & { layout: Layout; config: MapLayout; onFail: () 
           <span className="pin-count">{libraryCount(reviewDue, props.listCount)}</span>
         </span>
       </button>
+      {props.fitting && (
+        <button className="pin pin-fitting" style={at(FITTING_LOCATION)} onClick={props.onFitting}>
+          <span className="pin-avatar pin-icon" aria-hidden>
+            <HangerIcon />
+            {props.fitting.ready && <span className="pin-new" />}
+          </span>
+          <span className="pin-label">
+            <strong>試衣間</strong>
+            <span className="pin-count">{props.fitting.note}</span>
+          </span>
+        </button>
+      )}
     </div>
   )
 }

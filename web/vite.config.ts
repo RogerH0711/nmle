@@ -38,7 +38,8 @@ const onlyMatchingContent = {
 // - 預先快取的只有網站程式（index.html、JS、CSS、圖示），不含題庫和美術（data/ 有 50 MB）。
 // - 題庫、台詞、立繪、音檔用到時才快取（CacheFirst）。這些檔案的網址帶著內容雜湊 ?v=（bank.ts 的 dataUrl），
 //   同一個網址的內容不會變；部署新版後，沒改過的檔案網址不變，快取繼續能用（離線也是）。
-// - SEO 靜態頁（q/）、隱私權政策、Search Console 驗證檔不走 service worker，直接連網路。
+// - 只有首頁（/ 或 /nmle/）由 service worker 回應，離線才打得開。其他頁面直接連網路：SEO 靜態頁（q/）、隱私權政策，
+//   還有打錯的網址，GitHub Pages 才能回 404 頁（以前全部接去首頁，來過的人看不到 404）。
 // - 新版部署後，打開網站時背景下載新的 service worker，裝好就自動重新整理（autoUpdate）。
 const pwa = VitePWA({
   registerType: 'autoUpdate',
@@ -62,7 +63,7 @@ const pwa = VitePWA({
   workbox: {
     globPatterns: ['index.html', 'assets/*.{js,css}', 'icons/*.png'],
     navigateFallback: 'index.html',
-    navigateFallbackDenylist: [/\/q\//, /\/privacy\.html$/, /\/google[0-9a-f]+\.html$/, /\/sitemap\.xml$/],
+    navigateFallbackAllowlist: [/^\/(nmle\/)?(index\.html)?(\?|$)/],
     cleanupOutdatedCaches: true,
     runtimeCaching: [
       {

@@ -10,7 +10,7 @@ import { subtopicName, subtopicOf, type SubtopicData } from './subtopics'
 import { TopicRanking } from './TopicRanking'
 import { SiteStat } from './SiteStat'
 import {
-  bankHash, buildExpansions, expandTerms, highlight, inScope, parseQuery, searchable, searchBank,
+  bankHash, buildExpansions, expandTerms, highlight, inScope, parseQuery, prepareSearch, searchable, searchBank,
   type BankRoute, type Expansions, type Searchable,
 } from './search'
 
@@ -58,7 +58,7 @@ export function QuestionBank(props: {
 
   // 網址跟著篩選條件走，可以分享或加書籤
   useEffect(() => {
-    window.history.replaceState(null, '', bankHash(route))
+    window.history.replaceState(window.history.state, '', bankHash(route))
   }, [route])
 
   useEffect(() => {
@@ -71,13 +71,20 @@ export function QuestionBank(props: {
 
   useEffect(() => {
     let alive = true
+    let cancel: (() => void) | undefined
     setQuestions(null)
     setError(false)
     Promise.all(paperIds.map((id) => loadPaper(index, id)))
-      .then((files) => alive && setQuestions(files.flatMap((f) => f.questions)))
+      .then((files) => {
+        if (!alive) return
+        const list = files.flatMap((f) => f.questions)
+        setQuestions(list)
+        cancel = prepareSearch(list)
+      })
       .catch(() => alive && setError(true))
     return () => {
       alive = false
+      cancel?.()
     }
   }, [index, paperIds])
 
@@ -297,9 +304,11 @@ function BankItem(props: {
   return (
     <li className="card bank-item">
       <div className="qhead">
-        <button className="link qnum" title="這一題的網址" onClick={onPermalink}>
-          {paper && `${paper.year}-${paper.session ?? ''} ${paper.paper} `}第 {q.number} 題
-        </button>
+        <h2 className="qnum">
+          <button className="link" title="這一題的網址" onClick={onPermalink}>
+            {paper && `${paper.year}-${paper.session ?? ''} ${paper.paper} `}第 {q.number} 題
+          </button>
+        </h2>
         {q.subject && (
           <span className="tag" title={q.subject_status === 'range' ? '依題號區段粗分，尚未逐題確認' : undefined}>
             {index.subjects[q.subject] ?? q.subject}

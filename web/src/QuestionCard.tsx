@@ -47,11 +47,11 @@ export function QuestionCard(props: {
   const topic = subtopics ? subtopicName(subtopics, q.subject, subtopicOf(subtopics, q.id)) : null
 
   return (
-    <main className="card">
+    <div className="card">
       <div className="qhead">
-        <span className="qnum">
+        <h2 className="qnum">
           {paper && `${paper.year}-${paper.session ?? ''} ${paper.paper} `}第 {q.number} 題
-        </span>
+        </h2>
         {q.subject && (
           <span className="tag" title={q.subject_status === 'range' ? '依題號區段粗分，尚未逐題確認' : undefined}>
             {index.subjects[q.subject] ?? q.subject}
@@ -91,8 +91,8 @@ export function QuestionCard(props: {
         <div className={`feedback ${correct ? 'good' : 'bad'}`} role="status">
           {showLine && <p className="line">{pickLine(correct ? 'correct' : 'wrong', seed)}</p>}
           {speech && (
-            <p className="line char-line">
-              <span style={{ color: speech.color }}>{speech.name}</span>：{speech.text}
+            <p className="line char-line" style={{ '--char': speech.color } as React.CSSProperties}>
+              <span className="char-name">{speech.name}</span>：{speech.text}
             </p>
           )}
           <p className="answer">
@@ -122,6 +122,6 @@ export function QuestionCard(props: {
         <ReportButton key={q.id} questionId={q.id} picked={props.picked} />
         <p className="hint">鍵盤：1–4 作答，Enter 下一題</p>
       </div>
-    </main>
+    </div>
   )
 }

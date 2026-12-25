@@ -124,6 +124,9 @@ export function StoryPlayer(props: {
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
+      // 用 Tab 選到自動、紀錄、跳過這些按鈕時，Enter 和空白鍵是按那個按鈕，不是下一句
+      const onButton = e.target instanceof Element && !!dialogRef.current?.contains(e.target) && !!e.target.closest('button')
+      if (onButton && !backlog && (e.key === 'Enter' || e.key === ' ')) return
       if (backlog) {
         if (e.key === 'Escape' || e.key === 'Enter' || e.key === ' ') setBacklog(false)
         else return
@@ -144,6 +147,7 @@ export function StoryPlayer(props: {
   // 選項出現時，對話框留著上一句台詞
   const textLine = choosing ? [...shownLines].reverse().find((l) => l.speaker !== 'choice') : line
   const speaker = textLine && nameOf(textLine)
+  const dialogRef = useDialog(onClose) // 焦點移進來、Tab 不跑到後面的地圖；按鍵由上面的 onKey 處理
   const stop = (e: React.MouseEvent) => e.stopPropagation()
   const toggle = (m: Mode) => {
     if (mode === 'fast') finishTyping() // 從快轉切出來時，這句已經整句顯示了，不要重打
@@ -155,7 +159,10 @@ export function StoryPlayer(props: {
       className={`story bg-${scene.background}`}
       style={{ '--char': character.color } as React.CSSProperties}
       role="dialog"
+      aria-modal="true"
       aria-label={`${character.name}・${scene.title}`}
+      ref={dialogRef}
+      tabIndex={-1}
       onClick={() => (mode === 'manual' ? next() : toggle(mode))}
     >
       {!missingBg.has(bg) && (
@@ -197,13 +204,18 @@ export function StoryPlayer(props: {
       )}
 
       <div className="story-bottom">
-        {speaker && <div className={textLine?.speaker === 'player' ? 'story-name player' : 'story-name'}>{speaker}</div>}
-        <div className={textLine?.speaker === 'narration' ? 'story-box narration' : 'story-box'}>
+        {speaker && (
+          <div className={textLine?.speaker === 'player' ? 'story-name player' : 'story-name'} aria-hidden>
+            {speaker}
+          </div>
+        )}
+        <div className={textLine?.speaker === 'narration' ? 'story-box narration' : 'story-box'} aria-live="polite">
           {choosing ? (
             <p>{fillPlayer(textLine?.text ?? '', player)}</p>
           ) : (
-            // 還沒打出來的字先佔位（看不見），對話框才不會邊打邊換行、變高
-            <p aria-label={text}>
+            // 逐字出現的字是給眼睛看的，螢幕閱讀器一次念整句。還沒打出來的字先佔位（看不見），對話框才不會邊打邊換行、變高
+            <p>
+              <span className="sr-only">{speaker ? `${speaker}：${text}` : text}</span>
               <span aria-hidden>{chars.slice(0, count).join('')}</span>
               <span className="story-untyped" aria-hidden>
                 {chars.slice(count).join('')}
@@ -314,10 +326,13 @@ export function AffectionMeter({ affection }: { affection: Affection }) {
   const ratio = next ? Math.min(1, next.current / next.target) : 1
   return (
     <span className="affection" title={next ? `下一階：${goalText(next)}` : undefined}>
-      <span className="hearts" aria-label={`好感度：${STAGE_NAMES[stage]}`}>
+      <span className="sr-only">好感度：{STAGE_NAMES[stage]}</span>
+      <span className="hearts" aria-hidden>
         {Array.from({ length: STAGE_NAMES.length - 1 }, (_, i) => (i < stage ? '♥' : '♡')).join('')}
       </span>
-      <span className="affection-name">{STAGE_NAMES[stage]}</span>
+      <span className="affection-name" aria-hidden>
+        {STAGE_NAMES[stage]}
+      </span>
       {next && (
         <span className="affection-bar" aria-hidden>
           <span style={{ width: `${ratio * 100}%` }} />

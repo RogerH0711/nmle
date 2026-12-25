@@ -43,7 +43,7 @@ import { SoundSettings } from './SoundSettings'
 import { QuestionBank } from './QuestionBank'
 import { parseBankHash, type BankRoute } from './search'
 import { toOriginal, type Order as OptionOrder } from './options'
-import { useBack } from './backStack'
+import { useBack, wantsUrl } from './backStack'
 import { ask } from './ConfirmDialog'
 import { dialogOpen } from './dialog'
 import { switchMarksUser, updateMark, useMarks } from './marksStore'
@@ -88,6 +88,12 @@ function saveFlag(key: string, on: boolean) {
   }
 }
 
+// 拿掉網址裡的 #/bank/...
+function clearBankHash() {
+  if (!window.location.hash.startsWith('#/bank')) return
+  window.history.replaceState(window.history.state, '', window.location.pathname + window.location.search)
+}
+
 export default function App() {
   const [index, setIndex] = useState<Index | null>(null)
   const [questions, setQuestions] = useState<Map<string, Question>>(new Map())
@@ -106,6 +112,7 @@ export default function App() {
   const [streak, setStreak] = useState(0)
   // 題庫畫面的起始條件：網址是 #/bank/... 就直接打開題庫（分享出去的搜尋結果、某一題）
   const [bankStart, setBankStart] = useState<BankRoute | null>(() => parseBankHash(window.location.hash))
+  const [bankVisit, setBankVisit] = useState(0) // 換了題庫網址就加一，題庫畫面重新從那個網址開始
   const [view, setView] = useState<'quiz' | 'leaderboard' | 'mock' | 'bank'>(() => (bankStart ? 'bank' : 'quiz'))
   const [displayName, setDisplayNameState] = useState<string | null>(null)
   const mocks = useMocks()
@@ -125,6 +132,12 @@ export default function App() {
   const [playerOpen, setPlayerOpen] = useState(false) // 從地圖下方打開「稱呼」
   const PLAYER = player ?? DEFAULT_PLAYER
   const [onMap, setOnMap] = useState(true) // 角色模式的首頁是校園地圖；開始讀書後切到題目畫面
+  // 封面的「直接刷題」：不看說明、不選稱呼、不進地圖，一下就看到題目（接續上次，第一次是最新的考卷）
+  const quickStart = () => {
+    setGuideOpen(false)
+    setOnMap(false)
+    setTitleOpen(false)
+  }
   const [messages, setMessages] = useState<Message[]>(() => loadMessages()) // 學姊傳的訊息（存在這台裝置）
   const [messagesOpen, setMessagesOpen] = useState<string | null | false>(false) // false：關著；null：訊息列表；字串：那位學姊的對話
   const [toast, setToast] = useState<Message | null>(null) // 剛收到的訊息，在畫面下方通知
@@ -226,7 +239,7 @@ export default function App() {
         switchOutfitUser(session?.user.id ?? null)
       }, 0)
       if (event === 'SIGNED_IN' && window.location.search.includes('code=')) {
-        window.history.replaceState(null, '', window.location.pathname) // 拿掉 OAuth 回傳的 ?code=
+        window.history.replaceState(window.history.state, '', window.location.pathname) // 拿掉 OAuth 回傳的 ?code=
       }
     })
     return () => data.subscription.unsubscribe()
@@ -282,16 +295,17 @@ export default function App() {
     const onHash = () => {
       const r = parseBankHash(window.location.hash)
       if (!r) return
+      // 從分享的題庫連結進來的人離開題庫後，會退回還是題庫網址的那一筆，不能因為這樣又打開題庫
+      if (!wantsUrl()) return clearBankHash()
       setBankStart(r)
+      setBankVisit((n) => n + 1)
       setView('bank')
     }
     window.addEventListener('hashchange', onHash)
     return () => window.removeEventListener('hashchange', onHash)
   }, [])
   useEffect(() => {
-    if (view !== 'bank' && window.location.hash.startsWith('#/bank')) {
-      window.history.replaceState(null, '', window.location.pathname + window.location.search)
-    }
+    if (view !== 'bank') clearBankHash()
   }, [view])
 
   // 題庫找到的題目拿來刷：照列出來的順序
@@ -428,7 +442,7 @@ export default function App() {
   useEffect(() => {
     if (!revealRef.current) return
     revealRef.current = false
-    navRef.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' })
+    navRef.current?.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
   })
 
   useEffect(() => {
@@ -730,16 +744,16 @@ export default function App() {
   useBack(!!story, () => closeStory())
 
   // 開頭畫面蓋在最前面，題庫在後面照常載入（點開始時通常已經載好）
-  if (titleOpen) return <TitleScreen onStart={closeTitle} />
+  if (titleOpen) return <TitleScreen onStart={closeTitle} onQuick={quickStart} />
   if (error)
     return (
       <div className="app">
         {/* 搬家後舊網站讀不到沒存過的檔案，會停在這裡，公告也要看得到 */}
         <MoveNotice signedIn={!!user} />
-        <div className="center">{error}</div>
+        <main className="center">{error}</main>
       </div>
     )
-  if (!index || !run) return <div className="center">載入中…</div>
+  if (!index || !run) return <main className="center">載入中…</main>
 
   const paperQuestions = run.paperId ? [...questions.values()].filter((q) => q.id.startsWith(run.paperId + '_')) : []
   const subjectsInPaper = [...new Set(paperQuestions.map((q) => q.subject).filter(Boolean))] as string[]
@@ -784,6 +798,7 @@ export default function App() {
           <h1>醫師一階攻略</h1>
           <span className="tag warn">模擬考進行中</span>
         </header>
+        <main>
         {qs.length ? (
           <MockRunner
             session={session}
@@ -795,6 +810,7 @@ export default function App() {
         ) : (
           <div className="center">載入中…</div>
         )}
+        </main>
         <Disclaimer />
       </div>
     )
@@ -887,13 +903,14 @@ export default function App() {
       </header>
       <MoveNotice signedIn={!!user} onLogin={() => setLoginOpen(true)} />
 
+      <main>
       {view === 'leaderboard' ? (
         <Leaderboard user={user} index={index} onLogin={() => setLoginOpen(true)} onClose={() => setView('quiz')} />
       ) : view === 'mock' ? (
         mockView
       ) : view === 'bank' ? (
         <QuestionBank
-          key={bankStart ? JSON.stringify(bankStart) : 'bank'}
+          key={bankVisit}
           index={index}
           initial={bankStart ?? { scope: 'all', number: null, query: '', subject: 'all' }}
           subtopics={subtopicData}
@@ -1061,6 +1078,7 @@ export default function App() {
       )}
         </>
       )}
+      </main>
       <Disclaimer />
       {storyList && affections.get(storyList.id) && (
         <StoryList

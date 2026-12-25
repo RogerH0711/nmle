@@ -7,6 +7,7 @@ import { INTERVALS } from './review'
 import { MIN_ANSWERS, RECENT } from './abilities'
 import { STREAK_MILESTONES, STREAK_MIN_DAILY } from './messages'
 import { EARN, GIFT_BONUS } from './shop'
+import { reload } from './backStack'
 import { countAnswers, downloadBackup, importBackup, parseBackup } from './backup'
 import { ask } from './ConfirmDialog'
 
@@ -234,7 +235,7 @@ function BackupControls() {
       const message = `${date} 的備份，${n} 筆作答。\n會和這台裝置現有的紀錄合併（同一筆不會重複計算），完成後重新整理網頁。`
       if (!(await ask({ title: '匯入備份', message, confirm: '匯入' }))) return
       importBackup(backup)
-      window.location.reload()
+      reload()
     } catch (e) {
       setStatus(e instanceof Error && e.message.includes('備份') ? e.message : '匯入失敗：瀏覽器空間可能不夠，或檔案損壞')
     }

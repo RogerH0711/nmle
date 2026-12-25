@@ -1,0 +1,172 @@
+// 無障礙檢查：每個主要畫面跑 axe-core（WCAG 2.2 AA 和它建議的做法），不能有任何違規。執行方式和 smoke.test.ts 一樣。
+// 手機版另外檢查 320 px 寬放不放得下。
+// axe 只抓得到大約一半的問題：對比、按鈕名稱、標題層級、地標這類。只用鍵盤走不走得完在 flow.test.ts 測。
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { createRequire } from 'node:module'
+import type { BrowserContext, Page } from 'playwright'
+import type { AxeResults, RunOptions } from 'axe-core'
+import { browser, open } from './helpers.ts'
+
+const AXE = readFileSync(createRequire(import.meta.url).resolve('axe-core/axe.min.js'), 'utf-8')
+const OPTIONS: RunOptions = {
+  runOnly: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'],
+  rules: { 'target-size': { enabled: true } }, // 點擊範圍至少 24×24（WCAG 2.2），axe 預設沒開
+}
+
+// 手機和電腦的版面、淺色和深色的配色。電腦淺色沒有另外測：版面同電腦深色、配色同手機淺色
+const VARIANTS = {
+  手機淺色: { viewport: { width: 390, height: 700 }, hasTouch: true, isMobile: true, colorScheme: 'light' },
+  手機深色: { viewport: { width: 390, height: 700 }, hasTouch: true, isMobile: true, colorScheme: 'dark' },
+  電腦深色: { viewport: { width: 1280, height: 800 }, colorScheme: 'dark' },
+} as const
+
+for (const [variant, options] of Object.entries(VARIANTS)) {
+  const found: string[] = []
+
+  const context = async ({ characterMode = true, skipIntro = true } = {}): Promise<BrowserContext> => {
+    const ctx = await browser.newContext({ ...options, reducedMotion: 'reduce' }) // 動畫播到一半的顏色不算
+    await ctx.route(/supabase\.co|challenges\.cloudflare\.com/, (r) => r.abort())
+    await ctx.addInitScript(
+      ([mode, skip]) => {
+        if (location.protocol === 'about:') return
+        localStorage.setItem('nmle.characterMode', mode ? '1' : '0')
+        if (!skip) return
+        sessionStorage.setItem('nmle.title.seen.v1', '1')
+        localStorage.setItem('nmle.guide.seen.v1', '1')
+        localStorage.setItem('nmle.player.v1', '學弟')
+      },
+      [characterMode, skipIntro],
+    )
+    return ctx
+  }
+
+  const check = async (page: Page, screen: string) => {
+    await page.evaluate(AXE)
+    const { violations } = await page.evaluate(
+      (o) => (window as unknown as { axe: { run: (d: Document, o: RunOptions) => Promise<AxeResults> } }).axe.run(document, o),
+      OPTIONS,
+    )
+    for (const v of violations) {
+      for (const n of v.nodes.slice(0, 3)) found.push(`${screen}｜${v.id}：${v.help}｜${n.html.slice(0, 120)}｜${n.failureSummary?.split('\n')[1]?.trim() ?? ''}`)
+    }
+    // 320 px 寬（WCAG 1.4.10，等於 1280 px 的螢幕放大到 400%）：整頁不能要左右捲
+    if (options.viewport.width > 500) return
+    await page.setViewportSize({ width: 320, height: options.viewport.height })
+    await page.waitForTimeout(100) // 等版面重排
+    const width = await page.evaluate(() => document.documentElement.scrollWidth)
+    if (width > 320) found.push(`${screen}｜320 px 寬時要左右捲：內容寬 ${width} px`)
+    await page.setViewportSize(options.viewport)
+  }
+
+  test(`無障礙：${variant}的每個主要畫面`, async () => {
+    await Promise.all([
+      (async () => {
+        const ctx = await context({ skipIntro: false })
+        const page = await open(ctx)
+        await page.locator('.title-start').waitFor()
+        await check(page, '封面')
+        await page.locator('.title-start').click()
+        const guide = page.getByRole('dialog', { name: '怎麼玩' })
+        await guide.waitFor()
+        for (const tab of await guide.getByRole('tab').all()) {
+          await tab.click()
+          await check(page, `說明：${await tab.innerText()}`)
+        }
+        await guide.getByRole('button', { name: '開始讀書' }).click()
+        await page.getByRole('dialog', { name: '選擇稱呼' }).waitFor()
+        await check(page, '選稱呼')
+        await ctx.close()
+      })(),
+      (async () => {
+        const ctx = await context()
+        const page = await open(ctx)
+        await page.locator('.pin, .spot-main').first().waitFor()
+        await check(page, '校園地圖')
+        for (const [name, button] of [
+          ['商店', page.getByRole('button', { name: /^商店/ })],
+          ['訊息', page.getByRole('button', { name: /^訊息/ })],
+          ['能力值', page.getByRole('button', { name: '能力值' })],
+          ['圖書館', page.locator('.pin-review, .spot-review .spot-main').first()],
+        ] as const) {
+          await button.click()
+          const dialog = page.getByRole('dialog', { name })
+          await dialog.waitFor()
+          await check(page, name)
+          await page.keyboard.press('Escape')
+          await dialog.waitFor({ state: 'detached' })
+        }
+        await page.locator('.pin, .spot-main').first().click()
+        await page.locator('.story').waitFor()
+        await check(page, '劇情')
+        await page.getByRole('button', { name: '紀錄' }).click()
+        await check(page, '劇情的紀錄')
+        await page.keyboard.press('Escape')
+        await page.keyboard.press('Escape')
+        await page.locator('button.option').first().waitFor()
+        await check(page, '題目（角色模式）')
+        await page.locator('button.option').first().click()
+        await page.getByRole('button', { name: /看詳解/ }).click()
+        await page.getByRole('button', { name: '寫筆記' }).click()
+        await page.getByRole('button', { name: '回報疑義' }).click()
+        await check(page, '作答後：詳解、筆記、回報')
+        await ctx.close()
+      })(),
+      (async () => {
+        const ctx = await context({ characterMode: false })
+        const page = await open(ctx)
+        await page.locator('button.option').first().waitFor()
+        await check(page, '題目（一般模式）')
+        await page.locator('.goal-status').click()
+        await check(page, '考試倒數')
+        await page.keyboard.press('Escape')
+        await page.getByRole('button', { name: /^聲音/ }).click()
+        await check(page, '聲音')
+        await page.getByRole('button', { name: /^聲音/ }).click()
+        await page.getByRole('button', { name: '排行榜' }).click()
+        await check(page, '排行榜（沒登入）')
+        await page.locator('.board').getByRole('button', { name: '登入' }).click()
+        await check(page, '登入')
+        await page.getByRole('tab', { name: '註冊新帳號' }).click()
+        await check(page, '註冊')
+        await page.keyboard.press('Escape')
+        await page.getByRole('button', { name: '模擬考', exact: true }).click()
+        await check(page, '模擬考')
+        await page.getByRole('region', { name: '隨機組卷' }).getByRole('button', { name: '醫學(二)' }).click()
+        const confirm = page.getByRole('alertdialog')
+        await confirm.waitFor()
+        await check(page, '確認對話框')
+        await confirm.getByRole('button', { name: '開始' }).click()
+        await page.locator('.mock-grid .cell').first().waitFor()
+        await page.locator('button.option').first().click()
+        await page.getByRole('button', { name: '標記', exact: true }).click()
+        await check(page, '模擬考作答')
+        await page.locator('.mock-bar').getByRole('button', { name: '交卷' }).click()
+        await confirm.getByRole('button', { name: '交卷' }).click()
+        await page.locator('.mock-result').waitFor()
+        await check(page, '模擬考成績')
+        await ctx.close()
+      })(),
+      (async () => {
+        const ctx = await context({ characterMode: false })
+        const bank = await open(ctx, '#/bank/all?q=vancomycin')
+        await bank.locator('mark').first().waitFor()
+        await bank.getByRole('button', { name: '顯示正解' }).first().click()
+        await check(bank, '題庫搜尋')
+        const topics = await open(ctx, '#/bank/topics')
+        await topics.locator('.topic-list').waitFor()
+        await check(topics, '常考排行')
+        const page = await open(ctx, 'privacy.html')
+        await check(page, '隱私權政策')
+        for (const path of ['q/index.html', 'q/topics.html', 'q/115090_1.html', 'q/115090_1/56.html', '404.html']) {
+          await page.goto(new URL(path, page.url()).href)
+          await page.locator('details').evaluateAll((ds) => ds.forEach((d) => ((d as HTMLDetailsElement).open = true)))
+          await check(page, path)
+        }
+        await ctx.close()
+      })(),
+    ])
+    assert.deepEqual(found, [])
+  })
+}

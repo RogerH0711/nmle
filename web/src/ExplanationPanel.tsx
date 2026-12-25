@@ -49,7 +49,7 @@ export function ExplanationPanel({ questionId, number, order }: { questionId: st
           )}
           {parseExplanation(order ? relabelExplanation(item.text, order) : item.text).map((b, i) => {
             const parts = b.parts.map((p, j) => (p.bold ? <strong key={j}>{p.text}</strong> : p.text))
-            if (b.kind === 'heading') return <h4 key={i}>{parts}</h4>
+            if (b.kind === 'heading') return <h3 key={i}>{parts}</h3>
             return b.kind === 'item' ? (
               <p key={i} className="explanation-item">
                 {parts}

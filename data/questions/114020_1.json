@@ -1858,7 +1858,7 @@
       ],
       "free_point": true,
       "answer_note": "第77題一律給分",
-      "override_reason": null,
+      "override_reason": "選項全是化學結構圖，官方一律給分，不出題",
       "images": [
         "images/114020_1/q077_p14.png",
         "images/114020_1/q077_p15.jpg"

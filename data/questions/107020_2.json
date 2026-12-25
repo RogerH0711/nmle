@@ -768,7 +768,7 @@
       "number": 32,
       "subject": "parasitology",
       "subject_status": "range",
-      "stem": "節肢動物可當下列那些絛蟲的中間宿主？①豬肉絛蟲（Taenia solium） ②犬複殖器絛蟲（Dipylidiumcaninum） ③縮小包膜絛蟲（Hymenolepis diminuta） ④單胞絛蟲（Echinococcus granulosus）",
+      "stem": "節肢動物可當下列那些絛蟲的中間宿主？①豬肉絛蟲（Taenia solium） ②犬複殖器絛蟲（Dipylidium caninum） ③縮小包膜絛蟲（Hymenolepis diminuta） ④單胞絛蟲（Echinococcus granulosus）",
       "options": [
         "①③",
         "①④",
@@ -1036,7 +1036,7 @@
       "options": [
         "NH₃-N",
         "NO₂⁻-N",
-        "NO₃₋-N",
+        "NO₃⁻-N",
         "N₂O₅-N"
       ],
       "answers": [
@@ -1044,7 +1044,7 @@
       ],
       "free_point": false,
       "answer_note": null,
-      "override_reason": null,
+      "override_reason": "原卷負號是上標，字級和位置讓解析當成下標（₋）；同題 B 選項是對的",
       "images": [],
       "explanation": null,
       "explanation_status": "none",
@@ -1705,7 +1705,7 @@
       "number": 71,
       "subject": "pharmacology",
       "subject_status": "range",
-      "stem": "吸入性麻醉劑halothane合併肌肉鬆弛劑succinylcholine，可能引起惡性高熱症（malignanthyperthermia），下列何種藥物可緩解？",
+      "stem": "吸入性麻醉劑halothane合併肌肉鬆弛劑succinylcholine，可能引起惡性高熱症（malignant hyperthermia），下列何種藥物可緩解？",
       "options": [
         "dantrolene",
         "isoflurane",

@@ -822,7 +822,7 @@
         "有關布氏羅德西亞錐蟲（Trypanosoma brucei rhodesiense）的毒力（virulence）決定於寄生蟲與受感染人類的基因型（genotype）之交互作用",
         "受感染者會在頸部與鼠蹊部位出現淋巴結的水腫，臨床稱為 Jericho boil",
         "當錐蟲被病媒（vector）攝入後，蟲體細胞膜上的前環素蛋白（procyclin）會被變異表面醣蛋白（variant surface glycoprotein）所取代，以逃避宿主的免疫攻擊",
-        "在許多人類罹患非洲錐蟲症的案例中，蟲體入侵神經系統大多發生在感染初期，因此導致昏睡症（sleepingsickness）"
+        "在許多人類罹患非洲錐蟲症的案例中，蟲體入侵神經系統大多發生在感染初期，因此導致昏睡症（sleeping sickness）"
       ],
       "answers": [
         "A"
@@ -1711,7 +1711,7 @@
       "number": 71,
       "subject": "pharmacology",
       "subject_status": "range",
-      "stem": "下列藥物中，何者是第二代 bradykinin B₂ receptor 拮抗劑，具有治療遺傳血管性水腫（hereditaryangioedema）的作用？",
+      "stem": "下列藥物中，何者是第二代 bradykinin B₂ receptor 拮抗劑，具有治療遺傳血管性水腫（hereditary angioedema）的作用？",
       "options": [
         "aliskiren",
         "captopril",

@@ -115,7 +115,7 @@
       "number": 5,
       "subject": "microbiology",
       "subject_status": "range",
-      "stem": "下列何種產氣莢膜梭狀芽孢桿菌（Clostridium perfringens）的毒素，主要會造成氣狀壞疽（gasgangrene）？",
+      "stem": "下列何種產氣莢膜梭狀芽孢桿菌（Clostridium perfringens）的毒素，主要會造成氣狀壞疽（gas gangrene）？",
       "options": [
         "alpha 毒素",
         "beta 毒素",
@@ -1341,7 +1341,7 @@
       "number": 56,
       "subject": "pharmacology",
       "subject_status": "range",
-      "stem": "下列藥物中，何者為 anti-CD19 chimeric antigen receptor (CAR) T cells 產品，用於治療 relapsedlarge B-cell lymphoma？",
+      "stem": "下列藥物中，何者為 anti-CD19 chimeric antigen receptor (CAR) T cells 產品，用於治療 relapsed large B-cell lymphoma？",
       "options": [
         "abatacept",
         "siponimod",

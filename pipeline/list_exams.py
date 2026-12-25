@@ -1,9 +1,10 @@
 """從考選部考畢試題查詢平臺找出醫師一階的考試代碼與科目代號。
 
 用法：
-    python pipeline/list_exams.py 110 115
+    python pipeline/list_exams.py 105 115
 
 輸出每次考試的 exam code、類科代號、科目代號與名稱，並存成 pipeline/exams.json。
+整個檔案會重寫，範圍外的年度不會留著，所以要給完整的範圍；build_exam.py 記的 PDF 雜湊會保留。
 """
 import html
 import json
@@ -62,6 +63,16 @@ def subjects_of_exam(session, page, roc_year, code):
     return classes
 
 
+def keep_hashes(rows, old_rows):
+    """把舊檔案裡的 PDF 雜湊（build_exam.py 記的，網站查不到）搬到重新查詢的結果。"""
+    hashes = {(r["exam"], r["class"], r["subject"]): r["sha256"] for r in old_rows if "sha256" in r}
+    for r in rows:
+        sha256 = hashes.get((r["exam"], r["class"], r["subject"]))
+        if sha256:
+            r["sha256"] = sha256
+    return rows
+
+
 def main(start, end):
     session = requests.Session()
     session.headers["User-Agent"] = "Mozilla/5.0"
@@ -82,7 +93,8 @@ def main(start, end):
                                  "paper": paper, "corrected": has_m, "name": name})
                     print(year, code, cls, subj, paper, "更正" if has_m else "", cls_name)
     out = Path(__file__).resolve().parent / "exams.json"
-    out.write_text(json.dumps(rows, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n")
+    old_rows = json.loads(out.read_text(encoding="utf-8")) if out.exists() else []
+    out.write_text(json.dumps(keep_hashes(rows, old_rows), ensure_ascii=False, indent=2), encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":

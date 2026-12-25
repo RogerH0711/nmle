@@ -1365,7 +1365,7 @@
       "number": 57,
       "subject": "physiology",
       "subject_status": "range",
-      "stem": "主動瓣脈逆流（aortic regurgitation）的病人，可藉由下列何種代償作用減緩循環缺失（circulatoryinsufficiency）的嚴重性？",
+      "stem": "主動瓣脈逆流（aortic regurgitation）的病人，可藉由下列何種代償作用減緩循環缺失（circulatory insufficiency）的嚴重性？",
       "options": [
         "右心室肥大",
         "血量增加",
@@ -1778,9 +1778,9 @@
       "subject_status": "range",
       "stem": "酵素反應在受質濃度極低時，所測得的初始反應速率會與受質濃度成正比，此反應速率常數應為下列何者？",
       "options": [
-        "k cat",
-        "k cat×K_m",
-        "V max/K_m",
+        "k_cat",
+        "k_cat×K_m",
+        "V_max/K_m",
         "1/K_m"
       ],
       "answers": [
@@ -1788,7 +1788,7 @@
       ],
       "free_point": false,
       "answer_note": null,
-      "override_reason": null,
+      "override_reason": "原卷 cat、max 是下標，但和前面的斜體字之間有空隙，解析沒認出來",
       "images": [],
       "explanation": null,
       "explanation_status": "none",
@@ -2045,7 +2045,7 @@
       "stem": "關於原核細胞蛋白質合成的啟始階段（initiation stage），下列敘述何者正確？",
       "options": [
         "fMet-tRNA_i^(fMet)可同時使用在蛋白質合成的啟始（initiation）與延伸（elongation）階段",
-        "fMet-tRNA_i_(fMet)結合在80S起始複合體的P位置（P site）",
+        "fMet-tRNA_i^(fMet)結合在80S起始複合體的P位置（P site）",
         "mRNA 5'端的Shine-Dalgarno sequence會與30S核糖體（30S ribosome）中的16S rRNA 3'端配對",
         "起始因子（initiation factor）IF1會促進fMet-tRNA_i^(fMet)結合在A位置"
       ],
@@ -2054,7 +2054,7 @@
       ],
       "free_point": false,
       "answer_note": null,
-      "override_reason": null,
+      "override_reason": "原卷 fMet 是上標，和 A、D 選項相同，這一行解析成下標",
       "images": [],
       "explanation": null,
       "explanation_status": "none",

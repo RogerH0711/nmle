@@ -1,0 +1,353 @@
+{
+  "112100_1_051": {
+    "why": "題幹跨頁，換頁處在 corpus 和 callosum 之間；中英文夾雜",
+    "stem": "兔子僅以左眼多次學習 light flickering 和 shock 前後依序出現的制約，並以瞬膜在 light flickering 出現後隨即迅速關閉來表現該制約的學習記憶成果。學習結束後發現左右眼瞬膜皆能因應 light flickering 出現而關閉。即使在制約前先切除兔子的 optic chiasm，左右眼仍能表現出這個記憶。但若在制約訓練前將聯絡左右腦的 corpus callosum 完全切斷，右眼不能表現出該制約記憶，僅左眼能。這個現象最適合說明下列何項？",
+    "options": [
+      "該制約的學習有偏重大腦皮質某一邊的功能側化現象（lateralization）",
+      "該制約記憶僅能存於左腦皮質",
+      "該制約記憶提取必須經由右腦皮質",
+      "該制約記憶可存放於左腦及右腦皮質"
+    ],
+    "answers": [
+      "D"
+    ],
+    "free_point": false,
+    "answer_note": null,
+    "images": [],
+    "valid": true
+  },
+  "113090_2_027": {
+    "why": "選項 B 跨頁，換頁處是連字號（pro-inflammatory）",
+    "stem": "目前有許多癌症治療是透過給與免疫細胞或激活免疫系統而達成，關於癌症免疫治療，下列敘述何者最不適當？",
+    "options": [
+      "mRNA癌症疫苗需先找到腫瘤的基因突變，根據病人的HLA預測新生抗原（neoantigen），再根據預測結果合成mRNA，透過脂質奈米粒包覆mRNA，注射疫苗後激活腫瘤特異性細胞的免疫反應",
+      "細胞激素激活殺手細胞（cytokine-induced killer, CIK），是將T細胞在含有多種促發炎細胞激素（pro-inflammatory cytokines）的環境下，進行體外培養，再回輸至病患體內，此種細胞，具有高度腫瘤特異性",
+      "單核球衍生樹突細胞（monocyte-derived dendritic cell, MoDC）透過體外培養，將單核球轉變成抗原呈獻細胞，此種細胞會捕捉體內腫瘤抗原，並刺激與活化腫瘤特異性T細胞，以達到腫瘤毒殺作用",
+      "嵌合抗原受體T細胞（chimeric antigen receptor-T, CAR-T），是透過病毒將CAR分子基因送入T細胞，此CAR分子具有辨認腫瘤抗原與活化T細胞的特性"
+    ],
+    "answers": [
+      "B"
+    ],
+    "free_point": false,
+    "answer_note": null,
+    "images": [],
+    "valid": true
+  },
+  "106100_1_083": {
+    "why": "附圖在題幹和選項之間，選項 A 的字母和內容分在兩頁；題號和選項字母比內文小一號",
+    "stem": "大腸桿菌的乳糖操縱子（lac operon）上含有β-半乳糖苷酶（β-galactosidase），透性酶（permease），乙醯基轉移酶（transacetylase）基因。此外在該操縱子的上游有一調控基因I（I gene）。請配對下列各基因（a～c）之功能？",
+    "options": [
+      "a-I, b-III, c-II",
+      "a-II, b-III, c-I",
+      "a-II, b-I, c-III",
+      "a-III, b-I, c-II"
+    ],
+    "answers": [
+      "D"
+    ],
+    "free_point": false,
+    "answer_note": null,
+    "images": [
+      "images/106100_1/q083_p12.png"
+    ],
+    "valid": true
+  },
+  "114090_2_097": {
+    "why": "題幹在頁尾，照片附圖（存成 JPEG）和選項在下一頁",
+    "stem": "62 歲女性，子宮頸抹片檢查後，接受子宮頸病理切片（如圖所示）。下列何者為最適合的診斷？",
+    "options": [
+      "高度鱗狀上皮內病灶（high-grade squamous intraepithelial lesion）",
+      "鱗狀上皮癌（squamous cell carcinoma）",
+      "原位腺癌（adenocarcinoma in situ）",
+      "低度鱗狀上皮內病灶（low-grade squamous intraepithelial lesion）"
+    ],
+    "answers": [
+      "A"
+    ],
+    "free_point": false,
+    "answer_note": null,
+    "images": [
+      "images/114090_2/q097_p19.jpg"
+    ],
+    "valid": true
+  },
+  "108100_2_040": {
+    "why": "附圖（列聯表）夾在題幹中間，選項在下一頁",
+    "stem": "某病例對照研究（case-control study）研究吸菸與某疾病之關係，資料如以下列聯表：若要就吸菸與得該疾病的關係做統計檢定，下列何種方法最適當？",
+    "options": [
+      "獨立t檢定（two-sample t-test）",
+      "配對t檢定（paired t-test）",
+      "McNemar卡方檢定（McNemar Chi-square test）",
+      "費雪恰當檢定（Fisher’s exact test）"
+    ],
+    "answers": [
+      "D"
+    ],
+    "free_point": false,
+    "answer_note": null,
+    "images": [
+      "images/108100_2/q040_p6.png"
+    ],
+    "valid": true
+  },
+  "114020_1_077": {
+    "why": "選項全是結構圖，跨兩頁、兩張圖：不出題；一律給分",
+    "stem": "NAD⁺ 的化學結構應為下列何者？",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "free_point": true,
+    "answer_note": "第77題一律給分",
+    "images": [
+      "images/114020_1/q077_p14.png",
+      "images/114020_1/q077_p15.jpg"
+    ],
+    "valid": false
+  },
+  "112100_1_065": {
+    "why": "假粗體把每列切成好幾段又重複畫、順序錯亂；離子的上標、H₂O 的下標",
+    "stem": "病人的血漿中[Na⁺]: 135 meq/L；[K⁺]: 3.5 meq/L；[Cl⁻]: 114 meq/L；Glucose: 180 mg/dL；Blood urea nitrogen（BUN）: 56 mg/dL；Creatinine: 1.5 mg/dL，依此數據計算該病人的血漿滲透壓 osmolality（mOsm/kg H₂O）為何？",
+    "options": [
+      "300",
+      "310",
+      "320",
+      "330"
+    ],
+    "answers": [
+      "A"
+    ],
+    "free_point": false,
+    "answer_note": null,
+    "images": [],
+    "valid": true
+  },
+  "115020_1_060": {
+    "why": "假粗體把每列切成好幾段，切在單字中間（autoregu|lation）",
+    "stem": "有關腦部循環與血流調控之敘述，何者最為適當？",
+    "options": [
+      "腦部之流量自動控制（flow autoregulation）機制較肝臟顯著，腦部動脈血中二氧化碳濃度升高時會引起血管擴張",
+      "肝臟之流量自動控制（flow autoregulation）機制較腦部顯著，腦部動脈血中二氧化碳濃度升高時會引起血管擴張",
+      "腦部之流量自動控制（flow autoregulation）機制較肝臟顯著，腦部動脈血中二氧化碳濃度升高時會引起血管收縮",
+      "肝臟之流量自動控制（flow autoregulation）機制較腦部顯著，腦部動脈血中二氧化碳濃度升高時會引起血管收縮"
+    ],
+    "answers": [
+      "A"
+    ],
+    "free_point": false,
+    "answer_note": null,
+    "images": [],
+    "valid": true
+  },
+  "113020_1_065": {
+    "why": "選項換行處在英文字和字之間，要補空白（glucose|cotransporter）",
+    "stem": "對於腸細胞（enterocyte）吸收的糖類物質與方式的敘述，下列何者最正確？",
+    "options": [
+      "葡萄糖（glucose）主要透過鈉依賴型葡萄糖共同運輸蛋白-2（sodium-dependent glucose cotransporter-2, SGLT-2）直接吸收",
+      "果糖（fructose）主要透過葡萄糖運輸蛋白-4（glucose transporter-4, GLUT-4）直接吸收",
+      "半乳糖（galactose）主要透過鈉依賴型葡萄糖共同運輸蛋白-1（sodium-dependent glucose transporter-1, SGLT-1）直接吸收",
+      "乳糖（lactose）主要透過葡萄糖運輸蛋白-5（glucose transporter-5, GLUT-5）直接吸收"
+    ],
+    "answers": [
+      "C"
+    ],
+    "free_point": false,
+    "answer_note": null,
+    "images": [],
+    "valid": true
+  },
+  "113020_2_055": {
+    "why": "同一題有下標（5-HT_1B、5-HT₄）和上標（Na⁺/K⁺）",
+    "stem": "下列關於血清素（serotonin）受體之敘述，何者錯誤？",
+    "options": [
+      "活化 5-HT_1B或 5-HT_1D可減少 cAMP 生成",
+      "活化腸道神經系統 5-HT₄可增加腸道蠕動",
+      "活化 5-HT₂受體與 chemoreceptor reflex 作用有關",
+      "5-HT₃受體是 ligand-gated Na⁺/K⁺ channel"
+    ],
+    "answers": [
+      "C"
+    ],
+    "free_point": false,
+    "answer_note": null,
+    "images": [],
+    "valid": true
+  },
+  "108030_1_066": {
+    "why": "上標接在下標後面（HPO₄²⁻）；字型把常用字對應到康熙部首",
+    "stem": "下列何者最不常作為腎小管之管腔內氫離子的酸鹼緩衝物質？",
+    "options": [
+      "HCO₃⁻",
+      "HPO₄²⁻",
+      "NH₃",
+      "C₃H₇COO⁻"
+    ],
+    "answers": [
+      "D"
+    ],
+    "free_point": false,
+    "answer_note": null,
+    "images": [],
+    "valid": true
+  },
+  "113020_2_079": {
+    "why": "字型把圈號 ①②③ 對應到西里爾字母；T_H2 的下標",
+    "stem": "下列疾病中，何者一般被認為大部分是與 T_H2 細胞的作用或反應有關？①蠕蟲類寄生蟲感染 ②外因性過敏性鼻炎（allergic rhinitis） ③肉芽腫性發炎（granulomatous inflammation）",
+    "options": [
+      "①②③",
+      "僅①②",
+      "僅②③",
+      "僅①③"
+    ],
+    "answers": [
+      "B"
+    ],
+    "free_point": false,
+    "answer_note": null,
+    "images": [],
+    "valid": true
+  },
+  "106100_2_081": {
+    "why": "選項跨頁；題號和選項字母比內文小一號，後面接英數字（B.p21）；G₁ 的下標",
+    "stem": "培養正常的纖維母細胞，經過放射線照射後，再測其細胞週期的變化，經分析後發現80％的細胞週期停留在G₁ phase。細胞週期的變化與下列何者關係最少？",
+    "options": [
+      "細胞的DNA破壞",
+      "p21的活化",
+      "Cyclin D/cdk 4被抑制",
+      "Cyclin A/cdk 1被活化"
+    ],
+    "answers": [
+      "D"
+    ],
+    "free_point": false,
+    "answer_note": null,
+    "images": [],
+    "valid": true
+  },
+  "111100_2_020": {
+    "why": "cell 的 ll 不能被當成假粗體刪掉；中文接英文的空隙要補空白",
+    "stem": "T 細胞的抗原受體（T cell receptor, TCR）在發育過程中會產生多樣性，下列何種機制和 TCR 多樣性有關？①V region 由數個基因片段（gene segments）組成 ②V(D)J DNA 重組 ③RAG1 和 RAG2 基因表現 ④AIRE 基因表現 ⑤terminal deoxynucleotidyl transferase （TdT） 基因表現 ⑥類型轉換重組（class switch recombination） ⑦N-nucleotide addition",
+    "options": [
+      "①②③⑤⑦",
+      "①③⑤⑥⑦",
+      "①②③④⑤",
+      "①②③⑤⑥"
+    ],
+    "answers": [
+      "A"
+    ],
+    "free_point": false,
+    "answer_note": null,
+    "images": [],
+    "valid": true
+  },
+  "111100_1_065": {
+    "why": "更正答案寫成「除未作答者不給分外，其餘均給分」，在 PDF 裡斷行；HCO₃⁻ 的上下標",
+    "stem": "有關腎臟的酸鹼平衡功能，下列何者正確？",
+    "options": [
+      "近端腎小管再吸收HCO₃⁻，遠端腎小管分泌H⁺",
+      "近端腎小管分泌H⁺，遠端腎小管再吸收HCO₃⁻",
+      "近端腎小管和遠端腎小管均再吸收HCO₃⁻",
+      "近端腎小管和遠端腎小管均分泌H⁺"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "free_point": true,
+    "answer_note": "第65題除未作答者不給分外，其餘均給分",
+    "images": [],
+    "valid": true
+  },
+  "113090_2_083": {
+    "why": "更正成三個答案，說明裡另有 BC、BCD 這種組合",
+    "stem": "下列血管炎何者於顯微鏡下最少出現肉芽腫性發炎（granulomatous inflammation）？",
+    "options": [
+      "Churg-Strauss syndrome",
+      "Microscopic polyangiitis",
+      "川崎氏症（Kawasaki disease）",
+      "Buerger disease"
+    ],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "free_point": false,
+    "answer_note": "第83題答Ｂ或Ｃ或Ｄ或BC或BD或CD或BCD者均給分",
+    "images": [],
+    "valid": true
+  },
+  "107100_2_032": {
+    "why": "更正成另一個答案（標準答案原本是 C）",
+    "stem": "人類食用未熟或生的帶蟲豬肉，最不可能罹患以下何種寄生蟲病？",
+    "options": [
+      "旋毛蟲症（trichinellosis）",
+      "囊蟲症（cysticercosis）",
+      "肺吸蟲症（paragonimiasis）",
+      "包蟲症（hydatid disease）"
+    ],
+    "answers": [
+      "D"
+    ],
+    "free_point": false,
+    "answer_note": "第32題答Ｄ給分",
+    "images": [],
+    "valid": true
+  },
+  "111100_1_066": {
+    "why": "override：題幹的 C_H₂O 是行內公式圖片，題幹和選項 D 都由人工補",
+    "stem": "計算純水清除率（clearance of free-water, C_H₂O）的公式是 C_H₂O = V（urine flow rate）– C_osm（clearance of osmoles）。而 C_osm 之定義為：V ×（U_osm / P_osm），其中 U_osm 與 P_osm 分別為尿液與血漿之 osmolality。下列何種生理狀態，最可能使純水清除率（C_H₂O）成為負值？",
+    "options": [
+      "飲用大量純水之後",
+      "腎小球濾過率（glomerular filtration rate）增加",
+      "血中抗利尿荷爾蒙（antidiuretic hormone）增加",
+      "溶質清除率（C_osm）減少"
+    ],
+    "answers": [
+      "C"
+    ],
+    "free_point": false,
+    "answer_note": null,
+    "images": [],
+    "valid": true
+  },
+  "109020_1_100": {
+    "why": "override：四個選項是上下兩股的 DNA 序列，抽不到文字；附圖照樣要裁",
+    "stem": "下列何者不是type II限制酶的辨認序列？",
+    "options": [
+      "5'-GAATTC-3' ／ 3'-CTTAAG-5'",
+      "5'-CATTAG-3' ／ 3'-GTAATC-5'",
+      "5'-CATATG-3' ／ 3'-GTATAC-5'",
+      "5'-CAATTG-3' ／ 3'-GTTAAC-5'"
+    ],
+    "answers": [
+      "B"
+    ],
+    "free_point": false,
+    "answer_note": null,
+    "images": [
+      "images/109020_1/q100_p15.png"
+    ],
+    "valid": true
+  },
+  "115090_1_034": {
+    "why": "選項 C 在 omental 和 bursa 之間換行，兩個字都要在字彙裡才會補空白（pipeline/words.txt）",
+    "options": [
+      "一開始右側開始膨大，之後左側前方發育快於後方，因而產生胃大彎（greater curvature）",
+      "發育時會逆時針旋轉 180 度，使頭端移至右下側，而尾端移至左下側",
+      "原始背側胃繫膜（primordial dorsal mesogastrium）因胃旋轉被帶至左側，形成網膜囊（omental bursa）",
+      "胃部發育不正常很普遍，常見於女嬰，且多為幽門閉鎖（pyloric atresia）的症狀"
+    ]
+  }
+}

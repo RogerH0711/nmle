@@ -96,7 +96,7 @@ flowchart TD
 不用追蹤 Cookie 或分析工具。使用統計只記隨機的裝置代碼和每天作答題數，連不回帳號。排行榜的預設暱稱不是真名。使用者可以自己刪除帳號與所有雲端紀錄。詳見[隱私權政策與使用條款](https://rogerh0711.github.io/nmle/privacy.html)。
 
 **載入速度**
-React 與 Supabase 套件分開打包，部署新版時瀏覽器沿用套件快取。資料檔網址帶上檔案內容的雜湊，部署新版時只重新下載有改的檔案，也不會讓新程式配到快取裡的舊資料。校園地圖依螢幕寬度只載入橫式或直式其中一張。
+Supabase 套件（gzip 約 55 KB）只有登入的人用得到，所以有登入紀錄或打開登入對話框時才下載；沒登入也會送的請求（使用統計、全站正確率、匿名回報）直接用 `fetch`。React 也分開打包，部署新版時瀏覽器沿用套件快取。資料檔網址帶上檔案內容的雜湊，部署新版時只重新下載有改的檔案，也不會讓新程式配到快取裡的舊資料。校園地圖依螢幕寬度只載入橫式或直式其中一張。
 
 ## 專案結構
 
@@ -123,7 +123,8 @@ npm run build --prefix web          # 型別檢查 + build
 解析考卷（需要 Python 與 `pipeline/requirements.txt`）：
 
 ```bash
-python pipeline/build_exam.py --years 110 115
+python pipeline/build_exam.py --years 105 115
+python -m pytest pipeline           # 解析規則的測試；有原始 PDF 時會重新解析全部考卷比對
 python pipeline/export_keys.py      # 題庫變動後重新產生正解 seed
 ```
 

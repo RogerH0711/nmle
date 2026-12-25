@@ -1299,7 +1299,7 @@
       "number": 54,
       "subject": "microbiology",
       "subject_status": "range",
-      "stem": "感染下列何種病毒，有機會經多年後復發引起亞急性硬化全腦炎（subacute sclerosingpanencephalitis)？",
+      "stem": "感染下列何種病毒，有機會經多年後復發引起亞急性硬化全腦炎（subacute sclerosing panencephalitis)？",
       "options": [
         "麻疹病毒（Measles virus）",
         "腮腺炎病毒（Mumps virus）",
@@ -1350,7 +1350,7 @@
       "stem": "現在已知的肝炎病毒中，下列那一項敘述錯誤？",
       "options": [
         "A型和E型傳染途徑為糞口傳染",
-        "A、C、D與E型之核酸均為RNA，唯有B型為部分雙股環狀（partially double-strandedcricular）DNA",
+        "A、C、D與E型之核酸均為RNA，唯有B型為部分雙股環狀（partially double-stranded cricular）DNA",
         "B和C型可導致慢性肝炎",
         "D型肝炎需A型之幫助來傳染和複製"
       ],

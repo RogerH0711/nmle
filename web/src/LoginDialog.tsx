@@ -3,8 +3,9 @@ import { loadTurnstile, TURNSTILE_SITE_KEY } from './turnstile'
 import {
   authErrorText, normalizeUsername, PASSWORD_MAX, passwordError, USERNAME_MAX, usernameError,
 } from './login'
-import { signInWithGoogle, signInWithUsername, signUpWithUsername } from './supabase'
+import { loadSupabase, signInWithGoogle, signInWithUsername, signUpWithUsername } from './supabase'
 import { useDialog } from './dialog'
+import { reloadToLatest } from './reload'
 
 type Mode = 'signin' | 'signup'
 
@@ -16,6 +17,7 @@ export function LoginDialog({ onClose }: { onClose: () => void }) {
   const [confirm, setConfirm] = useState('')
   const [error, setError] = useState<string | null>(null)
   const [busy, setBusy] = useState(false)
+  const [loadFailed, setLoadFailed] = useState(false)
 
   const dialogRef = useDialog(onClose) // Esc、Tab、焦點（dialog.ts）
 
@@ -45,6 +47,16 @@ export function LoginDialog({ onClose }: { onClose: () => void }) {
     }
   }, [])
 
+  // 登入要用的 supabase-js 打開這個對話框才下載，通常在打完帳號密碼之前就好了。回傳有沒有載入成功
+  const load = async () => {
+    const ok = await loadSupabase().then(() => true, () => false)
+    setLoadFailed(!ok)
+    return ok
+  }
+  useEffect(() => {
+    void load()
+  }, [])
+
   const switchMode = (m: Mode) => {
     setMode(m)
     setError(null)
@@ -60,6 +72,7 @@ export function LoginDialog({ onClose }: { onClose: () => void }) {
     if (!captcha) return setError(captchaFailed ? '真人驗證載入失敗，請確認網路連線後重新整理' : '請等下方的真人驗證完成')
     setBusy(true)
     setError(null)
+    if (!(await load())) return setBusy(false)
     try {
       await (mode === 'signup' ? signUpWithUsername(name, password, captcha) : signInWithUsername(name, password, captcha))
       onClose() // 登入後的同步由 App 的 onAuthStateChange 處理
@@ -72,6 +85,17 @@ export function LoginDialog({ onClose }: { onClose: () => void }) {
     }
   }
 
+  const google = async () => {
+    setBusy(true)
+    setError(null)
+    try {
+      if (await load()) await signInWithGoogle()
+    } catch (e) {
+      setError(authErrorText(e as { code?: string; message: string }, 'signin'))
+    }
+    setBusy(false) // 成功的話接著就轉到 Google。在那裡按返回，這一頁可能原封不動恢復，按鈕要能再按一次
+  }
+
   return (
     <div className="modal-backdrop" onClick={onClose}>
       <div className="modal login" role="dialog" aria-modal="true" ref={dialogRef} tabIndex={-1} aria-label="登入" onClick={(e) => e.stopPropagation()}>
@@ -80,7 +104,28 @@ export function LoginDialog({ onClose }: { onClose: () => void }) {
           不登入也能刷題，紀錄存在這台裝置的瀏覽器裡。登入後紀錄會同步到各裝置，也能上排行榜；登入前在這台裝置寫的題目會併進帳號。
         </p>
 
-        <button className="primary small login-google" disabled={busy} onClick={() => void signInWithGoogle()}>
+        {loadFailed && (
+          <p className="login-why" role="alert">
+            <span className="login-error">
+              {navigator.onLine ? '登入功能載入失敗，可能是網站剛更新過。' : '連不上網路，登入要連線才能用。'}
+            </span>
+            {navigator.onLine && (
+              <button
+                type="button"
+                className="ghost small"
+                disabled={busy}
+                onClick={() => {
+                  setBusy(true)
+                  void reloadToLatest()
+                }}
+              >
+                重新整理網頁
+              </button>
+            )}
+          </p>
+        )}
+
+        <button className="primary small login-google" disabled={busy} onClick={() => void google()}>
           用 Google 登入
         </button>
         <p className="login-note">

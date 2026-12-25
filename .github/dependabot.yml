@@ -1,0 +1,47 @@
+# 每月 1 日檢查套件更新，同一類合併成一個 PR（npm、GitHub Actions、pip，一個月最多三個）。
+# CI 會對這些 PR 跑完整測試，但不會部署。CI 測不到的套件用 ignore 跳過，由 Roger 自己決定什麼時候升級。
+# ignore 只寫名稱時，安全性更新的 PR 也不會開；弱點通知（Dependabot alerts，在 repo 設定裡開）不受影響。
+# 格式：https://docs.github.com/en/code-security/reference/supply-chain-security/dependabot-options-reference
+version: 2
+updates:
+  - package-ecosystem: npm
+    directories:
+      - /
+      - /web
+    schedule:
+      interval: monthly
+    groups:
+      npm:
+        patterns: ['*']
+      npm-security:
+        applies-to: security-updates
+        patterns: ['*']
+    ignore:
+      # Supabase CLI。備份腳本照 2.121 的檔案位置和參數寫（supabase/backup.mjs），seed 的檔名規則也是照這版的行為
+      # （supabase/README.md）；CI 不會執行 CLI，升級後要由 Roger 跑一次 db:push:dry 和 db:backup 才知道有沒有壞
+      - dependency-name: supabase
+      # 主版本跟 .node-version 一致，免得型別檢查放行了這版 Node 還沒有的 API
+      - dependency-name: '@types/node'
+        update-types: ['version-update:semver-major']
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      github-actions:
+        patterns: ['*']
+
+  - package-ecosystem: pip
+    directory: /pipeline
+    schedule:
+      interval: monthly
+    groups:
+      pip:
+        patterns: ['*']
+      pip-security:
+        applies-to: security-updates
+        patterns: ['*']
+    ignore:
+      # 換版本可能改變抽文字的結果，題庫就會跟著變；CI 沒有原始 PDF，測不出來（pipeline/requirements.txt）
+      - dependency-name: pymupdf

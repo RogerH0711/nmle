@@ -1,6 +1,6 @@
-import { supabase } from './supabase'
 import { BUILD } from './bank'
 import { deviceId } from './device'
+import { anonRequest } from './rest'
 import { localDate } from './review'
 
 // 匿名使用統計：每台裝置每天一筆「今天在這台裝置作答幾題」，送到 Supabase 的 usage_daily（見 migration 20261020000000）。
@@ -48,7 +48,7 @@ async function send() {
   if (!navigator.onLine) return
   rollOver()
   try {
-    await supabase.rpc('ping_usage', {
+    await anonRequest('rpc/ping_usage', {
       device: deviceId('usage'),
       answered: Math.min(today.answered, 5000),
       character_mode: context.characterMode,

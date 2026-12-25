@@ -1,6 +1,6 @@
 import { useSyncExternalStore } from 'react'
 import { reportError } from './errorReport'
-import { fetchAllPages, supabase } from './supabase'
+import { fetchAllPages, loadSupabase } from './supabase'
 import { countAnswers } from './usage'
 import {
   decodeAnswers, decodeLegacyAnswers, encodeAnswers, nextCursor, syncPlan, type StoredAnswer, type SyncCursor,
@@ -182,7 +182,8 @@ export async function syncNow() {
 type RemoteAnswer = Omit<AnswerRecord, 'synced'> & { synced_at: string }
 
 /** since 為 null：全部；否則只拉 synced_at 比它新的。用 synced_at 排序，分頁途中有新紀錄進來也只會排在最後 */
-function pull(since: string | null): Promise<RemoteAnswer[]> {
+async function pull(since: string | null): Promise<RemoteAnswer[]> {
+  const supabase = await loadSupabase()
   return fetchAllPages<RemoteAnswer>((from, to) => {
     let q = supabase.from('answers').select('id, question_id, picked, correct, answered_at, synced_at')
     if (since) q = q.gt('synced_at', since)
@@ -193,6 +194,7 @@ function pull(since: string | null): Promise<RemoteAnswer[]> {
 async function pushPending() {
   const owner = state.owner
   const pending = state.records.filter((r) => !r.synced)
+  const supabase = await loadSupabase()
   for (let i = 0; i < pending.length; i += PUSH_BATCH) {
     if (state.owner !== owner) return // 上傳途中換了帳號
     const batch = pending.slice(i, i + PUSH_BATCH)

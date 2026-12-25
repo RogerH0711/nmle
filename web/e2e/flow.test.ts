@@ -2,8 +2,9 @@
 // 執行方式和 smoke.test.ts 一樣（要先 build）。
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
 import type { BrowserContext, Page } from 'playwright'
-import { browser, newContext, open, problems, SITE, WEBKIT } from './helpers.ts'
+import { browser, newContext, open, problems, replaced, SITE, WEBKIT } from './helpers.ts'
 
 const PHONE = { viewport: { width: 390, height: 664 }, hasTouch: true, isMobile: true }
 
@@ -99,6 +100,25 @@ test('返回鍵：從題庫開始刷題、從清單重看劇情之後，返回�
   await ctx.close()
 })
 
+test('返回鍵：交卷後直接打開題庫，返回還在網站裡', async () => {
+  const ctx = await newContext({ characterMode: true, mobile: true })
+  const page = await open(ctx)
+  await map(page).waitFor()
+  await page.getByRole('button', { name: '模擬考', exact: true }).click()
+  await page.getByRole('region', { name: '隨機組卷' }).getByRole('button', { name: '醫學(二)' }).click()
+  await page.getByRole('alertdialog').getByRole('button', { name: '開始' }).click()
+  await page.locator('.mock-grid .cell').first().waitFor()
+  await page.locator('.mock-bar').getByRole('button', { name: '交卷' }).click()
+  await page.getByRole('alertdialog').getByRole('button', { name: '交卷' }).click()
+  await page.getByRole('button', { name: '題庫', exact: true }).click()
+  await page.getByRole('searchbox', { name: '搜尋題目' }).waitFor()
+  await page.goBack()
+  await page.waitForTimeout(300)
+  inSite(page)
+  assert.equal(await page.locator('.bank').count(), 0)
+  await ctx.close()
+})
+
 test('從分享的題庫連結進來：可以開始刷題，也可以離開題庫', async () => {
   const ctx = await newContext({ characterMode: true, mobile: true })
   const practice = await open(ctx, '#/bank/all?q=vancomycin')
@@ -158,6 +178,36 @@ test('來過的人：首頁由 service worker 打開，其他網址直接連網�
   for (const path of ['no-such-page', 'q/115090_1/56.html', 'privacy.html']) assert.equal(await fromWorker(path), false, path)
   await page.goto(`${SITE}404.html`)
   await page.getByRole('link', { name: /首頁|開始刷題/ }).first().waitFor()
+  await ctx.close()
+})
+
+// 以前新的 service worker 要等網站的分頁全部關掉才接手，一直開著分頁的人重新整理也還是舊版
+test('網站更新後：打開過一次，下次重新整理就是新版，不用先關掉分頁', async () => {
+  const ctx = await newContext()
+  const page = await open(ctx)
+  await page.evaluate(() => navigator.serviceWorker.ready)
+  await page.reload()
+  await page.waitForFunction(() => !!navigator.serviceWorker.controller)
+  const version = () =>
+    page.evaluate(
+      () =>
+        new Promise<string>((resolve) => {
+          const { port1, port2 } = new MessageChannel()
+          port1.onmessage = (e) => resolve(e.data as string)
+          navigator.serviceWorker.controller?.postMessage('version', [port2])
+          setTimeout(() => resolve('舊版'), 300) // 舊版不會回答
+        }),
+    )
+  assert.equal(await version(), '舊版')
+  const sw = readFileSync(new URL('../dist/sw.js', import.meta.url), 'utf-8')
+  replaced.set('/sw.js', `${sw}\nself.addEventListener('message', (e) => e.data === 'version' && e.ports[0].postMessage('新版'))`)
+  try {
+    await page.reload()
+    for (let i = 0; i < 25 && (await version()) === '舊版'; i++) await page.waitForTimeout(100)
+    assert.equal(await version(), '新版')
+  } finally {
+    replaced.delete('/sw.js')
+  }
   await ctx.close()
 })
 

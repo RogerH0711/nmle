@@ -7,7 +7,7 @@ import { keysToClearOnDelete } from './localData'
 import { keepUnsyncedMocks, switchMockUser } from './mockStore'
 import { keepUnsyncedMarks, switchMarksUser } from './marksStore'
 import { switchOutfitUser } from './outfits'
-import { supabase } from './supabase'
+import { loadSupabase } from './supabase'
 
 function switchToAnon() {
   // 這幾個函式切換擁有者的部分是同步執行的，不用等
@@ -23,6 +23,7 @@ function switchToAnon() {
  * 離線時登不出伺服器，至少登出這台裝置。
  */
 export async function signOut(userId: string) {
+  const supabase = await loadSupabase()
   const { error } = await supabase.auth.signOut()
   if (error) {
     const local = await supabase.auth.signOut({ scope: 'local' })
@@ -40,6 +41,7 @@ export async function signOut(userId: string) {
  * 再清掉這台裝置上這個帳號的紀錄和作答進度（localData.ts）。不可復原，呼叫前要先讓使用者確認。
  */
 export async function deleteAccount(userId: string) {
+  const supabase = await loadSupabase()
   const { error } = await supabase.rpc('delete_my_account')
   if (error) throw new Error(error.message)
   await supabase.auth.signOut({ scope: 'local' }) // 帳號已經不存在，只清這台裝置的登入狀態

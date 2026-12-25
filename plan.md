@@ -36,7 +36,7 @@
 - **配音（`art/voice_*.py`，還沒 commit）**：四位改成整句一次念完、重挑了聲音（捲舌輕但要有）。Roger 12/25 早上在手機選好了，選擇存在 `art/voice_picks.json`；錄好的都先不放上網站，等他說定案。
   - 溫芷薰：A_s3，112 段都念完、檢查完。
   - 夏以晴：I_s9，108 個語音第一輪念完，94 個至少一次全對。聲調比其他人不穩（9.7% 的字有疑慮，其他人約 2%），正在試同一個聲音換一段更清楚的參考，有效的話做新舊對照給 Roger 聽。
-  - 葉縈：I_s16，英文用「快一點」的寫法（Roger 在 `cast3.html` 選的），量產中。ying-wrong-010「補體」的「體」要重念。
+  - 葉縈：I_s16，英文用「再快一點」（Roger 在 `cast3.html` 選的 `line-I_s16-fast`：縮寫連著寫，念完英文再加快 1.15 倍），量產中。ying-wrong-010「補體」的「體」要重念。
   - 沈靜澄：R_s1c（參考音檔先降噪，Roger 選的 A），量產中。jingcheng-comeback-005「拜託」的「託」要重念。
   - 顏緋「傳訊息也沒回」用他選的那一次；收禮台詞（`fei-gift-line.html`）他還沒選。
   - 試聽頁：家裡 Windows 開 `.venv/Scripts/python.exe -X utf8 art/voice_server.py`，再開 `http://localhost:8765/<頁面>.html`；手機用 Tailscale 的網址。

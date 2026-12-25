@@ -434,7 +434,7 @@ def set_pauses(y, sr, gaps):
         if not g['need'] or g['secs'] < JOINED or quiet is None:
             continue
         mid, bed, low = quiet
-        want = min(max(g['secs'], g['need']), LONG)
+        want = g['keep'] if 'keep' in g else min(max(g['secs'], g['need']), LONG)
         diff = int((want - g['secs']) * sr)
         if abs(diff) < n:
             continue
@@ -460,9 +460,14 @@ def set_pauses(y, sr, gaps):
 
 
 def finish(wav, t):
-    """錄音 → 成品：停頓、句首、句尾裡不是說話的聲音改成安靜（voice_hush.py），再把停頓補到夠長。回傳 (聲音, 取樣率)"""
+    """錄音 → 成品：停頓、句首、句尾裡不是說話的聲音改成安靜（voice_hush.py），再把停頓補到夠長。回傳 (聲音, 取樣率)
+    <設定>/trim.json：{<key>_t<第幾次>: [[開始, 停幾秒, 留幾秒]]}，沒有標點卻停下來的地方剪短
+    （12/26 Roger：「乙醯輔酶跟 A 的空格太長」，那裡停了 0.44 秒，其他次是 0.06 秒）"""
     y, sr = sf.read(wav, dtype='float32')
-    return set_pauses(hush(y, sr, t)[0], sr, t['gaps']), sr
+    trim = Path(wav).parent / 'trim.json'
+    cuts = json.loads(trim.read_text(encoding='utf-8')).get(Path(wav).stem, []) if trim.exists() else []
+    gaps = t['gaps'] + [{'at': a, 'secs': n, 'need': keep, 'keep': keep} for a, n, keep in cuts]
+    return set_pauses(hush(y, sr, t)[0], sr, sorted(gaps, key=lambda g: g['at'])), sr
 
 
 def pending(cid, cfg, keys=()):

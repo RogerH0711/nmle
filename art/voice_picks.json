@@ -406,6 +406,10 @@
   "cast": {
    "voice": {
     "take": "ok"
+   },
+   "full": {
+    "take": "ok",
+    "note": "都會皺眉頭，都會跟皺眉頭有停頓。漂亮！抗利尿激的漂亮！沒有講好。帽T配短褲的褲沒講好。比賽真的超冷的冷沒講好。乙醯輔酶 A 拿著棒子進場的乙醯輔酶跟A 的空格太長。下次…的次尾音可以長一點。傘放在社辦這句話講得有點慢"
    }
   },
   "cast4": {
@@ -414,7 +418,11 @@
     "note": "聲音很好，只有「曲」線的聲音有問題喔"
    }
   },
-  "line-I_s9b-curl": {},
+  "line-I_s9b-curl": {
+   "yiqing-wrong-009": {
+    "take": 26
+   }
+  },
   "line-I_s9b-curl/1225": {
    "yiqing-correct-012": {
     "take": null,
@@ -455,6 +463,14 @@
     "take": null,
     "heard": 16,
     "note": "「沒事沒事」的發音有問題"
+   }
+  },
+  "line-I_s9b-curl/1226": {
+   "yiqing-correct-008": {
+    "take": null
+   },
+   "yiqing-correct-014": {
+    "take": null
    }
   }
  },

@@ -22,7 +22,7 @@
 | 配音：念台詞 | `voice_line.py`（Breeze TTS 2，整句一次念完、一批 32 個版本）、`voice_say.py`（縮寫、數字、同音換字）、`voice_tempo.py`（只把英文念快一點） |
 | 配音：檢查、挑最好的一次、補停頓 | `voice_line_pick.py`，用到 `voice_check.py`（語音辨識）、`voice_phone.py`（逐字的聲調、停頓、捲舌）、`voice_tw.py`（台灣讀音表）；`voice_hush.py`（停頓、句尾的雜音改成安靜）；`voice_prosody.py`（音量、語氣） |
 | 配音：給 Roger 挑 | `voice_pick.py`（挑選頁）、`voice_server.py`（本機伺服器），結果存在 `voice_picks.json` |
-| 配音：整位念完的總覽頁 | `voice_full.py`（每句放挑好的那次，勾「要改」） |
+| 配音：整位念完的總覽頁 | `voice_full.py`（每句放挑好的那次，勾「要改」；`--fixed` 只放改過的） |
 | 配音：收禮台詞 | `voice_line.py` 整句念，`voice_gift_line.py`（顏緋，每種禮物挑一次的試聽頁）、`voice_gift_all.py`（其他四位）；`voice_gift_splice.py` 是 11/19 名稱和後半句分開挑再接的舊做法 |
 | 配音：上線後重念，新舊對照 | `voice_fix.py` |
 | 配音：匯出 | `voice_export.py` |

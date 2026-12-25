@@ -63,6 +63,7 @@ def main():
     last = json.loads((BREEZY / Path(sys.argv[sys.argv.index('--last') + 1]).name).read_text(encoding='utf-8')) if '--last' in sys.argv else None
     new = sys.argv[sys.argv.index('--new') + 1] if '--new' in sys.argv else None
     resume = sys.argv[sys.argv.index('--resume') + 1] if '--resume' in sys.argv else None  # 上次聽到這個情境之前，多一個從這裡接著播的按鈕
+    brief = '--fixed' in sys.argv  # 只放 ask.json 和 again.json 的句子，寫到 fix-<角色>.html：全部聽過了，只剩改過的要確認
     folder, out = BREEZY / cid / cfg, BREEZY / f'full-{cid}'
     out.mkdir(exist_ok=True)
     again = json.loads((folder / 'again.json').read_text(encoding='utf-8')) if (folder / 'again.json').exists() else {}  # 他標過「要改」、改好了請他再聽的：{語音 key: 改了什麼}
@@ -158,7 +159,7 @@ def main():
         body += [head(f'換過的 {len(base)} 句', '<p>聽過上一版的話，只要聽這一區，其他句子和上一版一樣。</p>'), *(row(b, ks, True) for b, ks in base.items()), '</section>']
     for sit, label in LABEL.items():
         bases = [b for b in group if situation[b] == sit and sit != new]
-        if bases:
+        if bases and not brief:
             body += [head(f'{label}（{len(bases)} 句）', at=f'at-{sit}'), *(row(b, group[b]) for b in bases), '</section>']
 
     def story(ls):
@@ -172,13 +173,23 @@ def main():
             else:
                 yield f'<div class="ctx">{WHO.get(l["speaker"], NAMES.get(l["speaker"], ""))}：{esc(l["text"].replace("{player}", "學弟"))}</div>'
 
-    for n, scene in enumerate(json.loads((DATA.parent / 'stories' / f'{cid}.json').read_text(encoding='utf-8'))['scenes'], 1):
+    for n, scene in enumerate(json.loads((DATA.parent / 'stories' / f'{cid}.json').read_text(encoding='utf-8'))['scenes'] if not brief else [], 1):
         body += [head(f'劇情第 {n} 幕：{esc(scene["title"])}'), *story(scene['lines']), '</section>']
     body.append(f'<section><h2>整體<span class="status"></span></h2><div class="pick" data-cid="{cid}" data-cfg="cast" data-key="full"><label><input type="radio" name="full" value="ok"> 可以</label>'
                 '<label><input type="radio" name="full" value="none"> 要改</label><input type="text" placeholder="備註（例如：哪一句、哪裡不對）"></div></section>')
     for old in out.glob('*'):
-        if old.name not in used and time.time() - old.stat().st_mtime > 86400:
+        if not brief and old.name not in used and time.time() - old.stat().st_mtime > 86400:
             old.unlink()  # 上次挑的留一天：他手機上可能還開著舊的那一頁
+    if brief:
+        page = BREEZY / f'fix-{cid}.html'
+        page.write_text('\n'.join([
+            f'<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>{NAMES[cid]}：改好的句子</title>',
+            f'<style>{STYLE}{CSS}</style><body data-cid="{cid}" data-cfg="{cfg}"><div class="bar"><b>{NAMES[cid]}：改好的句子</b><span id="count" class="status"></span>'
+            '<div id="now"></div><audio id="player" controls></audio></div>',
+            '<p>只有你標的這幾句，其他都當作可以。選了會自動存檔。</p><p><button id="every" style="padding:8px 16px">▶ 從頭播到完</button></p>',
+            *body[:-1], f'<script>{SCRIPT}{PAGE_SCRIPT}</script></body></html>']), encoding='utf-8')
+        print(page, f'選一個的 {len(ask)} 句，改好的 {len(again)} 句，有疑慮 {len(doubt)}')
+        return
     page = BREEZY / f'full-{cid}.html'
     page.write_text('\n'.join([
         f'<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>{NAMES[cid]}全部台詞</title>',

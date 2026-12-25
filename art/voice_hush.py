@@ -20,6 +20,7 @@ SILENT, DIP = -60, -45  # 比說話小這麼多 dB 算安靜；字尾掉到 DIP 
 ABOVE = 14        # 有底噪的聲音（葉縈、溫芷薰）：比底噪大聲這麼多 dB 才算
 VOICED = 0.04     # 有音高的部分不到這麼多秒，就不是念字
 SPEECH = -12      # 比這大聲、又不是一瞬間的，一定要人工看過才清
+MID = -20         # 兩句之間的吸氣比這小聲；更大聲的是拉長的尾音（顏緋「欸～」）
 BLIP, TAIL = 0.08, 0.12  # 前後都安靜、又短到不可能是一個字的，有音高也清掉；句尾多出來的半個音放寬一點
 FADE = 0.005
 
@@ -95,6 +96,12 @@ def noises(y, sr, t):
             start = a + np.nonzero(low[a:on[0]])[0]
             if len(start) and db[a:start[-1] + 1].max() > max(quiet, DIP + 5):
                 add(a, start[-1] + 1)
+            # 兩句之間吸一口氣：前後都掉到 DIP 以下、但沒有安靜到分成兩段，又剛好整個在標點的停頓裡、沒有音高
+            for i, j in segments(~low[a:b], 1):
+                i, j = a + i, a + j
+                if voice[i:j].sum() * HOP < VOICED and max(quiet, DIP + 5) < db[i:j].max() < MID and any(s <= i * HOP and j * HOP <= e for s, e in rests) \
+                        and not any(s <= i * HOP and j * HOP <= e for s, e in words):
+                    add(i, j)
         elif any(s <= a * HOP and b * HOP <= e for s, e in words):
             continue
         elif not any(s <= a * HOP and b * HOP <= e for s, e in rests) and k and db[a:b].max() > -25:

@@ -13,13 +13,17 @@ export const contentHash = (content: Uint8Array) => createHash('sha256').update(
 const VERSIONED = /\.(json|webp|png|jpe?g|mp3)$/
 const FIXED = /^(icons\/|cover-og\.jpg$)/
 
-/** 路徑（相對於 data/，用 / 分隔）→ 內容雜湊 */
-export function dataVersions(dir: string): Record<string, string> {
+const VOICE = /^audio\/voice\/(.+)\.mp3$/
+
+/** data：路徑（相對於 data/，用 / 分隔）→ 內容雜湊。voice：語音 id → 內容雜湊，另外放（src/voiceVersions.ts） */
+export function dataVersions(dir: string) {
   const paths = readdirSync(dir, { recursive: true, encoding: 'utf-8' }).map((p) => p.replaceAll('\\', '/'))
-  return Object.fromEntries(
-    paths
-      .filter((p) => VERSIONED.test(p) && !FIXED.test(p))
-      .sort()
-      .map((p) => [p, contentHash(readFileSync(join(dir, p)))]),
-  )
+  const data: Record<string, string> = {}
+  const voice: Record<string, string> = {}
+  for (const p of paths.filter((p) => VERSIONED.test(p) && !FIXED.test(p)).sort()) {
+    const id = VOICE.exec(p)?.[1]
+    if (id) voice[id] = contentHash(readFileSync(join(dir, p)))
+    else data[p] = contentHash(readFileSync(join(dir, p)))
+  }
+  return { data, voice }
 }

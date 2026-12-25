@@ -17,7 +17,7 @@ import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { devices, type BrowserContext, type Page } from 'playwright'
 import { contentHash } from '../scripts/data-versions.ts'
-import { answerCount, browser, dataRequests, newContext, open, problems, SITE, waitForCachedQuestions, waitForCount, waitUntil } from './helpers.ts'
+import { answerCount, browser, dataRequests, newContext, open, problems, SITE, waitForCachedQuestions, waitForCount, waitUntil, WEBKIT } from './helpers.ts'
 
 test('作答會存起來；兩個分頁輪流作答不會互相蓋掉', async () => {
   const ctx = await newContext()
@@ -242,6 +242,37 @@ test('手機寫完筆記直接按「下一題」：按一次就換題，筆記�
   await page.getByRole('button', { name: '下一題 →' }).click()
   await page.waitForFunction((t) => document.querySelector('.stem')?.textContent !== t, first, { timeout: 5000 })
   assert.match(await page.evaluate(() => localStorage.getItem('nmle.marks.v1.anon') ?? ''), /陷阱在第二個選項/)
+  await ctx.close()
+})
+
+test('語音：播過的離線也聽得到，用自己的快取，不會擠掉圖片', { skip: WEBKIT && '測試用的 WebKit 不一定有 MP3 解碼和音效裝置' }, async () => {
+  const ctx = await newContext({ characterMode: true })
+  await ctx.addInitScript(() => {
+    localStorage.setItem('nmle.audio.v1', JSON.stringify({ enabled: true, bgm: 0, sfx: 0, voice: 0 }))
+    localStorage.setItem('nmle.story.seen.v1', JSON.stringify(['fei-0'])) // 第一段劇情看過了，直接開始讀書
+    localStorage.removeItem('nmle.run.v2') // 重新整理後從地圖開始
+    Math.random = () => 0 // 每次都說同一句
+    const start = AudioBufferSourceNode.prototype.start
+    AudioBufferSourceNode.prototype.start = function (...args) {
+      if (!this.loop) document.documentElement.dataset.voice = 'played' // BGM 是循環播放的，語音不是
+      return start.apply(this, args)
+    }
+  })
+  const page = await open(ctx)
+  await page.evaluate(() => navigator.serviceWorker.ready)
+  await page.reload()
+  const listen = async () => {
+    await page.getByRole('button', { name: /顏緋.*一起讀書/ }).first().click()
+    await page.locator('html[data-voice="played"]').waitFor({ state: 'attached', timeout: 10_000 })
+  }
+  await listen()
+  await waitForCachedQuestions(page)
+  await waitUntil(page, async () => (await (await caches.open('nmle-voice')).keys()).length > 0)
+  const inMedia = await page.evaluate(async () => (await (await caches.open('nmle-media')).keys()).filter((r) => r.url.includes('/audio/voice/')).length)
+  assert.equal(inMedia, 0)
+  await ctx.setOffline(true)
+  await page.reload()
+  await listen()
   await ctx.close()
 })
 

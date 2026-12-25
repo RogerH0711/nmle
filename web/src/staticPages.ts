@@ -6,6 +6,7 @@ import { LEVELS, parseExplanation, type ExplanationLevel } from './explanationTe
 import { STATIC_PAGE_CSP } from './csp.ts'
 import { SITE } from './site.ts'
 import { perExam, type TopicsData } from './topics.ts'
+import { plainScripts, splitScripts } from './scriptText.ts'
 
 const NAME = '醫師一階攻略'
 const LETTERS = ['A', 'B', 'C', 'D']
@@ -18,9 +19,13 @@ export interface ExplanationData {
 const esc = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
-/** 一行摘要：去掉多餘空白，太長就截斷 */
+/** 題目和詳解的內文，上下標照原卷顯示。標題、摘要、JSON-LD 不能放標籤，用 plainScripts */
+const rich = (s: string) =>
+  splitScripts(s).map((p) => (p.script ? `<${p.script}>${esc(p.text)}</${p.script}>` : esc(p.text))).join('')
+
+/** 一行摘要：去掉多餘空白和上下標的記號，太長就截斷 */
 function clip(s: string, n: number) {
-  const t = s.replace(/\s+/g, ' ').trim()
+  const t = plainScripts(s).replace(/\s+/g, ' ').trim()
   return t.length > n ? t.slice(0, n) + '…' : t
 }
 
@@ -50,6 +55,7 @@ details h2{font-size:1rem;margin:14px 0 4px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px}
 .tag{font-size:.75rem;padding:1px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
 .stem{font-size:1.05rem;white-space:pre-wrap}
+sub,sup{font-size:.75em;line-height:0}
 img{max-width:100%;background:#fff;border-radius:6px}
 ol.opts{list-style:none;padding:0;margin:0 0 12px}
 ol.opts li{display:flex;gap:8px;padding:4px 6px}
@@ -75,13 +81,13 @@ footer{margin-top:24px;font-size:.8rem;color:var(--muted)}
  */
 export function questionJsonLd(q: Question, p: PaperInfo, index: Index) {
   const subject = q.subject ? index.subjects[q.subject] : null
-  const answer = (i: number) => ({ '@type': 'Answer', position: i + 1, name: LETTERS[i], text: q.options[i] })
+  const answer = (i: number) => ({ '@type': 'Answer', position: i + 1, name: LETTERS[i], text: plainScripts(q.options[i]) })
   const accepted = q.free_point ? [] : q.options.map((_, i) => i).filter((i) => (q.answers as string[]).includes(LETTERS[i]))
   const question: Record<string, unknown> = {
     '@type': 'Question',
     eduQuestionType: 'Multiple choice',
     name: `${paperLabel(p)} 第 ${q.number} 題`,
-    text: q.stem,
+    text: plainScripts(q.stem),
     ...(q.images.length ? { image: q.images.map((src) => SITE + src) } : {}),
     suggestedAnswer: q.options.map((_, i) => i).filter((i) => !accepted.includes(i)).map(answer),
     ...(accepted.length ? { acceptedAnswer: accepted.map(answer) } : {}),
@@ -149,7 +155,7 @@ function explanationHtml(exp: ExplanationData | undefined, q: Question) {
   if (!exp || !item) return ''
   const blocks = parseExplanation(item.text)
     .map((b) => {
-      const inner = b.parts.map((p) => (p.bold ? `<strong>${esc(p.text)}</strong>` : esc(p.text))).join('')
+      const inner = b.parts.map((p) => (p.bold ? `<strong>${rich(p.text)}</strong>` : rich(p.text))).join('')
       return b.kind === 'heading' ? `<h2>${inner}</h2>` : `<p>${inner}</p>`
     })
     .join('\n')
@@ -171,10 +177,10 @@ export function questionPage(q: Question, p: PaperInfo, index: Index, exp: Expla
   const body = `<h1>醫師一階 ${esc(heading)}</h1>
 <article class="card">
 <p>${subject ? `<span class="tag">${esc(subject)}</span>` : ''}</p>
-<p class="stem">${esc(q.stem)}</p>
+<p class="stem">${rich(q.stem)}</p>
 ${q.images.map((src) => `<p><img src="{root}${esc(src)}" alt="第 ${q.number} 題附圖" loading="lazy"></p>`).join('\n')}
 <ol class="opts">
-${q.options.map((o, i) => `<li><span class="key">${LETTERS[i]}</span><span>${esc(o)}</span></li>`).join('\n')}
+${q.options.map((o, i) => `<li><span class="key">${LETTERS[i]}</span><span>${rich(o)}</span></li>`).join('\n')}
 </ol>
 <details>
 <summary>看正解</summary>

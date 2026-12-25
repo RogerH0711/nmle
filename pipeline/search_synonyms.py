@@ -28,6 +28,8 @@ STOP = {
     "input", "kinase", "ligand", "lipid", "matrix", "modification", "molar", "monomer", "neutralization", "parallel",
     "plasma", "primer", "probe", "receptor", "recovery", "response", "reversal", "slope", "sorting", "splitting",
     "stress", "template", "vector",
+    # 12/25：打兩個英文字也會查對照表之後才看得到的。內膜多半是子宮內膜、外膜多半是細菌或粒線體的
+    "ground substance", "interior", "performance", "tunica adventitia", "tunica intima",
 }
 # 樂詞網有、但和這個英文不是同一個意思的譯名：腺苷酸是 AMP；網膜也指大網膜（omentum）
 WRONG_ZH = {"adenosine": {"腺苷酸"}, "retina": {"網膜"}}

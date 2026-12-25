@@ -156,7 +156,7 @@
       "level": "unchecked"
     },
     "38": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n在簡單線性迴歸模型中，迴歸係數（regression coefficient）$b$ 與皮爾森相關係數（Pearson correlation coefficient）$r$ 存在數學關聯。兩者符號恆相同，但 $b$ 的數值大小取決於標準差比值。迴歸分析具有方向性，變項（variable）角色互換會改變斜率估計值。\n\n**選項解析**\n- (A) 統計上的相關性僅表示變項關聯，不能確認因果關係（causality），此敘述正確。\n- (B) 皮爾森相關係數的定義域為閉區間 [-1, 1]，此敘述正確。\n- (C) 迴歸係數$b$ 與相關係數 $r$ 的符號恆相同，不會一正一負，此敘述正確。\n- (D) 若將解釋變項（independent variable）與反應變項（dependent variable）互換，迴歸係數會改變，但相關係數（correlation coefficient）不變，故此敘述錯誤。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n在簡單線性迴歸模型中，迴歸係數（regression coefficient）b 與皮爾森相關係數（Pearson correlation coefficient）r 存在數學關聯。兩者符號恆相同，但 b 的數值大小取決於標準差比值。迴歸分析具有方向性，變項（variable）角色互換會改變斜率估計值。\n\n**選項解析**\n- (A) 統計上的相關性僅表示變項關聯，不能確認因果關係（causality），此敘述正確。\n- (B) 皮爾森相關係數的定義域為閉區間 [-1, 1]，此敘述正確。\n- (C) 迴歸係數b 與相關係數 r 的符號恆相同，不會一正一負，此敘述正確。\n- (D) 若將解釋變項（independent variable）與反應變項（dependent variable）互換，迴歸係數會改變，但相關係數（correlation coefficient）不變，故此敘述錯誤。",
       "level": "unchecked"
     },
     "39": {

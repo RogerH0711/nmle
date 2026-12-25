@@ -184,6 +184,7 @@ test('data/explanations/ 的題號都對得到可出題的題目，詳解寫的�
       assert.equal(e.text.split('**答案').length, 2, `${q.id} 詳解裡有兩份答案`)
       const leftover = e.text.split('\n').find((l) => /<\/?think|count check/i.test(l) || (l.length > 40 && !/\p{Script=Han}/u.test(l)))
       assert.equal(leftover, undefined, `${q.id} 詳解裡有生成過程的殘留`)
+      assert.doesNotMatch(e.text, /\$[^$\n]+\$|\\[A-Za-z]/, `${q.id} 詳解裡有 LaTeX（export_web.py 的 plain_math）`)
       assert.doesNotMatch(e.text, /[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}\p{Script=Cyrillic}\ufffd]/u, `${q.id} 詳解裡有別的文字系統的字`)
     }
   }

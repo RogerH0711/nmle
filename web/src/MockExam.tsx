@@ -8,6 +8,7 @@ import {
   type MockRecord, type MockSession,
 } from './mock'
 import { CharacterStage } from './CharacterStage'
+import { RichText } from './RichText'
 import type { Reaction } from './characters'
 import { mockCard, type ShareCard } from './shareCard'
 import { ask, dismiss } from './ConfirmDialog'
@@ -284,7 +285,9 @@ export function MockRunner(props: {
           <h2 className="qnum">第 {numberOf(pos)} 題</h2>
           {flagged && <span className="tag warn">已標記</span>}
         </div>
-        <p className="stem">{q.stem}</p>
+        <p className="stem">
+          <RichText text={q.stem} />
+        </p>
         {q.images.map((src) => (
           <img key={src} className="figure" src={dataUrl(src)} alt={`第 ${numberOf(pos)} 題附圖`} />
         ))}
@@ -297,7 +300,9 @@ export function MockRunner(props: {
                 onClick={() => pick(LETTERS[i])}
               >
                 <span className="key">{LETTERS[i]}</span>
-                <span className="text">{text}</span>
+                <span className="text">
+                  <RichText text={text} />
+                </span>
               </button>
             </li>
           ))}

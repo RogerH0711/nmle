@@ -45,7 +45,26 @@ def clean(text):
     text = "\n".join(line for line in text.split("\n") if not re.match(r"\s*[（(]?\s*count\b", line, re.I))
     for wrong, right in FIXES.items():
         text = text.replace(wrong, right)
-    return text.strip()
+    return plain_math(text).strip()
+
+
+BRACES = r"\{((?:[^{}]|\{[^{}]*\})*)\}"  # {…}，裡面可以再有一層：V_{max}
+
+
+def plain_math(text):
+    """$v = \\frac{V_{max} [S]}{K_m + [S]}$ → v = (V_{max} [S])/(K_m + [S])
+
+    模型偶爾夾 LaTeX，網站不會排版，會直接露出來。上下標的記號留著，網站會顯示成上下標（web/src/scriptText.ts）。
+    """
+    def part(s):
+        s = s.strip()
+        return f"({s})" if " " in s else s
+
+    def plain(m):
+        s = re.sub(r"\\frac" + BRACES + BRACES, lambda f: f"{part(f[1])}/{part(f[2])}", m[1])
+        return s.replace(r"\times", "×")
+
+    return re.sub(r"\$([^$\n]{1,200})\$", plain, text)
 
 
 def drop_repeated_english(text):

@@ -2,7 +2,8 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { abbreviationAt, bankHash, buildExpansions, expandTerms, highlight, parseBankHash, parseQuery, searchable, searchBank } from './search.ts'
+import { abbreviationAt, bankHash, buildExpansions, expandTerms, fold, highlight, parseBankHash, parseQuery, searchable, searchBank, searchNotes } from './search.ts'
+import { ABBREVIATIONS, NOT_PART_OF, SAME_NAMES, SPECIES } from './searchNames.ts'
 import type { ExamFile, Index, Question } from './types.ts'
 
 const q = (id: string, stem: string, options: string[], extra: Partial<Question> = {}): Question => ({
@@ -85,7 +86,7 @@ const concepts = [
 const exp = buildExpansions(concepts, [['epinephrine', '腎上腺素']])
 
 test('上位概念：子概念的成員也找；結尾的「類」「藥」略過；別名也觸發', () => {
-  assert.deepEqual(new Set(expandTerms(parseQuery('抗生素類'), exp)[0]), new Set(['抗生素類', '抗生素', 'antibiotic', 'vancomycin', '胺基醣苷', 'aminoglycoside', 'gentamicin']))
+  assert.deepEqual(new Set(expandTerms(parseQuery('抗生素類'), exp)[0]), new Set(['抗生素類', '抗生素', 'antibiotic', 'vancomycin', '胺基糖苷', 'aminoglycoside', 'gentamicin'])) // 醣、糖當成同一個字
   assert.deepEqual(ids(searchBank(bank, { scope: 'all', subject: 'all', groups: expandTerms(parseQuery('抗生素'), exp) })), ['113020_1_001', '112020_1_010'])
   assert.ok(expandTerms(parseQuery('Antibiotic'), exp)[0].includes('gentamicin'))
 })
@@ -161,4 +162,90 @@ test('對照表的格式：概念名稱不重複、includes 都存在、同義�
   assert.equal(new Set(names).size, names.length, '概念名稱重複')
   for (const c of list) for (const i of c.includes ?? []) assert.ok(names.includes(i), `${c.name} includes 的「${i}」不存在`)
   for (const grp of readJson<{ groups: string[][] }>('search/synonyms.json').groups) assert.ok(grp.length >= 2, grp.join('/'))
+})
+
+test('真實題庫：同一個東西的不同打法，找到的題目一樣', () => {
+  const same: string[][] = [
+    ['Vmax', 'V_max'], ['Km', 'K_M'], ['kcat', 'k_cat'], // 下標
+    ['IL2', 'IL-2', 'IL 2'], ['TNFα', 'TNF-alpha', 'TNF-α'], ['beta-blocker', 'β-blocker', 'β blockers'], ['5FU', '5-FU'], // 連字號、希臘字母
+    ['Sjogren', 'Sjögren'], ['HCO3-', 'HCO₃⁻'], ['Ca2+', 'Ca²⁺'], ['Parkinson’s', "Parkinson's"], // 重音、上下標、彎引號
+    ['type 2', 'type II'], ['factor 8', 'factor VIII'], ['第2型糖尿病', '第 2 型糖尿病', '第二型糖尿病', '第II型糖尿病'], // 編號
+    ['腎小球', '腎絲球'], ['攝護腺', '前列腺'], ['受器', '受體'], ['腦脊髓液', '腦脊液'], ['維他命D', '維生素D', 'vitamin D'], // 譯名
+    ['IgG', 'Ig G', 'immunoglobulin G', '免疫球蛋白 G'],
+    ['H. pylori', 'H.pylori', 'H pylori', 'Helicobacter pylori', '幽門螺旋桿菌', '幽門桿菌'], // 學名
+    ['hepatitis B', 'B型肝炎', 'B 型肝炎'], ['IVC', 'inferior vena cava', '下腔靜脈'], ['SLE', 'systemic lupus erythematosus'],
+  ]
+  for (const [first, ...rest] of same) {
+    const expected = find(first).map((q) => q.id)
+    assert.ok(expected.length > 0, `「${first}」找不到題目`)
+    for (const other of rest) assert.deepEqual(find(other).map((q) => q.id), expected, `「${other}」和「${first}」不一樣`)
+  }
+})
+
+test('真實題庫：打縮寫找得到只寫全名或中文的，而且不會中別的字', () => {
+  // 題庫沒有一題寫 IVC、MI；改之前打 MI 會中 995 題（vitamin、aminoglycoside…）
+  for (const [abbr, name, limit] of [['IVC', '下腔靜脈', 30], ['MI', '心肌梗塞', 30], ['RA', '類風濕性關節炎', 30], ['SCC', '鱗狀細胞癌', 30], ['ALS', 'amyotrophic', 10]] as const) {
+    const found = find(abbr)
+    assert.ok(found.some((q) => text(q).includes(name) && !new RegExp(`\\b${abbr}\\b`).test([q.stem, ...q.options].join('\n'))), `${abbr} 找不到只寫「${name}」的題目`)
+    assert.ok(found.length <= limit, `${abbr} 找到 ${found.length} 題，太多了`)
+  }
+  assert.ok(!find('T cell receptor').some((q) => !/T\s*cell|T\s*細胞|TCR/i.test([q.stem, ...q.options].join('\n'))))
+})
+
+test('真實題庫：短的名稱不會中包含它的另一個詞', () => {
+  for (const [query, noise] of [['白質', '蛋白質'], ['大腸', '大腸桿菌'], ['甲狀腺', '副甲狀腺'], ['前列腺', '前列腺素'], ['CAR-T', 'cartilage'], ['renal', 'adrenal'], ['IL-1', 'il-10']]) {
+    const group = expandTerms(parseQuery(query), real).flat()
+    const only = find(query).filter((q) => text(q).includes(noise) && !group.some((g) => highlight(text(q).replaceAll(noise, '　'), [g], real.abbreviations).some((p) => p.mark)))
+    assert.deepEqual(only.map((q) => q.id), [], `「${query}」中了「${noise}」`)
+  }
+})
+
+test('標示：上下標保留，連字號、譯名的不同寫法也標', () => {
+  const marked = (t: string, query: string) => highlight(t, expandTerms(parseQuery(query), real).flat(), real.abbreviations)
+  assert.deepEqual(marked('降低 V_max', 'Vmax'), [
+    { text: '降低 ', mark: false },
+    { text: 'V', mark: true },
+    { text: 'max', mark: true, script: 'sub' },
+  ])
+  const words = (t: string, query: string) => marked(t, query).filter((p) => p.mark).map((p) => p.text)
+  assert.deepEqual(words('IL-2 與 IL-20', 'il2'), ['IL-2'])
+  assert.deepEqual(words('腎絲球腎炎', '腎小球腎炎'), ['腎絲球腎炎'])
+  assert.deepEqual(words('T 細胞、成骨細胞', 'T細胞'), ['T 細胞'])
+  assert.deepEqual(words('Helicobacter pylori（H. pylori）', 'H. pylori'), ['Helicobacter pylori', 'H. pylori'])
+  assert.deepEqual(words('Trypanosoma cruzi', 'T. cruzi'), ['Trypanosoma cruzi']) // 不在 SPECIES 裡的也行
+  // 大腸阿米巴不是大腸桿菌，直接打縮寫和打上位概念都不能中
+  for (const query of ['E. coli', '大腸桿菌', '革蘭氏陰性菌']) assert.deepEqual(words('Entamoeba coli', query), [], query)
+  assert.deepEqual(words('E. coli、Escherichia coli', '大腸桿菌'), ['E. coli', 'Escherichia coli'])
+})
+
+test('「也找了」：用打的字列出其他名稱，同一個名稱只列一次', () => {
+  const notes = (query: string) => searchNotes(query, real).map((n) => `${n.term}→${n.names.join('、')}`)
+  assert.deepEqual(notes('腎小球腎炎'), ['腎小球腎炎→腎絲球腎炎'])
+  assert.deepEqual(notes('vitamin D'), ['vitamin D→維生素D'])
+  assert.deepEqual(notes('radial nerve 損傷'), ['radial nerve→橈神經'])
+  assert.deepEqual(notes('IVC'), ['IVC→inferior vena cava、下腔靜脈'])
+  assert.deepEqual(notes('發燒的病人'), [])
+  const blockers = searchNotes('β-blocker', real)[0].names
+  assert.ok(!blockers.some((n) => /β-?\s?blockers?$/i.test(n)), blockers.join('、'))
+})
+
+test('名稱表：都是比對用的寫法、不重複，每組至少一個在題庫裡', () => {
+  const bankText = all.map((q) => searchable([q.stem, ...q.options].join('\n')).folded).join('\n')
+  const seen = new Set<string>()
+  for (const group of SAME_NAMES) {
+    const names = group.split('|')
+    assert.ok(names.length >= 2, group)
+    for (const n of names) {
+      assert.equal(fold(n), n, `「${n}」要寫成比對用的樣子（${fold(n)}）`)
+      assert.ok(!seen.has(n), `「${n}」重複`)
+      seen.add(n)
+    }
+    assert.ok(names.some((n) => bankText.includes(n)), `題庫裡沒有「${group}」`)
+  }
+  for (const s of NOT_PART_OF) assert.match(s, /^(\([^()]+\))?[^()]+(\([^()]+\))?$/)
+  for (const line of [...SPECIES.split(/[;\n]/), ...ABBREVIATIONS.split(/[;\n]/)].map((l) => l.trim()).filter(Boolean)) {
+    const [first, ...names] = line.split('|')
+    assert.ok(names.length > 0 && names.every(Boolean), line)
+    assert.ok([first.replace('*', ''), ...names].some((n) => find(n).length > 0), `題庫裡沒有「${line}」`)
+  }
 })

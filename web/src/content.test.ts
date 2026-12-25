@@ -2,6 +2,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
+import { namedVoiceId, voiceKeys } from './audioRules.ts'
 import type { Line } from './characters.ts'
 import { eligible, matchesTopic } from './lineRules.ts'
 import type { StoryLine } from './stories.ts'
@@ -81,6 +82,34 @@ test('劇情裡角色說的每句都有 id（對應配音 data/audio/voice/<id>.
       }
     }
   }
+})
+
+test('data/audio/manifest.json：每個語音都有音檔，也都是網站會去找的名字（改了台詞的 id 或代入欄位，錄音要跟著改）', () => {
+  const read = <T>(f: string) => JSON.parse(readFileSync(new URL(f, data), 'utf-8')) as T
+  const { voice } = read<{ voice: string[] }>('audio/manifest.json')
+  assert.deepEqual([...voice].sort(), readdirSync(new URL('audio/voice/', data)).map((f) => f.replace(/\.mp3$/, '')).sort())
+
+  const gifts = read<{ gifts: { id: string }[] }>('gifts.json').gifts.map((g) => g.id)
+  const characters = read<{ characters: { id: string }[] }>('characters.json').characters.map((c) => c.id)
+  const wanted = new Set<string>()
+  const visit = (node: unknown): void => {
+    if (Array.isArray(node)) return node.forEach(visit)
+    if (!node || typeof node !== 'object') return
+    const { id, text } = node as { id?: unknown; text?: unknown }
+    if (typeof id === 'string' && typeof text === 'string') {
+      const names = (['gift', 'rival'] as const).flatMap((field) =>
+        text.includes(`{${field}}`) ? (field === 'gift' ? gifts : characters).map((n) => namedVoiceId({ id, text }, field, n)) : [],
+      )
+      for (const n of names.length ? names : [id]) {
+        const [m, shared] = voiceKeys(n, '學弟')
+        const [f] = voiceKeys(n, '學妹')
+        for (const k of text.includes('{player}') ? [m, f] : [shared]) wanted.add(k) // 有稱呼的不能只錄一版
+      }
+    }
+    Object.values(node).forEach(visit)
+  }
+  for (const f of files) visit(JSON.parse(f.text))
+  assert.deepEqual(voice.filter((k) => !wanted.has(k)), [])
 })
 
 test('sceneExpressions：只算她的台詞，含選項後的台詞，一定有 normal', () => {

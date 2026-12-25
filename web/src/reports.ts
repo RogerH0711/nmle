@@ -1,5 +1,5 @@
 import { useSyncExternalStore } from 'react'
-import { hasSession, loadSupabase } from './supabase'
+import { loadSignedIn, onReconnect, storedUser } from './supabase'
 import { BUILD } from './bank'
 import { deviceId } from './device'
 import { anonRequest } from './rest'
@@ -33,13 +33,8 @@ interface PendingReport {
   owner?: string | null
 }
 
-/** 現在登入的帳號；讀的是瀏覽器裡的登入狀態，不用連網路 */
-async function currentUserId(): Promise<string | null> {
-  if (!hasSession()) return null // 沒登入的人回報時，不用下載 supabase-js
-  const supabase = await loadSupabase()
-  const { data } = await supabase.auth.getSession()
-  return data.session?.user.id ?? null
-}
+/** 現在登入的帳號；讀的是瀏覽器裡的登入紀錄，不用連網路，也不用載入 supabase-js */
+const currentUserId = () => storedUser()?.id ?? null
 
 const PENDING_KEY = 'nmle.reports.pending.v1'
 const SENT_KEY = 'nmle.reports.sent.v1' // 回報過的題目 id
@@ -88,7 +83,7 @@ export function useReports() {
 
 /** 送出回報。回傳 true 代表已經上傳；false 代表先存著，之後會自動重送。 */
 export async function submitReport(questionId: string, reason: ReportReason, note: string, picked: Letter | null) {
-  const owner = await currentUserId().catch(() => null) // supabase-js 載入不了，畫面上也是沒登入
+  const owner = currentUserId()
   pending = [
     ...pending,
     {
@@ -121,7 +116,7 @@ async function sendPending(): Promise<boolean> {
   while (pending.length) {
     if (!navigator.onLine) return false
     const { owner, ...r } = pending[0]
-    const user = owner ? await currentUserId() : null
+    const user = owner ? currentUserId() : null
     try {
       await upload({
         ...r,
@@ -143,10 +138,10 @@ async function sendPending(): Promise<boolean> {
 /** 送出一筆。算在帳號上的要帶登入身分，匿名的不用 */
 async function upload(row: Omit<PendingReport, 'owner'> & { user_id: string | null }) {
   if (!row.user_id) return void (await anonRequest('reports', row))
-  const supabase = await loadSupabase()
+  const supabase = await loadSignedIn()
   const { error } = await supabase.from('reports').insert(row)
   if (error) throw error
 }
 
-window.addEventListener('online', () => void flushReports())
+onReconnect(() => void flushReports())
 if (pending.length) void flushReports()

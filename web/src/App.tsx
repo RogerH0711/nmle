@@ -6,7 +6,7 @@ import { reportError } from './errorReport'
 import { useSubtopics } from './subtopics'
 import { recordAnswer, recordAnswers, switchUser, useAnswers } from './answers'
 import { dayOf, localDate, reviewStates, reviewSummary } from './review'
-import { getDisplayName, onAuthStateChange, setDisplayName } from './supabase'
+import { getDisplayName, onUserChange, setDisplayName } from './supabase'
 import { LoginDialog } from './LoginDialog'
 import { Leaderboard } from './Leaderboard'
 import {
@@ -120,7 +120,8 @@ export default function App() {
   const [bankStart, setBankStart] = useState<BankRoute | null>(() => parseBankHash(window.location.hash))
   const [bankVisit, setBankVisit] = useState(0) // 換了題庫網址就加一，題庫畫面重新從那個網址開始
   const [view, setView] = useState<'quiz' | 'leaderboard' | 'mock' | 'bank'>(() => (bankStart ? 'bank' : 'quiz'))
-  const [displayName, setDisplayNameState] = useState<string | null>(null)
+  const [profile, setProfile] = useState<{ id: string; name: string | null } | null>(null) // 從雲端讀到的暱稱（排行榜上顯示的名字）
+  const displayName = profile && profile.id === user?.id ? profile.name : null
   const mocks = useMocks()
   const [session, setSession] = useState<MockSession | null>(() => loadSession())
   const [mockResultId, setMockResultId] = useState<string | null>(null) // 正在看哪一次模擬考的成績
@@ -159,16 +160,10 @@ export default function App() {
   const [goalOpen, setGoalOpen] = useState(false)
   const [share, setShare] = useState<{ card: ShareCard; character?: Character } | null>(null) // 成績分享圖（ShareDialog.tsx）
 
-  // 登入後讀自己的暱稱（排行榜上顯示的名字）
-  useEffect(() => {
-    setDisplayNameState(null)
-    if (user) getDisplayName(user.id).then(setDisplayNameState).catch(() => setDisplayNameState(null))
-  }, [user])
-
   const renameTo = async (name: string) => {
     if (!user) return
     await setDisplayName(user.id, name)
-    setDisplayNameState(name)
+    setProfile({ id: user.id, name })
   }
 
   // 角色和台詞都很小，一開始就全部載入，作答時才能同步挑台詞
@@ -235,17 +230,20 @@ export default function App() {
 
   const newScene = (c: Character) => unseenScene(c.id, stories[c.id] ?? [], stageOf(c), seen)
 
-  // 登入狀態：切換本機紀錄的擁有者並同步。
-  // supabase 文件提醒不要在 onAuthStateChange 裡直接呼叫其他 supabase API，所以延後執行。
+  // 登入狀態：切換本機紀錄的擁有者並同步，再讀自己的暱稱。
+  // supabase 文件提醒不要在登入事件裡直接呼叫其他 supabase API，所以延後執行。
   useEffect(() => {
-    return onAuthStateChange((event, session) => {
-      setUser(session?.user ?? null)
+    return onUserChange((event, user) => {
+      const id = user?.id ?? null
+      setUser(user)
       setTimeout(() => {
-        void switchUser(session?.user.id ?? null)
-        void switchMockUser(session?.user.id ?? null)
-        void switchGiftUser(session?.user.id ?? null)
-        void switchMarksUser(session?.user.id ?? null)
-        switchOutfitUser(session?.user.id ?? null)
+        void switchUser(id)
+        void switchMockUser(id)
+        void switchGiftUser(id)
+        void switchMarksUser(id)
+        switchOutfitUser(id)
+        // STORED 只是先用這台裝置的登入紀錄，等 supabase-js 確認後會再收到一次
+        if (id && event !== 'STORED') getDisplayName(id).then((name) => setProfile({ id, name })).catch(() => {})
       }, 0)
       if (event === 'SIGNED_IN' && window.location.search.includes('code=')) {
         window.history.replaceState(window.history.state, '', window.location.pathname) // 拿掉 OAuth 回傳的 ?code=

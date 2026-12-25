@@ -148,7 +148,7 @@ export function Account(props: {
           </button>
         </span>
       )}
-      <button className="ghost small" onClick={() => void signOut(user.id).catch(() => tell('登出失敗', '請確認網路連線後再試一次。'))}>
+      <button className="ghost small" onClick={() => void signOut(user.id)}>
         登出
       </button>
     </div>

@@ -20,8 +20,11 @@ export const STACK_MAX = 2000
 const NETWORK =
   /^(TypeError: )?(Failed to fetch( \(.*\))?|Load failed( \(.*\))?|NetworkError when attempting to fetch resource\.?|The network connection was lost\.?|The Internet connection appears to be offline\.?|cancelled)$/
 
-// 不是程式錯誤：離開頁面時取消的請求、瀏覽器不准自動播放聲音
-const HARMLESS = ['AbortError', 'NotAllowedError']
+// 不是程式錯誤：離開頁面時取消的請求、瀏覽器不准自動播放聲音、登入權杖過期又連不上伺服器（supabase.ts）
+const HARMLESS = ['AbortError', 'NotAllowedError', 'SessionPendingError']
+
+// 同步時載入不了 supabase-js：loadSupabase 已經用 load 回報過，每種紀錄同步時再報一次只是重複
+const MODULE_FAILED = /dynamically imported module|Importing a module script failed/i
 
 /** 遮掉可能認得出人的內容：網址參數（Google 登入回來時有一次性的 code）、Email、權杖、id */
 export function scrub(text: string): string {
@@ -48,6 +51,7 @@ export function toEntry(kind: ErrorKind, reason: unknown, assets: string, compon
   // 畫面壞掉一定要回報，其他的先濾掉雜訊
   if (kind !== 'render') {
     if (!text || HARMLESS.includes(name) || NETWORK.test(text)) return null
+    if (kind === 'sync' && MODULE_FAILED.test(text)) return null
     if (kind === 'error' && !stack.includes(assets)) return null
     if (kind === 'promise' && stack && !stack.includes(assets)) return null
   }

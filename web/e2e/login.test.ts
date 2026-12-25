@@ -88,6 +88,33 @@ async function goOffline(ctx: BrowserContext, db: FakeSupabase, offline: boolean
   await ctx.setOffline(offline)
 }
 
+/**
+ * 之後打開的頁面都以為自己離線：navigator.onLine 是 false、連不到 Supabase，但網頁照樣從測試伺服器來。
+ * 不用 service worker，所以 WebKit 也測得到離線打開、再連上網路的完整流程（NEEDS_BOTH）
+ */
+async function pretendOffline(ctx: BrowserContext, db: FakeSupabase) {
+  db.offline = true
+  await ctx.addInitScript(() => {
+    if (location.protocol === 'about:') return
+    Object.defineProperty(navigator, 'onLine', { get: () => sessionStorage.getItem('e2e.online') === '1' })
+  })
+}
+
+async function backOnline(page: Page, db: FakeSupabase) {
+  db.offline = false
+  await page.evaluate(() => {
+    sessionStorage.setItem('e2e.online', '1')
+    window.dispatchEvent(new Event('online'))
+  })
+}
+
+/** 把存著的登入權杖改成過期：權杖只有一小時，隔天再打開都是過期的 */
+const expireToken = (page: Page) =>
+  page.evaluate((key) => {
+    const session = JSON.parse(localStorage.getItem(key)!) as object
+    localStorage.setItem(key, JSON.stringify({ ...session, expires_at: Math.floor(Date.now() / 1000) - 60 }))
+  }, SESSION_KEY)
+
 test('沒登入不會下載 supabase-js，打開登入對話框才下載；使用統計照樣送，不帶登入身分', async () => {
   const before = timesLoaded()
   const { ctx, db } = await setup({ serviceWorkers: true })
@@ -128,21 +155,22 @@ test('來過的人登入：supabase-js 會存進快取，之後離線打開也�
   await ctx.close()
 })
 
-test('登入的人打開時 supabase-js 沒載入成功：連上網路自動補上，這段時間的作答併進帳號', async () => {
+test('登入的人打開時 supabase-js 沒載入成功：照樣看得到自己的紀錄，連上網路自動補同步', async () => {
   const { ctx, db, user } = await signedIn({ serviceWorkers: false })
   replaced.set(SUPABASE_JS, null)
   const page = await open(ctx)
-  await loginButton(page).waitFor()
+  await status(page, '同步失敗').waitFor()
+  assert.equal(await loginButton(page).count(), 0)
   await answerOne(page)
-  await waitForCount(page, 1)
-  await expectLoadError(db)
+  await waitForCount(page, 1, user.id)
+  await expectLoadError(db) // 四種紀錄都要同步，只回報一次
 
   replaced.delete(SUPABASE_JS)
   await page.evaluate(() => window.dispatchEvent(new Event('online')))
   await nameButton(page, '小明').waitFor()
-  await account(page).getByText('已把這台裝置上沒登入時寫的 1 題併進帳號').waitFor()
   await status(page, '已同步').waitFor()
   assert.deepEqual(db.tables.answers.map((r) => r.user_id), [user.id])
+  assert.equal(await answerCount(page), 0) // 沒有記到「沒登入」那邊
   await ctx.close()
 })
 
@@ -286,7 +314,7 @@ test('Google 登入：從 Google 轉回來就登入，網址不留 code；登入
   await ctx.close()
 })
 
-test('離線打開：supabase-js 從快取來，還是登入的', async () => {
+test('離線打開：還是登入的，看得到自己的紀錄', async () => {
   // 和下一個測試有重疊，但 service worker 接手後不用連 Supabase，WebKit 也測得到
   const { ctx, db, user } = await signedIn({ serviceWorkers: true })
   const page = await open(ctx)
@@ -326,6 +354,80 @@ test('離線打開：登入的人看得到自己的紀錄，離線的作答連�
   await status(page, '已同步').waitFor()
   await page.waitForFunction((o) => !localStorage.getItem(`nmle.answers.v2.${o}`)?.endsWith(',0'), user.id)
   assert.equal(db.tables.answers.length, 2)
+  await ctx.close()
+})
+
+test('離線打開、登入權杖過期：還是看得到自己的紀錄，連上網路後換新權杖、補傳離線時的作答', async () => {
+  const { ctx, db, user } = await signedIn({ serviceWorkers: false })
+  const page = await open(ctx)
+  await answerOne(page)
+  await waitForCount(page, 1, user.id)
+  await status(page, '已同步').waitFor()
+
+  await expireToken(page)
+  await pretendOffline(ctx, db)
+  await page.reload()
+  await status(page, '離線，連線後自動同步').waitFor()
+  assert.equal(await loginButton(page).count(), 0)
+  await page.getByRole('button', { name: '下一題 →' }).click()
+  await answerOne(page)
+  await waitForCount(page, 2, user.id)
+  assert.equal(await answerCount(page), 0) // 沒有記到「沒登入」那邊
+
+  await backOnline(page, db)
+  await nameButton(page, '小明').waitFor()
+  await status(page, '已同步').waitFor()
+  assert.deepEqual(db.tables.answers.map((r) => r.user_id), [user.id, user.id])
+  assert.equal(db.to('/auth/v1/token').length, 1)
+  await ctx.close()
+})
+
+test('連得上網路卻換不到新的登入權杖（訊號差）：不會用沒登入的身分同步，通了之後自動補', async () => {
+  const { ctx, db, user } = await signedIn({ serviceWorkers: false }, -60)
+  db.offline = true
+  await ctx.clock.install() // supabase-js 會連續試 30 秒，失敗後一分鐘內不再試，用假的時鐘快轉
+  const page = await open(ctx)
+  const forward = async (seconds: number) => {
+    for (let s = 0; s < seconds; s += 5) {
+      await page.clock.runFor(5000)
+      await page.waitForTimeout(20) // 讓請求有時間回來
+    }
+  }
+  await status(page, '同步中…').waitFor()
+  assert.equal(await loginButton(page).count(), 0)
+  await answerOne(page)
+  await waitForCount(page, 1, user.id)
+  await forward(60)
+  await status(page, '離線，連線後自動同步').waitFor()
+  assert.equal(await loginButton(page).count(), 0)
+
+  db.offline = false
+  await forward(120)
+  await status(page, '已同步').waitFor()
+  await nameButton(page, '小明').waitFor()
+  assert.deepEqual(db.tables.answers.map((r) => r.user_id), [user.id])
+  assert.ok(db.to('/rest/v1/answers').every((c) => c.userId === user.id))
+  await ctx.close()
+})
+
+test('離線又權杖過期時登出：這台裝置馬上登出，別的分頁跟著變，連上網路後還是登出的', async () => {
+  const { ctx, db, user } = await signedIn({ serviceWorkers: false }, -60)
+  await pretendOffline(ctx, db)
+  const a = await open(ctx)
+  const b = await open(ctx)
+  await status(b, '離線，連線後自動同步').waitFor()
+  await answerOne(a)
+  await waitForCount(a, 1, user.id)
+  await account(a).getByRole('button', { name: '登出' }).click()
+  await loginButton(a).waitFor()
+  await loginButton(b).waitFor()
+  assert.equal(await answerCount(a, user.id), 1) // 還沒上傳的留著，下次登入再傳
+
+  await backOnline(a, db)
+  await a.waitForTimeout(500)
+  assert.equal(await a.evaluate((key) => localStorage.getItem(key), SESSION_KEY), null)
+  assert.equal(await loginButton(a).count(), 1)
+  assert.equal(db.to('/auth/v1/token').length, 0)
   await ctx.close()
 })
 

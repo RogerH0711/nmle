@@ -1,6 +1,6 @@
 import { useSyncExternalStore } from 'react'
 import { reportError } from './errorReport'
-import { fetchAllPages, loadSupabase } from './supabase'
+import { fetchAllPages, loadSignedIn, onReconnect, SessionPendingError } from './supabase'
 import { countAnswers } from './usage'
 import {
   decodeAnswers, decodeLegacyAnswers, encodeAnswers, nextCursor, syncPlan, type StoredAnswer, type SyncCursor,
@@ -174,16 +174,22 @@ export async function syncNow() {
     await pushPending()
     if (state.owner === owner) setState({ status: 'synced' })
   } catch (e) {
-    reportError('sync', e)
-    if (state.owner === owner) setState({ status: navigator.onLine ? 'error' : 'offline', error: String(e) })
+    failed(owner, e)
   }
+}
+
+function failed(owner: string, e: unknown) {
+  reportError('sync', e)
+  // 登入權杖換不到新的也算離線：換到之後會自動再同步（onReconnect），不用按「重試」
+  const offline = !navigator.onLine || e instanceof SessionPendingError
+  if (state.owner === owner) setState({ status: offline ? 'offline' : 'error', error: String(e) })
 }
 
 type RemoteAnswer = Omit<AnswerRecord, 'synced'> & { synced_at: string }
 
 /** since 為 null：全部；否則只拉 synced_at 比它新的。用 synced_at 排序，分頁途中有新紀錄進來也只會排在最後 */
 async function pull(since: string | null): Promise<RemoteAnswer[]> {
-  const supabase = await loadSupabase()
+  const supabase = await loadSignedIn()
   return fetchAllPages<RemoteAnswer>((from, to) => {
     let q = supabase.from('answers').select('id, question_id, picked, correct, answered_at, synced_at')
     if (since) q = q.gt('synced_at', since)
@@ -194,7 +200,7 @@ async function pull(since: string | null): Promise<RemoteAnswer[]> {
 async function pushPending() {
   const owner = state.owner
   const pending = state.records.filter((r) => !r.synced)
-  const supabase = await loadSupabase()
+  const supabase = await loadSignedIn()
   for (let i = 0; i < pending.length; i += PUSH_BATCH) {
     if (state.owner !== owner) return // 上傳途中換了帳號
     const batch = pending.slice(i, i + PUSH_BATCH)
@@ -246,13 +252,12 @@ function schedulePush() {
       await pushPending()
       if (state.owner === owner) setState({ status: 'synced' })
     } catch (e) {
-      reportError('sync', e)
-      if (state.owner === owner) setState({ status: navigator.onLine ? 'error' : 'offline', error: String(e) })
+      failed(owner, e)
     }
   }, PUSH_DELAY_MS)
 }
 
-window.addEventListener('online', () => {
+onReconnect(() => {
   if (state.owner !== ANON) void syncNow()
 })
 

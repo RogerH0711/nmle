@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { User } from '@supabase/supabase-js'
-import type { ExamFile, Index, Letter, Question } from './types'
-import { dataUrl, loadIndex, loadPaper, loadQuestions, paperLabel, paperOf } from './bank'
+import type { Index, Letter, Question } from './types'
+import { dataUrl, loadIndex, loadPaper, loadQuestions, paperLabel, paperOf, questionMap } from './bank'
 import { reportError } from './errorReport'
 import { useSubtopics } from './subtopics'
 import { recordAnswer, recordAnswers, switchUser, useAnswers } from './answers'
@@ -43,13 +43,16 @@ import { SoundSettings } from './SoundSettings'
 import { QuestionBank } from './QuestionBank'
 import { parseBankHash, type BankRoute } from './search'
 import { toOriginal, type Order as OptionOrder } from './options'
-import { useBack, wantsUrl } from './backStack'
+import { reload, useBack, wantsUrl } from './backStack'
+import { LoadError } from './LoadError'
+import { useLoader } from './useLoader'
 import { ask } from './ConfirmDialog'
 import { dialogOpen } from './dialog'
 import { switchMarksUser, updateMark, useMarks } from './marksStore'
 import { listOf } from './marks'
 import { Library, LIST_LABEL, type ListKind } from './Library'
-import { isCorrect, loadRun, paperQueue, pickRound, runStats, saveRun, shuffle, subjectQuestionIds, withOrders, wrongIds, type Order, type Run } from './run'
+import { isCorrect, loadRun, pickRound, runStats, saveRun, shuffle, subjectQuestionIds, withOrders, wrongIds, type Order, type Run } from './run'
+import { paperRun, prepareRun, type ReadyRun } from './runLoader'
 import { Account } from './AccountMenu'
 import { Disclaimer } from './Disclaimer'
 import { QuestionCard } from './QuestionCard'
@@ -98,7 +101,8 @@ export default function App() {
   const [index, setIndex] = useState<Index | null>(null)
   const [questions, setQuestions] = useState<Map<string, Question>>(new Map())
   const [run, setRun] = useState<Run | null>(null)
-  const [error, setError] = useState<string | null>(null)
+  const [failed, setFailed] = useState(false) // 剛打開網站，連第一份考卷都載入不了
+  const { loading, load } = useLoader()
   const [user, setUser] = useState<User | null>(null)
   const answers = useAnswers()
   const { marks } = useMarks() // 收藏、不確定、筆記（marksStore.ts）
@@ -244,46 +248,41 @@ export default function App() {
     })
   }, [])
 
-  // 讓一回合的題目都載入後再開始
-  const startRun = useCallback(async (idx: Index, next: Run) => {
-    try {
-      const map = await loadQuestions(idx, next.queue)
-      setQuestions((prev) => new Map([...prev, ...map]))
-      setRun(withOrders({ ...next, queue: next.queue.filter((id) => map.get(id)?.valid) }, map))
-    } catch {
-      setError('題庫載入失敗')
-    }
-  }, [])
+  const mergeQuestions = (more: Map<string, Question>) => setQuestions((prev) => new Map([...prev, ...more]))
 
-  const openPaper = useCallback(
-    async (idx: Index, paperId: string, subject = 'all', order: Order = 'seq') => {
-      try {
-        const file = await loadPaper(idx, paperId)
-        await startRun(idx, {
-          kind: 'paper', paperId, subject, order,
-          queue: paperQueue(file.questions, subject, order), pos: 0, picks: {},
-        })
-      } catch {
-        setError('考卷載入失敗')
-      }
-    },
-    [startRun],
-  )
+  /** 題目都載入好了才換成新的一回合 */
+  const begin = ({ run, questions }: ReadyRun) => {
+    mergeQuestions(questions)
+    setRun(run)
+  }
 
-  // 載入考卷清單，恢復上次的回合
+  /** 開始一回合。沒開始成（載入失敗、或等的時候又按了別的）回傳 false，留在原本的畫面 */
+  const startRun = async (next: Run) => {
+    if (!index) return false
+    const ready = await load('題庫', () => prepareRun(index, next))
+    if (ready) begin(ready)
+    return !!ready
+  }
+
+  const openPaper = async (paperId: string, subject?: string, order?: Order) => {
+    if (!index) return
+    const ready = await load('考卷', async () => prepareRun(index, await paperRun(index, paperId, subject, order)))
+    if (ready) begin(ready)
+  }
+
+  // 載入考卷清單，恢復上次的回合。這時畫面上還沒有東西，載入不了就整頁說明
   useEffect(() => {
-    loadIndex()
-      .then((idx) => {
-        setIndex(idx)
-        const saved = loadRun()
-        if (saved && saved.queue.length) void startRun(idx, saved)
-        else if (idx.papers[0]) void openPaper(idx, idx.papers[0].id)
-      })
-      .catch((e) => {
-        setError('題庫載入失敗')
-        reportError('load', e)
-      })
-  }, [startRun, openPaper])
+    const start = async () => {
+      const idx = await loadIndex()
+      setIndex(idx)
+      const saved = loadRun()
+      begin(await prepareRun(idx, saved?.queue.length ? saved : await paperRun(idx, idx.papers[0].id)))
+    }
+    start().catch((e) => {
+      setFailed(true)
+      reportError('load', e)
+    })
+  }, [])
 
   useEffect(() => {
     if (run) saveRun(run)
@@ -308,12 +307,11 @@ export default function App() {
   }, [view])
 
   // 題庫找到的題目拿來刷：照列出來的順序
-  const practiceBank = (ids: string[], label: string) => {
-    if (!index) return
+  const practiceBank = async (ids: string[], label: string) => {
+    if (!(await startRun({ kind: 'bank', paperId: null, subject: label, order: 'seq', queue: ids, pos: 0, picks: {} }))) return
     setStreak(0)
     setOnMap(false)
     setView('quiz')
-    void startRun(index, { kind: 'bank', paperId: null, subject: label, order: 'seq', queue: ids, pos: 0, picks: {} })
   }
 
   const review = useMemo(() => reviewSummary(reviewStates(answers.records)), [answers.records])
@@ -495,28 +493,29 @@ export default function App() {
   )
 
   const restart = (subject: string, order: Order, onlyWrong = false) => {
-    if (!index || !run) return
+    if (!run) return
     if (onlyWrong) {
       const wrong = wrongIds(run, questions)
       const queue = order === 'random' ? shuffle(wrong) : wrong
       setRun(withOrders({ ...run, subject, order, queue, pos: 0, picks: {}, orders: undefined }, questions)) // 重做時選項重新打亂
     } else if (run.kind === 'review') {
-      startReview()
+      void startReview()
     } else if (run.kind === 'list') {
-      startList(run.subject as ListKind)
+      void startList(run.subject as ListKind)
     } else if (run.kind === 'character') {
       const c = characters.find((x) => x.id === run.subject)
       if (c) startCharacterRun(c)
     } else if (run.paperId) {
-      void openPaper(index, run.paperId, subject, order)
+      void openPaper(run.paperId, subject, order)
     }
   }
 
-  const startReview = () => {
-    if (!index || !review.due.length) return
+  const startReview = async () => {
+    if (!review.due.length) return
+    if (!(await startRun({ kind: 'review', paperId: null, subject: 'all', order: 'seq', queue: review.due, pos: 0, picks: {} }))) return
+    setLibraryOpen(false)
     setStreak(0)
     setOnMap(false)
-    void startRun(index, { kind: 'review', paperId: null, subject: 'all', order: 'seq', queue: review.due, pos: 0, picks: {} })
   }
 
   // 圖書館的清單：不確定、收藏（只算題庫裡有的考卷）
@@ -525,13 +524,13 @@ export default function App() {
     return { unsure: listOf(marks, 'unsure').filter(known), favorite: listOf(marks, 'favorite').filter(known) }
   }, [marks, index])
 
-  const startList = (kind: ListKind) => {
-    if (!index || !lists[kind].length) return
+  const startList = async (kind: ListKind) => {
+    if (!lists[kind].length) return
+    if (!(await startRun({ kind: 'list', paperId: null, subject: kind, order: 'random', queue: shuffle(lists[kind]), pos: 0, picks: {} }))) return
     setLibraryOpen(false)
     setStreak(0)
     setOnMap(false)
     setView('quiz')
-    void startRun(index, { kind: 'list', paperId: null, subject: kind, order: 'random', queue: shuffle(lists[kind]), pos: 0, picks: {} })
   }
 
   // 跟角色讀書：有還沒看過的劇情就先播，看完再開始
@@ -544,30 +543,26 @@ export default function App() {
   // 從她負責的學科（跨所有考卷）抽題，沒寫過的優先
   const beginCharacterRun = async (c: Character) => {
     if (!index) return
-    try {
-      // 先從學科區段抽題號，只載入抽到的考卷；多抽幾題，扣掉不能出題的（例如選項是圖的題目）
-      const seen = new Set(answers.records.map((r) => r.question_id))
-      const picked = pickRound(subjectQuestionIds(index.papers, c.subjects), seen, ROUND_SIZE + 5)
-      const loaded = await loadQuestions(index, picked)
-      const queue = picked.filter((id) => loaded.get(id)?.valid).slice(0, ROUND_SIZE)
-      const last = answers.records.reduce((max, r) => (r.answered_at > max ? r.answered_at : max), '')
-      const awayMs = last ? Date.now() - new Date(last).getTime() : 0
-      const away = awayMs > COMEBACK_DAYS * 86_400_000
-      // 吃醋：有吃醋台詞的角色，熟識之後，上次跟她讀書之後跑去讀別人的學科
-      const jealous =
-        !away && subjects && stageOf(c) >= 1 && (lines[c.id] ?? []).some((l) => l.situation === 'jealous')
-          ? rivalOf(c, characters, answers.records, subjects)
-          : undefined
-      const rivalName = jealous && `${(index.subjects[jealous.subjects[0]] ?? '').replace(/學$/, '')}那位`
-      setStreak(0)
-      setReaction(react(c, away ? 'comeback' : jealous ? 'jealous' : 'start', 'start', { rival: rivalName || undefined, awayMs }))
-      await startRun(index, {
-        kind: 'character', paperId: null, subject: c.id, order: 'random', queue, pos: 0, picks: {}, affection: stageOf(c),
-      })
-      setOnMap(false)
-    } catch {
-      setError('題庫載入失敗')
-    }
+    // 先從學科區段抽題號，只載入抽到的考卷；多抽幾題，扣掉不能出題的（例如選項是圖的題目）
+    const seen = new Set(answers.records.map((r) => r.question_id))
+    const picked = pickRound(subjectQuestionIds(index.papers, c.subjects), seen, ROUND_SIZE + 5)
+    const ready = await load('題庫', () =>
+      prepareRun(index, { kind: 'character', paperId: null, subject: c.id, order: 'random', queue: picked, pos: 0, picks: {}, affection: stageOf(c) }),
+    )
+    if (!ready) return
+    const last = answers.records.reduce((max, r) => (r.answered_at > max ? r.answered_at : max), '')
+    const awayMs = last ? Date.now() - new Date(last).getTime() : 0
+    const away = awayMs > COMEBACK_DAYS * 86_400_000
+    // 吃醋：有吃醋台詞的角色，熟識之後，上次跟她讀書之後跑去讀別人的學科
+    const jealous =
+      !away && subjects && stageOf(c) >= 1 && (lines[c.id] ?? []).some((l) => l.situation === 'jealous')
+        ? rivalOf(c, characters, answers.records, subjects)
+        : undefined
+    const rivalName = jealous && `${(index.subjects[jealous.subjects[0]] ?? '').replace(/學$/, '')}那位`
+    setStreak(0)
+    setReaction(react(c, away ? 'comeback' : jealous ? 'jealous' : 'start', 'start', { rival: rivalName || undefined, awayMs }))
+    begin({ ...ready, run: { ...ready.run, queue: ready.run.queue.slice(0, ROUND_SIZE) } })
+    setOnMap(false)
   }
 
   // ---------- 模擬考 ----------
@@ -579,23 +574,29 @@ export default function App() {
     const list = random.flatMap((id) => questions.get(id) ?? [])
     return list.length === random.length ? list : []
   }
-  const mergePaper = (f: ExamFile) => setQuestions((prev) => new Map([...prev, ...f.questions.map((q) => [q.id, q] as const)]))
 
-  // 作答中、或正在看成績的那份考卷要先載入
+  // 作答中、或正在看成績的那份考卷要先載入（重新整理後接著考、從紀錄打開以前的成績）
   const neededPaper = session ? session.paperId : mockRecord?.paper_id
   const neededIds = session ? session.questions : mockRecord?.questions // 隨機組卷：題目散在很多份考卷
+  const [mockFailed, setMockFailed] = useState(false)
+  const [mockAttempt, setMockAttempt] = useState(0)
   useEffect(() => {
     if (!index || !neededPaper) return
-    const failed = (e: unknown) => {
-      setError('考卷載入失敗')
-      reportError('load', e)
+    let alive = true
+    setMockFailed(false)
+    const paper = neededIds ? loadQuestions(index, neededIds) : loadPaper(index, neededPaper).then(questionMap)
+    paper
+      .then((map) => alive && mergeQuestions(map))
+      .catch((e) => {
+        reportError('load', e)
+        if (alive) setMockFailed(true)
+      })
+    return () => {
+      alive = false
     }
-    if (neededIds) {
-      loadQuestions(index, neededIds)
-        .then((map) => setQuestions((prev) => new Map([...prev, ...map])))
-        .catch(failed)
-    } else loadPaper(index, neededPaper).then(mergePaper).catch(failed)
-  }, [index, neededPaper, neededIds])
+  }, [index, neededPaper, neededIds, mockAttempt])
+  const retryMock = useCallback(() => setMockAttempt((n) => n + 1), [])
+  const mockWaiting = mockFailed ? <LoadError what="考卷" onRetry={retryMock} /> : <div className="center">載入中…</div>
 
   const updateSession = (s: MockSession | null) => {
     setSession(s)
@@ -610,14 +611,12 @@ export default function App() {
       `開始 ${paperLabel(p)} 模擬考？\n限時 ${MOCK_MINUTES / 60} 小時，開始後計時不會暫停，要交卷才會結束。` +
       (again ? '\n這份考卷之前考過，這次不會列入排行榜。' : '')
     if (!(await ask({ title: '開始模擬考', message, confirm: '開始' }))) return
-    try {
-      mergePaper(await loadPaper(index, paperId))
-      setMockResultId(null)
-      setMockStage(null)
-      updateSession({ id: crypto.randomUUID(), paperId, startedAt: new Date().toISOString(), picks: {}, flags: [], pos: 0 })
-    } catch {
-      setError('考卷載入失敗')
-    }
+    const file = await load('考卷', () => loadPaper(index, paperId))
+    if (!file) return
+    mergeQuestions(questionMap(file))
+    setMockResultId(null)
+    setMockStage(null)
+    updateSession({ id: crypto.randomUUID(), paperId, startedAt: new Date().toISOString(), picks: {}, flags: [], pos: 0 })
   }
 
   // 隨機組卷：照最新一份考卷的學科比例抽題（mock.ts）
@@ -626,19 +625,16 @@ export default function App() {
     if (!index || !paper) return
     const message = `從歷年題庫抽 100 題 ${paper}，沒寫過的優先。\n限時 ${MOCK_MINUTES / 60} 小時，開始後計時不會暫停，要交卷才會結束。\n不列入排行榜。`
     if (!(await ask({ title: '開始隨機組卷', message, confirm: '開始' }))) return
-    try {
-      const drawn = drawRandom(index.papers, randomPlan(index.papers, paper), new Set(answers.records.map((r) => r.question_id)))
-      const map = await loadQuestions(index, drawn.flatMap((d) => d.ids))
-      setQuestions((prev) => new Map([...prev, ...map]))
-      setMockResultId(null)
-      setMockStage(null)
-      updateSession({
-        id: crypto.randomUUID(), paperId: randomId, startedAt: new Date().toISOString(), picks: {}, flags: [], pos: 0,
-        questions: fillRandom(drawn, map),
-      })
-    } catch {
-      setError('題庫載入失敗')
-    }
+    const drawn = drawRandom(index.papers, randomPlan(index.papers, paper), new Set(answers.records.map((r) => r.question_id)))
+    const map = await load('題庫', () => loadQuestions(index, drawn.flatMap((d) => d.ids)))
+    if (!map) return
+    mergeQuestions(map)
+    setMockResultId(null)
+    setMockStage(null)
+    updateSession({
+      id: crypto.randomUUID(), paperId: randomId, startedAt: new Date().toISOString(), picks: {}, flags: [], pos: 0,
+      questions: fillRandom(drawn, map),
+    })
   }
 
   const submitMock = (session: MockSession) => {
@@ -668,20 +664,18 @@ export default function App() {
   const reviewMock = async (recordId: string, which: 'all' | 'wrong' | string[], startAt?: string) => {
     const r = mocks.records.find((x) => x.id === recordId)
     if (!index || !r) return
-    try {
-      const byId = r.questions
-        ? await loadQuestions(index, r.questions)
-        : new Map((await loadPaper(index, r.paper_id)).questions.map((q) => [q.id, q]))
+    const ready = await load('考卷', async () => {
+      const byId = r.questions ? await loadQuestions(index, r.questions) : questionMap(await loadPaper(index, r.paper_id))
       const all = r.questions?.filter((id) => byId.get(id)?.valid) ?? mockQueue([...byId.values()])
       const queue = Array.isArray(which) ? which : which === 'all' ? all : all.filter((id) => !isMockCorrect(byId.get(id)!, r.picks[id]))
-      setStreak(0)
       const pos = startAt ? Math.max(0, queue.indexOf(startAt)) : 0
-      await startRun(index, { kind: 'mock', paperId: r.questions ? null : r.paper_id, subject: 'all', order: 'seq', queue, pos, picks: { ...r.picks } })
-      setView('quiz')
-      setOnMap(false) // 檢討模擬考直接看題目，不回地圖
-    } catch {
-      setError('考卷載入失敗')
-    }
+      return prepareRun(index, { kind: 'mock', paperId: r.questions ? null : r.paper_id, subject: 'all', order: 'seq', queue, pos, picks: { ...r.picks } })
+    })
+    if (!ready) return
+    begin(ready)
+    setStreak(0)
+    setView('quiz')
+    setOnMap(false) // 檢討模擬考直接看題目，不回地圖
   }
 
   // ---------- 聲音（audio.ts） ----------
@@ -745,12 +739,17 @@ export default function App() {
 
   // 開頭畫面蓋在最前面，題庫在後面照常載入（點開始時通常已經載好）
   if (titleOpen) return <TitleScreen onStart={closeTitle} onQuick={quickStart} />
-  if (error)
+  if (failed)
     return (
       <div className="app">
+        <header className="bar">
+          <h1>醫師一階攻略</h1>
+        </header>
         {/* 搬家後舊網站讀不到沒存過的檔案，會停在這裡，公告也要看得到 */}
         <MoveNotice signedIn={!!user} />
-        <main className="center">{error}</main>
+        <main className="center">
+          <LoadError what="題庫" onRetry={reload} />
+        </main>
       </div>
     )
   if (!index || !run) return <main className="center">載入中…</main>
@@ -808,7 +807,7 @@ export default function App() {
             onSubmit={submitMock}
           />
         ) : (
-          <div className="center">載入中…</div>
+          mockWaiting
         )}
         </main>
         <Disclaimer />
@@ -845,7 +844,7 @@ export default function App() {
       onBack={() => setMockResultId(null)}
     />
   ) : (
-    <div className="center">載入中…</div>
+    mockWaiting
   )
 
   const goalStatus = <GoalStatus goal={goal} today={today} answeredToday={answeredToday} onOpen={() => setGoalOpen(true)} />
@@ -914,7 +913,7 @@ export default function App() {
           index={index}
           initial={bankStart ?? { scope: 'all', number: null, query: '', subject: 'all' }}
           subtopics={subtopicData}
-          onPractice={practiceBank}
+          onPractice={(ids, label) => void practiceBank(ids, label)}
         />
       ) : (
         <>
@@ -956,11 +955,11 @@ export default function App() {
             </span>
           </div>
           <span className="review-actions">
-            <button className="primary small" onClick={startReview} disabled={!review.due.length || run.kind === 'review'}>
+            <button className="primary small" onClick={() => void startReview()} disabled={!review.due.length || run.kind === 'review'}>
               {run.kind === 'review' ? '複習中' : '開始複習'}
             </button>
             {(['unsure', 'favorite'] as const).map((k) => (
-              <button key={k} className="ghost small" onClick={() => startList(k)} disabled={!lists[k].length}>
+              <button key={k} className="ghost small" onClick={() => void startList(k)} disabled={!lists[k].length}>
                 {k === 'unsure' ? '不確定' : '收藏'} {lists[k].length}
               </button>
             ))}
@@ -977,7 +976,7 @@ export default function App() {
         <select
           aria-label="考卷"
           value={run.kind === 'paper' ? (run.paperId ?? '') : ''}
-          onChange={(e) => void openPaper(index, e.target.value)}
+          onChange={(e) => void openPaper(e.target.value)}
         >
           {run.kind === 'review' && <option value="">（錯題複習）</option>}
           {run.kind === 'list' && <option value="">（{LIST_LABEL[run.subject as ListKind] ?? '清單'}）</option>}
@@ -1080,6 +1079,9 @@ export default function App() {
       )}
       </main>
       <Disclaimer />
+      <div className="busy" role="status">
+        {loading && <span>題目載入中…</span>}
+      </div>
       {storyList && affections.get(storyList.id) && (
         <StoryList
           character={storyList}
@@ -1127,11 +1129,8 @@ export default function App() {
           review={{ due: review.due.length, waiting: review.waiting, done: review.done }}
           unsure={lists.unsure.length}
           favorite={lists.favorite.length}
-          onReview={() => {
-            setLibraryOpen(false)
-            startReview()
-          }}
-          onList={startList}
+          onReview={() => void startReview()}
+          onList={(kind) => void startList(kind)}
           onClose={() => setLibraryOpen(false)}
         />
       )}
@@ -1143,7 +1142,7 @@ export default function App() {
           map={subjects}
           onStudy={studyWith}
           subtopics={subtopicData}
-          onPractice={practiceBank}
+          onPractice={(ids, label) => void practiceBank(ids, label)}
           exam={(daysLeft(goal, today) ?? 0) > 0 ? goalLines(goal, today, answeredToday).exam : null}
           onShare={(card) => {
             // 放好感度最高的那位
@@ -1188,7 +1187,7 @@ export default function App() {
           onAction={(m) => {
             setMessagesOpen(false)
             const c = characters.find((x) => x.id === m.character)
-            if (m.kind === 'review') startReview()
+            if (m.kind === 'review') void startReview()
             else if (c) studyWith(c)
           }}
           onClose={() => setMessagesOpen(false)}

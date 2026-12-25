@@ -21,16 +21,25 @@ const csp: Plugin = {
 
 const DATA = fileURLToPath(new URL('../data', import.meta.url))
 
-// 資料檔存進快取前，先確認下載到的內容和網址的雜湊（?v=）一致；不一致就只用這一次，不存。
-// GitHub Pages 的 CDN 不看 ?v=（12/23 實測），剛部署完用新網址可能抓到舊檔案，存起來的話 60 天內都是舊的。
-// 這個函式會被轉成文字寫進 sw.js，不能用到外面的變數。
-const onlyMatchingContent = {
+// 資料檔的快取規則。這兩個函式會被轉成文字寫進 sw.js，不能用到外面的變數。
+const versionedData = {
+  // 存進快取前，先確認下載到的內容和網址的雜湊（?v=）一致；不一致就只用這一次，不存。
+  // GitHub Pages 的 CDN 不看 ?v=（12/23 實測），剛部署完用新網址可能抓到舊檔案，存起來的話 60 天內都是舊的。
   cacheWillUpdate: async ({ request, response }: { request: Request; response: Response }) => {
     const v = new URL(request.url).searchParams.get('v')
     if (response.status !== 200 || !v) return null
     const digest = await crypto.subtle.digest('SHA-256', await response.clone().arrayBuffer())
     const hex = Array.from(new Uint8Array(digest), (b) => b.toString(16).padStart(2, '0')).join('')
     return v.length >= 10 && hex.startsWith(v) ? response : null
+  },
+  // 沒存過這個版本又連不上網路：先用存著的舊版。網站在背景更新後，下次剛好在沒網路的地方打開，
+  // 新版要的檔案都還沒下載過，不這樣做的話整個網站只剩「題庫載入失敗」（12/25 修）。
+  handlerDidError: async ({ request }: { request: Request }) => {
+    for (const name of await caches.keys()) {
+      const versions = await (await caches.open(name)).matchAll(request, { ignoreSearch: true })
+      if (versions.length) return versions[versions.length - 1] // 後存的比較新
+    }
+    return undefined
   },
 }
 
@@ -78,12 +87,12 @@ const pwa = VitePWA({
       {
         urlPattern: ({ url, sameOrigin }) => sameOrigin && url.pathname.endsWith('.json'),
         handler: 'CacheFirst',
-        options: { cacheName: 'nmle-data', expiration: { maxEntries: 200, maxAgeSeconds: 60 * 24 * 3600 }, plugins: [onlyMatchingContent] },
+        options: { cacheName: 'nmle-data', expiration: { maxEntries: 200, maxAgeSeconds: 60 * 24 * 3600 }, plugins: [versionedData] },
       },
       {
         urlPattern: ({ url, sameOrigin }) => sameOrigin && /\.(webp|png|jpe?g|mp3)$/.test(url.pathname),
         handler: 'CacheFirst',
-        options: { cacheName: 'nmle-media', expiration: { maxEntries: 500, maxAgeSeconds: 60 * 24 * 3600 }, plugins: [onlyMatchingContent] },
+        options: { cacheName: 'nmle-media', expiration: { maxEntries: 500, maxAgeSeconds: 60 * 24 * 3600 }, plugins: [versionedData] },
       },
     ],
   },

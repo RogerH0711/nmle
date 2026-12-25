@@ -25,8 +25,12 @@ const VARIANTS = {
 for (const [variant, options] of Object.entries(VARIANTS)) {
   const found: string[] = []
 
-  const context = async ({ characterMode = true, skipIntro = true } = {}): Promise<BrowserContext> => {
-    const ctx = await browser.newContext({ ...options, reducedMotion: 'reduce' }) // 動畫播到一半的顏色不算
+  const context = async ({ characterMode = true, skipIntro = true, serviceWorkers = true } = {}): Promise<BrowserContext> => {
+    const ctx = await browser.newContext({
+      ...options,
+      reducedMotion: 'reduce', // 動畫播到一半的顏色不算
+      serviceWorkers: serviceWorkers ? 'allow' : 'block', // 要攔截資料檔的測試關掉（helpers.ts）
+    })
     await ctx.route(/supabase\.co|challenges\.cloudflare\.com/, (r) => r.abort())
     await ctx.addInitScript(
       ([mode, skip]) => {
@@ -146,6 +150,23 @@ for (const [variant, options] of Object.entries(VARIANTS)) {
         await confirm.getByRole('button', { name: '交卷' }).click()
         await page.locator('.mock-result').waitFor()
         await check(page, '模擬考成績')
+        await ctx.close()
+      })(),
+      (async () => {
+        const ctx = await context({ characterMode: false, serviceWorkers: false })
+        await ctx.route('**/explanations/*.json*', (r) => r.abort())
+        const page = await open(ctx)
+        await page.locator('button.option').first().click()
+        await page.getByText('詳解載入失敗').waitFor()
+        await check(page, '作答後：詳解載入失敗')
+        await ctx.route('**/questions/*.json*', (r) => r.abort())
+        await page.getByLabel('考卷').selectOption('108030_2')
+        await page.getByRole('alertdialog').waitFor()
+        await check(page, '考卷載入失敗的通知')
+        await page.getByRole('button', { name: '知道了' }).click()
+        await page.reload()
+        await page.getByText('題庫載入失敗').waitFor()
+        await check(page, '一打開就載入失敗')
         await ctx.close()
       })(),
       (async () => {

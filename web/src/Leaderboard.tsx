@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 import type { User } from '@supabase/supabase-js'
 import {
   fetchMock, fetchStreaks, fetchWeekly, STREAK_MIN_DAILY, WEEKLY_MIN_ANSWERS,
@@ -6,6 +6,8 @@ import {
 } from './supabase'
 import type { Index } from './types'
 import { paperLabel } from './bank'
+import { reportError } from './errorReport'
+import { LoadError } from './LoadError'
 import { formatClock, MIN_RANKED_MINUTES } from './mock'
 
 type Tab = 'weekly' | 'streak' | 'mock'
@@ -23,19 +25,25 @@ export function Leaderboard(props: { user: User | null; index: Index; onLogin: (
   const [streaks, setStreaks] = useState<StreakRow[] | null>(null)
   const [mock, setMock] = useState<MockRow[] | null>(null)
   const [mockPaper, setMockPaper] = useState<string | null>(null) // null：不分考卷
-  const [error, setError] = useState<string | null>(null)
+  const [error, setError] = useState(false)
+  const [attempt, setAttempt] = useState(0)
+  const retry = useCallback(() => setAttempt((n) => n + 1), [])
 
   useEffect(() => {
     if (!user) return
-    setError(null)
+    setError(false)
+    const failed = (e: unknown) => {
+      setError(true)
+      reportError('load', e)
+    }
     // 每次切到這個分頁都重抓，看到的是最新排名
-    if (tab === 'weekly') fetchWeekly().then(setWeekly).catch((e) => setError(String(e)))
-    if (tab === 'streak') fetchStreaks().then(setStreaks).catch((e) => setError(String(e)))
+    if (tab === 'weekly') fetchWeekly().then(setWeekly).catch(failed)
+    if (tab === 'streak') fetchStreaks().then(setStreaks).catch(failed)
     if (tab === 'mock') {
       setMock(null)
-      fetchMock(mockPaper).then(setMock).catch((e) => setError(String(e)))
+      fetchMock(mockPaper).then(setMock).catch(failed)
     }
-  }, [tab, user, mockPaper])
+  }, [tab, user, mockPaper, attempt])
 
   return (
     <div className="card board">
@@ -68,7 +76,7 @@ export function Leaderboard(props: { user: User | null; index: Index; onLogin: (
           </button>
         </div>
       ) : error ? (
-        <p className="board-empty">排行榜載入失敗：{error}</p>
+        <LoadError what="排行榜" onRetry={retry} />
       ) : tab === 'weekly' ? (
         <WeeklyTable rows={weekly} />
       ) : tab === 'streak' ? (

@@ -1,6 +1,7 @@
-import { useEffect, useState } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 import { parseExplanation } from './explanationText'
 import { LEVELS, loadExplanation, type Explanation } from './explanations'
+import { LoadError } from './LoadError'
 import { relabelExplanation, type Order } from './options'
 
 /**
@@ -11,17 +12,26 @@ import { relabelExplanation, type Order } from './options'
 export function ExplanationPanel({ questionId, number, order }: { questionId: string; number: number; order?: Order }) {
   const [data, setData] = useState<{ model: string; item: Explanation } | null>(null)
   const [open, setOpen] = useState(false)
+  const [failed, setFailed] = useState(false)
+  const [attempt, setAttempt] = useState(0)
+  const retry = useCallback(() => setAttempt((n) => n + 1), [])
 
   useEffect(() => {
     let alive = true
+    setFailed(false)
     loadExplanation(questionId, number)
       .then((d) => alive && setData(d))
-      .catch(() => alive && setData(null))
+      .catch(() => {
+        if (!alive) return
+        setData(null)
+        setFailed(true)
+      })
     return () => {
       alive = false
     }
-  }, [questionId, number])
+  }, [questionId, number, attempt])
 
+  if (failed) return <LoadError what="詳解" onRetry={retry} />
   if (!data) return null
   const { item, model } = data
   const level = LEVELS[item.level]

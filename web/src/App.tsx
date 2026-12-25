@@ -38,7 +38,10 @@ import { reportUsage } from './usage'
 import { balance as balanceOf, earnings as earningsOf, giftPoints, isLiked, pickGiftLine, type Gift, type GiftCatalog } from './shop'
 import { addGift, loadGifts, switchGiftUser, useGifts } from './giftStore'
 import { fillGiftLine, GiftShop } from './GiftShop'
-import { loadOutfits, pickOutfitLine, switchOutfitUser, useOutfits, wear, type Outfit } from './outfits'
+import {
+  boughtOutfits, loadOutfits, nextOutfit, outfitsOf, outfitStatus, pickOutfitLine, switchOutfitUser, useOutfits, wear, type Outfit, type OutfitStatus,
+} from './outfits'
+import { FittingRoom, NextOutfit } from './FittingRoom'
 import { playVoice, setBgm, sfx } from './audio'
 import { chooseBgm, namedVoiceId } from './audioRules'
 import { SoundSettings } from './SoundSettings'
@@ -64,7 +67,7 @@ import { daysLeft, goalLines, loadGoal, saveGoal } from './goal'
 import { MoveNotice } from './MoveNotice'
 import { BrowserNotice } from './BrowserNotice'
 import { ShareDialog } from './ShareDialog'
-import type { ShareCard } from './shareCard'
+import { lookPicture, recordPicture, type SharePicture } from './sharePicture'
 
 const LETTERS: Letter[] = ['A', 'B', 'C', 'D']
 
@@ -156,10 +159,11 @@ export default function App() {
   const [catalog, setCatalog] = useState<GiftCatalog | null>(null) // 禮物清單（data/gifts.json）
   const [freeShop, setFreeShop] = useState(false) // 開發者面板的免費商店（只在 npm run dev）
   const outfits = useOutfits() // 服裝清單與換上的服裝（outfits.ts）
-  const [shopOpen, setShopOpen] = useState(false)
+  const [shopOpen, setShopOpen] = useState<string | null | false>(false) // false：關著；字串：一打開就看那位學姊
+  const [fittingOpen, setFittingOpen] = useState<{ character?: string; outfit?: string } | false>(false) // 試衣間：一打開就看哪一位、哪一套
   const [goal, setGoal] = useState(loadGoal) // 考試日期與每日題數（goal.ts）
   const [goalOpen, setGoalOpen] = useState(false)
-  const [share, setShare] = useState<{ card: ShareCard; character?: Character } | null>(null) // 成績分享圖（ShareDialog.tsx）
+  const [share, setShare] = useState<SharePicture | null>(null) // 分享圖（ShareDialog.tsx）：成績、試衣間的穿搭
 
   const renameTo = async (name: string) => {
     if (!user) return
@@ -350,6 +354,13 @@ export default function App() {
     sfx('gift')
     void playVoice(line ? namedVoiceId(line, 'gift', g.id) : null, PLAYER)
     return { expression: line?.expression ?? 'happy', text: line ? fillGiftLine(line.text, g, PLAYER) : null }
+  }
+
+  // ---------- 服裝 ----------
+  const bought = useMemo(() => boughtOutfits(outfits.catalog, gifts.records), [outfits.catalog, gifts.records])
+  const outfitStatusOf = (c: Character, o: Outfit): OutfitStatus => {
+    const s = outfitStatus(o, { stage: stageOf(c), bought, seenScene: (id, stage) => seen.has(sceneId(id, stage)) })
+    return import.meta.env.DEV && freeShop && s.kind !== 'owned' ? { kind: 'buy', price: 0 } : s
   }
 
   // 買服裝送她：記在送禮紀錄（書籤照扣，不加好感度），並馬上換上
@@ -712,7 +723,7 @@ export default function App() {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       // 看排行榜、考模擬考、看劇情、看能力值、在校園地圖上、有對話框開著時，不要對藏起來的題目作答
-      if (dialogOpen() || titleOpen || view !== 'quiz' || session || story || storyList || statusOpen || shopOpen || guideOpen || loginOpen || libraryOpen || messagesOpen !== false || (characterMode && onMap && characters.length > 0)) return
+      if (dialogOpen() || titleOpen || view !== 'quiz' || session || story || storyList || statusOpen || shopOpen !== false || fittingOpen || guideOpen || loginOpen || libraryOpen || messagesOpen !== false || (characterMode && onMap && characters.length > 0)) return
       if (e.ctrlKey || e.metaKey || e.altKey) return
       if (e.target instanceof Element && e.target.closest('select, input, textarea')) return
       const k = e.key.toUpperCase()
@@ -726,7 +737,7 @@ export default function App() {
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [pick, go, picked, view, session, story, storyList, statusOpen, shopOpen, guideOpen, loginOpen, libraryOpen, messagesOpen, characterMode, onMap, characters, titleOpen])
+  }, [pick, go, picked, view, session, story, storyList, statusOpen, shopOpen, fittingOpen, guideOpen, loginOpen, libraryOpen, messagesOpen, characterMode, onMap, characters, titleOpen])
 
   // ---------- 返回鍵（backStack.ts） ----------
   // 每一層打開時佔一筆 history，手機按返回時關掉最上面那層，不會直接離開網站。
@@ -738,7 +749,8 @@ export default function App() {
   useBack(!!storyList, () => setStoryList(null))
   useBack(statusOpen, () => setStatusOpen(false))
   useBack(libraryOpen, () => setLibraryOpen(false))
-  useBack(shopOpen, () => setShopOpen(false))
+  useBack(shopOpen !== false, () => setShopOpen(false))
+  useBack(!!fittingOpen, () => setFittingOpen(false))
   useBack(messagesOpen !== false, () => setMessagesOpen(false))
   useBack(goalOpen, () => setGoalOpen(false))
   useBack(!!share, () => setShare(null))
@@ -795,6 +807,16 @@ export default function App() {
     : runPaper ? paperLabel(runPaper) : '刷題'
   const resumeLabel = !done && run.pos > 0 ? `${runLabel} ${run.pos + 1} / ${run.queue.length}` : null
 
+  // 試衣間標記上的小字：書籤夠送幾套；都不夠就說最便宜的還差多少
+  const prices = characters
+    .flatMap((c) => outfitsOf(outfits.catalog, c.id).map((o) => outfitStatusOf(c, o)))
+    .flatMap((s) => (s.kind === 'buy' ? [s.price] : []))
+    .sort((a, b) => a - b)
+  const ready = prices.filter((p) => p <= wallet).length
+  const fittingNote = ready ? `可以送 ${ready} 套` : prices.length ? `再 ${prices[0] - wallet} 書籤` : '全身試穿'
+  // 和她讀完一回合：她的下一套衣服
+  const nextLook = done && runCharacter ? nextOutfit(outfitsOf(outfits.catalog, runCharacter.id), (o) => outfitStatusOf(runCharacter, o)) : undefined
+
   // 模擬考作答中：只留計時和題目，跟正式考試一樣不能中途去刷題或看排行榜
   if (session) {
     const p = index.papers.find((x) => x.id === session.paperId)
@@ -850,7 +872,7 @@ export default function App() {
       user={user}
       stage={mockStage?.key === mockRecord.id ? mockStage : null}
       onReview={(which, startAt) => void reviewMock(mockRecord.id, which, startAt)}
-      onShare={(card) => setShare({ card, character: characterMode ? bestCharacter(mockQuestions, mockRecord.picks, characters) : undefined })}
+      onShare={(card) => setShare(recordPicture(card, characterMode ? bestCharacter(mockQuestions, mockRecord.picks, characters) : undefined))}
       onBack={() => setMockResultId(null)}
     />
   ) : (
@@ -947,7 +969,9 @@ export default function App() {
           onFree={() => setOnMap(false)}
           onStatus={() => setStatusOpen(true)}
           balance={catalog?.gifts.length ? Math.max(0, wallet) : null}
-          onShop={() => setShopOpen(true)}
+          onShop={() => setShopOpen(null)}
+          fitting={outfits.catalog.outfits.length ? { note: fittingNote, ready: ready > 0 } : null}
+          onFitting={() => setFittingOpen({})}
           unreadMessages={messages.filter((m) => !m.read).length}
           onMessages={() => setMessagesOpen(null)}
           player={PLAYER}
@@ -1064,6 +1088,17 @@ export default function App() {
                     }
                   : undefined
               }
+              extra={
+                runCharacter && nextLook ? (
+                  <NextOutfit
+                    character={runCharacter}
+                    outfit={nextLook.outfit}
+                    status={nextLook.status}
+                    balance={wallet}
+                    onOpen={() => setFittingOpen({ character: runCharacter.id, outfit: nextLook.outfit.id })}
+                  />
+                ) : undefined
+              }
             />
           ) : current ? (
             <QuestionCard
@@ -1166,27 +1201,25 @@ export default function App() {
           onShare={(card) => {
             // 放好感度最高的那位
             const character = [...characters].sort((a, b) => stageOf(b) - stageOf(a))[0]
-            setShare({ card, character: characterMode ? character : undefined })
+            setShare(recordPicture(card, characterMode ? character : undefined))
           }}
           onClose={() => setStatusOpen(false)}
         />
       )}
-      {share && <ShareDialog card={share.card} character={share.character} onClose={() => setShare(null)} />}
-      {shopOpen && catalog && (
+      {share && <ShareDialog picture={share} onClose={() => setShare(null)} />}
+      {shopOpen !== false && catalog && (
         <GiftShop
           characters={characters}
           catalog={catalog}
-          outfits={outfits.catalog}
           lines={lines}
           affections={affections}
           gifts={gifts.records}
-          seen={seen}
           balance={wallet}
           earnings={earned}
           player={PLAYER}
           free={import.meta.env.DEV && freeShop}
+          initial={shopOpen ?? undefined}
           onGive={giveGift}
-          onBuyOutfit={buyOutfit}
           hasNewScene={(c) => !!newScene(c)}
           onStory={(c) => {
             const scene = newScene(c)
@@ -1194,7 +1227,40 @@ export default function App() {
             setShopOpen(false)
             setStory({ character: c, scene })
           }}
+          onFitting={(c) => {
+            setShopOpen(false)
+            setFittingOpen({ character: c.id })
+          }}
           onClose={() => setShopOpen(false)}
+        />
+      )}
+      {fittingOpen && (
+        <FittingRoom
+          characters={characters}
+          outfits={outfits.catalog}
+          affections={affections}
+          statusOf={outfitStatusOf}
+          balance={wallet}
+          initial={fittingOpen}
+          onBuy={buyOutfit}
+          onShare={(c, o, expression) => setShare(lookPicture(c, o, expression))}
+          onStudy={(c) => {
+            setFittingOpen(false)
+            void studyWith(c)
+          }}
+          canWatch={(c, stage) => stageOf(c) >= stage && !!stories[c.id]?.some((s) => s.stage === stage)}
+          onStory={(c, o) => {
+            const scene = stories[c.id]?.find((s) => s.stage === o.story)
+            if (!scene) return
+            setFittingOpen(false)
+            // 看完就收到那套衣服，回來直接換上
+            setStory({ character: c, scene, afterwards: () => setFittingOpen({ character: c.id, outfit: o.id }) })
+          }}
+          onGifts={(c) => {
+            setFittingOpen(false)
+            setShopOpen(c.id)
+          }}
+          onClose={() => setFittingOpen(false)}
         />
       )}
       {messagesOpen !== false && (
@@ -1213,7 +1279,7 @@ export default function App() {
         />
       )}
       {/* 新訊息的通知：只在地圖上、沒有其他視窗時跳出 */}
-      {toast && showMap && !story && !storyList && !guideOpen && !statusOpen && !shopOpen && messagesOpen === false && player && (() => {
+      {toast && showMap && !story && !storyList && !guideOpen && !statusOpen && shopOpen === false && !fittingOpen && messagesOpen === false && player && (() => {
         const c = characters.find((x) => x.id === toast.character)
         return c ? (
           <MessageToast
@@ -1234,7 +1300,7 @@ export default function App() {
           onPlay={(character, scene) => setStory({ character, scene, dev: true })}
           freeShop={freeShop}
           onFreeShop={setFreeShop}
-          onOpenShop={catalog && characterMode ? () => setShopOpen(true) : undefined} // 商店要在角色模式才算得出好感度
+          onOpenShop={catalog && characterMode ? () => setShopOpen(null) : undefined} // 商店要在角色模式才算得出好感度
         />
       )}
       {story && <StoryPlayer key={sceneId(story.character.id, story.scene.stage)} character={story.character} scene={story.scene} player={PLAYER} affection={affections.get(story.character.id)} onClose={closeStory} />}

@@ -2,7 +2,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import type { Line } from './characters.ts'
-import { boughtOutfits, outfitStatus, pickOutfitLine, wornOutfit, type Outfit, type OutfitCatalog } from './outfitRules.ts'
+import { boughtOutfits, nextOutfit, outfitStatus, pickOutfitLine, wornOutfit, type Outfit, type OutfitCatalog } from './outfitRules.ts'
 
 const outfit = (o: Partial<Outfit> & { id: string }): Outfit => ({
   character: 'fei', name: o.id, description: '', folder: o.id.split('_')[1] ?? null, ...o,
@@ -33,6 +33,18 @@ test('劇情服裝：看完那一階的劇情就解鎖，不能用書籤買', ()
   assert.deepEqual(outfitStatus(yukata, { stage: 4, bought: new Set(), seenScene: none }), { kind: 'story', stage: 3 })
   const seen = (c: string, s: number) => c === 'zhixun' && s === 3
   assert.deepEqual(outfitStatus(yukata, { stage: 3, bought: new Set(), seenScene: seen }), { kind: 'owned' })
+})
+
+test('下一套衣服：能買的先提醒便宜的，再來是好感度還差的，最後是劇情服裝；都有了就不提醒', () => {
+  const list = [base, dress, casual, { ...yukata, character: 'fei' }]
+  const at = (stage: number, bought: string[] = [], seen = none as (c: string, s: number) => boolean) =>
+    nextOutfit(list, (o) => outfitStatus(o, { stage, bought: new Set(bought), seenScene: seen }))
+  assert.deepEqual([at(2)?.outfit.id, at(2)?.status], ['fei_casual', { kind: 'buy', price: 300 }])
+  assert.equal(at(2, ['fei_casual'])?.outfit.id, 'fei_dress')
+  assert.deepEqual([at(0)?.outfit.id, at(0)?.status], ['fei_casual', { kind: 'stage', stage: 1 }])
+  assert.equal(at(1, ['fei_casual'])?.outfit.id, 'fei_dress', '好感度還不夠的排在劇情服裝前面')
+  assert.equal(at(4, ['fei_casual', 'fei_dress'])?.outfit.id, 'zhixun_yukata')
+  assert.equal(at(4, ['fei_casual', 'fei_dress'], () => true), undefined)
 })
 
 test('買過的服裝從送禮紀錄找，一般禮物不算', () => {

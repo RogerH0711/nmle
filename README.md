@@ -11,6 +11,9 @@
 ![沈靜澄的劇情「心動」：閉館前的書架間，她的眼鏡掉了](docs/screenshots/story.webp)
 <p><b>劇情</b>：好感度升到下一個階段，就解鎖那位學姊的劇情。圖是沈靜澄的「心動」：閉館前的書架間，她的眼鏡掉了。</p>
 
+![五位學姊的 17 套造型：私服、睡衣、晚禮服、冬裝、浴衣和比賽服](docs/screenshots/outfits.webp)
+<p><b>試衣間</b>：五位學姊共 17 套造型，每一套都能先試穿、看全身。寫題目賺書籤買來送她，浴衣和比賽服看完劇情就會收到。換上的衣服在地圖和刷題時都看得到，也可以存成一張穿搭圖。</p>
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -18,24 +21,24 @@
       <p><b>校園地圖</b>：五位學姊各在自己的地點，點誰就和誰一起讀書，20 題一回合。愛心是好感度，「新」表示有還沒看的劇情。</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/screenshots/quiz.webp" alt="和學姊一起刷題">
-      <p><b>一起讀書</b>：答對答錯學姊都有反應，好感度越高話越多。作答後可以展開 AI 詳解，依比對結果分級標示。</p>
+      <img src="docs/screenshots/fitting.webp" alt="試衣間：溫芷薰試穿草帽與長裙">
+      <p><b>幫學姊換衣服</b>：點一套就拉上簾子換好。還沒解鎖的也能試穿，下面會寫怎麼拿到。</p>
     </td>
   </tr>
   <tr>
+    <td valign="top">
+      <img src="docs/screenshots/quiz.webp" alt="和學姊一起刷題">
+      <p><b>一起讀書</b>：答對答錯學姊都有反應，好感度越高話越多。作答後可以展開 AI 詳解，依比對結果分級標示。</p>
+    </td>
     <td valign="top">
       <img src="docs/screenshots/mock.webp" alt="模擬考成績">
       <p><b>模擬考</b>：一份考卷 100 題、限時 2 小時，和正式考試一樣。交卷後看各科得分，以及花最久的是哪幾題。</p>
     </td>
-    <td valign="top">
-      <img src="docs/screenshots/topics.webp" alt="常考排行">
-      <p><b>常考排行</b>：105–115 年各科的次主題平均每次考幾題，點一列就看得到那些題目，可以直接刷。</p>
-    </td>
   </tr>
   <tr>
     <td valign="top">
-      <img src="docs/screenshots/shop.webp" alt="服裝商店">
-      <p><b>商店</b>：答對新題目、按時複習錯題就能賺書籤，買禮物或服裝送學姊。換上的服裝在地圖和刷題時都看得到。</p>
+      <img src="docs/screenshots/topics.webp" alt="常考排行">
+      <p><b>常考排行</b>：105–115 年各科的次主題平均每次考幾題，點一列就看得到那些題目，可以直接刷。</p>
     </td>
     <td valign="top">
       <img src="docs/screenshots/leaderboard.webp" alt="排行榜">
@@ -45,11 +48,10 @@
 </table>
 
 <p align="center">
-  <img src="docs/screenshots/mobile_guide.webp" width="240" alt="手機版的漫畫說明，由夏以晴開場">
-  &nbsp;
-  <img src="docs/screenshots/mobile_map.webp" width="240" alt="手機版校園地圖與學姊傳來的訊息">
-  &nbsp;
-  <img src="docs/screenshots/mobile_quiz.webp" width="240" alt="手機版刷題">
+  <img src="docs/screenshots/mobile_guide.webp" width="200" alt="手機版的漫畫說明，由夏以晴開場">
+  <img src="docs/screenshots/mobile_map.webp" width="200" alt="手機版校園地圖與學姊傳來的訊息">
+  <img src="docs/screenshots/mobile_fitting.webp" width="200" alt="手機版試衣間：夏以晴試穿假日帽T">
+  <img src="docs/screenshots/mobile_quiz.webp" width="200" alt="手機版刷題">
 </p>
 <p align="center">手機也能用。第一次打開時，學姊們用漫畫說明怎麼玩；之後會傳訊息：錯題到期、連續作答幾天、有新劇情。</p>
 
@@ -61,9 +63,10 @@
 - **錯題複習**：Leitner 間隔複習，答錯的題目在 1、3、7、14 天後回來。
 - **模擬考**：一份考卷 100 題限時 2 小時，交卷才看答案，成績進排行榜；也可以依學科比例隨機組卷。
 - **常考排行**：統計 105–115 年各科最常考的次主題、藥物與病原，點進去直接看題目或刷題。
-- **考試倒數與分享圖**：設定考試日期和每天的題數；模擬考成績、讀書紀錄可以存成一張圖。
+- **考試倒數與分享圖**：設定考試日期和每天的題數；模擬考成績、讀書紀錄、學姊的穿搭都可以存成一張圖。
 - **排行榜**：本週正確率、連續作答天數、模擬考成績，只顯示暱稱。
-- **角色**：五位學姊的立繪、台詞、好感度與各五段劇情、傳訊息、送禮物和服裝；可以關掉角色模式，只留刷題功能。
+- **角色**：五位學姊的立繪、台詞、好感度與各五段劇情、傳訊息、送禮物；可以關掉角色模式，只留刷題功能。
+- **試衣間**：17 套全身造型，用寫題目賺的書籤買，或看完劇情收到；買之前都能試穿。
 - **詳解**：AI 生成，和學生編寫的參考詳解比對結論、檢查名詞，依結果分級標示。
 - **回報疑義**：不登入也能回報題目、答案、圖片或詳解的問題。
 - **離線可用**：作答紀錄先存在瀏覽器，登入後跨裝置同步。可以用 Google 登入，或用不需要 Email 的帳號密碼。網站有 service worker，打開過的題目離線也能寫，手機可以加到主畫面。

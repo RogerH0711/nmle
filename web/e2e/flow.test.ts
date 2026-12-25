@@ -5,6 +5,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import type { BrowserContext, Page } from 'playwright'
 import { encodeAnswers } from '../src/answerStorage.ts'
+import type { Index } from '../src/types.ts'
 import { browser, newContext, open, problems, replaced, SITE, WEBKIT } from './helpers.ts'
 
 const PHONE = { viewport: { width: 390, height: 664 }, hasTouch: true, isMobile: true }
@@ -285,6 +286,70 @@ test('網站更新後：打開過一次，下次重新整理就是新版，不�
   } finally {
     replaced.delete('/sw.js')
   }
+  await ctx.close()
+})
+
+test('試衣間：沒解鎖的也能試穿但不會真的換上；送給她就換上、扣書籤，地圖上也換了', async () => {
+  // 答對 310 題藥理（書籤 310 加上每天的 5）：溫芷薰是「熟識」，300 書籤的買得起，600 的要「在意」
+  const { papers } = JSON.parse(readFileSync(new URL('../../data/index.json', import.meta.url), 'utf-8')) as Index
+  const ids = papers.flatMap((p) =>
+    (p.subject_runs ?? [])
+      .filter(([, , subject]) => subject === 'pharmacology')
+      .flatMap(([from, to]) => Array.from({ length: to - from + 1 }, (_, i) => `${p.id}_${String(from + i).padStart(3, '0')}`)),
+  )
+  const at = new Date(Date.now() - 3_600_000).toISOString()
+  const answers = encodeAnswers(ids.slice(0, 310).map((question_id, i) => ({ id: `t${i}`, question_id, picked: 'A', correct: true, answered_at: at, synced: false })))
+  const ctx = await newContext({ characterMode: true, mobile: true })
+  await ctx.addInitScript((a) => {
+    if (location.protocol === 'about:' || localStorage.getItem('nmle.answers.v2.anon')) return
+    localStorage.setItem('nmle.answers.v2.anon', a)
+    localStorage.setItem('nmle.story.seen.v1', JSON.stringify(['zhixun-0', 'zhixun-1']))
+  }, answers)
+  const page = await open(ctx)
+  const room = page.getByRole('dialog', { name: '試衣間' })
+  const items = room.locator('.fit-items button')
+  const figure = room.locator('.fit-figure img')
+  const shows = (folder: string) => page.waitForFunction((f) => !document.querySelector('.fitting.closed') && document.querySelector('.fit-figure img')?.getAttribute('src')?.includes(`/zhixun/${f}`), folder)
+  const wearing = () => page.evaluate(() => JSON.parse(localStorage.getItem('nmle.outfits.v1.anon') ?? '{}') as Record<string, string>)
+
+  await page.locator('.pin-fitting').click()
+  await room.getByRole('tab', { name: '溫芷薰' }).click()
+  await shows('normal')
+  await items.filter({ hasText: '冬日大衣' }).click()
+  await shows('winter/')
+  await room.getByText('好感度到「在意」就能送').waitFor()
+  // 看得到全身：整張立繪都在台子裡面，沒有被切掉
+  const [img, stage] = [await figure.boundingBox(), await room.locator('.fit-stage').boundingBox()]
+  assert.ok(img && stage && img.y >= stage.y && img.y + img.height <= stage.y + stage.height, '立繪超出台子')
+  await page.goBack()
+  await room.waitFor({ state: 'detached' })
+  inSite(page)
+  assert.deepEqual(await wearing(), {}, '只是試穿，不應該換上')
+
+  // 從商店也能進來，而且停在同一位學姊
+  await page.getByRole('button', { name: /^商店/ }).click()
+  const shop = page.getByRole('dialog', { name: '商店' })
+  await shop.getByRole('tab', { name: '溫芷薰' }).click()
+  await shop.getByRole('button', { name: '幫溫芷薰換衣服' }).click()
+  await items.filter({ hasText: '草帽與長裙' }).click()
+  await shows('summer/')
+  const balance = async () => Number((await room.locator('.shop-balance').innerText()).match(/\d+/)![0])
+  const before = await balance()
+  await room.getByRole('button', { name: /^送給她/ }).click()
+  await room.getByRole('button', { name: '送出' }).click()
+  await room.locator('.fit-speech').waitFor()
+  assert.equal(await balance(), before - 300)
+  assert.deepEqual(await wearing(), { zhixun: 'zhixun_summer' })
+  assert.ok(await room.getByRole('button', { name: '穿著中', exact: true }).isDisabled())
+
+  // 穿搭分享圖：關掉只回到試衣間
+  await room.getByRole('button', { name: '分享這身穿搭' }).click()
+  await page.getByRole('img', { name: '溫芷薰穿著「草帽與長裙」的全身圖' }).waitFor()
+  await page.goBack()
+  await page.getByRole('dialog', { name: '分享圖' }).waitFor({ state: 'detached' })
+  await page.goBack()
+  await room.waitFor({ state: 'detached' })
+  assert.match((await page.locator('.pin').filter({ hasText: '溫芷薰' }).locator('img').getAttribute('src'))!, /\/zhixun\/summer\//)
   await ctx.close()
 })
 

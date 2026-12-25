@@ -58,7 +58,7 @@ const pwa = VitePWA({
   manifest: {
     name: '醫師一階攻略～五位學姊陪你考過～',
     short_name: '醫師一階攻略',
-    description: '用考選部醫師一階歷屆試題刷題，五位學姊陪你讀書。免費，不登入也能用。',
+    description: '用考選部醫師一階歷屆試題刷題，五位學姊陪你讀書，寫題目賺書籤幫她們換造型。免費，不登入也能用。',
     lang: 'zh-Hant',
     start_url: './',
     scope: './',

@@ -10,7 +10,7 @@ import { wornOutfit, type OutfitCatalog } from './outfitRules'
 // - 換上哪一套只存在這台裝置（每個帳號分開）。劇情維持劇本寫的服裝，不受影響。
 
 export type { Bust, Outfit, OutfitCatalog, OutfitStatus } from './outfitRules'
-export { boughtOutfits, outfitsOf, outfitStatus, pickOutfitLine } from './outfitRules'
+export { boughtOutfits, nextOutfit, outfitsOf, outfitStatus, pickOutfitLine } from './outfitRules'
 
 let catalog: OutfitCatalog = { outfits: [] }
 let loading: Promise<OutfitCatalog> | null = null

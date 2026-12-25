@@ -9,6 +9,7 @@ import { preview } from 'vite'
 import { FakeSupabase } from '../e2e/fakeSupabase.ts'
 import { encodeAnswers, type StoredAnswer } from '../src/answerStorage.ts'
 import type { MockRecord } from '../src/mock.ts'
+import type { Outfit } from '../src/outfitRules.ts'
 import { SESSION_KEY } from '../src/session.ts'
 import type { ExamFile, Index, Letter, Question } from '../src/types.ts'
 
@@ -142,6 +143,15 @@ async function visit(options: BrowserContextOptions, { signedIn = false, stories
 const settle = (page: Page) => page.waitForLoadState('networkidle').then(() => page.waitForTimeout(400)) // 立繪淡入、進度條動完
 const pin = (page: Page, name: string) => page.locator('.pin, .spot-main').filter({ hasText: name }).first()
 
+/** 在試衣間換上一套，等簾子拉開 */
+async function tryOn(page: Page, who: string, outfit: string) {
+  await page.locator('.fit-who').getByRole('tab', { name: who }).click()
+  await page.locator('.fit-items button').filter({ hasText: outfit }).click()
+  await page.locator('.fitting:not(.closed)').waitFor()
+  await page.waitForTimeout(400)
+  await settle(page)
+}
+
 /** 這題的詳解是「已比對」 */
 const checked = (q: Question) =>
   read<{ questions: Record<string, { level: string }> }>(`explanations/${q.id.slice(0, q.id.lastIndexOf('_'))}.json`).questions[q.number]?.level === 'checked'
@@ -179,17 +189,44 @@ const shots: Record<string, () => Promise<void>> = {
     await save('story', page)
   },
 
-  async mapAndShop() {
+  async mapAndFitting() {
     const page = await visit(DESKTOP)
     await settle(page)
     await page.getByRole('button', { name: '關閉通知' }).click() // 會蓋住下面的按鈕；手機那張留著，看得到學姊會傳訊息
     await save('map', page)
 
-    await page.getByRole('button', { name: /^商店/ }).click()
-    const shop = page.locator('.shop')
-    for (const name of ['溫芷薰', '服裝', /草帽與長裙/]) await shop.getByRole('button', { name }).or(shop.getByRole('tab', { name })).first().click()
+    await page.locator('.pin-fitting').click()
+    await tryOn(page, '溫芷薰', '草帽與長裙')
+    await save('fitting', page.locator('.fitting'))
+  },
+
+  /** 全部的造型排成兩排，每一段是一位學姊，背景是試衣間裡她的簾子。服裝或立繪有變就重拍 */
+  async outfits() {
+    const { characters } = read<{ characters: { id: string; name: string; color: string }[] }>('characters.json')
+    const { outfits } = read<{ outfits: Outfit[] }>('outfits.json')
+    const of = (id: string) => outfits.filter((o) => o.character === id)
+    const row = (list: typeof characters) =>
+      `<div class="row">${list
+        .map((c) => {
+          const figures = of(c.id).map((o) => `<li><img src="${SITE}characters/${c.id}/${o.folder ? `${o.folder}/` : ''}normal.webp"></li>`)
+          return `<section style="--char: ${c.color}; flex: ${figures.length}"><ul>${figures.join('')}</ul><h2>${c.name}</h2></section>`
+        })
+        .join('')}</div>`
+    const sorted = [...characters].sort((a, b) => of(b.id).length - of(a.id).length) // 套數多的兩位排上面，兩排的人數差不多
+    const page = await (await browser.newContext({ viewport: { width: 1600, height: 1000 } })).newPage()
+    await page.setContent(`<style>
+      body, ul, h2 { margin: 0; padding: 0; list-style: none; }
+      .row { display: flex; height: 500px; }
+      section { position: relative; --dark: color-mix(in oklab, var(--char) 38%, #150b1d); --mid: color-mix(in oklab, var(--char) 72%, #1d1028);
+        background: linear-gradient(rgb(0 0 0 / 0.4), transparent 16%, transparent 74%, rgb(0 0 0 / 0.6)),
+          repeating-linear-gradient(90deg, var(--dark) 0, var(--mid) 14px, color-mix(in oklab, var(--char) 82%, #fff) 24px, var(--mid) 34px, var(--dark) 50px); }
+      ul { position: absolute; inset: 12px 26px 46px; display: flex; } /* 兩側留空間，扇子和長髮才不會被切掉 */
+      li { position: relative; flex: 1; }
+      img { position: absolute; left: 50%; height: 100%; transform: translateX(-50%); }
+      h2 { position: absolute; inset: auto 0 8px; color: #fff; font: 700 24px system-ui, 'Microsoft JhengHei', sans-serif; letter-spacing: 2px; text-align: center; text-shadow: 0 1px 4px #000; }
+    </style>${row(sorted.slice(0, 2))}${row(sorted.slice(2))}`)
     await settle(page)
-    await save('shop', shop)
+    await save('outfits', page)
   },
 
   async quiz() {
@@ -238,6 +275,13 @@ const shots: Record<string, () => Promise<void>> = {
     await save('mobile_guide', page)
   },
 
+  async phoneFitting() {
+    const page = await visit(PHONE)
+    await page.locator('.pin-fitting').click()
+    await tryOn(page, '夏以晴', '假日帽T')
+    await save('mobile_fitting', page)
+  },
+
   async phoneQuiz() {
     const page = await visit(PHONE, { stories: [...SEEN, 'jingcheng-3'] })
     await pin(page, '沈靜澄').click()
@@ -248,7 +292,9 @@ const shots: Record<string, () => Promise<void>> = {
 }
 
 try {
-  await Promise.all(Object.values(shots).map((shoot) => shoot())) // 各自一個瀏覽器視窗，同時拍
+  // 各自一個瀏覽器視窗，同時拍。後面加名稱就只拍那幾個，例如 npm run screenshots --prefix web -- outfits
+  const only = process.argv.slice(2)
+  await Promise.all(Object.entries(shots).flatMap(([name, shoot]) => (!only.length || only.includes(name) ? [shoot()] : [])))
 } finally {
   await browser.close()
   await new Promise<void>((resolve) => server.httpServer.close(() => resolve()))

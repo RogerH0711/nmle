@@ -56,6 +56,18 @@ export function outfitStatus(
   return { kind: 'buy', price: o.price ?? 0 }
 }
 
+/**
+ * 她還沒有的下一套衣服，回合結束時用來提醒：能買的先（便宜的排前面），再來是好感度還差的，最後是要看劇情的。
+ * 都有了就是 undefined
+ */
+export function nextOutfit(list: Outfit[], statusOf: (o: Outfit) => OutfitStatus) {
+  const rank = (s: OutfitStatus) => (s.kind === 'buy' ? s.price : s.kind === 'stage' ? 10_000 + s.stage : s.kind === 'story' ? 20_000 + s.stage : Infinity)
+  return list
+    .map((outfit) => ({ outfit, status: statusOf(outfit) }))
+    .filter((x) => x.status.kind !== 'owned')
+    .sort((a, b) => rank(a.status) - rank(b.status))[0]
+}
+
 /** 買服裝時她說的話：outfit 欄位對應這套服裝 */
 export function pickOutfitLine(lines: Line[], outfitId: string, affection: number) {
   const pool = lines.filter((l) => l.situation === 'outfit' && l.outfit === outfitId && eligible(l, affection))

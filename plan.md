@@ -27,26 +27,34 @@
 - 網站改善（返回鍵、題庫搜尋加速、無障礙）、登入套件用到才下載、模擬考記每題花的時間。
 - 題庫：52 處黏在一起的英文、3 題上下標、6 篇混進英文思考過程的詳解。pipeline 加了自動測試和原始 PDF 的雜湊。
 - 斷線與慢網路：載入失敗留在原本的畫面、可以再試一次；更新後第一次離線打開不會整個打不開。
+- Google 登入沒成功時說明原因和怎麼辦，自己按取消的不打擾（以前默默回到沒登入的畫面）。
 - 離線打開也是登入的：以前隔天在沒網路的地方打開，會像沒登入、進度不見（紀錄還在）；離線、訊號差也登得出去（「離線打開也是登入的」）。
 - 在 LINE、Dcard 裡打開時建議換瀏覽器；Safari 沒登入、寫了 20 題以上，提醒紀錄可能被清掉。
 - 題庫搜尋：異名、縮寫、學名和不同寫法互通，短的字不再中一堆不相干的；題目和詳解的上下標照原卷顯示；慢手機打開題庫變快。
+- 配音上線前的準備：語音的版本號用到才載入，離線快取和圖片分開（「技術架構」的「資料檔版本」）。README 換上新截圖，之後用 `npm run screenshots --prefix web` 重拍。
 
 ## 做到一半（12/25）
 
-- **配音（`art/voice_*.py`，還沒 commit）**：四位改成整句一次念完、重挑了聲音（捲舌輕但要有）。Roger 12/25 早上在手機選好了，選擇存在 `art/voice_picks.json`；錄好的都先不放上網站，等他說定案。
-  - 溫芷薰：A_s3，112 段都念完、檢查完。
-  - 夏以晴：I_s9，108 個語音第一輪念完，94 個至少一次全對。聲調比其他人不穩（9.7% 的字有疑慮，其他人約 2%），正在試同一個聲音換一段更清楚的參考，有效的話做新舊對照給 Roger 聽。
-  - 葉縈：I_s16，英文用「再快一點」（Roger 在 `cast3.html` 選的 `line-I_s16-fast`：縮寫連著寫，念完英文再加快 1.15 倍），量產中。ying-wrong-010「補體」的「體」要重念。
-  - 沈靜澄：R_s1c（參考音檔先降噪，Roger 選的 A），量產中。jingcheng-comeback-005「拜託」的「託」要重念。
-  - 顏緋：收禮台詞 30 句和「傳訊息也沒回」Roger 都選好了，等他聽過 `fei-gift-final.html` 說可以，再執行 `voice_export.py fei line-B_s1` 匯出。他聽到的雜音是我們接長停頓時把尾音重複接出來的，`set_pauses` 已修。
-  - 試聽頁：家裡 Windows 開 `.venv/Scripts/python.exe -X utf8 art/voice_server.py`，再開 `http://localhost:8765/<頁面>.html`；手機用 Tailscale 的網址。
+- **配音（`art/voice_*.py`，還沒 commit）**：四位改成整句一次念完、重挑了聲音（捲舌輕但要有）。錄好的都先不放上網站，等 Roger 聽過說定案。選擇存在 `art/voice_picks.json`。
+
+  | 角色 | 設定 | 狀態 | Roger 要聽的頁面 |
+  | --- | --- | --- | --- |
+  | 沈靜澄 | `line-R_s1c` | 99 段錄完、檢查完 | `full-jingcheng.html`（9 分鐘） |
+  | 夏以晴 | A `line-I_s9` 或 B `line-I_s9b-curl` | 同一個聲音，B 的聲調比較準；A 已經錄完，B 先錄了整套 | `cast4.html` 先選 A 或 B（1 分鐘） |
+  | 葉縈 | `line-I_s16-fast` | 93 段錄完、檢查完 | `full-ying.html`（11 分鐘） |
+  | 溫芷薰 | `line-A_s3` | 112 段錄完、檢查完 | `full-zhixun.html`，只要聽最上面換過的 24 句（3 分鐘） |
+  | 顏緋 | `line-B_s1` | 收禮 30 句和「傳訊息也沒回」 | `fei-gift-final.html`（3 分鐘） |
+
+  - 四位的收禮台詞（念出禮物名稱，共 120 段）接著念，放在 `full-gift.html`。
+  - 定案後匯出：`.venv-tts/Scripts/python.exe -X utf8 art/voice_export.py <角色> <設定>`（先加 `--dry-run` 看會放哪些、缺哪些），再跑測試、commit `data/audio/`。
+  - 試聽頁：家裡 Windows 開 `.venv/Scripts/python.exe -X utf8 art/voice_server.py`，再開 `http://localhost:8765/<頁面>`；手機用 Tailscale 的網址。
 - 暫存腳本和封面對照圖備份在 `art/bakeoff/scratch-1224/`（只有家裡 Windows 有）。
 
 ## 待辦
 
 **Claude**
 
-1. **配音**：狀態見上面「做到一半」。顏緋的收禮台詞（`{gift}` 兩句 × 15 種禮物）在網站上還沒有聲音，Roger 聽過重錄的版本才匯出；其他四位選好聲音後量產（「其他四位的配音」）。
+1. **配音**：狀態見上面「做到一半」。全部定案後，把做法寫進 `docs/design.md`（草稿在 `art/bakeoff/scratch-1225/design-voice-draft.md`）、更新 `art/README.md`，commit `art/`。
 2. **台詞與劇情**：11/06 五位都照「台詞寫法」改寫完，等 Roger 和同學看過再決定要不要調整。
 3. **全面檢查剩下的項目**（`reports/improvement-review.md`，狀態在開頭的表）：
    - 可以直接做：`useRun` 等 hook（9）。
@@ -59,7 +67,7 @@
 - **看線上錯誤**：每次部署隔天、還有每週備份時，照 `supabase/README.md`「查線上錯誤」查一次。
 - 部署 Supabase 延後載入那版之後，在電腦和 iPhone 各登入、登出一次（真的 Google 和 Turnstile 沒辦法自動測）。
 - 公開前的步驟照 `docs/launch.md`，Google 登入的「發布應用程式」現在就能做。
-- 配音：聽顏緋的最後確認頁 `fei-gift-final.html`（約 3 分鐘），可以就放上網站。
+- 配音：聽上面「做到一半」那幾頁，可以的說一聲就放上網站，要改的勾起來。
 - 登出要不要改成只登出這台裝置：現在會連其他裝置一起登出（supabase-js 的預設值）。
 - 清掉測試送進線上的假統計（`dev`，查詢本來就排除，不急）：Supabase 的 SQL Editor 執行 `delete from public.usage_daily where build = 'dev';`。
 - 台詞改版、配音做完後再發一次通知（10/25 發過一次）。

@@ -84,11 +84,14 @@ jobs:
 
       # 對 build 出來的網站跑端對端測試（web/e2e/）：CSP、service worker、返回鍵、多分頁、備份。
       # 開發伺服器沒有 CSP 和 service worker，這些只有在這裡測得到
+      # 安裝和測試分開，看得出是哪一段失敗。沒過的測試會寫成註記（web/e2e/githubReporter.mjs）
+      - name: 安裝瀏覽器
+        working-directory: web
+        run: npx playwright install --with-deps chromium
+
       - name: 端對端測試
         working-directory: web
-        run: |
-          npx playwright install --with-deps chromium
-          npm run e2e
+        run: npm run e2e:ci
 
       - uses: actions/configure-pages@v6
         if: github.event_name != 'pull_request'
@@ -123,13 +126,15 @@ jobs:
 
       - run: mkdir -p web/dist && tar -xf artifact.tar -C web/dist
 
+      - name: 安裝瀏覽器（WebKit）
+        working-directory: web
+        run: npx playwright install --with-deps webkit
+
       - name: 端對端測試（WebKit）
         working-directory: web
         env:
           E2E_BROWSER: webkit
-        run: |
-          npx playwright install --with-deps webkit
-          npm run e2e
+        run: npm run e2e:ci
 
   deploy:
     needs: build

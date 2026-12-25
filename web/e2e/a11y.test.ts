@@ -50,6 +50,14 @@ for (const [variant, options] of Object.entries(VARIANTS)) {
   }
 
   const check = async (page: Page, screen: string) => {
+    // 題庫清單看不到的卡片先用估的高度（content-visibility: auto）：還沒排好的卡片，按鈕會算在下一張卡片的標題上，
+    // 夠快的機器（GitHub 的）會量到。全部排好再檢查
+    await page.evaluate(async () => {
+      const cards = document.querySelectorAll<HTMLElement>('.bank-item')
+      if (!cards.length) return
+      cards.forEach((e) => (e.style.contentVisibility = 'visible'))
+      await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)))
+    })
     await page.evaluate(AXE)
     const { violations } = await page.evaluate(
       (o) => (window as unknown as { axe: { run: (d: Document, o: RunOptions) => Promise<AxeResults> } }).axe.run(document, o),
@@ -194,6 +202,7 @@ for (const [variant, options] of Object.entries(VARIANTS)) {
         const bank = await open(ctx, '#/bank/all?q=vancomycin')
         await bank.locator('mark').first().waitFor()
         await bank.getByRole('button', { name: '顯示正解' }).first().click()
+        await bank.getByRole('button', { name: /看詳解/ }).first().waitFor() // 載入後會把下面的題目往下推
         await check(bank, '題庫搜尋')
         const topics = await open(ctx, '#/bank/topics')
         await topics.locator('.topic-list').waitFor()

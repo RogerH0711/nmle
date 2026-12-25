@@ -1,6 +1,7 @@
 // e2e 共用的部分：開 build 後的網站（vite preview）和瀏覽器，並收集所有頁面的問題。執行方式見 smoke.test.ts。
 // 每個 *.test.ts 都在自己的程序裡跑，import 這個檔案就會在開始前打開、結束後關掉。
 import { after, before } from 'node:test'
+import { readFileSync } from 'node:fs'
 import type { AddressInfo } from 'node:net'
 import { fileURLToPath } from 'node:url'
 import { preview, type Plugin, type PreviewServer } from 'vite'
@@ -92,6 +93,23 @@ export async function waitUntil(page: Page, condition: (arg: string) => Promise<
   while (!(await page.evaluate(condition, arg))) {
     if (Date.now() - start > 10_000) throw new Error(`等了 10 秒還沒成立：${condition}`)
     await new Promise((resolve) => setTimeout(resolve, 50))
+  }
+}
+
+/** 作答，停在有詳解的那一題。抽題是隨機的，全部有 69 題沒有詳解，抽到就換下一題 */
+export async function answerExplained(page: Page) {
+  for (;;) {
+    await page.locator('button.option').first().click()
+    await page.locator('.feedback').waitFor()
+    const id = await page.evaluate(() => {
+      const run = JSON.parse(localStorage.getItem('nmle.run.v2')!)
+      return run.queue[run.pos] as string
+    })
+    const [, paper, number] = /^(.+)_(\d+)$/.exec(id)!
+    const { questions } = JSON.parse(readFileSync(new URL(`../../data/explanations/${paper}.json`, import.meta.url), 'utf-8'))
+    if (questions[Number(number)]) return
+    await page.keyboard.press('Enter')
+    await page.locator('.feedback').waitFor({ state: 'detached' })
   }
 }
 

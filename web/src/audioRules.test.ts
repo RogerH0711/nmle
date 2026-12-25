@@ -1,7 +1,7 @@
 // 聲音的規則。執行：npm test
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { chooseBgm, DEFAULT_AUDIO, giftVoiceId, keepRecent, normalizeAudio, voiceKeys } from './audioRules.ts'
+import { chooseBgm, DEFAULT_AUDIO, keepRecent, namedVoiceId, normalizeAudio, voiceKeys } from './audioRules.ts'
 
 test('設定：預設靜音；壞掉或超出範圍的值改回預設或夾在 0–1', () => {
   assert.equal(DEFAULT_AUDIO.enabled, false)
@@ -29,10 +29,12 @@ test('語音：先找學弟／學妹的版本，再找共用的', () => {
   assert.deepEqual(voiceKeys('fei-correct-001', '學妹'), ['fei-correct-001.f', 'fei-correct-001'])
 })
 
-test('收禮台詞有 {gift} 的，每種禮物各一個語音檔；沒有的用台詞 id', () => {
-  assert.equal(giftVoiceId({ id: 'fei-gift-001', text: '{gift}？……喔，謝謝。' }, 'latte'), 'fei-gift-001.latte')
-  assert.equal(giftVoiceId({ id: 'fei-gift-002', text: '送我的？' }, 'latte'), 'fei-gift-002')
+test('會念出名字的台詞（{gift} 禮物、{rival} 吃醋的對象），每個名字各一個語音檔；沒有的用台詞 id', () => {
+  assert.equal(namedVoiceId({ id: 'fei-gift-001', text: '{gift}？……喔，謝謝。' }, 'gift', 'latte'), 'fei-gift-001.latte')
+  assert.equal(namedVoiceId({ id: 'fei-gift-002', text: '送我的？' }, 'gift', 'latte'), 'fei-gift-002')
   assert.deepEqual(voiceKeys('fei-gift-001.latte', '學弟'), ['fei-gift-001.latte.m', 'fei-gift-001.latte'])
+  assert.equal(namedVoiceId({ id: 'ying-jealous-003', text: '{rival}教得好嗎？' }, 'rival', 'zhixun'), 'ying-jealous-003.zhixun')
+  assert.equal(namedVoiceId({ id: 'ying-jealous-002', text: '身上有別人的咖啡味呢。' }, 'rival', 'zhixun'), 'ying-jealous-002')
 })
 
 test('解碼後的音檔只留最近用過的幾個：用到的移到最後，超過就丟最舊的', () => {

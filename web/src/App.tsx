@@ -40,7 +40,7 @@ import { addGift, loadGifts, switchGiftUser, useGifts } from './giftStore'
 import { fillGiftLine, GiftShop } from './GiftShop'
 import { loadOutfits, pickOutfitLine, switchOutfitUser, useOutfits, wear, type Outfit } from './outfits'
 import { playVoice, setBgm, sfx } from './audio'
-import { chooseBgm, giftVoiceId } from './audioRules'
+import { chooseBgm, namedVoiceId } from './audioRules'
 import { SoundSettings } from './SoundSettings'
 import { QuestionBank } from './QuestionBank'
 import { parseBankHash, type BankRoute } from './search'
@@ -207,15 +207,16 @@ export default function App() {
   // rival：吃醋時代入的那位；question：剛作答那題的題幹加選項，知識台詞看它有沒有對到關鍵字；
   // awayMs：離上次作答多久，久沒上線的台詞代入 {hours}、{minutes}（lineRules.ts）
   const react = (character: Character, situation: Situation, key: string,
-    { rival, question, awayMs }: { rival?: string; question?: string; awayMs?: number } = {}): StageReaction => {
+    { rival, question, awayMs }: { rival?: { id: string; name: string }; question?: string; awayMs?: number } = {}): StageReaction => {
     const line = pickCharacterLine(lines[character.id] ?? [], situation, stageOf(character), reaction?.lineId ?? null, question)
-    const text = line ? fillPlayer(line.text, PLAYER).replaceAll('{rival}', rival ?? '別的學姊') : null
+    const text = line ? fillPlayer(line.text, PLAYER).replaceAll('{rival}', rival?.name ?? '別的學姊') : null
     return {
       key,
       character,
       expression: line?.expression ?? 'normal',
       text: text && awayMs !== undefined ? fillAway(text, awayMs) : text,
       lineId: line?.id ?? null,
+      voiceId: line ? (rival ? namedVoiceId(line, 'rival', rival.id) : line.id) : null,
     }
   }
 
@@ -347,7 +348,7 @@ export default function App() {
       line_id: line?.id ?? null, given_at: new Date().toISOString(),
     })
     sfx('gift')
-    void playVoice(line ? giftVoiceId(line, g.id) : null, PLAYER)
+    void playVoice(line ? namedVoiceId(line, 'gift', g.id) : null, PLAYER)
     return { expression: line?.expression ?? 'happy', text: line ? fillGiftLine(line.text, g, PLAYER) : null }
   }
 
@@ -568,7 +569,8 @@ export default function App() {
         : undefined
     const rivalName = jealous && `${(index.subjects[jealous.subjects[0]] ?? '').replace(/學$/, '')}那位`
     setStreak(0)
-    setReaction(react(c, away ? 'comeback' : jealous ? 'jealous' : 'start', 'start', { rival: rivalName || undefined, awayMs }))
+    const rival = jealous && rivalName ? { id: jealous.id, name: rivalName } : undefined
+    setReaction(react(c, away ? 'comeback' : jealous ? 'jealous' : 'start', 'start', { rival, awayMs }))
     begin({ ...ready, run: { ...ready.run, queue: ready.run.queue.slice(0, ROUND_SIZE) } })
     setOnMap(false)
   }
@@ -698,11 +700,11 @@ export default function App() {
   })
   useEffect(() => setBgm(bgm), [bgm])
   useEffect(() => {
-    if (reaction?.lineId) void playVoice(reaction.lineId, PLAYER)
+    if (reaction?.voiceId) void playVoice(reaction.voiceId, PLAYER)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [reaction])
   useEffect(() => {
-    if (mockStage?.lineId) void playVoice(mockStage.lineId, PLAYER)
+    if (mockStage?.voiceId) void playVoice(mockStage.voiceId, PLAYER)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [mockStage])
 
@@ -771,7 +773,7 @@ export default function App() {
   const stage: Reaction | null = stageCharacter
     ? reaction && reaction.key === stageKey && reaction.character.id === stageCharacter.id
       ? reaction
-      : { character: stageCharacter, expression: 'normal', text: null, lineId: null }
+      : { character: stageCharacter, expression: 'normal', text: null, lineId: null, voiceId: null }
     : null
   const runCharacter = run.kind === 'character' ? characters.find((c) => c.id === run.subject) : undefined
 

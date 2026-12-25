@@ -43,7 +43,8 @@ export interface Reaction {
   character: Character
   expression: string
   text: string | null
-  lineId: string | null
+  lineId: string | null // 下次避開同一句用
+  voiceId: string | null // 語音的 id，通常就是 lineId；會念出名字的台詞每個名字各一個（audioRules.ts 的 namedVoiceId）
 }
 
 export const STREAK_EVERY = 10 // 連對幾題觸發 streak 台詞

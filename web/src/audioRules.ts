@@ -49,11 +49,12 @@ export function chooseBgm(s: {
 const PLAYER_VOICE: Record<PlayerTitle, string> = { 學弟: 'm', 學妹: 'f' }
 
 /**
- * 收禮台詞的語音 id：台詞有 {gift}（念出禮物名稱）的，每種禮物各錄一版（<台詞 id>.<禮物 id>.mp3，11/15）；沒有的就是台詞 id。
+ * 台詞裡會念出名字的，每個名字各錄一版，語音 id 是 <台詞 id>.<名字的 id>；沒有念名字的就是台詞 id。
+ * gift：收禮台詞念出禮物（名字的 id 是禮物 id，11/15）；rival：吃醋台詞念出是哪一位（那位的角色 id，12/25）。
  * 錄音那邊的組法在 art/voice_breezy.py 的 expand
  */
-export function giftVoiceId(line: { id: string; text: string }, giftId: string) {
-  return line.text.includes('{gift}') ? `${line.id}.${giftId}` : line.id
+export function namedVoiceId(line: { id: string; text: string }, field: 'gift' | 'rival', nameId: string) {
+  return line.text.includes(`{${field}}`) ? `${line.id}.${nameId}` : line.id
 }
 
 /** 這句台詞的語音要找哪幾個檔名（依序）：先找有稱呼的版本，再找共用的 */

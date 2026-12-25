@@ -43,6 +43,9 @@ export function loadPaper(index: Index, paperId: string): Promise<ExamFile> {
   return p
 }
 
+/** 一份考卷的題目，id → 題目 */
+export const questionMap = (file: ExamFile) => new Map(file.questions.map((q) => [q.id, q] as const))
+
 /** 載入這些題目所在的考卷，回傳 id → 題目。 */
 export async function loadQuestions(index: Index, ids: string[]): Promise<Map<string, Question>> {
   const paperIds = [...new Set(ids.map(paperOf))].filter((id) => index.papers.some((p) => p.id === id))

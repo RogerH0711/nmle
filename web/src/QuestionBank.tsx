@@ -1,8 +1,10 @@
-import { useDeferredValue, useEffect, useMemo, useState } from 'react'
+import { useCallback, useDeferredValue, useEffect, useMemo, useState } from 'react'
 import type { Index, Letter, Question } from './types'
 import { dataUrl, loadPaper, paperLabel } from './bank'
 import { loadExplanationTexts } from './explanations'
 import { ExplanationPanel } from './ExplanationPanel'
+import { tell } from './ConfirmDialog'
+import { LoadError, loadErrorReason } from './LoadError'
 import { ReportButton } from './Report'
 import { FavoriteButton, NoteEditor } from './MarkControls'
 import { useMarks } from './marksStore'
@@ -45,6 +47,8 @@ export function QuestionBank(props: {
   const [explanations, setExplanations] = useState<Map<string, Searchable> | null>(null)
   const [shown, setShown] = useState(PAGE)
   const [error, setError] = useState(false)
+  const [attempt, setAttempt] = useState(0)
+  const retry = useCallback(() => setAttempt((n) => n + 1), [])
   const [expansions, setExpansions] = useState<Expansions | null>(null)
   const [onlyFavorites, setOnlyFavorites] = useState(false) // 只看收藏的題目（marks.ts）
   const { marks } = useMarks()
@@ -86,7 +90,7 @@ export function QuestionBank(props: {
       alive = false
       cancel?.()
     }
-  }, [index, paperIds])
+  }, [index, paperIds, attempt])
 
   useEffect(() => {
     let alive = true
@@ -97,7 +101,11 @@ export function QuestionBank(props: {
         if (!alive) return
         setExplanations(new Map(maps.flatMap((m) => [...m].map(([id, text]) => [id, searchable(text)] as const))))
       })
-      .catch(() => alive && setWithExplanations(false))
+      .catch(() => {
+        if (!alive) return
+        setWithExplanations(false)
+        void tell('詳解載入失敗', loadErrorReason())
+      })
     return () => {
       alive = false
     }
@@ -213,7 +221,7 @@ export function QuestionBank(props: {
 
       <div className="bank-meta">
         {error ? (
-          <span>題庫載入失敗，請重新整理</span>
+          <LoadError what="題庫" onRetry={retry} />
         ) : !questions || (withExplanations && !explanations) ? (
           <span>載入中…</span>
         ) : route.number !== null ? (

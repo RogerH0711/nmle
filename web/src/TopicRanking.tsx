@@ -1,6 +1,7 @@
-import { useEffect, useState } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 import type { Index } from './types'
 import { dataUrl } from './bank'
+import { LoadError } from './LoadError'
 import type { BankRoute } from './search'
 import { perExam, RECENT_YEARS, type TopicCount, type TopicsData } from './topics'
 
@@ -19,6 +20,8 @@ type Row = TopicCount & { key: string; name: string; tag: string | null; to: Par
 export function TopicRanking({ index, onPick }: { index: Index; onPick: (to: Partial<BankRoute>) => void }) {
   const [data, setData] = useState<TopicsData | null>(null)
   const [error, setError] = useState(false)
+  const [attempt, setAttempt] = useState(0)
+  const retry = useCallback(() => setAttempt((n) => n + 1), [])
   const [kind, setKind] = useState<'subtopics' | 'concepts'>('subtopics')
   const [subject, setSubject] = useState('all')
   const [byRecent, setByRecent] = useState(false)
@@ -26,15 +29,16 @@ export function TopicRanking({ index, onPick }: { index: Index; onPick: (to: Par
 
   useEffect(() => {
     let alive = true
+    setError(false)
     loadTopics()
       .then((d) => alive && setData(d))
       .catch(() => alive && setError(true))
     return () => {
       alive = false
     }
-  }, [])
+  }, [attempt])
 
-  if (error) return <p className="center-note">排行載入失敗，請重新整理</p>
+  if (error) return <LoadError what="排行" onRetry={retry} />
   if (!data) return <p className="center-note">載入中…</p>
 
   const list: Row[] =

@@ -32,7 +32,7 @@ ART = Path(__file__).resolve().parent
 sys.path.insert(0, str(ART))
 from voice_breeze2 import TAG_COUGH  # noqa: E402
 from voice_export import BREEZY, PICKS_FILE, chinese_numbers, syllables  # noqa: E402
-from voice_hush import hush  # noqa: E402
+from voice_hush import HOP, hush, levels, steady  # noqa: E402
 from voice_phone import CURL_BASE, HAN, Checker, curl_index, sibilant, split_syllable, units  # noqa: E402
 from voice_say import READ, read_aloud  # noqa: E402
 from voice_tw import CHAR, _t2s, accept, reading  # noqa: E402
@@ -428,6 +428,7 @@ def set_pauses(y, sr, gaps):
     out, last = [], 0
     n = int(0.01 * sr)
     talk = talking(y, sr)
+    hop, db = int(HOP * sr), levels(y, sr)
     for g in gaps:
         a, b = int(g['at'] * sr), min(int((g['at'] + g['secs']) * sr), len(y))
         quiet = rest(y, sr, g, talk)
@@ -442,8 +443,10 @@ def set_pauses(y, sr, gaps):
         if diff > 0:
             if low < QUIET:
                 continue
-            tile = np.concatenate([bed, bed[::-1]] * (diff // (2 * len(bed)) + 2))[:diff + n]
-            left, right = y[last:mid].copy(), y[mid:]
+            at, half = mid // hop, len(bed) // hop // 2
+            even = steady(db[max(at - half, 0):at + half])
+            tile = np.concatenate([bed, bed[::-1]] * (diff // (2 * len(bed)) + 2))[:diff + n] if even else np.zeros(diff + n, np.float32)
+            left = y[last:mid].copy()
             k = len(fade)
             tile[:k] = tile[:k] * fade + left[-k:] * (1 - fade)
             out += [left[:-k], tile[:diff + k]]

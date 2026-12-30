@@ -23,6 +23,7 @@ SPEECH = -12      # 比這大聲、又不是一瞬間的，一定要人工看過
 MID = -20         # 兩句之間的吸氣比這小聲；更大聲的是拉長的尾音（顏緋「欸～」）
 BLIP, TAIL = 0.08, 0.12  # 前後都安靜、又短到不可能是一個字的，有音高也清掉；句尾多出來的半個音放寬一點
 FADE = 0.005
+EVEN = 12         # 拿來填補的底噪，最大聲和最小聲差不到這麼多 dB
 
 
 def levels(y, sr):
@@ -115,6 +116,12 @@ def noises(y, sr, t):
     return whole, unsure
 
 
+def steady(db):
+    """這段底噪能不能重複接長：從頭到尾一樣安靜。忽大忽小的接起來是規律的噠噠聲（12/31 Roger 聽葉縈「夜燈的拿鐵」的雜音：
+    挑到的 40 毫秒一半全靜、一半是氣音，平均起來夠安靜，重複貼了 0.4 秒）"""
+    return len(db) > 0 and db.max() < DIP and db.max() - db.min() < EVEN
+
+
 def hush(y, sr, t):
     """把 noises() 找到的改成安靜。有底噪的聲音用旁邊最安靜的 40 毫秒接長填進去，不然會突然全靜"""
     clear, unsure = noises(y, sr, t)
@@ -124,8 +131,9 @@ def hush(y, sr, t):
     db = levels(y, sr)
     k = int(0.04 / HOP)
     calm = np.convolve(db, np.ones(k) / k, 'valid')
-    at = int(np.argmin(calm)) * int(HOP * sr)
-    bed = y[at:at + int(0.04 * sr)] if -75 < calm.min() < DIP else None
+    ok = [i for i in np.nonzero((-75 < calm) & (calm < DIP))[0] if steady(db[i:i + k])]
+    at = min(ok, key=lambda i: calm[i]) * int(HOP * sr) if ok and calm.min() > -75 else None  # 有全靜的地方就填全靜
+    bed = y[at:at + int(0.04 * sr)] if at is not None else None
     for a, b, _ in clear:
         i, j = max(int(a * sr) - n, 0), min(int(b * sr) + n, len(y))
         fill = np.zeros(j - i, np.float32)

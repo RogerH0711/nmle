@@ -436,6 +436,12 @@
    },
    "yiqing-story-3-06.m": {
     "take": 9
+   },
+   "yiqing-story-1-03": {
+    "take": 9
+   },
+   "yiqing-story-3-01": {
+    "take": 13
    }
   },
   "line-I_s9b-curl/1225": {
@@ -497,6 +503,16 @@
     "take": null,
     "note": "啊，傘放在社辦的啊唸起來太平淡了，沒有情緒"
    }
+  },
+  "line-I_s9b-curl/1231b": {
+   "yiqing-story-1-03": {
+    "take": null,
+    "note": "A還是太短了"
+   },
+   "yiqing-story-3-01": {
+    "take": null,
+    "note": "第一版的啊可以，但後面沒念好"
+   }
   }
  },
  "jingcheng": {
@@ -545,6 +561,17 @@
    "voice": {
     "take": "line-I_s16-fast",
     "note": "補「體」 C3b這個體唸錯了"
+   }
+  },
+  "line-I_s16-fast": {
+   "ying-gift-001.highlighter": {
+    "take": 7
+   }
+  },
+  "line-I_s16-fast/1231": {
+   "ying-gift-001.latte": {
+    "take": null,
+    "note": "有雜音要修"
    }
   }
  },

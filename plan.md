@@ -46,7 +46,7 @@
   | 葉縈 | `line-I_s16-fast` | `full-ying.html`（13 分鐘），最上面是後來補錄的吃醋台詞 |
   | 溫芷薰 | `line-A_s3` | `full-zhixun.html`（11 分鐘） |
 
-  - 收禮台詞在 `full-gift.html`：沈靜澄、葉縈、夏以晴 Roger 都說可以；溫芷薰的學弟版聽過，學妹版 15 句還沒播。
+  - 收禮台詞在 `full-gift.html`：四位 Roger 都說可以（12/31），只剩葉縈「夜燈的拿鐵」修好後在 `fix-ying.html` 等他確認。跟著那一位的其他台詞一起匯出。
   - 顏緋已經上線的有 4 句可能怪怪的（`fei-wrong-003` 學弟版、`fei-wrong-013`、`fei-story-1-05`、`fei-start-003`），重念後放在 `fei-fix.html` 新舊對照。
   - 定案後匯出：`.venv-tts/Scripts/python.exe -X utf8 art/voice_export.py <角色> <設定>`（先加 `--dry-run` 看會放哪些、缺哪些），再跑測試、commit `data/audio/`。
   - 試聽頁：家裡 Windows 開 `.venv/Scripts/python.exe -X utf8 art/voice_server.py`，再開 `http://localhost:8765/<頁面>`；手機用 Tailscale 的網址。

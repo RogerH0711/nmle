@@ -70,7 +70,7 @@ def main():
     picks = choose(cid, cfg, quiet=True)
     checks = json.loads((folder / 'check.json').read_text(encoding='utf-8'))
     lines = json.loads((DATA / f'{cid}.json').read_text(encoding='utf-8'))['lines'] + story_lines(cid)
-    items = [(k, t) for k, t in voice_items([l for l in lines if '{gift}' not in l['text']]) if k in picks]  # 要念禮物名稱的另外一頁（voice_gift_all.py）
+    items = [(k, t) for k, t in voice_items([l for l in lines if brief or '{gift}' not in l['text']]) if k in picks]  # 要念禮物名稱的另外一頁（voice_gift_all.py）
     situation = {l['id']: l['situation'] for l in lines}
     used, secs = set(), 0.0
 

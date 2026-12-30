@@ -42,7 +42,7 @@
 
   | 角色 | 設定 | Roger 要聽的頁面 |
   | --- | --- | --- |
-  | 沈靜澄 | `line-R_s1c` | `full-jingcheng.html`（9 分鐘） |
+  | 沈靜澄 | `line-R_s1c` | 聽完了，剩兩句在 `fix-jingcheng.html` 等他選；「照片」那句選定後要改 `data/stories/jingcheng.json` |
   | 葉縈 | `line-I_s16-fast` | `full-ying.html`（13 分鐘），最上面是後來補錄的吃醋台詞 |
   | 溫芷薰 | `line-A_s3` | `full-zhixun.html`（11 分鐘） |
 

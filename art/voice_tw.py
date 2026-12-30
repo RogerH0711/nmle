@@ -52,6 +52,8 @@ WORD = {
     '記住': 'ji4 zhu4', '知道': 'zhi1 dao4', '坐下': 'zuo4 xia4', '看不清': 'kan4 bu4 qing1', '一階': 'yi4 jie1', '姊姊': 'jie3 jie5', '學姊': 'xue2 jie3',
     '好好': 'hao3 hao3', '這種': 'zhe4 zhong3', '很長': 'hen3 chang2', '長距離': 'chang2 ju4 li2', '長裙': 'chang2 qun2', '最長': 'zui4 chang2', '記得': 'ji4 de2', '覺得': 'jue2 de2',
     '第一': 'di4 yi1', '唯一': 'wei2 yi1', '十一': 'shi2 yi1', '一百': 'yi4 bai3', '長大': 'zhang3 da4', '生長': 'sheng1 zhang3', '長出': 'zhang3 chu1',
+    '照片': 'zhao4 pian4',  # pypinyin 標一聲；12/31 沈靜澄那句就是因此挑到念一聲的
+    '切成': 'qie1 cheng2', '切開': 'qie1 kai1', '切片': 'qie1 pian4',  # 切東西的切念一聲（pypinyin 標四聲），親切、一切才是四聲
     '曲線': 'qu3 xian4',  # 字典是一聲，12/25 Roger：念三聲
     '橈神經': 'rao2 shen2 jing1', '乾咳': 'gan1 ke2', '乾酪': 'gan1 lao4', '乾淨': 'gan1 jing4',
     # 教人的教念一聲，助教、請教、指教的教念四聲（後面三個要放在「教的、教你」之後，「助教的」才不會被改掉）

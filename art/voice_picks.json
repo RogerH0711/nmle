@@ -532,12 +532,24 @@
   "cast": {
    "voice": {
     "take": "ok"
+   },
+   "full": {
+    "take": "ok"
    }
   },
   "cast3": {
    "voice": {
     "take": "R_s1c",
     "note": "A可以，但有一句拜「託」沒念好"
+   }
+  },
+  "line-R_s1c/1231": {
+   "jingcheng-story-2-08": {
+    "take": null
+   },
+   "jingcheng-story-4-02": {
+    "take": null,
+    "note": "可是謝謝，我只能對著照片說。這句話聽起來怪怪的，改一下吧"
    }
   }
  },
@@ -587,6 +599,11 @@
    },
    "line": {
     "take": "ok"
+   }
+  },
+  "line-A_s3": {
+   "zhixun-correct-004": {
+    "take": null
    }
   }
  }

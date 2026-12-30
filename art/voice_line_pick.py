@@ -32,7 +32,7 @@ ART = Path(__file__).resolve().parent
 sys.path.insert(0, str(ART))
 from voice_breeze2 import TAG_COUGH  # noqa: E402
 from voice_export import BREEZY, PICKS_FILE, chinese_numbers, syllables  # noqa: E402
-from voice_hush import HOP, hush, levels, steady  # noqa: E402
+from voice_hush import HOP, hush, levels, segments, steady  # noqa: E402
 from voice_phone import CURL_BASE, HAN, Checker, curl_index, sibilant, split_syllable, units  # noqa: E402
 from voice_say import READ, read_aloud  # noqa: E402
 from voice_tw import CHAR, _t2s, accept, reading  # noqa: E402
@@ -543,9 +543,24 @@ def foreign(b):
     return b[3] == '台' and not (b[1] == 3 and CHAR.get(b[0], '')[-1:] == '2')
 
 
+def stray(wav, t):
+    """念完、安靜了一陣子又冒出一聲：多念的半個音，和說話差不多大聲，hush() 會當成字留下來。
+    12/31 Roger 標了沈靜澄的「嗯。」：念完安靜 1 秒，1.3 秒處又有 0.3 秒的聲音"""
+    y, sr = sf.read(wav, dtype='float32')
+    if not t['gaps']:
+        return False
+    last = t['gaps'][-1]
+
+    def more(y):
+        parts = [(a * HOP, b * HOP) for a, b in segments(levels(y, sr) > -34, 12)]
+        return any(a >= last['at'] and a - q >= 0.25 and b - a >= 0.05 for (_, q), (a, b) in zip(parts, parts[1:]))
+
+    return more(y) and more(hush(y, sr, t)[0])  # 清得掉的不算；hush() 慢，有可疑的才跑
+
+
 def clean(t):
     """這次全對：字、台灣讀音都對，沒有念糊、沒有多停、開頭沒有被切掉"""
-    return not t['misread'] and not t['extra'] and not t.get('cut') and not any(map(foreign, t['bad'])) and not any(o[3] > BLUR for o in mumbled(t))
+    return not t['misread'] and not t['extra'] and not t.get('cut') and not t.get('stray') and not any(map(foreign, t['bad'])) and not any(o[3] > BLUR for o in mumbled(t))
 
 
 def explain(raw, t):
@@ -553,7 +568,7 @@ def explain(raw, t):
     out = [f'沒聽到「{a}」' if not b else f'多了「{b}」' if not a else f'「{a}」聽成「{b}」' for a, b in mistakes(raw, t)]
     tw = [b[0] for b in t['bad'] if foreign(b)]
     vague = [o[0] for o in mumbled(t) if o[3] > BLUR]
-    return out + ([f'「{"、".join(dict.fromkeys(tw))}」不像台灣讀音'] if tw else []) + ([f'「{"、".join(dict.fromkeys(vague))}」念糊了'] if vague else []) + ([f'開頭的「{t["cut"]}」被切掉了'] if t.get('cut') else []) + [f'「{e}」中間停了一下' for e in t['extra']]
+    return out + ([f'「{"、".join(dict.fromkeys(tw))}」不像台灣讀音'] if tw else []) + ([f'「{"、".join(dict.fromkeys(vague))}」念糊了'] if vague else []) + ([f'開頭的「{t["cut"]}」被切掉了'] if t.get('cut') else []) + (['念完又多一聲'] if t.get('stray') else []) + [f'「{e}」中間停了一下' for e in t['extra']]
 
 
 def render(cid, cfg, take, key):
@@ -581,6 +596,7 @@ def choose(cid, cfg, keys=(), quiet=False):
             raw = sent[k.rsplit('_t', 1)[0]]['raw']
             t['misread'] = round(wrong(raw, t['heard'], t), 3)
             t['cut'] = clipped(folder / f'{k}.wav', raw)  # 只看波形，很快，不存進 check.json
+            t['stray'] = stray(folder / f'{k}.wav', t)
     light = brightness(folder, [k for k, t in old.items() if 'cut' in t])
     usual = float(np.median(list(light.values()))) if light else 0.0
     for k, t in old.items():

@@ -3,7 +3,7 @@
 #   .venv-tts/Scripts/python.exe -X utf8 art/voice_full.py zhixun line-A_s3    # 寫 breezy/full-zhixun.html，用 voice_server.py 開
 #   加 --last breezy/full-zhixun-last.json（{語音 key: 上次頁面用第幾次}）：和上次不同的句子集中放在最上面，只要聽那幾句
 #   加 --new jealous：這次才補錄的情境自己一區，放最上面
-#   <設定>/ask.json（{語音 key: {"title": "曲線", "note": …, "takes": [9, 12, 3], "clip": {"9": [開始, 結束]}}}）：請他從幾次裡選一個，放最上面；clip 是只聽有問題的那一小段（秒）
+#   <設定>/ask.json（{語音 key: {"title": "曲線", "note": …, "takes": [9, 12, 3], "clip": {"9": [開始, 結束]}, "say": {"12": "另一種說法"}}}）：請他從幾次裡選一個，放最上面；clip 是只聽有問題的那一小段（秒），say 是台詞改寫、那一次說的不一樣
 # 沒有一次全對的排在最上面，列 2–3 次給他選；其他每句放最好的那次，照情境分區，劇情附上旁白和主角的話（11/14：沒有上下文判斷不了情緒）。
 # 存在 voice_picks.json：每句 {角色: {設定: {語音 key: {'take': 第幾次，null 是要改}}}}，voice_export.py 直接讀；整體 {角色: {'cast': {'full': …}}}
 import json
@@ -102,8 +102,8 @@ def main():
     fresh = [k for k, _ in items if k not in doubt and k not in ask and k not in again and last.get(k) != picks[k]['take'] and situation[k.split('.')[0]] != new] if last else []
     version = {'m': '學弟', 'f': '學妹', **rival_names(cid)}
 
-    def heard(key, take, n=''):
-        what = explain(picks[key]['raw'], checks[f'{key}_t{take}'])
+    def heard(key, take, n='', raw=None):
+        what = explain(raw or picks[key]['raw'], checks[f'{key}_t{take}'])
         return f'{n} {"；".join(what)}'.strip() if what else ''
 
     def row(base, keys, top=False):
@@ -126,14 +126,16 @@ def main():
     def head(title, note='', at=''):
         return f'<section{at and f" id={at}"}><h2>{title}<span class="status"></span></h2>{note}<div class="grid head" style="grid-template-columns:1fr"><button class="all" data-col="1">▶ 播這一區</button></div>'
 
-    def box(key, takes, clip={}):
+    def box(key, takes, clip={}, say={}):
         """同一句的幾次放在一起，選一個或都不行。clip 有的話多一排按鈕，只播那一小段"""
         who = version.get(key.rsplit('.', 1)[-1], '')
-        cells = [button(mp3(key, k), '1' if n == 1 else str(n), f'{NAMES[cid]}・{picks[key]["raw"]}', f'{n}（整句）' if clip else str(n)) for n, k in enumerate(takes, 1)]
+        said = {k: say.get(str(k), picks[key]['raw']) for k in takes}
+        cells = [button(mp3(key, k), '1' if n == 1 else str(n), f'{NAMES[cid]}・{said[k]}', f'{n}（整句）' if clip else str(n)) for n, k in enumerate(takes, 1)]
         parts = [button(mp3(key, k, clip[str(k)]), 'c', f'{NAMES[cid]}・只聽這一段（{n}）', f'{n}（只聽這段）') for n, k in enumerate(takes, 1) if str(k) in clip]
-        notes = [x for x in (heard(key, k, str(n)) for n, k in enumerate(takes, 1)) if x]
+        notes = [x for x in (heard(key, k, str(n), said[k]) for n, k in enumerate(takes, 1)) if x]
+        text = '<br>'.join(f'{n}：{esc(said[k])}' for n, k in enumerate(takes, 1)) if say else esc(picks[key]['raw'])
         grid = f'<div class="grid" style="grid-template-columns:repeat({len(takes)},1fr);margin-bottom:4px">'
-        return (f'<div class="doubt" data-key="{esc(key)}"><div>{esc(picks[key]["raw"])}{f"（{who}版）" if who else ""}</div>'
+        return (f'<div class="doubt" data-key="{esc(key)}"><div>{text}{f"（{who}版）" if who else ""}</div>'
                 + (f'{grid}{"".join(parts)}</div>' if parts else '') + f'{grid}{"".join(cells)}</div><div class="dim">{"<br>".join(map(esc, notes))}</div>'
                 + ''.join(f'<label><input type="radio" name="{esc(key)}" value="{k}"> 用 {n}</label>' for n, k in enumerate(takes, 1))
                 + f'<label><input type="radio" name="{esc(key)}" value="none"> 都不行</label></div>')
@@ -143,7 +145,7 @@ def main():
         group.setdefault(key.split('.')[0], []).append(key)
     body = []
     for key, a in ask.items():
-        body.append(f'<section><h2>{esc(a["title"])}（請選一個）<span class="status"></span></h2><p>{esc(a.get("note", ""))}</p>{box(key, a["takes"], a.get("clip", {}))}</section>')
+        body.append(f'<section><h2>{esc(a["title"])}（請選一個）<span class="status"></span></h2><p>{esc(a.get("note", ""))}</p>{box(key, a["takes"], a.get("clip", {}), a.get("say", {}))}</section>')
     if again:
         body += [head(f'你標的另外 {len(again)} 句，改好了' if ask else f'你標的 {len(again)} 句，改好了', '<p>還是不對就再勾一次「要改」。</p>'), *(row(k.split('.')[0], [k], True) for k in again), '</section>']
     if new:

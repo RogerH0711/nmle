@@ -290,6 +290,18 @@
    "fei-gift-004": {
     "take": "ok",
     "note": "便利貼跟草莓蛋糕用上次的，現在禮物跟下一句話之間偶爾會出現雜音，尤其是熟悉之後有幾句很明顯，比如說蒸汽眼罩的2"
+   },
+   "fei-wrong-003.m": {
+    "take": "line-B_s1-fix:1"
+   },
+   "fei-wrong-013": {
+    "take": "line-B_s1-fix:5"
+   },
+   "fei-story-1-05": {
+    "take": "line-B_s1-fix:4"
+   },
+   "fei-start-003": {
+    "take": "line-B_s1-fix:2"
    }
   },
   "line-B_s1": {
@@ -387,6 +399,20 @@
   "final": {
    "gift": {
     "take": "ok"
+   }
+  },
+  "line-B_s1-fix": {
+   "fei-wrong-003.m": {
+    "take": 1
+   },
+   "fei-wrong-013": {
+    "take": 5
+   },
+   "fei-story-1-05": {
+    "take": 4
+   },
+   "fei-start-003": {
+    "take": 2
    }
   }
  },
@@ -622,6 +648,12 @@
   "line-A_s3": {
    "zhixun-streak-005": {
     "take": 27
+   },
+   "zhixun-correct-004": {
+    "take": 13
+   },
+   "zhixun-correct-014": {
+    "take": 9
    }
   },
   "line-A_s3/1231b": {

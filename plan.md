@@ -24,7 +24,7 @@
 已經 commit、還沒上線（在家裡 Windows，等 Roger `git push`）：
 
 - **試衣間**（12/25 Roger：造型當賣點）：全身試穿、沒解鎖的也能穿、穿搭圖，入口在校園地圖、商店和回合結束。README、邀請文、連結預覽的文字都提到，`docs/screenshots/outfits.webp` 是 17 套造型的一覽圖（「獎勵與商店」）。
-- 顏緋的收禮台詞（12/25 定案）、夏以晴的全部配音（12/31 定案）。
+- **五位的配音全部完成**（12/31 定案），671 段，反應、劇情、收禮都有；顏緋已上線的 4 句換成重念的版本（「美術與內容」的「聲音」）。
 - 「怎麼玩」改成學姊們的漫畫，第一次打開網站才會自動出現；封面維持只有「開始」（「漫畫版說明」）。
 - 網站改善（返回鍵、題庫搜尋加速、無障礙）、登入套件用到才下載、模擬考記每題花的時間。
 - 題庫：52 處黏在一起的英文、3 題上下標、6 篇混進英文思考過程的詳解。pipeline 加了自動測試和原始 PDF 的雜湊。
@@ -35,30 +35,23 @@
 - 題庫搜尋：異名、縮寫、學名和不同寫法互通，短的字不再中一堆不相干的；題目和詳解的上下標照原卷顯示；慢手機打開題庫變快。
 - 配音上線前的準備：語音的版本號用到才載入，離線快取和圖片分開（「技術架構」的「資料檔版本」）。README 換上新截圖，之後用 `npm run screenshots --prefix web` 重拍。
 
-## 做到一半（12/25）
+## 配音的檔案在哪裡
 
-- **配音**：四位改成整句一次念完、重挑了聲音（捲舌輕但要有）。全部錄完、檢查完了，等 Roger 聽過說可以，可以的那位先放上網站。選擇存在 `art/voice_picks.json`。
-  **夏以晴 12/31 定案，137 段都放進 `data/` 了**（反應、劇情、收禮），**沈靜澄（129 段）、葉縈（132 段）同一天定案，也放進去了**。同一天 Roger 聽完收禮台詞，只有葉縈「夜燈的拿鐵」有雜音：補停頓的程式把一小段氣音重複貼上，五位共 15 句中招，都修好了。
+五位都做完了，沒有做到一半的工作。之後要改某一句：
 
-  | 角色 | 設定 | Roger 要聽的頁面 |
-  | --- | --- | --- |
-  | 溫芷薰 | `line-A_s3` | 聽完了，剩「跟其他學姊炫耀」的「姊」選好了；「誘導劑」那句還要重錄（導、酵素、代謝三處），`zhixun-correct-014` 的「代謝」一起修，在 `fix-zhixun.html` 確認 |
-
-  - 收禮台詞在 `full-gift.html`：四位 Roger 都說可以（12/31），葉縈「夜燈的拿鐵」修好後他也說沒問題。跟著那一位的其他台詞一起匯出。
-  - 顏緋已經上線的有 4 句可能怪怪的（`fei-wrong-003` 學弟版、`fei-wrong-013`、`fei-story-1-05`、`fei-start-003`），重念後放在 `fei-fix.html` 新舊對照。
-  - 定案後匯出：`.venv-tts/Scripts/python.exe -X utf8 art/voice_export.py <角色> <設定>`（先加 `--dry-run` 看會放哪些、缺哪些），再跑測試、commit `data/audio/`。
-  - 試聽頁：家裡 Windows 開 `.venv/Scripts/python.exe -X utf8 art/voice_server.py`，再開 `http://localhost:8765/<頁面>`；手機用 Tailscale 的網址。
-- 暫存腳本和封面對照圖備份在 `art/bakeoff/scratch-1224/`（只有家裡 Windows 有）。
+- 選擇存在 `art/voice_picks.json`，錄音在 `art/bakeoff/voice/`（不進 repo，只有家裡 Windows 有）。設定名稱：沈靜澄 `line-R_s1c`、夏以晴 `line-I_s9b-curl`、葉縈 `line-I_s16-fast`、溫芷薰 `line-A_s3`、顏緋收禮 `line-B_s1`。
+- 試聽頁：`.venv/Scripts/python.exe -X utf8 art/voice_server.py`，再開 `http://localhost:8765/<頁面>`；手機用 Tailscale 的網址。重開機後要再開一次。
+- 匯出：`.venv-tts/Scripts/python.exe -X utf8 art/voice_export.py <角色> <設定>`（先加 `--dry-run`），再跑測試、commit `data/audio/`。
+- 暫存腳本和封面對照圖備份在 `art/bakeoff/scratch-1224/`。
 
 ## 待辦
 
 **Claude**
 
-1. **配音**：狀態見上面「做到一半」。工具和做法已經寫進 `art/README.md`、`docs/design.md`。
-2. **台詞與劇情**：11/06 五位都照「台詞寫法」改寫完，等 Roger 和同學看過再決定要不要調整。
-3. **全面檢查剩下的項目**（`reports/improvement-review.md`，狀態在開頭的表）：
+1. **台詞與劇情**：11/06 五位都照「台詞寫法」改寫完，等 Roger 和同學看過再決定要不要調整。
+2. **全面檢查剩下的項目**（`reports/improvement-review.md`，狀態在開頭的表）：
    - 先問 Roger 要不要：一般模式的能力值（32）、匿名計數（36）。
-4. **之後再說**：好感度門檻與書籤賺法（等實際升階速度的資料）、劇情 CG（要先訓練 LoRA）。
+3. **之後再說**：好感度門檻與書籤賺法（等實際升階速度的資料）、劇情 CG（要先訓練 LoRA）。
 
 **Roger**
 
@@ -66,10 +59,9 @@
 - **看線上錯誤**：每次部署隔天、還有每週備份時，照 `supabase/README.md`「查線上錯誤」查一次。
 - 部署 Supabase 延後載入那版之後，在電腦和 iPhone 各登入、登出一次（真的 Google 和 Turnstile 沒辦法自動測）。
 - 公開前的步驟照 `docs/launch.md`，Google 登入的「發布應用程式」現在就能做。
-- 配音：聽上面「做到一半」那幾頁，哪一位可以就先放哪一位，要改的勾起來。
 - 登出要不要改成只登出這台裝置：現在會連其他裝置一起登出（supabase-js 的預設值）。
 - 清掉測試送進線上的假統計（`dev`，查詢本來就排除，不急）：Supabase 的 SQL Editor 執行 `delete from public.usage_daily where build = 'dev';`。
-- 配音放上網站後發一次通知給朋友（10/25 發過一次）：草稿在 `docs/invite.md` 最後面。
+- 配音部署上線後發一次通知給朋友（10/25 發過一次）：草稿在 `docs/invite.md` 最後面。
 - 看五位學姊的劇本、調整語氣（10/25：之後再說）。
 
 **等 Roger 決定**

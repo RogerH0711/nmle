@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
 import type { User } from '@supabase/supabase-js'
 import type { Index, Letter, Question } from './types'
 import { dataUrl, loadIndex, loadPaper, loadQuestions, paperLabel, paperOf, questionMap } from './bank'
@@ -32,7 +32,7 @@ import { preloadComic } from './GuideComic'
 import { TitleScreen, titleSeen } from './TitleScreen'
 import { DEFAULT_PLAYER, loadPlayer, savePlayer, type PlayerTitle } from './player'
 import { PlayerChoice } from './PlayerChoice'
-import { fillVars, loadMessages, MESSAGE_SITUATION, messageEvents, saveMessages, type Message } from './messages'
+import { useMessages } from './useMessages'
 import { MessageCenter, MessageToast } from './MessageCenter'
 import { reportUsage } from './usage'
 import { balance as balanceOf, earnings as earningsOf, giftPoints, isLiked, pickGiftLine, type Gift, type GiftCatalog } from './shop'
@@ -56,7 +56,8 @@ import { dialogOpen } from './dialog'
 import { switchMarksUser, updateMark, useMarks } from './marksStore'
 import { listOf } from './marks'
 import { Library, LIST_LABEL, type ListKind } from './Library'
-import { isCorrect, loadRun, pickRound, runStats, saveRun, shuffle, subjectQuestionIds, withOrders, wrongIds, type Order, type Run } from './run'
+import { answerRun, isCorrect, loadRun, moveRun, nextStreak, pickRound, runStats, saveRun, shuffle, subjectQuestionIds, withOrders, wrongIds, type Order, type Run } from './run'
+import { useRunScroll } from './useRunScroll'
 import { paperRun, prepareRun, type ReadyRun } from './runLoader'
 import { Account } from './AccountMenu'
 import { Disclaimer } from './Disclaimer'
@@ -152,9 +153,7 @@ export default function App() {
     setGuideOpen(false)
     setOnMap(false)
   }
-  const [messages, setMessages] = useState<Message[]>(() => loadMessages()) // 學姊傳的訊息（存在這台裝置）
   const [messagesOpen, setMessagesOpen] = useState<string | null | false>(false) // false：關著；null：訊息列表；字串：那位學姊的對話
-  const [toast, setToast] = useState<Message | null>(null) // 剛收到的訊息，在畫面下方通知
   const gifts = useGifts() // 送給學姊的禮物（giftStore.ts）
   const [catalog, setCatalog] = useState<GiftCatalog | null>(null) // 禮物清單（data/gifts.json）
   const [freeShop, setFreeShop] = useState(false) // 開發者面板的免費商店（只在 npm run dev）
@@ -382,45 +381,9 @@ export default function App() {
     reportUsage({ characterMode, signedIn: !!user })
   }, [characterMode, user])
 
-  // ---------- 學姊傳訊息 ----------
-  // 依作答紀錄判斷該不該傳（messages.ts），同一件事只傳一次。只在角色模式傳
-  useEffect(() => {
-    if (!characterMode || !characters.length || !subjects || !Object.keys(lines).length || !Object.keys(stories).length) return
-    if (answers.status === 'syncing') return // 登入時等雲端的紀錄同步完，不然會誤判「久沒上線」
-    const events = messageEvents({
-      characters,
-      records: answers.records,
-      dueIds: review.due,
-      subjects,
-      newScenes: characters.flatMap((c) => {
-        const scene = newScene(c)
-        return scene ? [{ character: c.id, stage: scene.stage }] : []
-      }),
-      comebackDays: COMEBACK_DAYS,
-    })
-    const known = new Set(messages.map((m) => m.key))
-    const fresh = events.flatMap((e): Message[] => {
-      const c = characters.find((x) => x.id === e.character)
-      const line = c && !known.has(e.key) ? pickCharacterLine(lines[c.id] ?? [], MESSAGE_SITUATION[e.kind], stageOf(c)) : null
-      if (!c || !line) return []
-      const text = fillVars(fillPlayer(line.text, PLAYER), e.vars)
-      return [{ key: e.key, kind: e.kind, character: c.id, text, expression: line.expression, at: new Date().toISOString(), read: false }]
-    })
-    if (!fresh.length) return
-    const next = [...messages, ...fresh]
-    setMessages(next)
-    saveMessages(next)
-    setToast(fresh[fresh.length - 1])
-    sfx('message')
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [characterMode, characters, subjects, lines, stories, answers.status, answers.records, review.due, seen, affections, messages])
-
-  const readThread = (characterId: string) => {
-    if (!messages.some((m) => m.character === characterId && !m.read)) return
-    const next = messages.map((m) => (m.character === characterId ? { ...m, read: true } : m))
-    setMessages(next)
-    saveMessages(next)
-  }
+  const { messages, toast, dismissToast, readThread } = useMessages({
+    characterMode, characters, lines, stories, seen, affections, subjects, answers, dueIds: review.due, player: PLAYER,
+  })
   const done = run ? run.pos >= run.queue.length : false
   const current = run && !done ? questions.get(run.queue[run.pos]) : undefined
   const picked = current && run ? run.picks[current.id] : undefined
@@ -446,35 +409,7 @@ export default function App() {
       ? characters.find((c) => c.id === run.subject)
       : characterForSubject(characters, current?.subject ?? null)
 
-  // ---------- 手機版捲動 ----------
-  // 手機畫面短，題目上方又有標題、錯題複習、角色卡，作答後的回饋和「下一題」常常在畫面外。
-  // 作答後把它們捲進畫面；換題時捲回題目開頭；開始新的一回合時捲到題目。
-  const playRef = useRef<HTMLDivElement>(null)
-  const navRef = useRef<HTMLElement>(null)
-  const revealRef = useRef(false) // 剛作答，等回饋畫出來再捲動
-  const runQueue = run?.queue
-  const runPos = run?.pos
-  const seenQueue = useRef<string[] | undefined>(undefined)
-
-  useEffect(() => {
-    if (!revealRef.current) return
-    revealRef.current = false
-    navRef.current?.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
-  })
-
-  useEffect(() => {
-    const el = playRef.current
-    if (!el || !runQueue) return
-    const first = seenQueue.current === undefined // 剛打開網頁、恢復上次的回合：不要自己捲動
-    const fresh = seenQueue.current !== runQueue // 開始了新的一回合
-    seenQueue.current = runQueue
-    if (first) return
-    const top = el.getBoundingClientRect().top
-    // 換題時題目開頭在畫面上方看不到，或新回合的題目在畫面下半部，才捲動
-    if (top < 0 || (fresh && top > window.innerHeight * 0.4)) {
-      window.scrollTo({ top: window.scrollY + top - 8 })
-    }
-  }, [runQueue, runPos])
+  const { playRef, navRef, revealNext } = useRunScroll(run)
 
   // shown：畫面上按的字母（鍵盤 1–4、A–D 也是），換回原本的字母再記錄
   const pick = useCallback(
@@ -482,14 +417,13 @@ export default function App() {
       if (!run || !current || picked) return
       const letter = toOriginal(optionOrder, shown)
       const ok = isCorrect(current, letter)
-      setRun({ ...run, picks: { ...run.picks, [current.id]: letter } })
+      setRun(answerRun(run, current.id, letter))
       recordAnswer(current.id, letter, ok)
       // 不確定清單的題目再答一次就移出：答錯會進錯題複習，答對但還是沒把握就再按一次「加入不確定清單」
       if (marks[current.id]?.unsure) updateMark(current.id, { unsure: false })
-      revealRef.current = true
-      const nextStreak = ok ? streak + 1 : 0
-      setStreak(nextStreak)
-      const situation = !ok ? 'wrong' : nextStreak % STREAK_EVERY === 0 ? 'streak' : 'correct'
+      revealNext()
+      const { streak: now, situation } = nextStreak(streak, ok, STREAK_EVERY)
+      setStreak(now)
       sfx(situation)
       if (stageCharacter) {
         setReaction(react(stageCharacter, situation, current.id, { question: [current.stem, ...current.options].join('\n') }))
@@ -502,9 +436,9 @@ export default function App() {
   const go = useCallback(
     (delta: number) => {
       if (!run) return
-      const pos = Math.max(0, Math.min(run.queue.length, run.pos + delta))
-      setRun({ ...run, pos })
-      if (pos === run.queue.length && pos !== run.pos && stageCharacter && run.kind === 'character') {
+      const next = moveRun(run, delta)
+      setRun(next)
+      if (next.pos === run.queue.length && next.pos !== run.pos && stageCharacter && run.kind === 'character') {
         setReaction(react(stageCharacter, 'finish', 'finish'))
       }
     },
@@ -1286,10 +1220,10 @@ export default function App() {
             message={toast}
             character={c}
             onOpen={() => {
-              setToast(null)
+              dismissToast()
               setMessagesOpen(c.id)
             }}
-            onDismiss={() => setToast(null)}
+            onDismiss={() => dismissToast()}
           />
         ) : null
       })()}

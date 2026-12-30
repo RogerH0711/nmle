@@ -68,6 +68,23 @@ export function paperQueue(questions: Question[], subject: string, order: Order)
   return order === 'random' ? shuffle(ids) : ids
 }
 
+/** 記下這題的答案；已經答過就不變（回傳同一個 run） */
+export function answerRun(run: Run, questionId: string, letter: Letter): Run {
+  return run.picks[questionId] ? run : { ...run, picks: { ...run.picks, [questionId]: letter } }
+}
+
+/** 上一題、下一題。pos 等於 queue.length 時是回合結束的畫面 */
+export function moveRun(run: Run, delta: number): Run {
+  return { ...run, pos: Math.max(0, Math.min(run.queue.length, run.pos + delta)) }
+}
+
+/** 連對幾題，以及這次作答該有的反應：答錯、每連對幾題、一般答對 */
+export function nextStreak(streak: number, correct: boolean, every: number): { streak: number; situation: 'wrong' | 'streak' | 'correct' } {
+  if (!correct) return { streak: 0, situation: 'wrong' }
+  const next = streak + 1
+  return { streak: next, situation: next % every === 0 ? 'streak' : 'correct' }
+}
+
 /** 這回合已作答幾題、答對幾題 */
 export function runStats(run: Run | null, questions: Map<string, Question>) {
   let answered = 0

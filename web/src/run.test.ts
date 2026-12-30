@@ -1,7 +1,7 @@
 // 一回合的純函式（run.ts）。執行：npm test
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { isCorrect, paperQueue, pickRound, runStats, subjectQuestionIds, withOrders, wrongIds, type Run } from './run.ts'
+import { answerRun, isCorrect, moveRun, nextStreak, paperQueue, pickRound, runStats, subjectQuestionIds, withOrders, wrongIds, type Run } from './run.ts'
 import type { Question } from './types'
 
 const q = (n: number, patch: Partial<Question> = {}): Question => ({
@@ -54,4 +54,27 @@ test('和學姊讀書：題號由學科區段算出來，沒寫過的排前面',
   const round = pickRound(ids, new Set(['115090_1_003', '105020_2_001']), 3)
   assert.equal(round.length, 3)
   assert.deepEqual(round.slice(0, 2).sort(), ['105020_2_002', '115090_1_004'])
+})
+
+test('作答：記下第一次選的，再按別的選項不會改，也不動到原本的回合', () => {
+  const r = run({ queue: ['x', 'y'] })
+  const once = answerRun(r, 'x', 'B')
+  assert.deepEqual(once.picks, { x: 'B' })
+  assert.deepEqual(r.picks, {})
+  assert.equal(answerRun(once, 'x', 'A'), once)
+})
+
+test('換題：第一題不能再往前，最後一題的下一步是回合結束，結束後停在那裡', () => {
+  const r = run({ queue: ['x', 'y'] })
+  assert.equal(moveRun(r, -1).pos, 0)
+  assert.equal(moveRun(r, 1).pos, 1)
+  assert.equal(moveRun({ ...r, pos: 1 }, 1).pos, 2)
+  assert.equal(moveRun({ ...r, pos: 2 }, 1).pos, 2)
+})
+
+test('連對：每連對指定題數才有連對的反應，答錯歸零', () => {
+  assert.deepEqual(nextStreak(3, true, 5), { streak: 4, situation: 'correct' })
+  assert.deepEqual(nextStreak(4, true, 5), { streak: 5, situation: 'streak' })
+  assert.deepEqual(nextStreak(9, true, 5), { streak: 10, situation: 'streak' })
+  assert.deepEqual(nextStreak(9, false, 5), { streak: 0, situation: 'wrong' })
 })

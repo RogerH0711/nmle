@@ -83,7 +83,7 @@
 
 ### 9. `App.tsx` 太大
 
-**狀態**：第一步已做（11/16）：`AccountMenu.tsx`、`QuestionCard.tsx`、`Summary.tsx`、`Disclaimer.tsx` 搬出去，回合的純函式搬到 `run.ts` 並補測試（`run.test.ts`），App 從 1,459 行降到 1,052 行。還沒做：`useRun`／`useMockSession`／`useMessages` 這些 hook（`pick`、`go` 仍在 App 裡）。
+**狀態**：第一步已做（11/16）：`AccountMenu.tsx`、`QuestionCard.tsx`、`Summary.tsx`、`Disclaimer.tsx` 搬出去，回合的純函式搬到 `run.ts` 並補測試（`run.test.ts`），App 從 1,459 行降到 1,052 行。第二步（12/31）：學姊傳訊息搬到 `useMessages.ts`、作答後的捲動搬到 `useRunScroll.ts`，作答、換題、連對的計算搬進 `run.ts` 並補測試，App 從 1,309 行降到 1,243 行。模擬考（`useMockSession`）沒有拆：它和回合、角色反應、題目快取互相用到，拆出去要傳十幾個參數，流程已經有 e2e 測。
 
 1,459 行、約 35 個 `useState`，回合、模擬考、訊息、商店、聲音、路由全在一個元件，`pick`／`go`／`startRun` 這些核心流程因此沒有測試。建議抽成 `useRun`（或 reducer）、`useMockSession`、`useMessages`，再把 `QuestionCard`、`Summary`、`Account` 搬出去。
 

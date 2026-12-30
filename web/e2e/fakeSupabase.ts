@@ -34,6 +34,7 @@ export class FakeSupabase {
   users: User[] = []
   offline = false // 斷線：Playwright 攔下的請求在離線模式也會被回應，要自己拒絕
   private tokens = new Map<string, string>() // 登入權杖和更新權杖 → user id
+  private pairs = new Map<string, string>() // 登入權杖 → 同一次登入的更新權杖
   private codes = new Map<string, { userId: string; challenge: string }>() // Google 登入回來的一次性 code
 
   addUser(email: string, password: string | null, displayName = '同學test'): User {
@@ -60,7 +61,7 @@ export class FakeSupabase {
     return this.calls.filter((c) => c.path === path && (!method || c.method === method))
   }
 
-  /** 讓所有權杖失效：在別的裝置登出（預設會登出所有裝置） */
+  /** 讓所有權杖失效：登入被撤銷 */
   revokeAll() {
     this.tokens.clear()
   }
@@ -73,6 +74,7 @@ export class FakeSupabase {
     const refresh_token = randomUUID()
     this.tokens.set(access_token, user.id)
     this.tokens.set(refresh_token, user.id)
+    this.pairs.set(access_token, refresh_token)
     return {
       access_token,
       token_type: 'bearer',
@@ -102,7 +104,7 @@ export class FakeSupabase {
     return route.fulfill({ status, headers: CORS, ...(body === undefined ? {} : { json: body }) })
   }
 
-  private respond({ method, path, query, body, userId }: Call): [status: number, body?: unknown] {
+  private respond({ method, path, query, body, userId, headers }: Call): [status: number, body?: unknown] {
     const [, area, , name, fn] = path.split('/') // /auth/v1/token、/rest/v1/answers、/rest/v1/rpc/ping_usage
     const b = (body ?? {}) as Row
 
@@ -121,7 +123,9 @@ export class FakeSupabase {
         return typeof user === 'string' ? [400, { code: 400, error_code: user, msg: user }] : [200, this.session(user)]
       }
       if (name === 'logout') {
-        for (const [token, id] of this.tokens) if (id === userId) this.tokens.delete(token)
+        const token = (headers.authorization ?? '').replace('Bearer ', '')
+        const mine = [token, this.pairs.get(token)] // scope=local 只撤銷這次登入，不然這個帳號全部撤銷
+        for (const [t, id] of this.tokens) if (query.scope === 'local' ? mine.includes(t) : id === userId) this.tokens.delete(t)
         return [204]
       }
     }

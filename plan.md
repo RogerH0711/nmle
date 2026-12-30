@@ -59,7 +59,6 @@
 - **看線上錯誤**：每次部署隔天、還有每週備份時，照 `supabase/README.md`「查線上錯誤」查一次。
 - 部署 Supabase 延後載入那版之後，在電腦和 iPhone 各登入、登出一次（真的 Google 和 Turnstile 沒辦法自動測）。
 - 公開前的步驟照 `docs/launch.md`，Google 登入的「發布應用程式」現在就能做。
-- 登出要不要改成只登出這台裝置：現在會連其他裝置一起登出（supabase-js 的預設值）。
 - 清掉測試送進線上的假統計（`dev`，查詢本來就排除，不急）：Supabase 的 SQL Editor 執行 `delete from public.usage_daily where build = 'dev';`。
 - 配音部署上線後發一次通知給朋友（10/25 發過一次）：草稿在 `docs/invite.md` 最後面。
 - 看五位學姊的劇本、調整語氣（10/25：之後再說）。

@@ -468,7 +468,7 @@ test('離線又權杖過期時登出：這台裝置馬上登出，別的分頁�
   await ctx.close()
 })
 
-test('登入權杖過期：打開網站時自動更新；在別的裝置登出過就變回沒登入', async () => {
+test('登入權杖過期：打開網站時自動更新；登入被撤銷就變回沒登入', async () => {
   const { ctx, db } = await signedIn({}, -60)
   const page = await open(ctx)
   await nameButton(page, '小明').waitFor()
@@ -482,6 +482,36 @@ test('登入權杖過期：打開網站時自動更新；在別的裝置登出�
   await page2.waitForFunction((k) => localStorage.getItem(k) === null, SESSION_KEY)
   await loginButton(page2).waitFor()
   await other.ctx.close()
+})
+
+test('兩台裝置登入同一個帳號：一台登出，另一台還是登入的', async () => {
+  const { ctx, db, user } = await signedIn()
+  const other = await newContext({ serviceWorkers: !WEBKIT })
+  await db.install(other)
+  await other.addInitScript(
+    ([key, session]) => {
+      if (location.protocol === 'about:' || sessionStorage.getItem('e2e.seeded')) return
+      sessionStorage.setItem('e2e.seeded', '1')
+      localStorage.setItem(key, session)
+    },
+    [SESSION_KEY, JSON.stringify(db.session(user, -60))] as const, // 權杖過期：打開時要向伺服器換新的，被登出就換不到
+  )
+  const a = await open(ctx)
+  await status(a, '已同步').waitFor()
+  await account(a).getByRole('button', { name: '登出' }).click()
+  await loginButton(a).waitFor()
+  assert.deepEqual(db.to('/auth/v1/logout').map((c) => c.query.scope), ['local'])
+  await a.reload()
+  await loginButton(a).waitFor() // 這台真的登出了
+
+  const b = await open(other)
+  await nameButton(b, '小明').waitFor()
+  await status(b, '已同步').waitFor()
+  assert.deepEqual(db.to('/auth/v1/token').map((c) => c.query.grant_type), ['refresh_token'])
+  await answerOne(b)
+  await until(() => db.tables.answers.length === 1) // 還能用這個帳號上傳
+  await ctx.close()
+  await other.close()
 })
 
 test('開著兩個分頁：一個登入或登出，另一個跟著變', async () => {

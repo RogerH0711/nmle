@@ -46,7 +46,7 @@ export const hasSession = () => storedSession() !== null
 
 /**
  * 這個瀏覽器登入的是誰。登入權杖一小時就過期，離線時換不到新的，但紀錄還是這個人的，所以過期也算。
- * 真的失效（在別的裝置登出、帳號刪了）時，supabase-js 連上線會把登入紀錄刪掉
+ * 真的失效（登入被撤銷、帳號刪了）時，supabase-js 連上線會把登入紀錄刪掉
  */
 export const storedUser = () => userOf(storedSession())
 

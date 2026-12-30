@@ -21,12 +21,12 @@ function switchToAnon() {
 const SIGN_OUT_WAIT_MS = 5000 // 訊號差時 supabase-js 會一直重試，不要讓人等
 
 /**
- * 登出：這個帳號在這台裝置上只留還沒同步的紀錄（共用電腦的下一個人看不到），下次登入再從雲端拉下來。
+ * 登出：只登出這台裝置，其他裝置還是登入的（supabase-js 的預設值會全部登出）。這個帳號在這台裝置上只留還沒同步的紀錄（共用電腦的下一個人看不到），下次登入再從雲端拉下來。
  * 離線或連不上伺服器時沒辦法通知伺服器，但這台裝置一定會登出。
  */
 export async function signOut(userId: string) {
   if (navigator.onLine) {
-    const server = loadSupabase().then((supabase) => supabase.auth.signOut()).catch(() => {})
+    const server = loadSupabase().then((supabase) => supabase.auth.signOut({ scope: 'local' })).catch(() => {})
     await Promise.race([server, new Promise((resolve) => setTimeout(resolve, SIGN_OUT_WAIT_MS))])
   }
   forgetSession()

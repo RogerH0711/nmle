@@ -36,7 +36,9 @@ npx supabase migration repair --status applied 20261014000000 20261015000000
 
 ## 備份線上資料
 
-免費方案沒有自動備份。登入使用者的紀錄只存在 Supabase（登出時會清掉裝置上的副本），所以由 Roger 每週一次、以及 `db:push` 有新 migration 之前，在自己的電腦備份：
+12/31 起是 Pro 方案（用 75 美元的額度，大約到 2027 年 3 月底），Supabase 每天自動備份、保留 7 天，在 Dashboard 的 Database → Backups 看。自己的備份還是要做：改回免費方案後自動備份就沒有了，專案被刪掉時自動備份也會一起不見。**改回免費方案之前先備份一次**，並把 `data/privacy.html` 的備份說明改掉。
+
+登入使用者的紀錄只存在 Supabase（登出時會清掉裝置上的副本），所以由 Roger 每週一次、以及 `db:push` 有新 migration 之前，在自己的電腦備份：
 
 1. 打開 Docker Desktop，等它啟動完：CLI 連線上專案時是在 Docker 容器裡跑 `pg_dump`（11/20 查過 CLI 2.121 的實作）。詳解批次這類吃記憶體的工作在跑時先不要開。
 2. `npm run db:backup`：存到 `~/nmle-backups/<日期時間>/` 的 `roles.sql`、`schema.sql`、`data.sql`，做法照官方的 [Backup and Restore using the CLI](https://supabase.com/docs/guides/platform/migrating-within-supabase/backup-restore)。要放別的地方：`npm run db:backup -- D:\某個資料夾`；資料夾在 repo 裡面會拒絕。

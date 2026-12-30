@@ -45,7 +45,7 @@ export function loginReturnText(reason: string): string {
 }
 
 /** Supabase Auth 的錯誤代碼轉成給使用者看的訊息 */
-export function authErrorText(error: { code?: string; message: string }, mode: 'signin' | 'signup'): string {
+export function authErrorText(error: { code?: string; message: string; reasons?: string[] }, mode: 'signin' | 'signup'): string {
   switch (error.code) {
     case 'invalid_credentials':
       return '帳號名稱或密碼不對'
@@ -53,6 +53,8 @@ export function authErrorText(error: { code?: string; message: string }, mode: '
     case 'email_exists':
       return '這個帳號名稱已經有人用了，換一個試試'
     case 'weak_password':
+      // pwned：Supabase 開了「防止使用外洩過的密碼」才會有，長度夠也會被擋
+      if (error.reasons?.includes('pwned')) return '這個密碼曾經在別的網站外洩過，請換一個'
       return `密碼太簡單了，至少 ${PASSWORD_MIN} 個字元`
     case 'over_request_rate_limit':
     case 'over_email_send_rate_limit':

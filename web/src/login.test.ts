@@ -36,5 +36,7 @@ test('Supabase 錯誤代碼轉成中文訊息', () => {
   assert.equal(authErrorText({ code: 'invalid_credentials', message: '' }, 'signin'), '帳號名稱或密碼不對')
   assert.match(authErrorText({ code: 'user_already_exists', message: '' }, 'signup'), /有人用了/)
   assert.match(authErrorText({ message: 'Failed to fetch' }, 'signin'), /網路/)
+  assert.match(authErrorText({ code: 'weak_password', message: '', reasons: ['length'] }, 'signup'), /至少 8 個字元/)
+  assert.match(authErrorText({ code: 'weak_password', message: '', reasons: ['pwned'] }, 'signup'), /外洩過/)
   assert.equal(authErrorText({ code: 'unexpected_failure', message: 'Database error saving new user' }, 'signup'), '註冊失敗，請再試一次')
 })

@@ -10,7 +10,7 @@
       "level": "unchecked"
     },
     "3": {
-      "text": "**答案：（B）**\n\n**關鍵觀念**\n本題考細菌抗藥性之機轉與藥物特性。厭氧菌缺乏有氧代謝，故胺基糖苷類無法進入細胞（cell）發揮作用。其他選項涉及結核桿菌分類、酵素（enzyme）破壞及靶點改變。醫師國考常考此類藥物（drug）作用機制差異。\n\n**選項解析**\n- (A) 廣泛抗藥性結核桿菌（XDR-TB）定義比多重抗藥性結核桿菌（MDR-TB）更嚴格，故對更多藥物具抗性，敘述正確。\n- (B) 胺基糖苷類（aminoglycosides）需氧依賴性進入細菌，厭氧菌（anaerobes）缺乏此代謝途徑，無法攝取藥物，通常對此類藥物具抗藥性而非感受性，故本項錯誤。\n- (C) 新德里金屬β-內酰胺酶（NDM）能水解大多數β-內酰胺（β-lactams），導致細菌產生抗藥性，敘述正確。\n- (D) 青黴素結合蛋白質（penicillin-binding protein）結構改變會降低青黴素（penicillin）之結合親和力，從而導致抗性產生，敘述正確。",
+      "text": "**答案：（B）**\n\n**關鍵觀念**\n本題考細菌抗藥性之機轉與藥物特性。厭氧菌缺乏有氧代謝，故胺基糖苷類無法進入細胞（cell）發揮作用。其他選項涉及結核桿菌分類、酵素（enzyme）破壞及靶點改變。醫師國考常考此類藥物（drug）作用機制差異。\n\n**選項解析**\n- (A) 廣泛抗藥性結核桿菌（XDR-TB）定義比多重抗藥性結核桿菌（MDR-TB）更嚴格，故對更多藥物具抗性，敘述正確。\n- (B) 胺基糖苷類（aminoglycosides）需氧依賴性進入細菌，厭氧菌（anaerobes）缺乏此代謝途徑，無法攝取藥物，通常對此類藥物具抗藥性而非感受性，故本項錯誤。\n- (C) 新德里金屬β-內醯胺酶（NDM）能水解大多數β-內醯胺（β-lactams），導致細菌產生抗藥性，敘述正確。\n- (D) 青黴素結合蛋白質（penicillin-binding protein）結構改變會降低青黴素（penicillin）之結合親和力，從而導致抗性產生，敘述正確。",
       "level": "unchecked"
     },
     "4": {
@@ -22,13 +22,8 @@
       "level": "unchecked"
     },
     "6": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n細菌莢膜（capsule）是部分細菌細胞壁（cell wall）外的一層黏液狀保護結構。\n其主要成分多為多醣類（polysaccharide）。\n少數菌種則由聚谷胺酸（polyglutamate）組成。\n此結構能幫助細菌抵抗宿主免疫系統。\n特別是抑制吞噬作用（phagocytosis）。\n莢膜可掩蓋細菌表面抗原。\n此舉能降低巨噬細胞（macrophage）對病原體的識別與攝取效率。\n缺乏莢膜的細菌株通常致病性較弱。\n易被宿主清除。\n此結構屬於細菌重要的毒力因子之一。\n能顯著提升存活率。\n\n**選項解析**\n- (A) 錯誤。胜肽聚醣（peptidoglycan）是細菌細胞壁的主要骨架成分，並非莢膜主要成分。\n- (B) 錯誤。並非所有細菌皆具備莢膜，僅部分致病菌在特定環境下才會形成此結構。\n- (C) 錯誤。革蘭氏染色（Gram stain）反應差異主要取決於細胞壁厚度與結構，非莢膜所致。\n- (D) 正確。莢膜具有抗吞噬功能，能減少巨噬細胞對細菌的攝取，增加致病性。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "polyglutamate"
-        }
-      ]
+      "text": "**答案：D**\n\n**關鍵觀念**\n細菌莢膜（capsule）是部分細菌細胞壁（cell wall）外的一層黏液狀保護結構。\n其主要成分多為多醣類（polysaccharide）。\n少數菌種則由聚麩胺酸（polyglutamate）組成。\n此結構能幫助細菌抵抗宿主免疫系統。\n特別是抑制吞噬作用（phagocytosis）。\n莢膜可掩蓋細菌表面抗原。\n此舉能降低巨噬細胞（macrophage）對病原體的識別與攝取效率。\n缺乏莢膜的細菌株通常致病性較弱。\n易被宿主清除。\n此結構屬於細菌重要的毒力因子之一。\n能顯著提升存活率。\n\n**選項解析**\n- (A) 錯誤。胜肽聚醣（peptidoglycan）是細菌細胞壁的主要骨架成分，並非莢膜主要成分。\n- (B) 錯誤。並非所有細菌皆具備莢膜，僅部分致病菌在特定環境下才會形成此結構。\n- (C) 錯誤。革蘭氏染色（Gram stain）反應差異主要取決於細胞壁厚度與結構，非莢膜所致。\n- (D) 正確。莢膜具有抗吞噬功能，能減少巨噬細胞對細菌的攝取，增加致病性。",
+      "level": "unchecked"
     },
     "7": {
       "text": "**答案：（A）**\n\n**關鍵觀念**\n肉毒素（Botulinum toxin）是一種強效的神經毒素（neurotoxin）。它主要作用於神經肌肉接合處（neuromuscular junction）。其機轉是抑制乙醯膽鹼（acetylcholine）的釋放。肉毒素會切割 SNARE 蛋白（SNARE proteins）。這阻斷了突觸囊泡融合（vesicle fusion）。Rho-GTPase 分子（Rho-GTPase）失活並非肉毒素的作用目標。此為梭菌其他外毒素（Clostridium exotoxins）的特徵。\n\n**選項解析**\n- (A) 此敘述錯誤。肉毒素主要作用於 SNARE 蛋白，而非使 Rho-GTPase 失去活性。這是梭菌其他外毒素的機制。\n- (B) 此敘述正確。食入受肉毒桿菌（Clostridium botulinum）汙染的罐頭食品會造成食源性肉毒症（foodborne botulism）。\n- (C) 此敘述正確。嬰兒腸道內的芽胞可能發芽產生毒素，造成嬰兒型肉毒症（infant botulism）。\n- (D) 此敘述正確。肉毒素毒性極強，可被視為生化武器，導致吸入性肉毒症（inhalation botulism）。",
@@ -39,7 +34,7 @@
       "level": "unchecked"
     },
     "9": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n細菌核糖體（ribosome）的 23S rRNA（23S ribosomal RNA）甲基化會改變藥物結合位點。這種機轉主要影響結合於 50S 次單元（50S subunit）的大環內酯類（macrolide）、林可醯胺類（lincosamide）與鏈黴菌素類（streptogramin）。此抗性稱為 MLS_B 型抗藥性，由 erm 基因編碼的甲基化酵素（methylase）造成。\n\n**選項解析**\n- (A) 慶大黴素（Gentamicin）屬於氨基糖苷類（aminoglycoside），其抗性多因修飾酵素（modifying enzyme）改變藥物結構，非 rRNA 甲基化。\n- (B) 磺胺甲基異唑（Sulfamethoxazole）為磺胺類（sulfonamide），作用於葉酸合成途徑，與核糖體結合無關。\n- (C) 四環黴素（Tetracycline）主要透過外排泵（efflux pump）或核糖體保護蛋白（ribosomal protection protein）產生抗性，不依賴 23S rRNA 甲基化。\n- (D) 克林黴素（Clindamycin）屬於林可醯胺類，與大環內酯類共用結合位點。23S rRNA 甲基化會阻斷藥物結合，導致抗性產生。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n細菌核糖體（ribosome）的 23S rRNA（23S ribosomal RNA）甲基化會改變藥物結合位點。這種機轉主要影響結合於 50S 次單元（50S subunit）的大環內酯類（macrolide）、林可醯胺類（lincosamide）與streptogramin B 類。此抗性稱為 MLS_B 型抗藥性，由 erm 基因編碼的甲基化酵素（methylase）造成。\n\n**選項解析**\n- (A) 慶大黴素（Gentamicin）屬於胺基糖苷類（aminoglycoside），其抗性多因修飾酵素（modifying enzyme）改變藥物結構，非 rRNA 甲基化。\n- (B) 磺胺甲基異唑（Sulfamethoxazole）為磺胺類（sulfonamide），作用於葉酸合成途徑，與核糖體結合無關。\n- (C) 四環黴素（Tetracycline）主要透過外排泵（efflux pump）或核糖體保護蛋白（ribosomal protection protein）產生抗性，不依賴 23S rRNA 甲基化。\n- (D) 克林黴素（Clindamycin）屬於林可醯胺類，與大環內酯類共用結合位點。23S rRNA 甲基化會阻斷藥物結合，導致抗性產生。",
       "level": "unchecked"
     },
     "10": {
@@ -51,13 +46,8 @@
       "level": "unchecked"
     },
     "12": {
-      "text": "**答案：（C）**\n\n**關鍵觀念**\n傳染性蛋白質（Prion）是一種錯誤摺疊的蛋白質分子。它不含核酸（Nucleic acid），因此缺乏抗原決定簇（Antigenic determinant）。宿主免疫系統（Immune system）無法辨識其為異物。故不產生干擾素（Interferon）反應。\n\n**選項解析**\n- (A) 錯誤。因為缺少核酸結構，傳染性蛋白質通常不具有明顯的抗原性。\n- (B) 錯誤。傳染性蛋白質對福馬林（Formalin）及紫外線（Ultraviolet radiation）具有高度抗性。常規滅菌無法去除活性。\n- (C) 正確。由於缺乏核酸成分，傳染性蛋白質無法有效刺激宿主產生干擾素。\n- (D) 錯誤。傳染性蛋白質主要侵犯中樞神經系統（Central nervous system）。造成海綿狀腦病變（Spongiform encephalopathy），而非肺泡細胞（Alveolar cells）病變。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "Antigenic determinant"
-        }
-      ]
+      "text": "**答案：（C）**\n\n**關鍵觀念**\n傳染性蛋白質（Prion）是一種錯誤摺疊的蛋白質分子。它不含核酸（Nucleic acid），胺基酸序列又和宿主自己的正常蛋白質相同。宿主免疫系統（Immune system）無法辨識其為異物。故不產生干擾素（Interferon）反應。\n\n**選項解析**\n- (A) 錯誤。它的胺基酸序列和宿主自己的正常蛋白質相同，會被當成自體蛋白質，通常不具有明顯的抗原性。\n- (B) 錯誤。傳染性蛋白質對福馬林（Formalin）及紫外線（Ultraviolet radiation）具有高度抗性。常規滅菌無法去除活性。\n- (C) 正確。由於缺乏核酸成分，傳染性蛋白質無法有效刺激宿主產生干擾素。\n- (D) 錯誤。傳染性蛋白質主要侵犯中樞神經系統（Central nervous system）。造成海綿狀腦病變（Spongiform encephalopathy），而非肺泡細胞（Alveolar cells）病變。",
+      "level": "unchecked"
     },
     "13": {
       "text": "**答案：B**\n\n**關鍵觀念**\n流感病毒（Influenza virus）A 型具有質子通道（proton channel）功能。\n此功能由膜蛋白質（membrane protein, M2）提供。\n當病毒（virus）進入細胞（cell）後，M2 允許質子流入病毒內部。\n酸鹼度改變導致基質蛋白質（matrix protein, M1）與核殼體（nucleocapsid）分離。\n\n**選項解析**\n- (A) 基質蛋白質主要維持病毒結構穩定性。\n它並非質子通道，無法調節內部酸鹼環境。\n- (B) 膜蛋白質是特異性的質子通道。\n它能促進病毒脫殼，使遺傳物質釋放到細胞質（cytoplasm）。\n因此這是正確選項。\n- (C) 核殼體蛋白質（nucleocapsid protein, NP）負責結合病毒核糖核酸（RNA）。\n它參與形成核殼體結構，不具備通道功能。\n- (D) RNA 聚合酶（polymerase, PA）屬於複製酵素（enzyme）。\n它負責病毒基因組（genome）的轉錄與複製過程。",
@@ -72,7 +62,7 @@
       "level": "unchecked"
     },
     "16": {
-      "text": "**答案：B、D**\n\n**關鍵觀念**\n馬爾尼菲青黴菌（Talaromyces marneffii）是一種雙相型黴菌（dimorphic fungus）。在低溫環境下會形成絲狀菌（hyphae）。此時亦產生關節孢子（arthroconidia）。在高溫人體內則轉變為類酵母菌（yeast-like）型態。主要感染途徑是吸入空氣中的孢子，經呼吸道（respiratory tract）進入肺部（lung）。此病原體常見於愛滋病（AIDS）患者。\n\n**選項解析**\n- (A) 錯誤。37℃時該菌呈現類酵母菌型態，而非絲狀菌。\n- (B) 正確。在 25℃培養時，菌絲會斷裂形成關節孢子，這是其特徵之一。\n- (C) 錯誤。該菌具有雙相特性，在體溫下確實會呈現類酵母菌型態。\n- (D) 正確。人類主要透過吸入含有孢子的塵埃感染，病原體經呼吸道進入人體。",
+      "text": "**答案：B、D**\n\n**關鍵觀念**\n馬爾尼菲青黴菌（Talaromyces marneffei）是一種雙相型黴菌（dimorphic fungus）。在低溫環境下會形成絲狀菌（hyphae），並產生分生孢子（conidia）。37℃ 時菌絲會斷裂成關節孢子（arthroconidia），再轉變為類酵母菌（yeast-like）型態。主要感染途徑是吸入空氣中的孢子，經呼吸道（respiratory tract）進入肺部（lung）。此病原體常見於愛滋病（AIDS）患者。\n\n**選項解析**\n- (A) 錯誤。37℃時該菌呈現類酵母菌型態，而非絲狀菌。\n- (B) 正確。在 37℃ 轉型時，菌絲會斷裂形成關節孢子，這是其特徵之一。\n- (C) 錯誤。該菌具有雙相特性，在體溫下確實會呈現類酵母菌型態。\n- (D) 正確。人類主要透過吸入含有孢子的塵埃感染，病原體經呼吸道進入人體。",
       "level": "unchecked"
     },
     "17": {
@@ -84,7 +74,7 @@
       "level": "unchecked"
     },
     "19": {
-      "text": "**答案：B**\n\n**關鍵觀念**\nT 細胞受體（T-cell receptor）基因重排是免疫多樣性的重要來源。α鏈（alpha chain）與β鏈（beta chain）的 脫氧核糖核酸（DNA）序列結構不同。β鏈包含 V（Variable）、D（Diversity）、J（Joining）及 C（Constant）基因片段。α鏈僅含 V、J 及 C 基因片段，缺乏 D 片段。D 片段（Diversity segment）主要增加受體結合多樣性，提升免疫辨識能力。此機制發生於胸腺（thymus）發育過程中，影響 T 細胞（T cell）成熟。\n\n**選項解析**\n- (A) V 基因片段在 α鏈與β鏈皆存在，負責抗原辨識。\n- (B) D 基因片段僅存在於β鏈，增加受體多樣性，故為正確答案。\n- (C) J 基因片段在 α鏈與β鏈皆有，連接 V 區與 C 區。\n- (D) C 基因片段在 α鏈與β鏈皆存在，決定受體亞型。",
+      "text": "**答案：B**\n\n**關鍵觀念**\nT 細胞受體（T-cell receptor）基因重排是免疫多樣性的重要來源。α鏈（alpha chain）與β鏈（beta chain）的去氧核糖核酸（DNA）序列結構不同。β鏈包含 V（Variable）、D（Diversity）、J（Joining）及 C（Constant）基因片段。α鏈僅含 V、J 及 C 基因片段，缺乏 D 片段。D 片段（Diversity segment）主要增加受體結合多樣性，提升免疫辨識能力。此機制發生於胸腺（thymus）發育過程中，影響 T 細胞（T cell）成熟。\n\n**選項解析**\n- (A) V 基因片段在 α鏈與β鏈皆存在，負責抗原辨識。\n- (B) D 基因片段僅存在於β鏈，增加受體多樣性，故為正確答案。\n- (C) J 基因片段在 α鏈與β鏈皆有，連接 V 區與 C 區。\n- (D) C 基因片段在 α鏈與β鏈皆存在，決定受體亞型。",
       "level": "unchecked"
     },
     "20": {
@@ -92,15 +82,15 @@
       "level": "unchecked"
     },
     "21": {
-      "text": "**答案：（B）**\n\n**關鍵觀念**\n毒殺性 CD8 T 細胞（cytotoxic CD8 T cells）主要透過分泌細胞素（cytokine）與釋放顆粒來執行免疫防禦。這些細胞素包括腫瘤壞死因子（TNF-α）、淋巴毒素（LT-α）及干擾素（IFN-γ）。它們能誘導靶細胞凋亡或活化其他免疫細胞。轉化生長因子（TGF-β）則主要負責抑制免疫反應，並非用於毒殺功能。CD8 T 細胞活化後會釋放穿孔素與顆粒酵素（granzyme），直接破壞靶細胞膜結構。此因子會降低免疫反應強度，防止過度發炎。\n\n**選項解析**\n- (A) TNF-α 可由 CD8 T 細胞分泌，能直接誘導靶細胞凋亡。\n- (B) TGF-β 具有免疫調節作用，會抑制淋巴球增殖與活化。它並非執行毒殺功能的細胞素。\n- (C) LT-α 結構與功能類似 TNF-α，參與細胞毒殺途徑。\n- (D) IFN-γ 能增強主要組織相容性複合體（MHC）表現，提升抗原呈現效率。",
+      "text": "**答案：（B）**\n\n**關鍵觀念**\n毒殺性 CD8 T 細胞（cytotoxic CD8 T cells）主要透過分泌細胞素（cytokine）與釋放顆粒來執行免疫防禦。這些細胞素包括腫瘤壞死因子（TNF-α）、淋巴毒素（LT-α）及干擾素（IFN-γ）。它們能誘導靶細胞凋亡或活化其他免疫細胞。轉化生長因子（TGF-β）則主要負責抑制免疫反應，並非用於毒殺功能。CD8 T 細胞活化後會釋放穿孔素與顆粒酶（granzyme），讓靶細胞凋亡。TGF-β 則會降低免疫反應強度，防止過度發炎。\n\n**選項解析**\n- (A) TNF-α 可由 CD8 T 細胞分泌，能直接誘導靶細胞凋亡。\n- (B) TGF-β 具有免疫調節作用，會抑制淋巴球增殖與活化。它並非執行毒殺功能的細胞素。\n- (C) LT-α 結構與功能類似 TNF-α，參與細胞毒殺途徑。\n- (D) IFN-γ 能增強主要組織相容性複合體（MHC）表現，提升抗原呈現效率。",
       "level": "unchecked"
     },
     "22": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n胸腺依賴性抗原（thymus-dependent antigen）活化 B 細胞（B cell）需輔助型 T 細胞（helper T cell）參與。\n相關性辨識（linked recognition）指 B 細胞吞入抗原後，將其分解並呈現給 T 細胞（T cell）辨識。\n兩者辨識的表位（epitope）可來自同一病原體（pathogen）的不同部位。\n因此表面蛋白質與核心蛋白質若源自同一病毒（virus），仍可互相協助活化。\n\n**選項解析**\n- (A) 此敘述錯誤。B 細胞吞噬病毒後會將表面蛋白質與內部蛋白質共同處理呈現給 T 細胞。\n- (B) 此敘述正確。自體反應性（self-reactive）T 細胞必須碰到對自體有反應的 B 細胞才能引起自體抗體（autoantibody）。\n- (C) 此敘述正確。結合疫苗（conjugate vaccine）利用多糖（polysaccharide）與蛋白質連結，誘導 T 細胞協助 B 細胞。\n- (D) 此敘述正確。盤尼西林（penicillin）作為半抗原（hapten）與蛋白質結合，形成新抗原（neoantigen）刺激免疫反應。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n胸腺依賴性抗原（thymus-dependent antigen）活化 B 細胞（B cell）需輔助型 T 細胞（helper T cell）參與。\n相關性辨識（linked recognition）指 B 細胞吞入抗原後，將其分解並呈現給 T 細胞（T cell）辨識。\n兩者辨識的表位（epitope）可來自同一病原體（pathogen）的不同部位。\n因此表面蛋白質與核心蛋白質若源自同一病毒（virus），仍可互相協助活化。\n\n**選項解析**\n- (A) 此敘述錯誤。B 細胞吞噬病毒後會將表面蛋白質與內部蛋白質共同處理呈現給 T 細胞。\n- (B) 此敘述正確。自體反應性（self-reactive）T 細胞必須碰到對自體有反應的 B 細胞才能引起自體抗體（autoantibody）。\n- (C) 此敘述正確。結合疫苗（conjugate vaccine）利用多醣（polysaccharide）與蛋白質連結，誘導 T 細胞協助 B 細胞。\n- (D) 此敘述正確。盤尼西林（penicillin）作為半抗原（hapten）與蛋白質結合，形成新抗原（neoantigen）刺激免疫反應。",
       "level": "unchecked"
     },
     "23": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n黏膜（mucosa）免疫系統（immune system）主要產生分泌型 IgA（secretory IgA）。這種抗體（antibody）在腸道（intestine）或呼吸道（respiratory tract）等部位發揮局部保護作用。為了抵抗消化酵素（enzyme）分解，它會形成特殊的二聚體（dimer）結構。此過程需要 J chain（J chain）與分泌成分（secretory component）參與。\n在黏膜表面，抗體需要保護自身不被降解。\nJ chain（J chain）有助於穩定二聚體結構。\n分泌成分能幫助其穿越上皮細胞（epithelial cell）層。\n\n**選項解析**\n- (A) 血清中的 IgA 多為單體（monomer），但分泌型並非如此。\n- (B) 黏膜上皮細胞將二個 IgA 分子（molecule）連接，形成穩定的二聚體。\n- (C) 免疫球蛋白（immunoglobulin）通常不形成三聚體（trimer）結構來進行分泌。\n- (D) 五聚體（pentamer）是血清中 IgM（IgM）的主要存在形式。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n黏膜（mucosa）免疫系統（immune system）主要產生分泌型 IgA（secretory IgA）。這種抗體（antibody）在腸道（intestine）或呼吸道（respiratory tract）等部位發揮局部保護作用。為了抵抗消化酵素（enzyme）分解，它會形成特殊的二聚體（dimer）結構。此過程需要 J chain與分泌成分（secretory component）參與。\n在黏膜表面，抗體需要保護自身不被降解。\nJ chain有助於穩定二聚體結構。\n分泌成分能幫助其穿越上皮細胞（epithelial cell）層。\n\n**選項解析**\n- (A) 血清中的 IgA 多為單體（monomer），但分泌型並非如此。\n- (B) 漿細胞先用 J chain 把二個 IgA 分子（molecule）接成穩定的二聚體，再由黏膜上皮細胞運送到表面。\n- (C) 免疫球蛋白（immunoglobulin）通常不形成三聚體（trimer）結構來進行分泌。\n- (D) 五聚體（pentamer）是血清中 IgM的主要存在形式。",
       "level": "unchecked"
     },
     "24": {
@@ -124,20 +114,15 @@
       "level": "unchecked"
     },
     "29": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n海獸胃線蟲（Anisakis spp.）是人畜共通寄生蟲。\n人類屬於非正常宿主，幼蟲無法在體內發育成熟產卵。\n診斷主要依靠內視鏡（Endoscopy）或影像檢查，糞便檢查無助於確認。\n成蟲通常寄生於海洋哺乳動物（Marine mammals）的胃中。\n\n**選項解析**\n- (A) 正確。該寄生蟲生活史需經過橈腳類（Copepoda）與魚類兩種中間宿主發育。人類為非正常宿主，直接吞食含幼蟲之魚類即感染。\n- (B) 錯誤。人體感染後幼蟲多停留於胃腸道壁，不會成熟為成蟲產卵。因此糞便內查不到蟲卵，無法藉此確認感染。需靠內視鏡取出蟲體確診。\n- (C) 正確。人類通常因食用未煮熟之海水魚生魚片而吞入感染性第三期幼蟲（L3 larva）。此為主要傳染途徑。\n- (D) 正確。寄生蟲侵入胃腸黏膜會引起急性發炎反應，導致腹痛、噁心或嘔吐症狀。此症候群稱為異嗜性胃炎（Anisakiasis）。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "Anisakiasis"
-        }
-      ]
+      "text": "**答案：B**\n\n**關鍵觀念**\n海獸胃線蟲（Anisakis spp.）是人畜共通寄生蟲。\n人類屬於非正常宿主，幼蟲無法在體內發育成熟產卵。\n診斷主要依靠內視鏡（Endoscopy）或影像檢查，糞便檢查無助於確認。\n成蟲通常寄生於海洋哺乳動物（Marine mammals）的胃中。\n\n**選項解析**\n- (A) 正確。該寄生蟲生活史需經過橈腳類（Copepoda）與魚類兩種中間宿主發育。人類為非正常宿主，直接吞食含幼蟲之魚類即感染。\n- (B) 錯誤。人體感染後幼蟲多停留於胃腸道壁，不會成熟為成蟲產卵。因此糞便內查不到蟲卵，無法藉此確認感染。需靠內視鏡取出蟲體確診。\n- (C) 正確。人類通常因食用未煮熟之海水魚生魚片而吞入感染性第三期幼蟲（L3 larva）。此為主要傳染途徑。\n- (D) 正確。寄生蟲侵入胃腸黏膜會引起急性發炎反應，導致腹痛、噁心或嘔吐症狀。此疾病稱為海獸胃線蟲症（Anisakiasis）。",
+      "level": "unchecked"
     },
     "30": {
       "text": "**答案：A**\n\n**關鍵觀念**\n班氏絲蟲（Wuchereria bancrofti）的生活週期需要中間宿主。病媒蚊（vector mosquito）吸血時注入的是第三期幼蟲，而非微絲蟲（microfilaria）。成蟲寄生於淋巴系統，導致淋巴管（lymphatic vessel）阻塞與乳糜尿（chyluria）。\n\n**選項解析**\n- (A) 錯誤。病媒蚊吸血時，將第三期幼蟲注入人體皮膚。微絲蟲需先在蚊子體內發育為感染性幼蟲。\n- (B) 正確。幼蟲進入人體後，移行至淋巴管並發育為成蟲。成蟲阻塞淋巴回流造成象皮腫（elephantiasis）。\n- (C) 正確。微絲蟲具有夜間週期性，夜間在末梢血液（peripheral blood）中數量最多。這有助於診斷抽血時間。\n- (D) 正確。淋巴管阻塞時可發生乳糜尿，尿液中可能發現微絲蟲。",
       "level": "unchecked"
     },
     "31": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n本題考查寄生蟲學（Parasitology）中肺吸蟲病（Paragonimiasis）的臨床特徵與診斷。衛氏肺吸蟲（Paragonimus westermani）主要透過食用未煮熟的淡水蟹或蝲蛄感染人體。成蟲定居於肺部，導致咳嗽、胸痛及帶血絲濃痰等呼吸道症狀。檢查可見嗜酸性白血球增多（Eosinophilia）。痰液（Sputum）中可發現深褐色蟲卵及卡格里登結晶（Charcot-Leyden crystals）。胸部 X 光（Chest X-ray）常顯示斑狀浸潤或胸膜積水（Pleural effusion）。\n\n**選項解析**\n- (A) 異形吸蟲（Heterophyes heterophyes）屬於腸道寄生蟲，主要引起腹瀉或腹痛，不會造成肺部症狀。\n- (B) 日本血吸蟲（Schistosoma japonicum）成蟲寄生於腸系膜靜脈，蟲卵多隨糞便排出，而非痰液。\n- (C) 薑片蟲（Fasciolopsis buski）亦為腸道寄生蟲，感染後主要影響消化系統，無呼吸道表現。\n- (D) 衛氏肺吸蟲成蟲定居肺部，引起胸膜積水及斑狀浸潤，符合病例描述。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n本題考查寄生蟲學（Parasitology）中肺吸蟲病（Paragonimiasis）的臨床特徵與診斷。衛氏肺吸蟲（Paragonimus westermani）主要透過食用未煮熟的淡水蟹或蝲蛄感染人體。成蟲定居於肺部，導致咳嗽、胸痛及帶血絲濃痰等呼吸道症狀。檢查可見嗜酸性白血球增多（Eosinophilia）。痰液（Sputum）中可發現深褐色蟲卵及卡格里登結晶（Charcot-Leyden crystals）。胸部 X 光（Chest X-ray）常顯示斑狀浸潤或胸膜積水（Pleural effusion）。\n\n**選項解析**\n- (A) 異形吸蟲（Heterophyes heterophyes）屬於腸道寄生蟲，主要引起腹瀉或腹痛，不會造成肺部症狀。\n- (B) 日本血吸蟲（Schistosoma japonicum）成蟲寄生於腸繫膜靜脈，蟲卵多隨糞便排出，而非痰液。\n- (C) 薑片蟲（Fasciolopsis buski）亦為腸道寄生蟲，感染後主要影響消化系統，無呼吸道表現。\n- (D) 衛氏肺吸蟲成蟲定居肺部，引起胸膜積水及斑狀浸潤，符合病例描述。",
       "level": "unchecked"
     },
     "32": {
@@ -149,7 +134,7 @@
       "level": "unchecked"
     },
     "34": {
-      "text": "**答案：（C）**\n\n**關鍵觀念**\n痢疾阿米巴（Entamoeba histolytica）是引起人類阿米巴痢疾（amebiasis）的主要病原體。其流行病學高危險群包含男同性戀者及啟智、精神教養院生。非致病性阿米巴與致病性阿米巴在形態與行為上有顯著差異。醫師需掌握感染途徑與鑑別診斷特徵，以進行正確治療。\n\n**選項解析**\n- (A) 嗜碘阿米巴（Iodamoeba bütschlii）滋養體（trophozoites）雖具肝醣泡（glycogen vacuole），但此非臨床鑑別重點。該特徵易與其他阿米巴混淆。\n- (B) 哈氏阿米巴（Entamoeba hartmanni）為非致病性，其滋養體不會吞噬紅血球（erythrocytes）。吞噬紅血球是痢疾阿米巴的特徵。\n- (C) 男同性戀者及啟智院生因衛生習慣或接觸方式，感染風險顯著較高。此為流行病學重要事實，涉及糞口傳播途徑。\n- (D) 囊體（cysts）中的類染色體（chromatoid bodies）成分為 RNA，而非 DNA 分子。此結構由核糖核酸組成，可用碘染色觀察。",
+      "text": "**答案：（C）**\n\n**關鍵觀念**\n痢疾阿米巴（Entamoeba histolytica）是引起人類阿米巴痢疾（amebiasis）的主要病原體。其流行病學高危險群包含男同性戀者及啟智、精神教養院生。非致病性阿米巴與致病性阿米巴在形態與行為上有顯著差異。醫師需掌握感染途徑與鑑別診斷特徵，以進行正確治療。\n\n**選項解析**\n- (A) 嗜碘阿米巴（Iodamoeba bütschlii）的大肝醣泡（glycogen vacuole）出現在囊體（cyst），不是滋養體（trophozoites）。\n- (B) 哈氏阿米巴（Entamoeba hartmanni）為非致病性，其滋養體不會吞噬紅血球（erythrocytes）。吞噬紅血球是痢疾阿米巴的特徵。\n- (C) 痢疾阿米巴經糞口傳播，口肛接觸與機構內的集體生活都會增加感染機會，因此這些族群的風險較高。\n- (D) 囊體（cysts）中的類染色體（chromatoid bodies）成分為 RNA，而非 DNA 分子。此結構由核糖體聚集而成，碘染色看不清楚，要用三色染色（trichrome stain）觀察。",
       "level": "unchecked"
     },
     "35": {
@@ -161,7 +146,7 @@
       "level": "unchecked"
     },
     "37": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n依據傳染病防治法，臺灣將傳染病分為五類進行管理。\n第一類（Class 1）傳染病代表極高公共衛生風險或致死率。\n醫師發現疑似病例必須立即通報至當地衛生單位。\n此類疾病包含鼠疫、霍亂與天花等嚴重威脅公共衛生之疾病。\n\n**選項解析**\n- (A) 狂犬病（Rabies）屬於第一類傳染病，需立即通報。\n- (B) 日本腦炎（Japanese Encephalitis）屬於第二類傳染病，需於二十四小時內通報。\n- (C) 瘧疾（Malaria）屬於第二類傳染病，需於二十四小時內通報。\n- (D) 梅毒（Syphilis）屬於第二類傳染病，需於二十四小時內通報。\n第一類疾病因傳播迅速且致死率高，故要求最嚴格的通報時程。\n例如炭疽病（Anthrax）亦屬此類，需高度警惕。\n第二類疾病則需於規定時間內完成通報程序。\n國考常考此分類差異，請務必熟記各別疾病之通報等級。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n依據傳染病防治法，臺灣將傳染病分為五類進行管理。\n第一類（Class 1）傳染病代表極高公共衛生風險或致死率。\n醫師發現疑似病例必須立即通報至當地衛生單位。\n此類疾病包含天花、鼠疫、狂犬病與 SARS 等嚴重威脅公共衛生之疾病。\n\n**選項解析**\n- (A) 狂犬病（Rabies）屬於第一類傳染病，需立即通報。\n- (B) 日本腦炎（Japanese Encephalitis）屬於第三類傳染病，需於一週內通報。\n- (C) 瘧疾（Malaria）屬於第二類傳染病，需於二十四小時內通報。\n- (D) 梅毒（Syphilis）屬於第三類傳染病，需於一週內通報。\n第一類疾病因傳播迅速且致死率高，故要求最嚴格的通報時程。\n炭疽病（Anthrax）與霍亂（Cholera）則屬於第二類。\n第二類疾病則需於規定時間內完成通報程序。\n國考常考此分類差異，請務必熟記各別疾病之通報等級。",
       "level": "unchecked"
     },
     "38": {
@@ -177,7 +162,7 @@
       "level": "unchecked"
     },
     "41": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n本研究以鄉鎮市區為分析單位，而非個別民眾作為觀察對象。\n資料來源為政府機構的彙整數據，缺乏個人生活相關資訊。\n此類探討群體暴露（exposure）與疾病（disease）發生率關聯的研究設計，稱為生態學研究（ecological study）。\n其特徵在於無法控制個體的潛在混淆因子（confounder），僅能推論群體層級之關聯。\n\n**選項解析**\n- (A) 個案報告（case report）僅描述單一或少數病例，無法推論群體風險因子。\n- (B) 生態學研究使用區域性彙整資料分析暴露與疾病關聯，符合題意。\n- (C) 病例對照研究（case-control study）需個別比對病患與對照組的過去暴露史。\n- (D) 世代研究（cohort study）需追蹤個別族群隨時間發展，並收集個人風險因子資料。此設計需明確追蹤個體暴露史，與題干彙整資料不符。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n本研究以鄉鎮市區為分析單位，而非個別民眾作為觀察對象。\n資料來源為政府機構的彙整數據，缺乏個人生活相關資訊。\n此類探討群體暴露（exposure）與疾病（disease）發生率關聯的研究設計，稱為生態學研究（ecological study）。\n其特徵在於無法控制個體的潛在混淆因子（confounder），僅能推論群體層級之關聯。\n\n**選項解析**\n- (A) 個案報告（case report）僅描述單一或少數病例，無法推論群體風險因子。\n- (B) 生態學研究使用區域性彙整資料分析暴露與疾病關聯，符合題意。\n- (C) 病例對照研究（case-control study）需個別比對病患與對照組的過去暴露史。\n- (D) 世代研究（cohort study）需追蹤個別族群隨時間發展，並收集個人風險因子資料。此設計需明確追蹤個體暴露史，與題幹的彙整資料不符。",
       "level": "unchecked"
     },
     "42": {
@@ -185,15 +170,15 @@
       "level": "unchecked"
     },
     "43": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n風險評估 (Risk assessment) 是公共衛生核心工具，用於量化暴露與健康危害。\n非致癌物之劑量反應 (Dose-response) 關係通常假設存在閾值 (Threshold)。\n此閾值代表身體修復機制可抵禦的最低劑量。\n低於閾值時，不會產生不良健康效應或臨床症狀。\n致癌物則常採用無閾值線性模型進行推估，假設任何劑量皆有風險。\n\n**選項解析**\n- (A) 正確。非致癌物風險評估基於劑量反應假設具有閾值存在。\n參考劑量 (Reference dose) 即由此閾值推算而來，作為安全暴露標準。\n- (B) 錯誤。斜率因子 (Slope factor) 主要用於計算致癌物之風險機率。\n非致癌物不使用此參數進行線性外推，因存在安全劑量區間。\n- (C) 錯誤。量化結果一般與 10⁻⁶ 比較，通常適用於致癌物可接受風險判定。\n非致癌物則以參考劑量是否超過閾值作為判斷標準。\n- (D) 錯誤。不確定性分析 (Uncertainty analysis) 適合所有風險評估過程。\n此步驟用於處理數據變異與模型假設之不確定性，確保結果可靠。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n風險評估 (Risk assessment) 是公共衛生核心工具，用於量化暴露與健康危害。\n非致癌物之劑量反應 (Dose-response) 關係通常假設存在閾值 (Threshold)。\n此閾值代表身體修復機制可抵禦的最高劑量。\n低於閾值時，不會產生不良健康效應或臨床症狀。\n致癌物則常採用無閾值線性模型進行推估，假設任何劑量皆有風險。\n\n**選項解析**\n- (A) 正確。非致癌物風險評估基於劑量反應假設具有閾值存在。\n參考劑量 (Reference dose) 即由此閾值推算而來，作為安全暴露標準。\n- (B) 錯誤。斜率因子 (Slope factor) 主要用於計算致癌物之風險機率。\n非致癌物不使用此參數進行線性外推，因存在安全劑量區間。\n- (C) 錯誤。量化結果一般與 10⁻⁶ 比較，通常適用於致癌物可接受風險判定。\n非致癌物則看暴露劑量除以參考劑量的比值（危害商數，hazard quotient），小於 1 代表可接受。\n- (D) 錯誤。不確定性分析 (Uncertainty analysis) 適合所有風險評估過程。\n此步驟用於處理數據變異與模型假設之不確定性，確保結果可靠。",
       "level": "unchecked"
     },
     "44": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n登革熱（Dengue fever）的主要傳播媒介屬於蚊科（Culicidae）斑蚊屬（Aedes）。\n在臺灣，最主要的病媒蚊為埃及斑蚊（Aedes aegypti）與白線斑蚊（Aedes albopictus）。\n這兩種蚊子偏好白天活動，且常在居家環境繁殖。\n控制孳生源是預防登革熱的重要公共衛生策略。\n\n**選項解析**\n- (A) 熱帶家蚊（Culex quinquefasciatus）主要傳播絲蟲症（Filariasis）或西尼羅病毒（West Nile virus），非登革熱主要媒介。白腹叢蚊並非常見登革熱病媒。\n- (B) 埃及斑蚊與白線斑蚊均為世界衛生組織（World Health Organization）確認之登革熱主要傳播者。此選項正確。\n- (C) 小黑蚊通常指蠓科昆蟲，如台灣蠓（Culicoides formosanus），不傳播登革病毒。白腹叢蚊亦非主要病媒。\n- (D) 中華瘧蚊（Anopheles sinensis）是瘧疾（Malaria）的主要傳播媒介。熱帶家蚊主要與淋巴絲蟲症（Lymphatic filariasis）有關，非登革熱病媒。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n登革熱（Dengue fever）的主要傳播媒介屬於蚊科（Culicidae）斑蚊屬（Aedes）。\n在臺灣，最主要的病媒蚊為埃及斑蚊（Aedes aegypti）與白線斑蚊（Aedes albopictus）。\n這兩種蚊子偏好白天活動，且常在居家環境繁殖。\n控制孳生源是預防登革熱的重要公共衛生策略。\n\n**選項解析**\n- (A) 熱帶家蚊（Culex quinquefasciatus）主要傳播絲蟲症（Filariasis）或西尼羅病毒（West Nile virus），非登革熱主要媒介。白腹叢蚊並非常見登革熱病媒。\n- (B) 埃及斑蚊與白線斑蚊均為世界衛生組織（World Health Organization）確認之登革熱主要傳播者。此選項正確。\n- (C) 小黑蚊是蠓科的台灣鋏蠓（Forcipomyia taiwana），不傳播登革病毒。白腹叢蚊亦非主要病媒。\n- (D) 中華瘧蚊（Anopheles sinensis）是瘧疾（Malaria）的主要傳播媒介。熱帶家蚊主要與淋巴絲蟲症（Lymphatic filariasis）有關，非登革熱病媒。",
       "level": "unchecked"
     },
     "45": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n此題考的是職業衛生中的時量平均濃度（Time-Weighted Average, TWA）計算。\n八小時工作制的暴露評估，需將不同時間段的暴露劑量加總。\n再除以總工時得出結果。\n甲苯（Toluene）為揮發性有機溶劑，其容許暴露標準常以此指標衡量。\n計算公式為各濃度與對應時間乘積之總和。\n再除以八小時總分鐘數。\n\n**選項解析**\n- (A) 正確。每小時暴露十分鐘，八小時共暴露八百分鐘。\n濃度六十 ppm 乘以八十分鐘，總暴露劑量為四千八百 ppm-min。\n再除以四十八十分鐘總工時，結果為十 ppm。\n此符合時量平均定義。\n- (B) 錯誤。此數值可能誤將非暴露時間納入計算，或比例換算錯誤導致數值偏高，未正確反映實際暴露強度。\n- (C) 錯誤。此數值未正確反映實際暴露時間與濃度的加權關係，計算過程可能有誤差。\n- (D) 錯誤。六十分 ppm 為峰值濃度（Peak Concentration），並非八小時內的平均暴露水平，不可直接作為長期暴露評估依據。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n此題考的是職業衛生中的時量平均濃度（Time-Weighted Average, TWA）計算。\n八小時工作制的暴露評估，需將不同時間段的暴露劑量加總。\n再除以總工時得出結果。\n甲苯（Toluene）為揮發性有機溶劑，其容許暴露標準常以此指標衡量。\n計算公式為各濃度與對應時間乘積之總和。\n再除以八小時總分鐘數。\n\n**選項解析**\n- (A) 正確。每小時暴露十分鐘，八小時共暴露八十分鐘。\n濃度六十 ppm 乘以八十分鐘，總暴露劑量為四千八百 ppm-min。\n再除以四百八十分鐘總工時，結果為十 ppm。\n此符合時量平均定義。\n- (B) 錯誤。此數值可能誤將非暴露時間納入計算，或比例換算錯誤導致數值偏高，未正確反映實際暴露強度。\n- (C) 錯誤。此數值未正確反映實際暴露時間與濃度的加權關係，計算過程可能有誤差。\n- (D) 錯誤。六十 ppm 為峰值濃度（Peak Concentration），並非八小時內的平均暴露水平，不可直接作為長期暴露評估依據。",
       "level": "unchecked"
     },
     "46": {
@@ -201,7 +186,7 @@
       "level": "unchecked"
     },
     "47": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n公共衛生（Public Health）領域中，體位指數是評估健康風險的重要指標。\n臺灣人口體質與西方人種不同，脂肪分布模式存在差異。\n因此採用較低的 BMI（Body Mass Index）數值作為肥胖判定依據。\n衛生福利部（Ministry of Health and Welfare）明確規範成人肥胖之切點為 BMI ≥ 27 kg/m²。\n此標準旨在早期篩檢代謝症候群（Metabolic Syndrome）相關疾病風險。\n過高體脂率會增加心血管疾病（Cardiovascular Disease）發生機率。\n過重標準為 BMI ≥ 24 kg/m²，與肥胖定義不同。\n\n**選項解析**\n- (A) 25：這是世界衛生組織（World Health Organization）對亞洲人過重的定義，非肥胖標準。\n- (B) 27：正確，符合臺灣成人肥胖之 BMI 切點規範。\n- (C) 29：此數值高於實際定義，通常用於更嚴重的肥胖分級參考，非初篩切點。\n- (D) 31：此數值接近歐美肥胖標準（BMI ≥ 30），不適用於臺灣族群特徵。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n公共衛生（Public Health）領域中，體位指數是評估健康風險的重要指標。\n臺灣人口體質與西方人種不同，脂肪分布模式存在差異。\n因此採用較低的 BMI（Body Mass Index）數值作為肥胖判定依據。\n衛生福利部（Ministry of Health and Welfare）明確規範成人肥胖之切點為 BMI ≥ 27 kg/m²。\n此標準旨在早期篩檢代謝症候群（Metabolic Syndrome）相關疾病風險。\n過高體脂率會增加心血管疾病（Cardiovascular Disease）發生機率。\n過重標準為 BMI ≥ 24 kg/m²，與肥胖定義不同。\n\n**選項解析**\n- (A) 25：這是世界衛生組織（World Health Organization）一般成人的過重標準，非臺灣的肥胖標準。\n- (B) 27：正確，符合臺灣成人肥胖之 BMI 切點規範。\n- (C) 29：此數值高於實際定義，也不是肥胖分級的切點（中度肥胖從 30 起）。\n- (D) 31：此數值接近歐美肥胖標準（BMI ≥ 30），不適用於臺灣族群特徵。",
       "level": "unchecked"
     },
     "48": {
@@ -209,7 +194,7 @@
       "level": "unchecked"
     },
     "49": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n醫療費用成長率主要受人口、經濟與技術三大變數影響。\n這三項因素均為動態變數，直接驅動支出曲線上升。\n人口老化（Population Aging）直接增加高齡族群的醫療資源使用量。\n所得（Income）增長會提升民眾對健康服務（Health Service）的需求彈性。\n醫療科技（Medical Technology）進步帶來新診斷與治療方式，推升單價成本。\n\n**選項解析**\n- (A) 人口老化使慢性病（Chronic Disease）盛行率上升，顯著增加長期照護費用。\n- (B) 所得增加代表支付能力提高，民眾更傾向使用高品質或昂貴的醫療服務。\n- (C) 醫療科技進步常伴隨新藥物（Drug）與設備導入，導致單位治療成本上升。\n- (D) 醫病資訊不對稱（Information Asymmetry）雖影響決策，但屬市場結構特性，非費用成長率之主要驅動因子。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n醫療費用成長率主要受人口、經濟與技術三大變數影響。\n這三項因素均為動態變數，直接驅動支出曲線上升。\n人口老化（Population Aging）直接增加高齡族群的醫療資源使用量。\n所得（Income）增長會提升民眾對健康服務（Health Service）的需求。\n醫療科技（Medical Technology）進步帶來新診斷與治療方式，推升單價成本。\n\n**選項解析**\n- (A) 人口老化使慢性病（Chronic Disease）盛行率上升，顯著增加長期照護費用。\n- (B) 所得增加代表支付能力提高，民眾更傾向使用高品質或昂貴的醫療服務。\n- (C) 醫療科技進步常伴隨新藥物（Drug）與設備導入，導致單位治療成本上升。\n- (D) 醫病資訊不對稱（Information Asymmetry）雖影響決策，但屬市場結構特性，非費用成長率之主要驅動因子。",
       "level": "unchecked"
     },
     "50": {
@@ -221,7 +206,7 @@
       "level": "unchecked"
     },
     "52": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n本題核心在於區分抗癌藥物的分類與作用機轉。甲氨蝶呤（methotrexate）與氟尿嘧啶（5-fluorouracil）皆歸類為抗代謝藥物（anti-metabolites）。環磷醯胺（cyclophosphamide）則屬於 DNA（脫氧核糖核酸）烷基化劑（DNA alkylating agents）。\n\n**選項解析**\n- (A) 環磷醯胺是烷化劑，作用機轉非抑制拓撲異構酶 II（topoisomerase II）。甲氨蝶呤主要抑制二氫葉酸還原酵素（dihydrofolate reductase）。\n- (B) 這兩種藥物主要干擾 DNA 合成過程，並非直接抑制有絲分裂（mitosis）。能抑制有絲分裂的藥物通常為微管蛋白抑制劑（microtubule inhibitors）。\n- (C) 甲氨蝶呤拮抗葉酸代謝。氟尿嘧啶（5-fluorouracil）干擾胸腺嘧啶合成。兩者均為抗代謝藥物。此配對正確。\n- (D) 環磷醯胺是 DNA 烷基化劑，但氟尿嘧啶（5-fluorouracil）不屬於此類藥物。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n本題核心在於區分抗癌藥物的分類與作用機轉。甲氨蝶呤（methotrexate）與氟尿嘧啶（5-fluorouracil）皆歸類為抗代謝藥物（anti-metabolites）。環磷醯胺（cyclophosphamide）則屬於 DNA 烷基化劑（DNA alkylating agents）。\n\n**選項解析**\n- (A) 環磷醯胺是烷化劑，作用機轉非抑制拓撲異構酶 II（topoisomerase II）。甲氨蝶呤主要抑制二氫葉酸還原酵素（dihydrofolate reductase）。\n- (B) 這兩種藥物主要干擾 DNA 合成過程，並非直接抑制有絲分裂（mitosis）。能抑制有絲分裂的藥物通常為微管蛋白抑制劑（microtubule inhibitors）。\n- (C) 甲氨蝶呤拮抗葉酸代謝。氟尿嘧啶（5-fluorouracil）干擾胸腺嘧啶合成。兩者均為抗代謝藥物。此配對正確。\n- (D) 環磷醯胺是 DNA 烷基化劑，但氟尿嘧啶（5-fluorouracil）不屬於此類藥物。",
       "level": "unchecked"
     },
     "53": {
@@ -229,7 +214,7 @@
       "level": "unchecked"
     },
     "54": {
-      "text": "**答案：C**\n\n**關鍵觀念**\nBromocriptine（bromocriptine）是一種多巴胺受體（dopamine receptor）作用劑。它主要結合於腦下垂體（pituitary gland）的 D2 受體（dopamine D2 receptor），抑制激素分泌。此藥物可用於治療高泌乳素血症（hyperprolactinemia）或巴金森氏症（Parkinson's disease）。\n\n**選項解析**\n- (A) 正確。Bromocriptine 抑制腺垂體的泌乳素（prolactin）細胞分泌，降低血中濃度。\n- (B) 正確。藥物可刺激黑質紋狀體路徑（nigrostriatal pathway），改善巴金森氏症運動障礙。\n- (C) 錯誤。Bromocriptine 直接抑制生長激素（growth hormone）分泌，並非透過增加體制素（somatostatin）。此藥不透過增加體制素分泌，而是直接抑制生長激素細胞。肢端肥大症（acromegaly）治療機制為直接作用於受體。\n- (D) 正確。藥物能降低泌乳素，有效改善產後乳房腫脹及泌乳過量情形。",
+      "text": "**答案：C**\n\n**關鍵觀念**\nBromocriptine是一種多巴胺受體（dopamine receptor）作用劑。它主要結合於腦下垂體（pituitary gland）的 D2 受體（dopamine D2 receptor），抑制激素分泌。此藥物可用於治療高泌乳素血症（hyperprolactinemia）或巴金森氏症（Parkinson's disease）。\n\n**選項解析**\n- (A) 正確。Bromocriptine 抑制腺垂體的泌乳素（prolactin）細胞分泌，降低血中濃度。\n- (B) 正確。藥物可刺激黑質紋狀體路徑（nigrostriatal pathway），改善巴金森氏症運動障礙。\n- (C) 錯誤。Bromocriptine 直接抑制生長激素（growth hormone）分泌，並非透過增加體制素（somatostatin）。此藥不透過增加體制素分泌，而是直接抑制生長激素細胞。肢端肥大症（acromegaly）治療機制為直接作用於受體。\n- (D) 正確。藥物能降低泌乳素，有效改善產後乳房腫脹及泌乳過量情形。",
       "level": "unchecked"
     },
     "55": {
@@ -237,13 +222,8 @@
       "level": "unchecked"
     },
     "56": {
-      "text": "**答案：（A）**\n\n**關鍵觀念**\n治療血鈣過高（hypercalcemia）需先補充生理食鹽水（normal saline）擴張血容。\n接著使用袢利尿劑（loop diuretic）促進鈣離子（calcium ion）從尿液排出。\n呋塞米（furosemide）作用於腎臟（kidney）髓袢昇支粗段（thick ascending limb）。\n它抑制鈉鉀氯共轉運蛋白（Na-K-2Cl cotransporter）功能。\n此機轉減少管腔內正電位，降低旁細胞（paracellular）再吸收。\n\n**選項解析**\n- (A) 呋塞米為袢利尿劑，可顯著增加尿鈣排泄。合併生理食鹽水注射效果最佳，故選此項。\n- (B) 噻嗪類利尿劑（thiazide diuretic）如氫氯噻嗪（hydrochlorothiazide），會減少尿鈣排泄。使用後可能加重血鈣過高症狀，故不選。\n- (C) 阿米洛利（amiloride）為保鉀利尿劑（potassium-sparing diuretic）。其對鈣離子影響較小，非治療嚴重血鈣過高首選藥物。\n- (D) 康尼伐坦（conivaptan）為 V2 受體拮抗劑（V2 receptor antagonist）。主要用於治療低血鈉症（hyponatremia），與鈣離子代謝無直接關聯，故不選。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "thick ascending limb"
-        }
-      ]
+      "text": "**答案：（A）**\n\n**關鍵觀念**\n治療血鈣過高（hypercalcemia）需先補充生理食鹽水（normal saline）擴張血容。\n接著使用亨利氏環利尿劑（loop diuretic）促進鈣離子（calcium ion）從尿液排出。\n呋塞米（furosemide）作用於腎臟（kidney）亨利氏環上升支粗段（thick ascending limb）。\n它抑制鈉鉀氯共轉運蛋白（Na-K-2Cl cotransporter）功能。\n此機轉減少管腔內正電位，降低旁細胞（paracellular）再吸收。\n\n**選項解析**\n- (A) 呋塞米為亨利氏環利尿劑，可顯著增加尿鈣排泄。合併生理食鹽水注射效果最佳，故選此項。\n- (B) 噻嗪類利尿劑（thiazide diuretic）如氫氯噻嗪（hydrochlorothiazide），會減少尿鈣排泄。使用後可能加重血鈣過高症狀，故不選。\n- (C) 阿米洛利（amiloride）為保鉀利尿劑（potassium-sparing diuretic）。其對鈣離子影響較小，非治療嚴重血鈣過高首選藥物。\n- (D) 康尼伐坦（conivaptan）為 V2 受體拮抗劑（V2 receptor antagonist）。主要用於治療低血鈉症（hyponatremia），與鈣離子代謝無直接關聯，故不選。",
+      "level": "unchecked"
     },
     "57": {
       "text": "**答案：D**\n\n**關鍵觀念**\n某些抗心律不整藥物會引發藥物誘發性類紅斑性狼瘡（drug-induced lupus erythematosus）。普魯卡因胺（procainamide）是發生此副作用風險最高的藥物之一。其機轉與慢乙醯化代謝型（slow acetylator）族群有關，導致代謝產物累積引發免疫反應。N-乙醯轉移酵素 (N-acetyltransferase) 活性低者風險更高。\n\n**選項解析**\n- (A) 索他洛爾（sotalol）為兼具β-阻斷劑 (beta-blocker) 作用的第三類 (Class III) 抗心律不整藥。其主要副作用為心跳過緩或 QT 間期延長 (QT interval)，而非類紅斑性狼瘡症狀。\n- (B) 雙異丙吡胺（disopyramide）屬於 IA 類 (Class IA) 抗心律不整藥。其常見副作用為抗膽鹼能作用，如口乾、尿滯留，引發類紅斑性狼瘡機率極低。\n- (C) 胺碘酮（amiodarone）是第三類 抗心律不整藥。其主要臨床副作用包含甲狀腺功能異常或肺纖維化 (pulmonary fibrosis)，很少引起類紅斑性狼瘡症狀。\n- (D) 普魯卡因胺為 IA 類 抗心律不整藥。長期使用易引發藥物誘發性類紅斑性狼瘡，是此題正確選項。",
@@ -254,7 +234,7 @@
       "level": "unchecked"
     },
     "59": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n肺高壓（pulmonary hypertension）治療中，前列腺素 I₂（prostacyclin, PGI₂）致效劑是重要藥物。特羅普司汀（treprostinil）為穩定型 PGI₂ 類似物，可擴張血管並抑制血小板聚集。此類藥物主要用於改善肺動脈高壓症（pulmonary arterial hypertension）。\n\n**選項解析**\n- (A) 特羅普司汀是 PGI₂ 致效劑，結構穩定且可用於治療肺高壓。它活化腺苷酸環化酶（adenylate cyclase）。此作用提升細胞內環磷酸腺苷（cyclic AMP）濃度。因此本題正確答案為 A。\n- (B) 阿爾普斯他定（alprostadil）屬於前列腺素 E₁（PGE₁）類似物，用於動脈導管未閉（patent ductus arteriosus）。它也可用於勃起功能障礙，而非肺高壓首選。\n- (C) 米索前列醇（misoprostol）為 PGE₁ 合成類似物，用於預防非類固醇消炎藥引起的胃潰瘍（gastric ulcer）。它具有保護胃黏膜作用，不具肺血管擴張適應症。\n- (D) 拉坦前列腺素（latanoprost）是前列腺素 F₂α（PGF₂α）類似物，用於降低青光眼（glaucoma）眼壓。它透過增加葡萄膜鞏膜通道流出量來發揮作用。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n肺高壓（pulmonary hypertension）治療中，前列腺素 I₂（prostacyclin, PGI₂）致效劑是重要藥物。Treprostinil 為穩定型 PGI₂ 類似物，可擴張血管並抑制血小板聚集。此類藥物主要用於改善肺動脈高壓症（pulmonary arterial hypertension）。\n\n**選項解析**\n- (A) Treprostinil 是 PGI₂ 致效劑，結構穩定且可用於治療肺高壓。它活化腺苷酸環化酶（adenylate cyclase）。此作用提升細胞內環磷酸腺苷（cyclic AMP）濃度。因此本題正確答案為 A。\n- (B) Alprostadil 就是前列腺素 E₁（PGE₁），用於維持新生兒動脈導管（ductus arteriosus）暢通。它也可用於勃起功能障礙，而非肺高壓首選。\n- (C) 米索前列醇（misoprostol）為 PGE₁ 合成類似物，用於預防非類固醇消炎藥引起的胃潰瘍（gastric ulcer）。它具有保護胃黏膜作用，不具肺血管擴張適應症。\n- (D) 拉坦前列腺素（latanoprost）是前列腺素 F₂α（PGF₂α）類似物，用於降低青光眼（glaucoma）眼壓。它透過增加葡萄膜鞏膜通道流出量來發揮作用。",
       "level": "unchecked"
     },
     "60": {
@@ -262,13 +242,8 @@
       "level": "unchecked"
     },
     "61": {
-      "text": "**答案：（D）**\n\n**關鍵觀念**\n青黴素類藥物（Penicillins）依抗菌範圍可分為不同類別。\n抗綠膿桿菌青黴素類（Antipseudomonal penicillins）包含羧基青黴素（Carboxypenicillins）與脲基青黴素（Ureidopenicillins）。\n此類藥物對綠膿桿菌（Pseudomonas aeruginosa）具活性，常與氨基糖苷類抗生素（Aminoglycosides）併用產生協同作用。\n此組合可增強殺滅細菌效果，用於嚴重綠膿桿菌感染之治療。\n\n**選項解析**\n- (A) 阿莫西林（Amoxicillin）屬於胺基青黴素類（Aminopenicillins），主要針對腸桿菌科（Enterobacteriaceae），無抗綠膿桿菌活性。\n- (B) 雙氯西林（Dicloxacillin）為耐青黴素酶青黴素（Penicillinase-resistant penicillins），主要用於抗金黃色葡萄球菌（Staphylococcus aureus）。\n- (C) 萘夫西林（Nafcillin）亦屬耐青黴素酶青黴素，對綠膿桿菌無效，不作為此類感染用藥。\n- (D) 羧苄西林（Ticarcillin）屬於羧基青黴素，具抗綠膿桿菌活性，符合題目描述之藥物分類。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "Ticarcillin"
-        }
-      ]
+      "text": "**答案：（D）**\n\n**關鍵觀念**\n青黴素類藥物（Penicillins）依抗菌範圍可分為不同類別。\n抗綠膿桿菌青黴素類（Antipseudomonal penicillins）包含羧基青黴素（Carboxypenicillins）與脲基青黴素（Ureidopenicillins）。\n此類藥物對綠膿桿菌（Pseudomonas aeruginosa）具活性，常與胺基糖苷類抗生素（Aminoglycosides）併用產生協同作用。\n此組合可增強殺滅細菌效果，用於嚴重綠膿桿菌感染之治療。\n\n**選項解析**\n- (A) 阿莫西林（Amoxicillin）屬於胺基青黴素類（Aminopenicillins），主要針對腸桿菌科（Enterobacteriaceae），無抗綠膿桿菌活性。\n- (B) 雙氯西林（Dicloxacillin）為耐青黴素酶青黴素（Penicillinase-resistant penicillins），主要用於抗金黃色葡萄球菌（Staphylococcus aureus）。\n- (C) 萘夫西林（Nafcillin）亦屬耐青黴素酶青黴素，對綠膿桿菌無效，不作為此類感染用藥。\n- (D) Ticarcillin 屬於羧基青黴素，具抗綠膿桿菌活性，符合題目描述之藥物分類。",
+      "level": "unchecked"
     },
     "62": {
       "text": "**答案：A**\n\n**關鍵觀念**\n頭孢曲松（ceftriaxone）屬於第三代頭孢菌素（cephalosporins）。此藥對淋病球菌（Neisseria gonorrhoeae）具有高度抗菌活性。其排泄途徑主要為膽汁（bile）。因此腎衰竭（renal failure）時通常不需調整劑量（dose）。\n\n**選項解析**\n- (A) 正確。美國疾病管制中心建議頭孢曲松為淋病感染的首選用藥。\n- (B) 錯誤。頭孢曲松屬於第三代頭孢菌素，而非第四代頭孢菌素。\n- (C) 錯誤。克拉維酸（clavulanate）常與阿莫西林（amoxicillin）併用以抑制β-內醯胺酶（beta-lactamase）。頭孢曲松本身對酵素（enzyme）穩定。不需此組合。\n- (D) 錯誤。此藥經膽道（biliary tract）及腎臟（kidney）雙重排泄。因此單純腎衰竭病人通常無需降低劑量。",
@@ -283,11 +258,11 @@
       "level": "unchecked"
     },
     "65": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n肢端肥大症（Acromegaly）主要是由腦下垂體（Pituitary gland）腺瘤過度分泌生長激素（Growth Hormone, GH）所致。奧曲肽（Octreotide）是一種生長抑素（Somatostatin）類似物，能抑制生長激素的釋放。因此可用於無法手術或術後仍有症狀的患者。\n\n**選項解析**\n- (A) 去氨加壓素（Desmopressin）是抗利尿激素（ADH）類似物，主要用於治療尿崩症（Diabetes Insipidus），與此疾病之治療無直接關聯。\n- (B) 奧曲肽能結合生長抑素受體（Somatostatin Receptor），直接抑制腦下垂體分泌過多的生長激素，為臨床常用之治療藥物。\n- (C) 亮丙瑞林（Leuprolide）是促性腺激素釋放激素（GnRH）激動劑，常用於攝護腺癌（Prostate Cancer）或子宮內膜異位症（Endometriosis）之治療。\n- (D) 生長激素製劑（Somatropin）為重組生長激素，用於生長激素缺乏症（Growth Hormone Deficiency），若使用會加重肢端肥大症病情。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n肢端肥大症（Acromegaly）主要是由腦下垂體（Pituitary gland）腺瘤過度分泌生長激素（Growth Hormone, GH）所致。奧曲肽（Octreotide）是一種體抑素（Somatostatin）類似物，能抑制生長激素的釋放。因此可用於無法手術或術後仍有症狀的患者。\n\n**選項解析**\n- (A) 去氨加壓素（Desmopressin）是抗利尿激素（ADH）類似物，主要用於治療尿崩症（Diabetes Insipidus），與此疾病之治療無直接關聯。\n- (B) 奧曲肽能結合體抑素受體（Somatostatin Receptor），直接抑制腦下垂體分泌過多的生長激素，為臨床常用之治療藥物。\n- (C) 亮丙瑞林（Leuprolide）是促性腺激素釋放激素（GnRH）激動劑，常用於攝護腺癌（Prostate Cancer）或子宮內膜異位症（Endometriosis）之治療。\n- (D) 生長激素製劑（Somatropin）為重組生長激素，用於生長激素缺乏症（Growth Hormone Deficiency），若使用會加重肢端肥大症病情。",
       "level": "unchecked"
     },
     "66": {
-      "text": "**答案：(A)**\n\n**關鍵觀念**\n可樂定（Clonidine）是 α2 腎上腺素受體促效劑（alpha-2 adrenergic receptor agonist）。它作用於中樞神經系統（central nervous system）。此作用抑制交感神經輸出（sympathetic outflow）。長期使用會導致突觸後受體上調（postsynaptic receptor upregulation）。立即停藥會引發反彈性高血壓（rebound hypertension）。這是因為交感神經活性（sympathetic activity）突然增加所致。此現象可能導致致命性後果。\n\n**選項解析**\n- (A) 可樂定中樞作用強。它阻斷去甲腎上腺素（norepinephrine）釋放。停藥後交感張力反彈。可能引發致命性高血壓。此為正確機制。\n- (B) 硝苯地平（Nifedipine）是鈣離子通道阻斷劑（calcium channel blocker）。停藥不會導致強烈交感活性增加。也不會引發反彈性高血壓。\n- (C) 肼屈嗪（Hydralazine）為直接血管擴張劑（direct vasodilator）。主要副作用為反射性心跳過速。它不會引發停藥後高血壓。\n- (D) 卡托普利（Captopril）屬於 ACE 抑制劑（angiotensin-converting enzyme inhibitor）。停藥不會引發交感神經反彈現象。",
+      "text": "**答案：(A)**\n\n**關鍵觀念**\n可樂定（Clonidine）是 α2 腎上腺素受體促效劑（alpha-2 adrenergic receptor agonist）。它作用於中樞神經系統（central nervous system）。此作用抑制交感神經輸出（sympathetic outflow）。長期使用會導致突觸後受體上調（postsynaptic receptor upregulation）。立即停藥會引發反彈性高血壓（rebound hypertension）。這是因為交感神經活性（sympathetic activity）突然增加所致。此現象可能導致致命性後果。\n\n**選項解析**\n- (A) 可樂定中樞作用強。它阻斷正腎上腺素（norepinephrine）釋放。停藥後交感張力反彈。可能引發致命性高血壓。此為正確機制。\n- (B) 硝苯地平（Nifedipine）是鈣離子通道阻斷劑（calcium channel blocker）。停藥不會導致強烈交感活性增加。也不會引發反彈性高血壓。\n- (C) 肼屈嗪（Hydralazine）為直接血管擴張劑（direct vasodilator）。主要副作用為反射性心跳過速。它不會引發停藥後高血壓。\n- (D) 卡托普利（Captopril）屬於 ACE 抑制劑（angiotensin-converting enzyme inhibitor）。停藥不會引發交感神經反彈現象。",
       "level": "unchecked"
     },
     "67": {
@@ -303,7 +278,7 @@
       "level": "unchecked"
     },
     "70": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n此題考的是減肥藥（Weight loss drugs）的作用機轉與作用部位。\n奧利司他（Orlistat）是一種腸胃道（Gastrointestinal tract）局部作用的藥物。\n它主要抑制胰脂酶（Pancreatic lipase），阻止脂肪（Fat）水解。\n因此未消化的脂肪無法被吸收，直接隨糞便排出。\n\n**選項解析**\n- (A) 芬特明（Phentermine）是擬交感神經藥，作用於中樞神經系統（Central nervous system）。\n  它透過釋放去甲腎上腺素（Norepinephrine）來抑制食慾，並非減少脂肪吸收。\n- (B) 托吡酯（Topiramate）原本是抗癲癇藥，用於減肥時也是影響中樞食慾調節。\n  它不直接作用於腸胃道消化酵素，主要機制與鈉離子通道有關。\n- (C) 奧利司他正確選項，抑制胰脂酶活性，減少膳食脂肪吸收。\n  此作用發生在腸腔內，常見副作用為油性糞便。\n- (D) 洛卡塞林（Lorcaserin）是血清素受體（Serotonin receptor）促效劑。\n  它作用於下視丘（Hypothalamus）調節食慾，屬於中樞神經系統作用機制。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n此題考的是減肥藥（Weight loss drugs）的作用機轉與作用部位。\n奧利司他（Orlistat）是一種腸胃道（Gastrointestinal tract）局部作用的藥物。\n它主要抑制胰脂酶（Pancreatic lipase），阻止脂肪（Fat）水解。\n因此未消化的脂肪無法被吸收，直接隨糞便排出。\n\n**選項解析**\n- (A) 芬特明（Phentermine）是擬交感神經藥，作用於中樞神經系統（Central nervous system）。\n  它透過釋放正腎上腺素（Norepinephrine）來抑制食慾，並非減少脂肪吸收。\n- (B) 托吡酯（Topiramate）原本是抗癲癇藥，用於減肥時也是影響中樞食慾調節。\n  它不直接作用於腸胃道消化酵素，主要機制與鈉離子通道有關。\n- (C) 奧利司他正確選項，抑制胰脂酶活性，減少膳食脂肪吸收。\n  此作用發生在腸腔內，常見副作用為油性糞便。\n- (D) 洛卡塞林（Lorcaserin）是血清素受體（Serotonin receptor）促效劑。\n  它作用於下視丘（Hypothalamus）調節食慾，屬於中樞神經系統作用機制。",
       "level": "unchecked"
     },
     "71": {
@@ -311,7 +286,7 @@
       "level": "unchecked"
     },
     "72": {
-      "text": "**答案：（D）**\n\n**關鍵觀念**\n左乙拉西坦（Levetiracetam）為新型抗癲癇藥物，用於治療部分癲癇發作（Partial seizure）。其作用機轉涉及突觸小泡蛋白 SV₂A（Synaptic Vesicle Protein 2A），調節神經傳遞物質釋放與抑制。藥動學上，此藥主要經腎臟（Kidney）以原形排泄，僅少部分經肝臟（Liver）代謝。\n\n**選項解析**\n- (A) 左乙拉西坦口服吸收迅速且完全，生物利用度高達百分之百，可經口服給藥使用。\n- (B) 藥物分子選擇性地結合突觸小泡蛋白 SV₂A，此為其獨特作用標的。\n- (C) 透過與 SV₂A 結合，調節神經傳遞物質如 glutamate（穀氨酸）和 GABA（γ-氨基丁酸）的釋放。\n- (D) 左乙拉西坦主要經腎臟以原形排泄，僅少部分經肝臟代謝，故此敘述錯誤。",
+      "text": "**答案：（D）**\n\n**關鍵觀念**\n左乙拉西坦（Levetiracetam）為新型抗癲癇藥物，用於治療部分癲癇發作（Partial seizure）。其作用機轉涉及突觸小泡蛋白 SV₂A（Synaptic Vesicle Protein 2A），調節神經傳遞物質釋放與抑制。藥動學上，此藥主要經腎臟（Kidney）以原形排泄，少部分在血液中水解，幾乎不經肝臟（Liver）代謝。\n\n**選項解析**\n- (A) 左乙拉西坦口服吸收迅速且完全，生物利用度高達百分之百，可經口服給藥使用。\n- (B) 藥物分子選擇性地結合突觸小泡蛋白 SV₂A，此為其獨特作用標的。\n- (C) 透過與 SV₂A 結合，調節神經傳遞物質如 glutamate（麩胺酸）和 GABA（γ-胺基丁酸）的釋放。\n- (D) 左乙拉西坦主要經腎臟以原形排泄，幾乎不經肝臟代謝，故此敘述錯誤。",
       "level": "unchecked"
     },
     "73": {
@@ -323,16 +298,8 @@
       "level": "unchecked"
     },
     "75": {
-      "text": "**答案：（D）**\n\n**關鍵觀念**\n本題考的是重金屬與放射性離子 (radioactive ion) 的解毒劑選擇。普魯士藍 (prussian blue) 是一種離子交換樹脂 (ion exchange resin)。它能在腸道內結合銫離子 (cesium ion) 或鉈離子 (thallium ion)。此機制可阻斷腸肝循環 (enterohepatic circulation)，促進排泄。\n\n**選項解析**\n- (A) EDTA：乙二胺四乙酸鈣 (calcium disodium edetate) 主要用於鉛中毒 (lead poisoning)。它不適用於銫或鉈的治療。結合特性不同。\n- (B) unithiol：二巰基丙磺酸鈉 (sodium dimercaptosuccinate) 可用於砷 (arsenic) 或汞 (mercury) 中毒。對放射性銫無效。非首選解毒劑。\n- (C) deferasirox：去鐵酮 (deferasirox) 是一種鐵螯合劑 (iron chelator)。用於治療鐵過載症候群，非重金屬解毒藥物。\n- (D) prussian blue：普魯士藍 口服後不吸收。它選擇性結合腸道內的銫與鉈離子。因此是放射性銫 (radioactive cesium) 污染或鉈鹽 (thallium salts) 中毒的特效解毒劑。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "sodium dimercaptosuccinate"
-        },
-        {
-          "en": "deferasirox"
-        }
-      ]
+      "text": "**答案：（D）**\n\n**關鍵觀念**\n本題考的是重金屬與放射性離子 (radioactive ion) 的解毒劑選擇。普魯士藍 (prussian blue) 是一種離子交換劑（ion exchanger）。它能在腸道內結合銫離子 (cesium ion) 或鉈離子 (thallium ion)。此機制可阻斷腸肝循環 (enterohepatic circulation)，促進排泄。\n\n**選項解析**\n- (A) EDTA：乙二胺四乙酸鈣 (calcium disodium edetate) 主要用於鉛中毒 (lead poisoning)。它不適用於銫或鉈的治療。結合特性不同。\n- (B) unithiol：即 DMPS（2,3-dimercaptopropane-1-sulfonate），可用於砷 (arsenic) 或汞 (mercury) 中毒。對放射性銫無效。非首選解毒劑。\n- (C) deferasirox：是一種口服鐵螯合劑 (iron chelator)。用於治療鐵過載症候群，非重金屬解毒藥物。\n- (D) prussian blue：普魯士藍 口服後不吸收。它選擇性結合腸道內的銫與鉈離子。因此是放射性銫 (radioactive cesium) 污染或鉈鹽 (thallium salts) 中毒的特效解毒劑。",
+      "level": "unchecked"
     },
     "76": {
       "text": "**答案：（B）**\n\n**關鍵觀念**\n臨床症狀發燒與咳嗽提示肺部存在急性感染。\n病理上，大量中性球（neutrophil）浸潤代表急性化膿性發炎反應。\n圓形病灶內含黏稠液體，符合膿瘍（abscess）的影像特徵。\n74 歲長者免疫力較差。\n易發生細菌感染形成膿瘍。\n其內容物包含液化壞死的細胞殘骸與黏稠的膿液（pus）。\n\n**選項解析**\n- (A) 肥厚性瘢痕（hypertrophic scar）是傷口癒合後的纖維增生，不會有急性發炎細胞浸潤。\n- (B) 此病灶含大量中性球與壞死細胞，符合膿瘍的病理定義。\n- (C) 血腫（hematoma）是血管破裂後血液積聚，主要成分為紅血球而非中性球。\n- (D) 結核病（tuberculosis）典型表現為乾酪樣壞死與肉芽腫，非急性化膿性變化。",
@@ -351,20 +318,15 @@
       "level": "unchecked"
     },
     "80": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n癌症惡體質 (cancer cachexia) 是晚期癌症常見之全身性消耗現象。\n其核心機轉涉及促發炎細胞激素 (pro-inflammatory cytokines) 的過度釋放。\n腫瘤壞死因子 (TNF) 又稱惡質素，能直接促進肌肉 (muscle) 蛋白質分解。\nTNF 亦會增加基礎代謝率，加速能量消耗。\n此因子可由免疫細胞 (immune cells) 或腫瘤組織 (tumor tissue) 本身大量產生。\n\n**選項解析**\n- (A) ①②：正確。巨噬細胞 (macrophages) 活化後會分泌 TNF 引發發炎反應。腫瘤細胞 (tumor cells) 亦能直接產出 TNF 影響代謝。兩者共同作用導致脂肪 (fat) 與肌肉流失，造成體重減輕。\n- (B) ②③：錯誤。白細胞介素 -10 (IL-10) 為抗發炎細胞激素，會抑制發炎反應。它無法解釋惡體質之消耗性變化。\n- (C) ①④：錯誤。雖然巨噬細胞可產生 TNF，但 IL-10 具有保護宿主作用。此組合不符合惡體質之致病因子特徵。\n- (D) ③④：錯誤。白細胞介素 -10 (IL-10) 主要功能是調節免疫反應。它不會造成癌症病人體重顯著下降或肌肉萎縮。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n癌症惡體質 (cancer cachexia) 是晚期癌症常見之全身性消耗現象。\n其核心機轉涉及促發炎細胞激素 (pro-inflammatory cytokines) 的過度釋放。\n腫瘤壞死因子 (TNF) 又稱惡質素，能直接促進肌肉 (muscle) 蛋白質分解。\nTNF 亦會增加基礎代謝率，加速能量消耗。\n此因子可由免疫細胞 (immune cells) 或腫瘤組織 (tumor tissue) 本身大量產生。\n\n**選項解析**\n- (A) ①②：正確。巨噬細胞 (macrophages) 活化後會分泌 TNF 引發發炎反應。腫瘤細胞 (tumor cells) 亦能直接產出 TNF 影響代謝。兩者共同作用導致脂肪 (fat) 與肌肉流失，造成體重減輕。\n- (B) ②③：錯誤。介白素-10 (IL-10) 為抗發炎細胞激素，會抑制發炎反應。它無法解釋惡體質之消耗性變化。\n- (C) ①④：錯誤。雖然巨噬細胞可產生 TNF，但 IL-10 具有保護宿主作用。此組合不符合惡體質之致病因子特徵。\n- (D) ③④：錯誤。介白素-10 (IL-10) 主要功能是調節免疫反應。它不會造成癌症病人體重顯著下降或肌肉萎縮。",
       "level": "unchecked"
     },
     "81": {
-      "text": "**答案：（C）**\n\n**關鍵觀念**\n剛果紅（Congo red）染色在偏光顯微鏡（polarized microscope）下呈現蘋果綠雙折射，是澱粉樣物質（amyloid）的特徵。\n老年男性出現孤立性心臟衰竭（heart failure），且無惡性或發炎病史，最可能是野生型轉甲蛋白（transthyretin）堆積。\n這稱為老年人全身性澱粉樣變性（senile systemic amyloidosis）。\n此病變主要影響心肌細胞（cardiomyocyte），導致心臟功能逐漸退化。\n\n**選項解析**\n- (A) 免疫球蛋白（immunoglobulin）會形成 AL 型澱粉樣變性，常與多發性骨髓瘤（multiple myeloma）相關。\n- (B) β2-微球蛋白（β2-microglobulin）常見於長期洗腎患者的透析相關澱粉樣變性，但病人無腎臟疾病。\n- (C) 轉甲蛋白是老年人心臟澱粉樣變性的主要成因，符合患者年齡與臨床表現。\n- (D) 降鈣素（calcitonin）堆積見於甲狀腺髓質癌（medullary thyroid carcinoma），但病人無惡性腫瘤病史。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "transthyretin"
-        }
-      ]
+      "text": "**答案：（C）**\n\n**關鍵觀念**\n剛果紅（Congo red）染色在偏光顯微鏡（polarized microscope）下呈現蘋果綠雙折射，是澱粉樣物質（amyloid）的特徵。\n老年男性出現孤立性心臟衰竭（heart failure），且無惡性或發炎病史，最可能是野生型轉甲狀腺素蛋白（transthyretin）堆積。\n這稱為老年人全身性澱粉樣變性（senile systemic amyloidosis）。\n此病變主要影響心肌細胞（cardiomyocyte），導致心臟功能逐漸退化。\n\n**選項解析**\n- (A) 免疫球蛋白（immunoglobulin）會形成 AL 型澱粉樣變性，常與多發性骨髓瘤（multiple myeloma）相關。\n- (B) β2-微球蛋白（β2-microglobulin）常見於長期洗腎患者的透析相關澱粉樣變性，但病人無腎臟疾病。\n- (C) 轉甲狀腺素蛋白是老年人心臟澱粉樣變性的主要成因，符合患者年齡與臨床表現。\n- (D) 降鈣素（calcitonin）堆積見於甲狀腺髓質癌（medullary thyroid carcinoma），但病人無惡性腫瘤病史。",
+      "level": "unchecked"
     },
     "82": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n本題考查微血管病變性溶血（microangiopathic hemolytic anemia）的共同特徵。此類疾病會因小血管內血栓（thrombus）形成。紅血球（red blood cell）通過時受機械性剪切力破壞。臨床表現包含溶血性貧血（hemolytic anemia）、血小板低下（thrombocytopenia）及血液抹片出現碎裂紅血球（schistocytes）。\n\n**選項解析**\n- (A) 此組合漏掉瀰漫性血管內凝血，且包含巨大血管瘤，但邏輯不全面。\n- (B) 此組合排除巨大血管瘤，但該症候群確實可引發消耗性凝血異常。\n- (C) 栓塞性血小板低下紫斑（thrombotic thrombocytopenic purpura）會造成微血栓與紅血球碎裂。巨大的血管瘤（hemangioma）若伴隨卡薩巴氏美瑞現象（Kasabach-Merritt phenomenon），亦會出現類似機轉。瀰漫性血管內凝血（disseminated intravascular coagulation）則因全身凝血活化導致相同結果。三者皆符合題目描述，且均涉及微血管病變性溶血之範疇。\n- (D) 免疫性血小板低下紫斑（immune thrombocytopenic purpura）僅造成血小板破壞，不會引發溶血或碎裂紅血球。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n本題考查微血管病變性溶血（microangiopathic hemolytic anemia）的共同特徵。此類疾病會因小血管內血栓（thrombus）形成。紅血球（red blood cell）通過時受機械性剪切力破壞。臨床表現包含溶血性貧血（hemolytic anemia）、血小板低下（thrombocytopenia）及血液抹片出現碎裂紅血球（schistocytes）。\n\n**選項解析**\n- (A) 此組合漏掉③瀰漫性血管內凝血。\n- (B) 此組合排除巨大血管瘤，但該症候群確實可引發消耗性凝血異常。\n- (C) 栓塞性血小板低下紫斑（thrombotic thrombocytopenic purpura）會造成微血栓與紅血球碎裂。巨大的血管瘤（hemangioma）若伴隨卡薩巴氏美瑞現象（Kasabach-Merritt phenomenon），亦會出現類似機轉。瀰漫性血管內凝血（disseminated intravascular coagulation）則因全身凝血活化導致相同結果。三者皆符合題目描述，且均涉及微血管病變性溶血之範疇。\n- (D) 免疫性血小板低下紫斑（immune thrombocytopenic purpura）僅造成血小板破壞，不會引發溶血或碎裂紅血球。",
       "level": "unchecked"
     },
     "83": {
@@ -376,13 +338,8 @@
       "level": "unchecked"
     },
     "85": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n本題考的是免疫性血小板減少性紫斑症（Immune Thrombocytopenic Purpura, ITP）的病理機轉。\n兒童在病毒感染後常發生自體免疫反應，產生針對血小板（platelet）的抗體（antibody）。\n這些抗體標記血小板，使其被脾臟巨噬細胞（macrophage）吞噬破壞，導致血小板數量顯著下降。\n類固醇（steroids）治療可抑制免疫反應，因此症狀會隨之緩和。\n此病為自限性。多數兒童在數週內可自然恢復。\n\n**選項解析**\n- (A) 抗血小板抗體（anti-platelet antibodies）：正確。此為 ITP 的主要成因，自體抗體結合血小板表面抗原（antigen），引發破壞。\n- (B) 骨髓造血不良（bone marrow failure）：錯誤。若為造血功能障礙，紅血球（red blood cell）與白血球（white blood cell）計數通常也會異常，但本例僅血小板降低。\n- (C) 醣蛋白 IIb-IIIa 功能不全（glycoprotein IIb-IIIa dysfunction）：錯誤。此為先天性疾病格蘭茲曼氏血栓形成不良症（Glanzmann thrombasthenia），血小板計數通常正常，且無感染後發病特徵。\n- (D) vWF 金屬酵素缺乏（vWF metalloprotease deficiency）：錯誤。此為血栓性血小板減少性紫斑症（TTP），常伴隨微血管溶血性貧血（hemolytic anemia）。本例紅血球指數正常。故可排除此診斷。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "Glanzmann thrombasthenia"
-        }
-      ]
+      "text": "**答案：A**\n\n**關鍵觀念**\n本題考的是免疫性血小板減少性紫斑症（Immune Thrombocytopenic Purpura, ITP）的病理機轉。\n兒童在病毒感染後常發生自體免疫反應，產生針對血小板（platelet）的抗體（antibody）。\n這些抗體標記血小板，使其被脾臟巨噬細胞（macrophage）吞噬破壞，導致血小板數量顯著下降。\n類固醇（steroids）治療可抑制免疫反應，因此症狀會隨之緩和。\n此病為自限性。多數兒童在數週內可自然恢復。\n\n**選項解析**\n- (A) 抗血小板抗體（anti-platelet antibodies）：正確。此為 ITP 的主要成因，自體抗體結合血小板表面抗原（antigen），引發破壞。\n- (B) 骨髓造血不良（bone marrow failure）：錯誤。若為造血功能障礙，紅血球（red blood cell）與白血球（white blood cell）計數通常也會異常，但本例僅血小板降低。\n- (C) 醣蛋白 IIb-IIIa 功能不全（glycoprotein IIb-IIIa dysfunction）：錯誤。此為先天性疾病Glanzmann 血小板無力症（Glanzmann thrombasthenia），血小板計數通常正常，且無感染後發病特徵。\n- (D) vWF 金屬酵素缺乏（vWF metalloprotease deficiency）：錯誤。此為血栓性血小板減少性紫斑症（TTP），常伴隨微血管溶血性貧血（hemolytic anemia）。本例紅血球指數正常。故可排除此診斷。",
+      "level": "unchecked"
     },
     "86": {
       "text": "**答案：B**\n\n**關鍵觀念**\n突觸小泡蛋白（Synaptophysin）與嗜鉻粒蛋白（Chromogranin）是神經內分泌細胞（neuroendocrine cells）的特異性標記物。腫瘤細胞表現這些抗原時，代表具有神經外胚層（neural ectoderm）分化特徵。嗅母神經胚細胞癌起源於鼻腔頂部的嗅覺感受器（olfactory receptor）神經元（neuron），因此常表現這些神經內分泌抗原。\n\n**選項解析**\n- (A) 鼻咽上皮細胞癌（nasopharyngeal carcinoma）屬於上皮性腫瘤，主要表現角蛋白（Keratin），而非神經內分泌標記。\n- (B) 嗅母神經胚細胞癌（olfactory neuroblastoma）起源於鼻腔頂部的嗅覺感受器神經元，具有神經內分泌特性。此為惡性腫瘤，好發於鼻腔上部。\n- (C) 喉頭上皮細胞癌多為鱗狀上皮來源，免疫染色以角蛋白陽性為主，缺乏神經內分泌標記。\n- (D) NUT 中線癌（NUT midline carcinoma）特徵為 NUT 基因（NUT gene）重排，屬於極少數的惡性腫瘤，非典型神經內分泌表現。",
@@ -425,20 +382,15 @@
       "level": "unchecked"
     },
     "97": {
-      "text": "**答案：（C）**\n\n**關鍵觀念**\n睪丸精母細胞瘤（testicular seminoma）屬於生殖細胞腫瘤（germ cell tumor）的一種。\n此疾病好發於青年至中年男性，高峰年齡約為三十至四十歲。\n典型遺傳變化包含第十二條染色體（chromosome）短臂的等臂染色體（isochromosome 12p）。\n腫瘤細胞（tumor cell）免疫標記常表現多能性轉錄因子（transcription factor）OCT3/4 與 NANOG。\n\n**選項解析**\n- (A) 此敘述正確，睪丸精母細胞瘤常見第十二條染色體短臂的等臂染色體。\n- (B) 此敘述正確，腫瘤細胞會表現多能性相關標記 OCT3/4 與 NANOG。\n- (C) 此敘述較不正確。睪丸精母細胞瘤好發於青年至中年男性。嬰兒時期（infant）極少發生，嬰兒多為其他類型生殖細胞腫瘤。\n- (D) 此敘述正確，部分腫瘤會有 KIT 基因（KIT gene）的活化性突變（activating mutations），與惡性程度相關。",
+      "text": "**答案：（C）**\n\n**關鍵觀念**\n睪丸精母細胞瘤（testicular seminoma）屬於生殖細胞腫瘤（germ cell tumor）的一種。\n此疾病好發於青年至中年男性，高峰年齡約為三十至四十歲。\n典型遺傳變化包含第十二條染色體（chromosome）短臂的等臂染色體（isochromosome 12p）。\n腫瘤細胞（tumor cell）免疫標記常表現多能性轉錄因子（transcription factor）OCT3/4 與 NANOG。\n\n**選項解析**\n- (A) 此敘述正確，睪丸精母細胞瘤常見第十二條染色體短臂的等臂染色體。\n- (B) 此敘述正確，腫瘤細胞會表現多能性相關標記 OCT3/4 與 NANOG。\n- (C) 此敘述較不正確。睪丸精母細胞瘤好發於青年至中年男性。嬰兒時期（infant）極少發生，嬰兒多為其他類型生殖細胞腫瘤。\n- (D) 此敘述正確，部分腫瘤會有 KIT 基因（KIT gene）的活化性突變（activating mutations）。",
       "level": "unchecked"
     },
     "98": {
-      "text": "**答案：（C）**\n\n**關鍵觀念**\n狂犬病（Rabies）是由狂犬病毒（Rabies virus）感染中樞神經系統（Central Nervous System）所致的致命性腦脊髓炎（Encephalomyelitis）。\n病理切片檢查時，最可靠的診斷依據是發現神經元（Neuron）細胞質內的嗜酸性包涵體（Eosinophilic inclusion body）。\n此特徵性構造被命名為奈格里小體（Negri body），代表病毒在細胞內複製聚集。\n\n**選項解析**\n- (A) 路易氏體（Lewy body）常見於帕金森氏症（Parkinson's disease）患者黑質（Substantia nigra）的神經元內。\n- (B) 庫魯斑塊（Kuru plaque）是朊病毒病（Prion disease）的一種病理表現，主要見於庫魯病（Kuru）的腦組織切片中。\n- (C) 奈格里小體是狂犬病毒感染後形成的嗜酸性包涵體，好發於海馬迴（Hippocampus）或小腦皮質（Cerebellar cortex）。\n- (D) 應力顆粒（Stress granules）是細胞在氧化壓力下形成的核糖核蛋白複合物（Ribonucleoprotein complex），缺乏疾病特異性。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "Prion disease"
-        }
-      ]
+      "text": "**答案：（C）**\n\n**關鍵觀念**\n狂犬病（Rabies）是由狂犬病毒（Rabies virus）感染中樞神經系統（Central Nervous System）所致的致命性腦脊髓炎（Encephalomyelitis）。\n病理切片檢查時，最可靠的診斷依據是發現神經元（Neuron）細胞質內的嗜酸性包涵體（Eosinophilic inclusion body）。\n此特徵性構造被命名為奈格里小體（Negri body），代表病毒在細胞內複製聚集。\n\n**選項解析**\n- (A) 路易氏體（Lewy body）常見於帕金森氏症（Parkinson's disease）患者黑質（Substantia nigra）的神經元內。\n- (B) 庫魯斑塊（Kuru plaque）是普里昂病（Prion disease）的一種病理表現，主要見於庫魯病（Kuru）的腦組織切片中。\n- (C) 奈格里小體是狂犬病毒感染後形成的嗜酸性包涵體，好發於海馬迴（Hippocampus）或小腦皮質（Cerebellar cortex）。\n- (D) 應力顆粒（Stress granules）是細胞在氧化壓力下形成的核糖核蛋白複合物（Ribonucleoprotein complex），缺乏疾病特異性。",
+      "level": "unchecked"
     },
     "99": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n類肉瘤病（sarcoidosis）是一種原因不明的全身性非乾酪樣化肉芽腫性疾病。\n眼部是該疾病常見的受累器官，其中葡萄膜炎（uveitis）為主要臨床表現之一。\n此炎症反應特徵為肉芽腫（granuloma）形成，因此稱為肉芽腫性葡萄膜炎。\n其機轉涉及免疫細胞（immune cells）聚集，導致組織結構破壞與功能障礙。\n\n**選項解析**\n- (A) 惡性黑色素瘤（malignant melanoma）主要為色素細胞（melanocyte）惡性腫瘤，通常不引發肉芽腫性發炎反應。\n- (B) 惡性淋巴瘤（malignant lymphoma）為淋巴球（lymphocyte）惡性增生，雖可侵犯眼部但非典型肉芽腫性病變模式。\n- (C) 類肉瘤病常伴隨全身多器官肉芽腫形成，葡萄膜炎是其常見且重要的併發症。\n- (D) 紅斑性狼瘡（lupus erythematosus）屬自體免疫血管炎（vasculitis），眼部病變多為視網膜血管阻塞而非肉芽腫。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n類肉瘤病（sarcoidosis）是一種原因不明的全身性非乾酪樣化肉芽腫性疾病。\n眼部是該疾病常見的受累器官，其中葡萄膜炎（uveitis）為主要臨床表現之一。\n此炎症反應特徵為肉芽腫（granuloma）形成，因此稱為肉芽腫性葡萄膜炎。\n其機轉涉及免疫細胞（immune cells）聚集，導致組織結構破壞與功能障礙。\n\n**選項解析**\n- (A) 惡性黑色素瘤（malignant melanoma）主要為色素細胞（melanocyte）惡性腫瘤，通常不引發肉芽腫性發炎反應。\n- (B) 惡性淋巴瘤（malignant lymphoma）為淋巴球（lymphocyte）惡性增生，雖可侵犯眼部但非典型肉芽腫性病變模式。\n- (C) 類肉瘤病常伴隨全身多器官肉芽腫形成，葡萄膜炎是其常見且重要的併發症。\n- (D) 紅斑性狼瘡（lupus erythematosus）屬全身性自體免疫疾病，眼部病變多為視網膜血管炎（vasculitis）或血管阻塞，而非肉芽腫。",
       "level": "unchecked"
     },
     "100": {

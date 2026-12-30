@@ -13,6 +13,8 @@
 - unchecked：沒有參考詳解可以比對，或比對失敗
 生成被截斷的題目不匯出，網站上那題維持只有「問 AI」。
 只匯出模型生成的文字和判定結果，不含學生詳解的任何內容。
+
+content_review.json 是逐題讀過之後的修正，匯出時直接改進內文（格式見 README.md）。修正對不到原文就停下來，不寫檔案。
 """
 import argparse
 import re
@@ -21,6 +23,7 @@ import sys
 from common import ROOT, all_exam_ids, out_dir, read_json, write_json
 
 DEST = ROOT / "data" / "explanations"
+REVIEW = ROOT / "pipeline" / "explain" / "content_review.json"
 MODEL = "qwen3.6:27b-fp8-v2"
 CHECK_LABEL = "vllm-27b-think"
 MODEL_NAME = "Qwen3.6-27B"
@@ -81,6 +84,79 @@ def drop_repeated_english(text):
     return EN_PAREN.sub(repl, text)
 
 
+def apply_fixes(text, fixes, where):
+    """套用逐題讀過之後的修正。old 要剛好出現一次；同一句全部要換的，在修正裡寫 "all": true。"""
+    for f in fixes:
+        n = text.count(f["old"])
+        if n == 0 or (n > 1 and not f.get("all")):
+            raise SystemExit(f"{where}：修正的原句在詳解裡出現 {n} 次，沒有寫檔案：{f['old']}")
+        text = text.replace(f["old"], f["new"])
+    return text.strip()
+
+
+# 大陸用語換成考選部題目的說法，依序換。只放前後文都看過、不會換錯的；題目自己兩種都常用的（例如核糖體、腎小球）不換
+WORDS = [(re.compile(a), b) for a, b in [
+    ("酰", "醯"),
+    ("對?乙醯氨基酚", "乙醯胺酚"),
+    ("煙醯胺", "菸鹼醯胺"),
+    ("[谷穀]氨酸", "麩胺酸"),
+    ("賴氨酸", "離胺酸"),
+    ("亮氨酸", "白胺酸"),
+    ("氨(?=酸|基|酶)|(?<=[脫轉])氨", "胺"),
+    ("谷胱甘肽", "穀胱甘肽"),
+    ("線粒體", "粒線體"),
+    ("脫氧(?=核|皮質|胸苷)", "去氧"),
+    ("下丘腦", "下視丘"),
+    ("白(?:細胞)?介素", "介白素"),
+    ("(?<![異正非])常染色體", "體染色體"),
+    ("甲狀旁腺", "副甲狀腺"),
+    ("甘油三酯", "三酸甘油酯"),
+    ("催乳素", "泌乳素"),
+    ("去甲腎上腺素", "正腎上腺素"),
+    ("促甲狀腺激素", "甲狀腺刺激素"),
+    ("胰高血糖素", "升糖素"),
+    ("生長抑素", "體抑素"),
+    ("血管緊張素", "血管收縮素"),
+    ("組胺(?!酸)", "組織胺"),
+    ("神經遞質", "神經傳導物質"),
+    ("阿片", "鴉片"),
+    ("細胞因子", "細胞激素"),
+    ("成纖維細胞", "纖維母細胞"),
+    ("自然殺傷細胞", "自然殺手細胞"),
+    ("自身(?=免疫|抗體)", "自體"),
+    ("系膜", "繫膜"),
+    ("細胞器", "胞器"),
+    ("過氧化物酶體", "過氧化體"),
+    ("翻譯", "轉譯"),
+    ("多糖", "多醣"),
+    ("糖原", "肝醣"),
+    ("多克隆", "多株"),
+    ("綜合症", "症候群"),
+    ("患病率", "盛行率"),
+    ("假(?=[陽陰]性)", "偽"),
+    ("粥樣硬化", "粥狀硬化"),
+    ("哮喘", "氣喘"),
+    ("袢利尿[劑藥]", "亨利氏環利尿劑"),
+    ("骶", "薦"),
+    ("岡(?=[上下][肌窩])", "棘"),
+    ("小腦幕", "小腦天幕"),
+    ("螫合", "螯合"),
+    ("霉菌", "黴菌"),
+    ("柯薩奇", "克沙奇"),
+    ("阿司匹林", "阿斯匹靈"),
+]]
+# 「DNA（DNA）」「Avidin（avidin）」：括號裡和前面一樣
+SAME_ENGLISH = re.compile(
+    r"(?<![A-Za-z0-9])([A-Za-z0-9α-ω][A-Za-z0-9α-ω'\-]*(?: [A-Za-z0-9α-ω'\-]+)*)\s*[（(]\s*\1\s*[)）]", re.I)
+
+
+def polish(text):
+    """逐題讀過的考卷最後再整理一次：統一用語、拿掉重複的英文。"""
+    for pattern, word in WORDS:
+        text = pattern.sub(word, text)
+    return SAME_ENGLISH.sub(r"\1", text)
+
+
 def level_of(check, wrong_terms):
     verdict = (check or {}).get("verdict")
     if verdict == "fail":
@@ -97,6 +173,7 @@ def export(exam_id, args):
         return None
     checks = read_json(folder / f"{exam_id}.check.{args.check_label}.json", {})
     terms = read_json(folder / f"{exam_id}.terms.json", {})
+    review = read_json(REVIEW, {}).get(exam_id)
     questions, skipped = {}, 0
     for key, g in sorted(gen["questions"].items(), key=lambda x: int(x[0])):
         if g.get("done_reason") == "length" or not g.get("text"):
@@ -104,14 +181,18 @@ def export(exam_id, args):
             continue
         # 沒有 correct 的是以英文為準（terms.py 的 review）。有 correct 但不在 known（國教院和題庫的譯名）裡的是模型自己想的，
         # 整筆不放：10/22 抽樣約 12% 比原文還差（毛地黃→地高辛、利福平→利福黴素，docs/design.md）
+        # 逐題讀過的考卷（review）譯名已經直接改進內文，不用再提示
         wrong = {}
-        for t in terms.get(key, {}).get("flagged", []):
+        for t in [] if review else terms.get(key, {}).get("flagged", []):
             if t.get("judge") != "wrong" or ("correct" in t and t["correct"] not in t["known"]):
                 continue
             # 名詞檢查是逐處標記，同一個名詞出現幾次就有幾筆；網站只需要列一次
             wrong.setdefault(t["en"].lower(), {k: t[k] for k in ("en", "correct") if k in t})
         wrong = list(wrong.values())
-        item = {"text": drop_repeated_english(clean(g["text"])), "level": level_of(checks.get(key), wrong)}
+        text = drop_repeated_english(clean(g["text"]))
+        if review:
+            text = polish(apply_fixes(text, review["fixes"].get(key, []), f"{exam_id} 第 {key} 題"))
+        item = {"text": text, "level": level_of(checks.get(key), wrong)}
         if wrong:
             item["terms"] = wrong
         questions[key] = item

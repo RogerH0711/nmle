@@ -2,7 +2,7 @@
   "model": "Qwen3.5-35B-A3B",
   "questions": {
     "1": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n小腦腳（cerebellar peduncle）是連接小腦（cerebellum）與腦幹（brainstem）的神經纖維束。下小腦腳主要傳入感覺訊息至小腦皮質（cerebellar cortex）。上小腦腳則主要傳出運動指令，但包含部分傳入路徑。腹側脊髓小腦徑屬於例外，主要經由上小腦腳進入。\n\n**選項解析**\n- (A) 前庭小腦徑（vestibulocerebellar tract）源自前庭神經核（vestibular nuclei），經下小腦腳進入小腦。此路徑負責平衡與眼球運動調節。\n- (B) 橄欖核小腦徑（olivocerebellar tract）源自下橄欖核（inferior olivary nucleus），經下小腦腳進入小腦。此路徑提供錯誤修正訊號。\n- (C) 背側脊髓小腦徑（dorsal spinocerebellar tract）傳入軀幹與四肢的本體感覺（proprioception），經下小腦腳進入同側小腦。此路徑在脊髓（spinal cord）內不交叉。\n- (D) 腹側脊髓小腦徑（ventral spinocerebellar tract）傳入本體感覺，但先交叉至對側，再經上小腦腳進入小腦。因此不經由下小腦腳。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n小腦腳（cerebellar peduncle）是連接小腦（cerebellum）與腦幹（brainstem）的神經纖維束。下小腦腳主要傳入感覺訊息至小腦皮質（cerebellar cortex）。上小腦腳則主要傳出運動指令，但包含部分傳入路徑。腹側脊髓小腦徑屬於例外，主要經由上小腦腳進入。\n\n**選項解析**\n- (A) 前庭小腦徑（vestibulocerebellar tract）源自前庭神經核（vestibular nuclei），經下小腦腳進入小腦。此路徑負責平衡與眼球運動調節。\n- (B) 橄欖核小腦徑（olivocerebellar tract）源自下橄欖核（inferior olivary nucleus），經下小腦腳進入小腦。此路徑提供錯誤修正訊號。\n- (C) 背側脊髓小腦徑（dorsal spinocerebellar tract）傳入軀幹與下肢的本體感覺（proprioception），經下小腦腳進入同側小腦。此路徑在脊髓（spinal cord）內不交叉。\n- (D) 腹側脊髓小腦徑（ventral spinocerebellar tract）傳入本體感覺，但先交叉至對側，再經上小腦腳進入小腦。因此不經由下小腦腳。",
       "level": "unchecked"
     },
     "2": {
@@ -10,11 +10,11 @@
       "level": "unchecked"
     },
     "3": {
-      "text": "**答案：（B）**\n\n**關鍵觀念**\n口咽（oropharynx）處黏膜（mucosa）的一般感覺傳入主要依賴舌咽神經（glossopharyngeal nerve）。\n此神經包含一般內臟感覺纖維。\n它負責傳遞痛覺與觸覺資訊至腦幹（brainstem）。\n其支配範圍涵蓋軟顎（soft palate）、扁桃體（tonsil）及口咽後壁。\n若受損則會導致吞嚥反射弧（swallowing reflex arc）中感覺傳入缺失。\n\n**選項解析**\n- (A) 迷走神經（vagus nerve）主要提供喉咽部（laryngopharynx）黏膜的一般感覺，非口咽部。\n- (B) 舌咽神經負責口咽部及舌根後三分之一區的一般感覺。\n- (C) 頸襻（ansa cervicalis）僅為運動神經，支配甲舌骨肌（thyrohyoid muscle）與胸骨舌骨肌（sternohyoid muscle）。\n- (D) 喉返神經（recurrent laryngeal nerve）主要控制喉內肌（intrinsic laryngeal muscles）運動，並提供聲帶（vocal cords）下方感覺。",
+      "text": "**答案：（B）**\n\n**關鍵觀念**\n口咽（oropharynx）處黏膜（mucosa）的一般感覺傳入主要依賴舌咽神經（glossopharyngeal nerve）。\n此神經包含一般內臟感覺纖維。\n它負責傳遞痛覺與觸覺資訊至腦幹（brainstem）。\n其支配範圍涵蓋軟顎（soft palate）、扁桃體（tonsil）及口咽後壁。\n若受損則會導致吞嚥反射弧（swallowing reflex arc）中感覺傳入缺失。\n\n**選項解析**\n- (A) 迷走神經（vagus nerve）主要提供喉咽部（laryngopharynx）黏膜的一般感覺，非口咽部。\n- (B) 舌咽神經負責口咽部及舌根後三分之一區的一般感覺。\n- (C) 頸襻（ansa cervicalis）僅為運動神經，支配胸骨舌骨肌（sternohyoid muscle）、胸骨甲狀肌（sternothyroid muscle）與肩胛舌骨肌（omohyoid muscle）。\n- (D) 喉返神經（recurrent laryngeal nerve）主要控制喉內肌（intrinsic laryngeal muscles）運動，並提供聲帶（vocal cords）下方感覺。",
       "level": "unchecked"
     },
     "4": {
-      "text": "**答案：A、D**\n\n**關鍵觀念**\n本題考顎骨運動（mandibular movement）相關肌肉的功能分類。\n張口動作主要依賴降顎肌群，特別是外翼肌與下頜舌骨肌。\n內翼肌主要負責咬合閉口，故與張口關係較少。\n頦舌肌主要作用於舌骨（hyoid bone），對顎骨影響較間接。\n\n**選項解析**\n- (A) 內翼肌（medial pterygoid muscle）：此肌肉為咀嚼肌，主要功能是上提下頜（mandible），協助閉口動作。因此與張口動作最無關係。其收縮方向與張口相反。\n- (B) 外翼肌（lateral pterygoid muscle）：此肌肉收縮時下拉下頜，是張口的主要動力來源，關係最為密切。其作用於關節盤（articular disc）與下頜頸。\n- (C) 下頜舌骨肌（mylohyoid muscle）：此肌肉構成口腔底部，收縮可協助拉低下頜，參與張口動作。其神經來自三叉神經下顎枝（mandibular branch of trigeminal nerve）。\n- (D) 頦舌肌（geniohyoid muscle）：此肌肉主要上提舌骨，雖可間接輔助降頜，但對張口動作的直接貢獻較小。其神經來自第一頸神經前支（anterior ramus of C1）。",
+      "text": "**答案：A、D**\n\n**關鍵觀念**\n本題考顎骨運動（mandibular movement）相關肌肉的功能分類。\n張口動作主要依賴降顎肌群，特別是外翼肌與下頜舌骨肌。\n內翼肌主要負責咬合閉口，故與張口關係較少。\n選項 D 的中文「頦舌肌」是 genioglossus，英文 geniohyoid 則是頦舌骨肌，兩者不同。\n\n**選項解析**\n- (A) 內翼肌（medial pterygoid muscle）：此肌肉為咀嚼肌，主要功能是上提下頜（mandible），協助閉口動作。因此與張口動作最無關係。其收縮方向與張口相反。\n- (B) 外翼肌（lateral pterygoid muscle）：此肌肉收縮時下拉下頜，是張口的主要動力來源，關係最為密切。其作用於關節盤（articular disc）與下頜頸。\n- (C) 下頜舌骨肌（mylohyoid muscle）：此肌肉構成口腔底部，收縮可協助拉低下頜，參與張口動作。其神經來自三叉神經下顎枝（mandibular branch of trigeminal nerve）。\n- (D) 頦舌肌（geniohyoid muscle）：中文「頦舌肌」（genioglossus）只動舌頭，和張口無關；英文 geniohyoid 是頦舌骨肌，會協助張口。中英文對不上，考選部 A、D 都給分。頦舌骨肌由第一頸神經（C1）支配。",
       "level": "unchecked"
     },
     "5": {
@@ -26,19 +26,19 @@
       "level": "unchecked"
     },
     "7": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n主胰管（major pancreatic duct）與膽管（common bile duct）在壁內匯合形成肝胰壺腹（hepatopancreatic ampulla）。此結構最終開口於十二指腸（duodenum）遠端的十二指腸大乳頭（major duodenal papilla）。其解剖學上明確分為四段，其中下行段（descending part）是膽汁與胰液排入腸腔的位置。\n\n**選項解析**\n- (A) 上段（superior part）位於肝臟（liver）下方，主要接收胃（stomach）內容物，解剖上無膽胰管開口結構。\n- (B) 下行段沿脊柱（vertebral column）右側下行，十二指腸大乳頭位於此處中段，是膽汁胰液匯合出口。\n- (C) 下段（inferior part）橫跨主動脈（aorta）與下腔靜脈（inferior vena cava）前方，主要為小腸（small intestine）起始部，無膽胰管匯合開口。\n- (D) 上行段（ascending part）終止於十二指腸空腸曲（duodenojejunal flexure），不接收膽汁或胰液進入腸道內。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n主胰管（major pancreatic duct）與膽管（common bile duct）在壁內匯合形成肝胰壺腹（hepatopancreatic ampulla）。此結構最終開口於十二指腸（duodenum）下行段的十二指腸大乳頭（major duodenal papilla）。其解剖學上明確分為四段，其中下行段（descending part）是膽汁與胰液排入腸腔的位置。\n\n**選項解析**\n- (A) 上段（superior part）位於肝臟（liver）下方，主要接收胃（stomach）內容物，解剖上無膽胰管開口結構。\n- (B) 下行段沿脊柱（vertebral column）右側下行，十二指腸大乳頭位於此處中段，是膽汁胰液匯合出口。\n- (C) 下段（inferior part）橫跨主動脈（aorta）與下腔靜脈（inferior vena cava）前方，主要為小腸（small intestine）起始部，無膽胰管匯合開口。\n- (D) 上行段（ascending part）終止於十二指腸空腸曲（duodenojejunal flexure），不接收膽汁或胰液進入腸道內。",
       "level": "unchecked"
     },
     "8": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n橫膈（diaphragm）有三個主要裂孔，分別供不同構造（structure）通過。右腳（right crus）與左腳（left crus）共同形成食道裂孔（esophageal hiatus）。此裂孔位於橫膈中央偏左的位置。食道（esophagus）由此處穿過進入腹腔。橫膈是主要的呼吸肌肉。\n\n**選項解析**\n- (A) 主動脈（aorta）通過主動脈裂孔（aortic hiatus），位於脊柱（spine）前方，不在右腳圍繞範圍內。此裂孔約在第十二胸椎（thoracic vertebra）水平。\n- (B) 下腔靜脈（inferior vena cava）通過腔靜脈孔（caval foramen），位於橫膈中央腱（central tendon）。此裂孔約在第八胸椎水平。\n- (C) 食道正確，右腳與左腳夾持形成裂孔供其通過。此裂孔約在第十胸椎水平。\n- (D) 肝門靜脈（portal vein）不直接穿過橫膈，位於肝臟（liver）內。肝門靜脈在肝臟內匯入。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n橫膈（diaphragm）有三個主要裂孔，分別供不同構造（structure）通過。食道裂孔（esophageal hiatus）由右腳（right crus）的肌纖維圍成；左右腳之間的是主動脈裂孔。此裂孔位於橫膈中央偏左的位置。食道（esophagus）由此處穿過進入腹腔。橫膈是主要的呼吸肌肉。\n\n**選項解析**\n- (A) 主動脈（aorta）通過主動脈裂孔（aortic hiatus），位於脊柱（spine）前方，不在右腳圍繞範圍內。此裂孔約在第十二胸椎（thoracic vertebra）水平。\n- (B) 下腔靜脈（inferior vena cava）通過腔靜脈孔（caval foramen），位於橫膈中央腱（central tendon）。此裂孔約在第八胸椎水平。\n- (C) 食道正確，右腳的肌纖維分開形成裂孔供其通過。此裂孔約在第十胸椎水平。\n- (D) 肝門靜脈（portal vein）不直接穿過橫膈，它在胰臟頸部後方形成，經肝門進入肝臟（liver）。",
       "level": "unchecked"
     },
     "9": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n女性骨盆（pelvis）內臟器的解剖位置關係是此題核心。\n排空後的膀胱（bladder）會縮小並下降進入骨盆腔深處。\n子宮（uterus）位於膀胱後上方，兩者間有膀胱子宮陷凹（vesicouterine pouch）。\n當膀胱萎縮時，子宮體部會直接壓迫在膀胱頂端。\n\n**選項解析**\n- (A) 直腸（rectum）位於骨盆腔後方，介於陰道（vagina）與薦骨（sacrum）之間，不直接接觸膀胱。\n  其位置較深，被其他器官隔開，故非正確答案。\n- (B) 子宮體部在女性骨盆中位於膀胱後上方。\n  排空後膀胱位置下降，使得子宮緊貼其上方表面。\n  此處無腹膜（peritoneum）覆蓋。\n  故器官間直接相鄰。\n  這是女性特有的解剖關係，因此選項正確。\n- (C) 陰道位於膀胱下方及後方，主要與尿道口及膀胱頸部相鄰。\n  它不位於膀胱的頂端上方，故排除此選項。\n- (D) 輸卵管（fallopian tube）附著於子宮兩側，位置較靠近卵巢（ovary）。\n  其距離膀胱表面較遠，中間隔有子宮體部，非最緊貼結構。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n女性骨盆（pelvis）內臟器的解剖位置關係是此題核心。\n排空後的膀胱（bladder）會縮小並下降進入骨盆腔深處。\n子宮（uterus）位於膀胱後上方，兩者間有膀胱子宮陷凹（vesicouterine pouch）。\n當膀胱萎縮時，子宮體部會直接壓迫在膀胱頂端。\n\n**選項解析**\n- (A) 直腸（rectum）位於骨盆腔後方，介於陰道（vagina）與薦骨（sacrum）之間，不直接接觸膀胱。\n  其位置較深，被其他器官隔開，故非正確答案。\n- (B) 子宮體部在女性骨盆中位於膀胱後上方。\n  排空後膀胱位置下降，使得子宮緊貼其上方表面。\n  兩者表面都有腹膜（peritoneum），中間只隔著膀胱子宮陷凹。\n  這個陷凹平時是空的，所以互相緊貼。\n  這是女性特有的解剖關係，因此選項正確。\n- (C) 陰道位於膀胱下方及後方，主要與尿道口及膀胱頸部相鄰。\n  它不位於膀胱的頂端上方，故排除此選項。\n- (D) 輸卵管（fallopian tube）附著於子宮兩側，位置較靠近卵巢（ovary）。\n  其距離膀胱表面較遠，中間隔有子宮體部，非最緊貼結構。",
       "level": "unchecked"
     },
     "10": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n小腿後外側與足背外緣的皮膚感覺由腓腸神經（sural nerve）負責。\n此神經伴行小隱靜脈（small saphenous vein）上行至膝下處。\n兩者共同支配小腿後外側及小腳趾區域的表層感覺傳入。\n\n**選項解析**\n- (A) 隱神經（saphenous nerve）伴行大隱靜脈（great saphenous vein），主要分佈於小腿內側與足內緣，而非後外側。\n- (B) 腓腸神經正確，由脛神經（tibial nerve）與腓總神經（common fibular nerve）分支合成，伴行小隱靜脈。\n- (C) 腓深神經（deep fibular nerve）主要支配脛骨前肌（tibialis anterior muscle）等肌肉，感覺僅分佈於第一、二蹠趾間隙皮膚。\n- (D) 腓淺神經（superficial fibular nerve）雖分佈小腿外側與足背皮膚，但不伴行小隱靜脈。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n小腿後外側與足背外緣的皮膚感覺由腓腸神經（sural nerve）負責。\n此神經伴行小隱靜脈（small saphenous vein）上行至膝下處。\n它傳遞小腿後外側及小腳趾區域的皮膚感覺。\n\n**選項解析**\n- (A) 隱神經（saphenous nerve）伴行大隱靜脈（great saphenous vein），主要分佈於小腿內側與足內緣，而非後外側。\n- (B) 腓腸神經正確，由脛神經（tibial nerve）與腓總神經（common fibular nerve）分支合成，伴行小隱靜脈。\n- (C) 腓深神經（deep fibular nerve）主要支配脛骨前肌（tibialis anterior muscle）等肌肉，感覺僅分佈於第一、二蹠趾間隙皮膚。\n- (D) 腓淺神經（superficial fibular nerve）雖分佈小腿外側與足背皮膚，但不伴行小隱靜脈。",
       "level": "unchecked"
     },
     "11": {
@@ -58,20 +58,15 @@
       "level": "unchecked"
     },
     "15": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n面神經（facial nerve）主要支配顏面部表情肌（muscle）運動，並傳遞舌前三分之二味蕾（taste bud）感覺。咀嚼肌的本體感覺（proprioception）傳入路徑屬於三叉神經（trigeminal nerve），與面神經無關。下運動神經元（lower motor neuron）損傷會導致同側肌肉麻痺。\n\n**選項解析**\n- (A) 面神經核（facial nucleus）位於腦幹（brainstem）的橋腦（pons）背外側區域，此解剖位置正確。\n- (B) 右側面神經核損傷屬於下運動神經元病變，會導致右側顏面表情肌全麻痺（right facial palsy）。此敘述正確。\n- (C) 面神經核之神經元直接支配肌肉收縮，分類上屬於下運動神經元。此敘述正確。上運動神經元來自大腦皮質（cerebral cortex），此處非上運動神經元。\n- (D) 咀嚼肌的本體感覺由三叉神經負責傳入，非面神經功能範圍。此敘述錯誤。咀嚼肌由三叉神經運動核（motor nucleus of trigeminal nerve）支配，感覺由三叉神經節（trigeminal ganglion）傳入。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n面神經（facial nerve）主要支配顏面部表情肌（muscle）運動，並傳遞舌前三分之二味蕾（taste bud）感覺。咀嚼肌的本體感覺（proprioception）傳入路徑屬於三叉神經（trigeminal nerve），與面神經無關。下運動神經元（lower motor neuron）損傷會導致同側肌肉麻痺。\n\n**選項解析**\n- (A) 面神經核（facial nucleus）位於腦幹（brainstem）的橋腦（pons）下段被蓋，此解剖位置正確。\n- (B) 右側面神經核損傷屬於下運動神經元病變，會導致右側顏面表情肌全麻痺（right facial palsy）。此敘述正確。\n- (C) 面神經核之神經元直接支配肌肉收縮，分類上屬於下運動神經元。此敘述正確。上運動神經元來自大腦皮質（cerebral cortex），此處非上運動神經元。\n- (D) 咀嚼肌的本體感覺由三叉神經負責傳入，非面神經功能範圍。此敘述錯誤。咀嚼肌由三叉神經運動核（motor nucleus of trigeminal nerve）支配，本體感覺神經元的細胞本體在三叉神經中腦核（mesencephalic nucleus）。",
       "level": "unchecked"
     },
     "16": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n海馬迴（hippocampus）屬於邊緣系統（limbic system）的核心構造。\n其最主要的傳出纖維（efferent fiber）首先匯集形成穹窿（fimbria）。\n這些纖維隨後共同組成穹束（fornix），主要投射至下視丘（hypothalamus）的乳頭體（mammillary body）。\n此路徑參與記憶處理與情緒調節功能。\n\n**選項解析**\n- (A) 正確。海馬迴的輸出纖維主要透過穹束傳遞訊息至下視丘。\n- (B) 錯誤。胼胝體（corpus callosum）負責連接左右大腦半球（cerebral hemisphere）的新皮質（neocortex），並非海馬系統傳出路徑。\n- (C) 錯誤。終紋（stria terminalis）主要是杏仁核（amygdala）的主要傳出纖維路徑，而非海馬迴。\n- (D) 錯誤。丘腦髓紋（stria medullaris thalami）連接隔區（septal area）與背內側丘腦核（medial dorsal nucleus of thalamus），此為邊緣系統其他部分之連結，與海馬無直接輸出關係。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "fimbria"
-        }
-      ]
+      "text": "**答案：A**\n\n**關鍵觀念**\n海馬迴（hippocampus）屬於邊緣系統（limbic system）的核心構造。\n其最主要的傳出纖維（efferent fiber）首先匯集形成 fimbria。\n這些纖維隨後共同組成穹束（fornix），主要投射至下視丘（hypothalamus）的乳頭體（mammillary body）。\n此路徑參與記憶處理與情緒調節功能。\n\n**選項解析**\n- (A) 正確。海馬迴的輸出纖維主要透過穹束傳遞訊息至下視丘。\n- (B) 錯誤。胼胝體（corpus callosum）負責連接左右大腦半球（cerebral hemisphere）的新皮質（neocortex），並非海馬系統傳出路徑。\n- (C) 錯誤。終紋（stria terminalis）主要是杏仁核（amygdala）的主要傳出纖維路徑，而非海馬迴。\n- (D) 錯誤。丘腦髓紋（stria medullaris thalami）連接隔區（septal area）與韁核（habenular nuclei），此為邊緣系統其他部分之連結，與海馬無直接輸出關係。",
+      "level": "unchecked"
     },
     "17": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n上頸神經節（superior cervical ganglion）是交感神經幹（sympathetic trunk）最上方的神經節。\n它位於第一、二頸椎（cervical vertebrae）水平高度。\n此處負責支配頭頸部的交感神經功能。\n\n**選項解析**\n- (A) 正確。解剖學定位顯示，上頸神經節確實位於第一、二頸椎橫突前方。\n- (B) 錯誤。第四頸椎高度較低，非此神經節位置。\n- (C) 錯誤。第六頸椎附近常見頸動脈分叉處，與本題無關。\n- (D) 錯誤。第一胸椎（thoracic vertebrae）高度對應的是星狀神經節（stellate ganglion）。\n星狀神經節由下頸神經節（inferior cervical ganglion）與第一胸神經節（first thoracic ganglion）融合而成。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n上頸神經節（superior cervical ganglion）是交感神經幹（sympathetic trunk）最上方的神經節。\n它位於第一、二頸椎（cervical vertebrae）水平高度。\n此處負責支配頭頸部的交感神經功能。\n\n**選項解析**\n- (A) 正確。解剖學定位顯示，上頸神經節確實位於第一、二頸椎橫突前方。\n- (B) 錯誤。第四頸椎高度較低，非此神經節位置。\n- (C) 錯誤。第六頸椎高度對應的是中頸神經節（middle cervical ganglion）。\n- (D) 錯誤。第一胸椎（thoracic vertebrae）高度對應的是星狀神經節（stellate ganglion）。\n星狀神經節由下頸神經節（inferior cervical ganglion）與第一胸神經節（first thoracic ganglion）融合而成。",
       "level": "unchecked"
     },
     "18": {
@@ -79,7 +74,7 @@
       "level": "unchecked"
     },
     "19": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n顏面靜脈（facial vein）屬於無瓣膜靜脈，血液可逆流。\n該靜脈在內眥（medial canthus）處與上眼靜脈（superior ophthalmic vein）相連接。\n上眼靜脈直接通入顱內的**海綿竇（cavernous sinus）**。\n此解剖路徑解釋了顏面危險三角區感染易引發腦膜炎（meningitis）的原因。\n\n**選項解析**\n- (A) 下頜後靜脈（retromandibular vein）主要匯入頸外靜脈（external jugular vein），不直接連通顱內海綿竇。\n- (B) 上眼靜脈無瓣膜且直接連接海綿竇，是感染擴散的主要通道，故為正確選項。\n- (C) 舌靜脈（lingual vein）引流舌部血液至頸內靜脈（internal jugular vein），不參與顏面至顱內的逆行擴散路徑。\n- (D) 上頜靜脈（maxillary vein）主要形成翼靜脈叢（pterygoid plexus），雖與海綿竇有交通，但非顏面靜脈感染最直接的途徑。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n顏面靜脈（facial vein）屬於無瓣膜靜脈，血液可逆流。\n該靜脈在內眥（medial canthus）處與上眼靜脈（superior ophthalmic vein）相連接。\n上眼靜脈直接通入顱內的**海綿竇（cavernous sinus）**。\n此解剖路徑解釋了顏面危險三角區感染易引發腦膜炎（meningitis）的原因。\n\n**選項解析**\n- (A) 下頜後靜脈（retromandibular vein）主要匯入頸外靜脈（external jugular vein），不直接連通顱內海綿竇。\n- (B) 上眼靜脈無瓣膜且直接連接海綿竇，是感染擴散的主要通道，故為正確選項。\n- (C) 舌靜脈（lingual vein）引流舌部血液至頸內靜脈（internal jugular vein），不參與顏面至顱內的逆行擴散路徑。\n- (D) 上頜靜脈（maxillary vein）由翼靜脈叢（pterygoid plexus）匯集而成；翼靜脈叢雖與海綿竇有交通，但非顏面靜脈感染最直接的途徑。",
       "level": "unchecked"
     },
     "20": {
@@ -91,7 +86,7 @@
       "level": "unchecked"
     },
     "22": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n本題考點為縱膈（mediastinum）內大靜脈與胸骨標記的體表投影關係。右側頭臂靜脈（right brachiocephalic vein）由左、右兩側匯合形成上腔靜脈（superior vena cava）。此匯入點位於胸骨角（sternal angle）平面下方約 1.5 公分處。胸骨角是重要的解剖標記，可用於定位上腔靜脈入口。\n\n**選項解析**\n- (A) 正確。上腔靜脈起始處位於胸骨柄（manubrium）右側緣深部，此處對應第一肋軟骨水平，為最符合的體表標記。\n- (B) 錯誤。左側有主動脈弓（aortic arch），位置較低且偏左，非靜脈匯入點。\n- (C) 錯誤。胸骨體（sternal body）正下方對應心包腔（pericardial cavity）或右心房（right atrium），位置過深且偏下。\n- (D) 錯誤。第三肋間位置過高，通常位於鎖骨下靜脈（subclavian vein）區域，非上腔靜脈形成處。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n本題考點為縱膈（mediastinum）內大靜脈與胸骨標記的體表投影關係。左、右頭臂靜脈（brachiocephalic vein）匯合形成上腔靜脈（superior vena cava）。此匯入點位於右側第一肋軟骨下緣，在胸骨角（sternal angle）平面上方。上腔靜脈往下約在右側第三肋軟骨高度進入右心房。\n\n**選項解析**\n- (A) 正確。上腔靜脈起始處位於胸骨柄（manubrium）右側緣深部，此處對應第一肋軟骨水平，為最符合的體表標記。\n- (B) 錯誤。左側有主動脈弓（aortic arch），位置較低且偏左，非靜脈匯入點。\n- (C) 錯誤。胸骨體（sternal body）正下方對應心包腔（pericardial cavity）或右心房（right atrium），位置過深且偏下。\n- (D) 錯誤。第三肋間位置過低，上腔靜脈在第三肋軟骨高度已經進入右心房（right atrium）。",
       "level": "unchecked"
     },
     "23": {
@@ -115,7 +110,7 @@
       "level": "unchecked"
     },
     "28": {
-      "text": "**答案：（B）**\n\n**關鍵觀念**\n陰莖勃起功能依賴特定動脈分支的血液灌注與壓力變化。\n內陰部動脈（internal pudendal artery）是此區域的主要供血來源。\n深動脈直接進入海綿體中心，負責擴張以產生勃起反應。\n解剖位置與血管路徑是區分各動脈功能的重要依據。\n正確辨認血管路徑對於理解生理機轉至關重要。\n\n**選項解析**\n- (A) 陰莖球體動脈（arteries of the bulb of the penis）主要供應位於會陰部的陰莖球（bulb of penis），不進入海綿體內部。此血管起源於內陰部動脈，負責維持陰莖球結構的血液循環。\n- (B) 陰莖深動脈（deep arteries of the penis）穿過陰莖腳（crura），進入陰莖海綿體（corpus cavernosum）中央，負責勃起時的血液灌注。這是勃起組織的主要供血血管，負責擴張以產生勃起反應。\n- (C) 陰莖背動脈（dorsal arteries of the penis）沿著陰莖背側走形，主要供應皮膚與筋膜層，不支配勃起組織核心。其位置較淺，位於 Buck 筋膜（Buck's fascia）下方，負責感覺神經的血液供應。\n- (D) 陰部外動脈（external pudendal arteries）屬於腹壁血管分支，主要供應會陰部淺層結構，非勃起主要供血來源。此血管源自股動脈（femoral artery），不參與海綿體的勃起生理機轉。",
+      "text": "**答案：（B）**\n\n**關鍵觀念**\n陰莖勃起功能依賴特定動脈分支的血液灌注與壓力變化。\n內陰部動脈（internal pudendal artery）是此區域的主要供血來源。\n深動脈直接進入海綿體中心，負責擴張以產生勃起反應。\n解剖位置與血管路徑是區分各動脈功能的重要依據。\n正確辨認血管路徑對於理解生理機轉至關重要。\n\n**選項解析**\n- (A) 陰莖球體動脈（arteries of the bulb of the penis）主要供應位於會陰部的陰莖球（bulb of penis），不進入海綿體內部。此血管起源於內陰部動脈，負責維持陰莖球結構的血液循環。\n- (B) 陰莖深動脈（deep arteries of the penis）穿過陰莖腳（crura），進入陰莖海綿體（corpus cavernosum）中央，負責勃起時的血液灌注。這是勃起組織的主要供血血管，負責擴張以產生勃起反應。\n- (C) 陰莖背動脈（dorsal arteries of the penis）沿著陰莖背側走形，主要供應皮膚與筋膜層，不支配勃起組織核心。其位置較淺，位於 Buck 筋膜（Buck's fascia）下方，負責感覺神經的血液供應。\n- (D) 陰部外動脈（external pudendal arteries）主要供應會陰部淺層結構，非勃起主要供血來源。此血管源自股動脈（femoral artery），不參與海綿體的勃起生理機轉。",
       "level": "unchecked"
     },
     "29": {
@@ -127,7 +122,7 @@
       "level": "unchecked"
     },
     "31": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n肌皮神經（musculocutaneous nerve）支配上臂前群肌肉。\n穿過深筋膜（deep fascia）後，終止為前臂外側皮神經（lateral cutaneous nerve of forearm）。\n源自臂叢（brachial plexus）的外側索（lateral cord）。\n\n**選項解析**\n- (A) 上臂內側皮神經（medial cutaneous nerve of arm）源自臂叢內側索（medial cord），非肌皮神經分支。\n- (B) 前臂內側皮神經（medial cutaneous nerve of forearm）同樣源自臂叢內側索，與本題無關。\n- (C) 正確，肌皮神經在肱二頭肌（biceps brachii）外側深筋膜穿出，支配前臂外側皮膚。\n- (D) 前臂後側皮神經（posterior cutaneous nerve of forearm）源自橈神經（radial nerve），負責上臂及前臂感覺。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n肌皮神經（musculocutaneous nerve）支配上臂前群肌肉。\n穿過深筋膜（deep fascia）後，終止為前臂外側皮神經（lateral cutaneous nerve of forearm）。\n源自臂叢（brachial plexus）的外側索（lateral cord）。\n\n**選項解析**\n- (A) 上臂內側皮神經（medial cutaneous nerve of arm）源自臂叢內側索（medial cord），非肌皮神經分支。\n- (B) 前臂內側皮神經（medial cutaneous nerve of forearm）同樣源自臂叢內側索，與本題無關。\n- (C) 正確，肌皮神經在肱二頭肌（biceps brachii）外側深筋膜穿出，支配前臂外側皮膚。\n- (D) 前臂後側皮神經（posterior cutaneous nerve of forearm）源自橈神經（radial nerve），負責前臂後側的感覺。",
       "level": "unchecked"
     },
     "32": {
@@ -151,7 +146,7 @@
       "level": "unchecked"
     },
     "37": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n粒線體（mitochondria）是細胞（cell）內負責產生能量的細胞器（organelle）。它們具有獨特的雙層膜（double membrane）結構。外層膜（outer membrane）平滑，內層膜（inner membrane）向內摺疊形成嵴（cristae）。基質（matrix）位於內膜內部，含有遺傳物質 去氧核醣核酸（DNA）與 核糖核酸（RNA）。粒線體透過氧化磷酸化產生三磷酸腺苷（ATP）。\n\n**選項解析**\n- (A) 粒線體具有半自主性，能透過分裂（division）方式增加數目。此敘述正確。\n- (B) 粒線體基質含有自身的 DNA 與 RNA，可進行部分蛋白質（protein）合成。此敘述正確。\n- (C) 粒線體基質顆粒（matrix granules）主要功能是儲存雙價離子，如鈣離子（calcium ion）。此敘述正確。\n- (D) 粒線體具有外層膜與內層膜，屬於雙層膜結構。選項稱單層膜為錯誤敘述，因為實際上是雙層膜結構。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n粒線體（mitochondria）是細胞（cell）內負責產生能量的胞器（organelle）。它們具有獨特的雙層膜（double membrane）結構。外層膜（outer membrane）平滑，內層膜（inner membrane）向內摺疊形成嵴（cristae）。基質（matrix）位於內膜內部，含有遺傳物質 去氧核醣核酸（DNA）與 核糖核酸（RNA）。粒線體透過氧化磷酸化產生三磷酸腺苷（ATP）。\n\n**選項解析**\n- (A) 粒線體具有半自主性，能透過分裂（division）方式增加數目。此敘述正確。\n- (B) 粒線體基質含有自身的 DNA 與 RNA，可進行部分蛋白質（protein）合成。此敘述正確。\n- (C) 粒線體基質顆粒（matrix granules）主要功能是儲存雙價離子，如鈣離子（calcium ion）。此敘述正確。\n- (D) 粒線體具有外層膜與內層膜，屬於雙層膜結構。選項稱單層膜為錯誤敘述，因為實際上是雙層膜結構。",
       "level": "unchecked"
     },
     "38": {
@@ -171,7 +166,7 @@
       "level": "unchecked"
     },
     "42": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n膽囊（gallbladder）壁組織結構與消化道其他器官有所不同。它缺乏黏膜下層（submucosa）以及黏膜肌層（muscularis mucosa）。其黏膜由柱狀上皮細胞（epithelial cells）和固有層（lamina propria）構成。外層則包含平滑肌（smooth muscle）和外膜（adventitia）。上皮細胞具有吸收水分的功能。膽囊主要功能是儲存與濃縮膽汁。\n\n**選項解析**\n- (A) 膽囊壁確實沒有黏膜肌層。這是此題的正確選項。\n- (B) 固有層屬於黏膜的一部分，存在於膽囊中。它由結締組織（connective tissue）構成並支持上皮細胞。\n- (C) 外肌層（muscularis externa）存在於膽囊壁深層。這層平滑肌負責收縮以排出儲存之膽汁。\n- (D) 外膜覆蓋在膽囊大部分表面。部分與肝臟接觸處則無腹膜（peritoneum）覆蓋。漿膜（serosa）僅存在於部分區域。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n膽囊（gallbladder）壁組織結構與消化道其他器官有所不同。它缺乏黏膜下層（submucosa）以及黏膜肌層（muscularis mucosa）。其黏膜由柱狀上皮細胞（epithelial cells）和固有層（lamina propria）構成。外層則包含平滑肌（smooth muscle）和外膜（adventitia）。上皮細胞具有吸收水分的功能。膽囊主要功能是儲存與濃縮膽汁。\n\n**選項解析**\n- (A) 膽囊壁確實沒有黏膜肌層。這是此題的正確選項。\n- (B) 固有層屬於黏膜的一部分，存在於膽囊中。它由結締組織（connective tissue）構成並支持上皮細胞。\n- (C) 外肌層（muscularis externa）存在於膽囊壁深層。這層平滑肌負責收縮以排出儲存之膽汁。\n- (D) 貼著肝臟的那一面是外膜，沒有腹膜（peritoneum）覆蓋；其餘大部分表面是漿膜（serosa）。",
       "level": "unchecked"
     },
     "43": {
@@ -187,7 +182,7 @@
       "level": "unchecked"
     },
     "46": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n精子發生（spermatogenesis）包含精原細胞（spermatogonia）增殖、減數分裂（meiosis）與精子成型三個階段。精子成型過程（spermiogenesis）特指無細胞分裂的形態變化。此階段由圓形的精細胞（spermatid）轉變為具鞭毛的成熟精子（spermatozoa）。此過程發生在曲細精管（seminiferous tubules）內。\n\n**選項解析**\n- (A) 精原細胞轉換為初級精母細胞（primary spermatocytes）屬於有絲分裂（mitosis）或進入減數分裂階段。\n- (B) 精原細胞脫離塞托利氏細胞（Sertoli cell）並非精子成型過程的定義，而是發生在成熟後釋放之前。\n- (C) 精子在副睪（epididymis）內獲得運動能力與受精潛力，稱為精子成熟或獲能，非組織學上的成型過程。\n- (D) 由精細胞轉換為成熟之精子，此過程涉及細胞核濃縮與鞭毛形成，正是精子成型過程的定義。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n精子發生（spermatogenesis）包含精原細胞（spermatogonia）增殖、減數分裂（meiosis）與精子成型三個階段。精子成型過程（spermiogenesis）特指無細胞分裂的形態變化。此階段由圓形的精細胞（spermatid）轉變為具鞭毛的成熟精子（spermatozoa）。此過程發生在曲細精管（seminiferous tubules）內。\n\n**選項解析**\n- (A) 精原細胞轉換為初級精母細胞（primary spermatocytes）屬於有絲分裂（mitosis）或進入減數分裂階段。\n- (B) 精原細胞脫離塞托利氏細胞（Sertoli cell）並非精子成型過程的定義，而是發生在成熟後釋放之前。\n- (C) 精子在副睪（epididymis）內獲得運動能力與受精潛力，稱為精子成熟（maturation），不是成型過程；獲能（capacitation）則發生在女性生殖道。\n- (D) 由精細胞轉換為成熟之精子，此過程涉及細胞核濃縮與鞭毛形成，正是精子成型過程的定義。",
       "level": "unchecked"
     },
     "47": {
@@ -195,7 +190,7 @@
       "level": "unchecked"
     },
     "48": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n視網膜（retina）屬於神經外胚層（neuroectoderm）。\n其結構為倒置排列的特殊組織。\n感光細胞（photoreceptor cells）位於最外側。\n光線進入眼內時需先穿過內側的神經細胞層（neuronal cell layer）才能到達。\n此題重點在於區分光路徑的物理順序與訊號傳遞的生物學順序差異。\n因此光線穿透順序與訊號傳遞方向相反。\n\n**選項解析**\n- (A) 桿狀細胞或錐狀細胞（rod or cone cells）位於視網膜最外側，是接收光線的最終目標。\n- (B) 雙極細胞（bipolar cells）負責將感光訊號傳導至神經節層（ganglion layer），位置在光路徑的中間階段。\n- (C) 神經節細胞（ganglion cells）位於視網膜內側最表層，光線進入時最先經過這些細胞的軸突（axon）與胞體（cell body）。\n- (D) 水平細胞（horizontal cells）主要負責横向訊號整合，位置深於神經節層之外側。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n視網膜（retina）屬於神經外胚層（neuroectoderm）。\n其結構為倒置排列的特殊組織。\n感光細胞（photoreceptor cells）位於最外側。\n光線進入眼內時需先穿過內側的神經細胞層（neuronal cell layer）才能到達。\n此題重點在於區分光路徑的物理順序與訊號傳遞的生物學順序差異。\n因此光線穿透順序與訊號傳遞方向相反。\n\n**選項解析**\n- (A) 桿狀細胞或錐狀細胞（rod or cone cells）位於視網膜最外側，是接收光線的最終目標。\n- (B) 雙極細胞（bipolar cells）負責將感光訊號傳導至神經節層（ganglion layer），位置在光路徑的中間階段。\n- (C) 神經節細胞（ganglion cells）位於視網膜內側最表層，光線進入時最先經過這些細胞的軸突（axon）與胞體（cell body）。\n- (D) 水平細胞（horizontal cells）主要負責橫向訊號整合，位置深於神經節層之外側。",
       "level": "unchecked"
     },
     "49": {
@@ -211,7 +206,7 @@
       "level": "unchecked"
     },
     "52": {
-      "text": "**答案：（A）**\n\n**關鍵觀念**\n瘦素（leptin）由脂肪細胞（adipocytes）分泌。\n它作用於下丘腦（hypothalamus）的弓狀核（arcuate nucleus）。\n它會促進前阿黑皮素原（POMC）神經元（neurons）釋放α-黑色素細胞刺激激素（α-MSH）。\nα-MSH 與黑皮素受體 4 型（MC4R）結合。\n此路徑降低食慾，維持體重恆定。\n\n**選項解析**\n- (A) 正確。瘦素刺激 POMC 神經元產生α-黑色素細胞刺激激素（α-MSH），抑制食慾。\n- (B) 錯誤。神經肽 Y（NPY）是強效的進食促進物質，瘦素會抑制其釋放而非促進。\n- (C) 錯誤。食欲素（orexin）主要參與維持覺醒狀態與促進食慾，非瘦素主要作用標的。\n- (D) 錯誤。Agouti 相關蛋白（AgRP）是 NPY 神經元共分泌物質，為α-MSH 之拮抗劑，會促進進食。",
+      "text": "**答案：（A）**\n\n**關鍵觀念**\n瘦素（leptin）由脂肪細胞（adipocytes）分泌。\n它作用於下視丘（hypothalamus）的弓狀核（arcuate nucleus）。\n它會促進前阿黑皮素原（POMC）神經元（neurons）釋放α-黑色素細胞刺激激素（α-MSH）。\nα-MSH 與黑皮素受體 4 型（MC4R）結合。\n此路徑降低食慾，維持體重恆定。\n\n**選項解析**\n- (A) 正確。瘦素刺激 POMC 神經元產生α-黑色素細胞刺激激素（α-MSH），抑制食慾。\n- (B) 錯誤。神經肽 Y（NPY）是強效的進食促進物質，瘦素會抑制其釋放而非促進。\n- (C) 錯誤。食欲素（orexin）主要參與維持覺醒狀態與促進食慾，非瘦素主要作用標的。\n- (D) 錯誤。Agouti 相關蛋白（AgRP）是 NPY 神經元共分泌物質，為α-MSH 之拮抗劑，會促進進食。",
       "level": "unchecked"
     },
     "53": {
@@ -219,15 +214,15 @@
       "level": "unchecked"
     },
     "54": {
-      "text": "**答案：(A)**\n\n**關鍵觀念**\n神經肌肉接點（neuromuscular junction）的傳遞依賴乙醯膽鹼（acetylcholine）。\n乙醯膽鹼結合運動終板（motor end plate）上的受器，引發鈉離子（sodium ion）內流。\n這導致去極化（depolarization）並產生動作電位（action potential）。\n\n**選項解析**\n- (A) 運動終板存在菸鹼型乙醯膽鹼受器（nicotinic receptor）。\n此受器活化後開啟離子通道（ion channel）。\n這引發肌肉細胞（muscle cell）去極化。\n這是正確機制。\n- (B) 毒蕈鹼型乙醯膽鹼受器（muscarinic receptor）主要存在於副交感神經節（parasympathetic ganglion）或平滑肌（smooth muscle）。\n骨骼肌運動終板不表達此類受器。\n- (C) 二氫吡啶受器（dihydropyridine receptor）位於橫小管（T-tubule）。\n它負責感應電位變化，而非直接啟動動作電位。\n- (D) 雷尼丁受器（ryanodine receptor）位於肌質網（sarcoplasmic reticulum）。\n它控制鈣離子（calcium ion）釋放，參與收縮耦聯。",
+      "text": "**答案：(A)**\n\n**關鍵觀念**\n神經肌肉接點（neuromuscular junction）的傳遞依賴乙醯膽鹼（acetylcholine）。\n乙醯膽鹼結合運動終板（motor end plate）上的受器，引發鈉離子（sodium ion）內流。\n這導致去極化（depolarization）並產生動作電位（action potential）。\n\n**選項解析**\n- (A) 運動終板存在菸鹼型乙醯膽鹼受器（nicotinic receptor）。\n此受器活化後開啟離子通道（ion channel）。\n這引發肌肉細胞（muscle cell）去極化。\n這是正確機制。\n- (B) 毒蕈鹼型乙醯膽鹼受器（muscarinic receptor）主要存在於副交感神經支配的器官，例如平滑肌（smooth muscle）、心肌與腺體。\n骨骼肌運動終板不表達此類受器。\n- (C) 二氫吡啶受器（dihydropyridine receptor）位於橫小管（T-tubule）。\n它負責感應電位變化，而非直接啟動動作電位。\n- (D) 雷尼丁受器（ryanodine receptor）位於肌質網（sarcoplasmic reticulum）。\n它控制鈣離子（calcium ion）釋放，參與收縮耦聯。",
       "level": "unchecked"
     },
     "55": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n平滑肌 (smooth muscle) 的收縮機轉與骨骼肌不同。在平滑肌中，鈣離子 (calcium ion, Ca²⁺) 無法直接結合於肌動蛋白 (actin)。鈣離子需先與細胞質 (cytoplasm) 內的調節蛋白 (regulatory protein) 結合。這個複合物會活化酵素 (enzyme)，進而啟動收縮過程。\n\n**選項解析**\n- (A) 肌動蛋白：是橫橋 (cross-bridge) 附著的位點，但鈣離子不直接與其結合。此分子主要負責提供結合位點。\n- (B) 肌球蛋白 (myosin)：為運動蛋白質 (motor protein)，需經磷酸化 (phosphorylation) 才能發揮作用。鈣離子不直接結合於此分子。\n- (C) 肌鈣蛋白 (troponin)：主要存在於骨骼肌與心肌的收縮單位中。平滑肌缺乏此調節蛋白，故不適用。\n- (D) 調鈣素 (calmodulin)：是平滑肌特有的鈣離子結合蛋白。鈣離子與其結合後，形成複合物活化肌球蛋白輕鏈激酶 (myosin light chain kinase, MLCK)。該酵素使肌球蛋白輕鏈磷酸化，啟動橫橋循環。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n平滑肌 (smooth muscle) 的收縮機轉與骨骼肌不同。在平滑肌中，鈣離子 (calcium ion, Ca²⁺) 無法直接結合於肌動蛋白 (actin)。鈣離子需先與細胞質 (cytoplasm) 內的調節蛋白 (regulatory protein) 結合。這個複合物會活化酵素 (enzyme)，進而啟動收縮過程。\n\n**選項解析**\n- (A) 肌動蛋白：是橫橋 (cross-bridge) 附著的位點，但鈣離子不直接與其結合。此分子主要負責提供結合位點。\n- (B) 肌球蛋白 (myosin)：為運動蛋白質 (motor protein)，需經磷酸化 (phosphorylation) 才能發揮作用。鈣離子不直接結合於此分子。\n- (C) 肌鈣蛋白 (troponin)：主要存在於骨骼肌與心肌的收縮單位中。平滑肌缺乏此調節蛋白，故不適用。\n- (D) 調鈣素 (calmodulin)：是細胞質內的鈣離子結合蛋白，平滑肌靠它啟動收縮。鈣離子與其結合後，形成複合物活化肌球蛋白輕鏈激酶 (myosin light chain kinase, MLCK)。該酵素使肌球蛋白輕鏈磷酸化，啟動橫橋循環。",
       "level": "unchecked"
     },
     "56": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n血液凝固的最終步驟是纖維蛋白原轉化為纖維蛋白。此過程由凝血酶（thrombin）直接催化完成。形成的纖維蛋白（fibrin）網狀結構構成了血塊的物理基礎。\n\n**選項解析**\n- (A) 正確。凝血酶能將可溶性的纖維蛋白原（fibrinogen）切割成不溶性的纖維蛋白。這是血塊形成的直接機制，故為最佳選項。\n- (B) 錯誤。纖溶酶原（plasminogen）轉化為纖溶酶（plasmin）會分解血塊中的纖維蛋白。此過程屬於纖維蛋白溶解，與促進凝固作用相反。\n- (C) 錯誤。組織因子（Tissue Factor）主要活化凝血因子七（Factor VII），啟動外源性路徑。它並非直接活化內源性路徑的凝血因子十二（Factor XII）。\n- (D) 錯誤。鈣離子（Ca²⁺）和凝血因子九 a 型（Factor IXa）確實參與級聯反應。但此步驟主要活化凝血因子五（Factor V）作為輔因子，加速凝血酶生成，而非直接形成血塊結構。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n血液凝固的最終步驟是纖維蛋白原轉化為纖維蛋白。此過程由凝血酶（thrombin）直接催化完成。形成的纖維蛋白（fibrin）網狀結構構成了血塊的物理基礎。\n\n**選項解析**\n- (A) 正確。凝血酶能將可溶性的纖維蛋白原（fibrinogen）切割成不溶性的纖維蛋白。這是血塊形成的直接機制，故為最佳選項。\n- (B) 錯誤。纖溶酶原（plasminogen）轉化為纖溶酶（plasmin）會分解血塊中的纖維蛋白。此過程屬於纖維蛋白溶解，與促進凝固作用相反。\n- (C) 錯誤。組織因子（Tissue Factor）主要活化凝血因子七（Factor VII），啟動外源性路徑。它並非直接活化內源性路徑的凝血因子十二（Factor XII）。\n- (D) 錯誤。鈣離子（Ca²⁺）和凝血因子九 a 型（Factor IXa）確實參與級聯反應。但它們和 factor VIIIa 一起活化的是凝血因子十（Factor X），不是凝血因子五（Factor V）；凝血因子五由凝血酶活化。",
       "level": "unchecked"
     },
     "57": {
@@ -235,7 +230,7 @@
       "level": "unchecked"
     },
     "58": {
-      "text": "**答案：（C）**\n\n**關鍵觀念**\n血壓 (blood pressure) 主要取決於心輸出量 (cardiac output) 與外周阻力 (peripheral resistance)。一氧化氮（NO）是血管內皮釋放的重要舒張因子。它活化平滑肌細胞 (smooth muscle cells) 內的鳥苷酸環化酶 (guanylate cyclase)，使 cGMP 濃度上升。cGMP 降低細胞內鈣離子 (calcium ions) 濃度，導致血管平滑肌鬆弛。血管擴張後外周阻力下降，血壓隨之降低。\n\n**選項解析**\n- (A) 小動脈血管平滑肌主要表現α₁腎上腺素型受器 (alpha-1 adrenergic receptors)，活化致收縮。β₁腎上腺素型受器 (beta-1 adrenergic receptors) 主要位於心臟，活化增加心跳與收縮力，導致血壓上升。\n- (B) 開啟鈣離子通道 (calcium channels) 會讓鈣離子流入細胞內，提高胞內鈣濃度。鈣離子與肌動蛋白結合引發平滑肌收縮，造成血管狹窄，血壓升高。\n- (C) 增加一氧化氮（NO）會促進血管擴張，降低外周阻力。這是生理性調節血壓下降的主要機轉之一，符合題目要求。\n- (D) 活化血管張力素轉換酶 (angiotensin-converting enzyme) 會增加血管張力素 II (angiotensin II) 的生成。血管張力素 II 是強效的血管收縮劑，同時促進醛固酮 (aldosterone) 分泌，導致血壓上升。",
+      "text": "**答案：（C）**\n\n**關鍵觀念**\n血壓 (blood pressure) 主要取決於心輸出量 (cardiac output) 與外周阻力 (peripheral resistance)。一氧化氮（NO）是血管內皮釋放的重要舒張因子。它活化平滑肌細胞 (smooth muscle cells) 內的鳥苷酸環化酶 (guanylate cyclase)，使 cGMP 濃度上升。cGMP 降低細胞內鈣離子 (calcium ions) 濃度，導致血管平滑肌鬆弛。血管擴張後外周阻力下降，血壓隨之降低。\n\n**選項解析**\n- (A) 小動脈血管平滑肌主要表現α₁腎上腺素型受器 (alpha-1 adrenergic receptors)，活化致收縮。β₁腎上腺素型受器 (beta-1 adrenergic receptors) 主要位於心臟，活化增加心跳與收縮力，導致血壓上升。\n- (B) 開啟鈣離子通道 (calcium channels) 會讓鈣離子流入細胞內，提高胞內鈣濃度。鈣離子與 calmodulin 結合後引發平滑肌收縮，造成血管狹窄，血壓升高。\n- (C) 增加一氧化氮（NO）會促進血管擴張，降低外周阻力。這是生理性調節血壓下降的主要機轉之一，符合題目要求。\n- (D) 活化血管張力素轉換酶 (angiotensin-converting enzyme) 會增加血管張力素 II (angiotensin II) 的生成。血管張力素 II 是強效的血管收縮劑，同時促進醛固酮 (aldosterone) 分泌，導致血壓上升。",
       "level": "unchecked"
     },
     "59": {
@@ -259,7 +254,7 @@
       "level": "unchecked"
     },
     "65": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n病患血糖過高且呼吸有果香味，代表患有糖尿病 (Diabetes Mellitus) 併發酮酸中毒 (Ketoacidosis)。這會造成代謝性酸中毒 (Metabolic Acidosis)，體內氫離子濃度上升。腎臟 (Kidney) 為維持酸鹼平衡，會增加酸性物質排出並保留碳酸氫根 (Bicarbonate ion)。題目要求選出不會發生的變化，即錯誤敘述。\n\n**選項解析**\n- (A) 正確。因酸中毒需排酸，尿液 pH 值較正常人低。\n- (B) 正確。腎小管細胞 (Renal tubular cells) 產生更多氨離子 (Ammonium ion) 以緩衝氫離子 (Hydrogen ion) 排出。\n- (C) 正確。高血糖造成滲透性利尿 (Osmotic Diuresis)，尿量增加。\n- (D) 錯誤。酸中毒時腎臟會重吸收碳酸氫根，不會大量排出，故此變化不會發生。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n病患血糖過高且呼吸有果香味，代表患有糖尿病 (Diabetes Mellitus) 併發酮酸中毒 (Ketoacidosis)。這會造成代謝性酸中毒 (Metabolic Acidosis)，體內氫離子濃度上升。腎臟 (Kidney) 為維持酸鹼平衡，會增加酸性物質排出並保留碳酸氫根 (Bicarbonate ion)。題目要求選出不會發生的變化，即錯誤敘述。\n\n**選項解析**\n- (A) 正確。因酸中毒需排酸，尿液 pH 值較正常人低。\n- (B) 正確。腎小管細胞 (Renal tubular cells) 產生更多銨離子 (Ammonium ion) 以緩衝氫離子 (Hydrogen ion) 排出。\n- (C) 正確。高血糖造成滲透性利尿 (Osmotic Diuresis)，尿量增加。\n- (D) 錯誤。酸中毒時腎臟會重吸收碳酸氫根，不會大量排出，故此變化不會發生。",
       "level": "unchecked"
     },
     "66": {
@@ -271,25 +266,19 @@
       "level": "unchecked"
     },
     "68": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n酮體（ketone body）是肝臟（liver）線粒體（mitochondria）中脂肪酸（fatty acid）氧化產生的代謝產物。\n主要成分包含三種物質。\n它們在飢餓或糖尿病（diabetes mellitus）時，提供能量給腦部（brain）與肌肉（muscle）。\n這三種物質分別是乙醯乙酸（acetoacetate）、β-羥丁酸（β-hydroxybutyrate）與丙酮（acetone）。\n\n**選項解析**\n- (A) 此選項錯誤，因為α-酮戊二酸（α-ketoglutarate）是三羧酸循環的中間產物，並非酮體成分。\n- (B) 此選項錯誤，同樣包含了不屬於酮體的α-酮戊二酸（α-ketoglutarate）。\n- (C) 此選項正確，乙醯乙酸、β-羥丁酸（β-hydroxybutyrate）與丙酮均為酮體的主要構成物質。\n- (D) 此選項錯誤，遺漏了主要的酮體成分乙醯乙酸與β-羥丁酸（β-hydroxybutyrate），且包含了不相關的α-酮戊二酸（α-ketoglutarate）。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "mitochondria",
-          "correct": "粒線體"
-        }
-      ]
+      "text": "**答案：C**\n\n**關鍵觀念**\n酮體（ketone body）是肝臟（liver）粒線體（mitochondria）中脂肪酸（fatty acid）氧化產生的代謝產物。\n主要成分包含三種物質。\n它們在飢餓或糖尿病（diabetes mellitus）時，提供能量給腦部（brain）與肌肉（muscle）。\n這三種物質分別是乙醯乙酸（acetoacetate）、β-羥丁酸（β-hydroxybutyrate）與丙酮（acetone）。\n\n**選項解析**\n- (A) 此選項錯誤，因為α-酮戊二酸（α-ketoglutarate）是三羧酸循環的中間產物，並非酮體成分。\n- (B) 此選項錯誤，同樣包含了不屬於酮體的α-酮戊二酸（α-ketoglutarate）。\n- (C) 此選項正確，乙醯乙酸、β-羥丁酸（β-hydroxybutyrate）與丙酮均為酮體的主要構成物質。\n- (D) 此選項錯誤，遺漏了主要的酮體成分乙醯乙酸與β-羥丁酸（β-hydroxybutyrate），且包含了不相關的α-酮戊二酸（α-ketoglutarate）。",
+      "level": "unchecked"
     },
     "69": {
       "text": "**答案：C**\n\n**關鍵觀念**\n維生素 D₃（Vitamin D₃）在體內需經兩次羥化作用才能活化。第一次羥化發生在肝臟（liver），生成 25-羥基膽鈣醇（25-hydroxycholecalciferol）。第二次羥化發生在腎臟（kidney），生成活性形式 1,25-二羥基膽鈣醇（1,25-dihydroxycholecalciferol）。此過程受副甲狀腺素（parathyroid hormone）調節。\n\n**選項解析**\n- (A) 皮膚（skin）負責將 7-脫氫膽固醇（7-dehydrocholesterol）在紫外線照射下轉為維生素 D₃（Vitamin D₃）。\n- (B) 腎臟含有 1-α-羥化酵素（1-alpha-hydroxylase），負責將 25-羥基膽鈣醇（25-hydroxycholecalciferol）轉為活性形式。\n- (C) 肝臟含有 25-羥化酵素（25-hydroxylase），負責將維生素 D₃（Vitamin D₃）羥化為 25-羥基膽鈣醇（25-hydroxycholecalciferol）。\n- (D) 副甲狀腺（parathyroid gland）主要分泌副甲狀腺素，不參與此代謝步驟。",
       "level": "unchecked"
     },
     "70": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n促腎上腺皮質激素（adrenocorticotropic hormone, ACTH）與腎上腺皮質醇（cortisol）的分泌具有明顯的晝夜生物時鐘（circadian rhythm）。\n兩者濃度通常在清晨醒來前達到最高峰。\n隨後於白天逐漸下降，夜間睡眠時降至最低。\n此調節機制主要受下視丘（hypothalamus）內的視交叉上核（suprachiasmatic nuclei）控制。\n下視丘透過釋放促腎上腺皮質激素釋放激素（corticotropin-releasing hormone, CRH）啟動軸線。\n\n**選項解析**\n- (A) 正確敘述。兩者分泌均會隨晝夜生物時鐘而改變。\n- (A) 呈現清晨高、夜間低的模式，符合生理特性。\n- (B) 錯誤敘述。每日皮質醇產生量最多的時間主要是在清晨醒來前。\n- (B) 而非入夜睡眠時間，此時濃度應為最低。\n- (C) 正確敘述。調控促腎上腺皮質激素分泌晝夜變化主要部位在下視丘。\n- (C) 該部位為視交叉上核，負責整合光訊號。\n- (D) 正確敘述。腎上腺皮質（adrenal cortex）分泌皮質醇。\n- (D) 主要受到促腎上腺皮質激素的分泌變化所調控，屬正回饋機制。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n促腎上腺皮質激素（adrenocorticotropic hormone, ACTH）與腎上腺皮質醇（cortisol）的分泌具有明顯的晝夜生物時鐘（circadian rhythm）。\n兩者濃度通常在清晨醒來前達到最高峰。\n隨後於白天逐漸下降，夜間睡眠時降至最低。\n此調節機制主要受下視丘（hypothalamus）內的視交叉上核（suprachiasmatic nuclei）控制。\n下視丘透過釋放促腎上腺皮質激素釋放激素（corticotropin-releasing hormone, CRH）啟動軸線。\n\n**選項解析**\n- (A) 正確敘述。兩者分泌均會隨晝夜生物時鐘而改變。\n- (A) 呈現清晨高、夜間低的模式，符合生理特性。\n- (B) 錯誤敘述。每日皮質醇產生量最多的時間主要是在清晨醒來前。\n- (B) 而非入夜睡眠時間，此時濃度應為最低。\n- (C) 正確敘述。調控促腎上腺皮質激素分泌晝夜變化主要部位在下視丘。\n- (C) 該部位為視交叉上核，負責整合光訊號。\n- (D) 正確敘述。腎上腺皮質（adrenal cortex）分泌皮質醇。\n- (D) 主要受到促腎上腺皮質激素的分泌變化所調控；皮質醇再以負回饋抑制 CRH 與 ACTH。",
       "level": "unchecked"
     },
     "71": {
-      "text": "**答案：（C）**\n\n**關鍵觀念**\n甲狀腺激素（thyroid hormone）低下會減少對下視丘（hypothalamus）的負回饋抑制（negative feedback inhibition）。\n導致下視丘分泌較多的甲釋素（TRH）。\nTRH 同時刺激腦下垂體前葉（anterior pituitary）分泌促甲狀腺激素（TSH）與泌乳素（prolactin）。\n高濃度泌乳素會抑制性釋素（GnRH），造成無月經（amenorrhea）及乳汁分泌（galactorrhea）。\n\n**選項解析**\n- (A) 多巴胺（dopamine）通常抑制泌乳素，而非刺激其分泌，故錯誤。\n- (B) 性釋素主要調節生殖軸，與此病患之泌乳現象無直接關聯，故錯誤。\n- (C) 甲釋素在甲狀腺功能低下時上升，可非選擇性地刺激腦下垂體分泌泌乳素，正確。\n- (D) 多巴胺主要抑制泌乳素，且與促黃體素（LH）調節無關，故錯誤。",
+      "text": "**答案：（C）**\n\n**關鍵觀念**\n甲狀腺激素（thyroid hormone）低下會減少對下視丘（hypothalamus）的負回饋抑制（negative feedback inhibition）。\n導致下視丘分泌較多的甲釋素（TRH）。\nTRH 同時刺激腦下垂體前葉（anterior pituitary）分泌甲狀腺刺激素（TSH）與泌乳素（prolactin）。\n高濃度泌乳素會抑制性釋素（GnRH），造成無月經（amenorrhea）及乳汁分泌（galactorrhea）。\n\n**選項解析**\n- (A) 多巴胺（dopamine）通常抑制泌乳素，而非刺激其分泌，故錯誤。\n- (B) 性釋素主要調節生殖軸，與此病患之泌乳現象無直接關聯，故錯誤。\n- (C) 甲釋素在甲狀腺功能低下時上升，可非選擇性地刺激腦下垂體分泌泌乳素，正確。\n- (D) 多巴胺主要抑制泌乳素，且與促黃體素（LH）調節無關，故錯誤。",
       "level": "unchecked"
     },
     "72": {
@@ -301,7 +290,7 @@
       "level": "unchecked"
     },
     "74": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n成骨不全症（osteogenesis imperfecta）是一種遺傳性結締組織（connective tissue）疾病。\n主要病因是第 I 型膠原蛋白（type I collagen）基因發生突變。\n甘胺酸（glycine）在三股螺旋中每隔兩氨基酸出現一次，突變會破壞此規律。\n錯誤摺疊的分子（molecule）無法正常堆疊，使骨骼機械強度顯著降低。\n\n**選項解析**\n- (A) 纖黏蛋白（fibronectin）主要參與細胞（cell）黏附與遷移，並非骨頭主要結構成分。\n- (B) 骨橋蛋白（osteopontin）存在於骨基質中，但突變不會直接導致成骨不全症。\n- (C) 角質蛋白（keratin）主要分佈於上皮細胞（epithelial cell）、頭髮與指甲，與骨骼強度無關。\n- (D) 膠原蛋白（collagen）是骨頭基質的主要有機成分，其結構缺陷會造成骨脆性增加。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n成骨不全症（osteogenesis imperfecta）是一種遺傳性結締組織（connective tissue）疾病。\n主要病因是第 I 型膠原蛋白（type I collagen）基因發生突變。\n甘胺酸（glycine）在三股螺旋中每隔兩胺基酸出現一次，突變會破壞此規律。\n錯誤摺疊的分子（molecule）無法正常堆疊，使骨骼機械強度顯著降低。\n\n**選項解析**\n- (A) 纖黏蛋白（fibronectin）主要參與細胞（cell）黏附與遷移，並非骨頭主要結構成分。\n- (B) 骨橋蛋白（osteopontin）存在於骨基質中，但突變不會直接導致成骨不全症。\n- (C) 角質蛋白（keratin）主要分佈於上皮細胞（epithelial cell）、頭髮與指甲，與骨骼強度無關。\n- (D) 膠原蛋白（collagen）是骨頭基質的主要有機成分，其結構缺陷會造成骨脆性增加。",
       "level": "unchecked"
     },
     "75": {
@@ -313,11 +302,11 @@
       "level": "unchecked"
     },
     "77": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n乙醯輔酶 A（acetyl coenzyme A）是代謝（metabolism）中的重要中間產物。其乙醯基（acetyl group）與輔酶 A（coenzyme A）之間形成高能鍵結。此鍵結屬於硫酯（thioester）結構。它具有較高的水解自由能（free energy）。硫原子取代了氧原子，使鍵結不穩定易斷裂。這使得乙醯基容易轉移至其他分子參與反應。\n\n**選項解析**\n- (A) 酰胺（amide）鍵通常存在於蛋白質（protein）的肽鏈（peptide chain）中。乙醯基與輔酶 A 並非以氮原子連接形成此類鍵結。\n- (B) 席夫鹼（Schiff's base）是醛或酮與胺形成的亞胺結構。此題不涉及此類反應機制。\n- (C) 酸酐（acid anhydride）鍵常見於 ATP 的磷酸鍵中。乙醯輔酶 A 並非氧原子橋接兩個羧基（carboxyl group），能量形式不同。\n- (D) 硫酯鍵是羧酸（carboxylic acid）與硫醇（thiol）形成的酯類結構。此即為乙醯基與輔酶 A 末端硫醇基的結合方式。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n乙醯輔酶 A（acetyl coenzyme A）是代謝（metabolism）中的重要中間產物。其乙醯基（acetyl group）與輔酶 A（coenzyme A）之間形成高能鍵結。此鍵結屬於硫酯（thioester）結構。它具有較高的水解自由能（free energy）。硫原子取代了氧原子，使鍵結不穩定易斷裂。這使得乙醯基容易轉移至其他分子參與反應。\n\n**選項解析**\n- (A) 醯胺（amide）鍵通常存在於蛋白質（protein）的肽鏈（peptide chain）中。乙醯基與輔酶 A 並非以氮原子連接形成此類鍵結。\n- (B) 席夫鹼（Schiff's base）是醛或酮與胺形成的亞胺結構。此題不涉及此類反應機制。\n- (C) 酸酐（acid anhydride）鍵常見於 ATP 的磷酸鍵中。乙醯輔酶 A 並非氧原子橋接兩個羧基（carboxyl group），能量形式不同。\n- (D) 硫酯鍵是羧酸（carboxylic acid）與硫醇（thiol）形成的酯類結構。此即為乙醯基與輔酶 A 末端硫醇基的結合方式。",
       "level": "unchecked"
     },
     "78": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n生雞蛋蛋白中含有 Avidin（avidin）蛋白質（protein）分子。\nAvidin（avidin）會與 Biotin（生物素）形成不可逆的複合物（complex）。\n此複合物無法被人類腸道（intestine）吸收，導致 Biotin（生物素）缺乏症（deficiency）。\nAvidin（avidin）結合後，相關羧化酵素（carboxylase）無法利用該維生素。\n烹煮過程可使 Avidin（avidin）變性，從而解除此抑制作用。\n\n**選項解析**\n- (A) Folate（葉酸）是維生素 B9，其吸收不受 Avidin（avidin）影響。\n- (B) Biotin（生物素）即維生素 H，與 Avidin（avidin）親和力極高而被阻斷吸收。\n- (C) Cobalamin（鈷胺素）即維生素 B12，需內因子（intrinsic factor）協助在迴腸（ileum）吸收。\n- (D) Pyridoxine（吡哆醇）即維生素 B6，主要在小腸（small intestine）吸收，不受 Avidin（avidin）干擾。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n生雞蛋蛋白中含有 Avidin蛋白質（protein）分子。\nAvidin會與 Biotin（生物素）形成不可逆的複合物（complex）。\n此複合物無法被人類腸道（intestine）吸收，導致 Biotin（生物素）缺乏症（deficiency）。\nAvidin結合後，相關羧化酵素（carboxylase）無法利用該維生素。\n烹煮過程可使 Avidin變性，從而解除此抑制作用。\n\n**選項解析**\n- (A) Folate（葉酸）是維生素 B9，其吸收不受 Avidin影響。\n- (B) Biotin（生物素）即維生素 H，與 Avidin親和力極高而被阻斷吸收。\n- (C) Cobalamin（鈷胺素）即維生素 B12，需內因子（intrinsic factor）協助在迴腸（ileum）吸收。\n- (D) Pyridoxine（吡哆醇）即維生素 B6，主要在小腸（small intestine）吸收，不受 Avidin干擾。",
       "level": "unchecked"
     },
     "79": {
@@ -325,11 +314,11 @@
       "level": "unchecked"
     },
     "80": {
-      "text": "**答案：B**\n\n**關鍵觀念**\nB-型 DNA (Deoxyribonucleic acid) 雙螺旋結構是 Watson-Crick 模型中最常見的形態。其特徵為右旋 (Right-handed) 的雙螺旋，且每一鹼基對 (Base pair) 之間的垂直間距約為 3.4 Å。此結構在生理條件下最穩定，也是生物體內主要存在的形式。\n\n**選項解析**\n- (A) B-型 DNA (Deoxyribonucleic acid) 確實為右旋，但鹼基對 間距並非 3.6 Å，此數值不正確，通常與 A-型 DNA 混淆。\n- (B) 此選項正確描述了 B-型 DNA (Deoxyribonucleic acid) 的結構特徵，即右旋 且鹼基對 間距為 3.4 Å，符合標準數據。\n- (C) 左旋 (Left-handed) 描述的是 Z-型 DNA (Deoxyribonucleic acid)，而非 B-型 DNA (Deoxyribonucleic acid)，兩者旋轉方向相反。\n- (D) 此選項同時錯誤描述了旋轉方向與鹼基對 間距，不符合 B-型 DNA (Deoxyribonucleic acid) 的標準數據，故不選。",
+      "text": "**答案：B**\n\n**關鍵觀念**\nB-型 DNA (Deoxyribonucleic acid) 雙螺旋結構是 Watson-Crick 模型中最常見的形態。其特徵為右旋 (Right-handed) 的雙螺旋，且每一鹼基對 (Base pair) 之間的垂直間距約為 3.4 Å。此結構在生理條件下最穩定，也是生物體內主要存在的形式。\n\n**選項解析**\n- (A) B-型 DNA (Deoxyribonucleic acid) 確實為右旋，但鹼基對 間距並非 3.6 Å，此數值不正確；3.6 是 α-helix 每一圈的胺基酸數。\n- (B) 此選項正確描述了 B-型 DNA (Deoxyribonucleic acid) 的結構特徵，即右旋 且鹼基對 間距為 3.4 Å，符合標準數據。\n- (C) 左旋 (Left-handed) 描述的是 Z-型 DNA (Deoxyribonucleic acid)，而非 B-型 DNA (Deoxyribonucleic acid)，兩者旋轉方向相反。\n- (D) 此選項同時錯誤描述了旋轉方向與鹼基對 間距，不符合 B-型 DNA (Deoxyribonucleic acid) 的標準數據，故不選。",
       "level": "unchecked"
     },
     "81": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n大腸桿菌（E. coli）的甲基化（methylation）錯配修復（mismatch repair）機制，主要用於修正脫氧核糖核酸（DNA）複製過程產生的鹼基錯配。此途徑依賴 Dam 甲基化酶（Dam methylase）標記親代鏈，以區分新舊鏈。參與的主要酵素（enzyme）包含 MutS、MutL 和 MutH 內切核酸酶（endonuclease）。MutH 識別半甲基化位點並切割未甲基化鏈。切除錯誤片段後，需聚合酶填補缺口。最後由連接酶封閉。\n\n**選項解析**\n- (A) DNA 糖基化酶（DNA glycosylase）主要參與鹼基切除修復（base excision repair），負責移除受損鹼基，不直接參與錯配修復，故為正確答案。\n- (B) DNA 解旋酶 II（DNA helicase II）負責在切口後解開雙股脫氧核糖核酸，使修補酵素能移除錯誤片段及後續合成。\n- (C) DNA 連接酶（DNA ligase）在合成完成後，負責封閉磷酸二酯鍵的缺口，確保骨架完整。\n- (D) DNA 聚合酶 III（DNA polymerase III）負責以親代鏈為模板，填補切除後的核苷酸序列空缺。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n大腸桿菌（E. coli）的甲基化（methylation）錯配修復（mismatch repair）機制，主要用於修正去氧核糖核酸（DNA）複製過程產生的鹼基錯配。此途徑依賴 Dam 甲基化酶（Dam methylase）標記親代鏈，以區分新舊鏈。參與的主要酵素（enzyme）包含 MutS、MutL 和 MutH 內切核酸酶（endonuclease）。MutH 識別半甲基化位點並切割未甲基化鏈。切除錯誤片段後，需聚合酶填補缺口。最後由連接酶封閉。\n\n**選項解析**\n- (A) DNA 糖基化酶（DNA glycosylase）主要參與鹼基切除修復（base excision repair），負責移除受損鹼基，不直接參與錯配修復，故為正確答案。\n- (B) DNA 解旋酶 II（DNA helicase II）負責在切口後解開雙股去氧核糖核酸，使修補酵素能移除錯誤片段及後續合成。\n- (C) DNA 連接酶（DNA ligase）在合成完成後，負責封閉磷酸二酯鍵的缺口，確保骨架完整。\n- (D) DNA 聚合酶 III（DNA polymerase III）負責以親代鏈為模板，填補切除後的核苷酸序列空缺。",
       "level": "unchecked"
     },
     "82": {
@@ -337,7 +326,7 @@
       "level": "unchecked"
     },
     "83": {
-      "text": "**答案：（A）**\n\n**關鍵觀念**\n第一型內含子（group I intron）的剪接（splicing）屬於自我剪接（self-splicing）機制。\n此過程需要外部的鳥嘌呤核苷（guanine nucleoside）或鳥嘌呤核苷酸（guanine nucleotide）作為輔因子。\n該分子提供 3'-OH 基團攻擊內含子 5' 端，啟動轉酯反應（transesterification reaction）。\n此機制與真核生物前體信使核糖核酸（mRNA）的剪接過程完全不同。\n此反應不需蛋白質酵素參與催化。\n\n**選項解析**\n- (A) 正確。第一型內含子剪接依賴鳥嘌呤核苷或鳥嘌呤核苷酸的 3'-OH 進行親核攻擊。\n- (B) 錯誤。接合酶（ligase）主要用於連接去氧核糖核酸（DNA）片段，並非此類核糖核酸（RNA）剪接的主要催化因子。\n- (C) 錯誤。小核 RNAs（small nuclear RNAs）參與第二型內含子或真核生物前體信使核糖核酸的剪接，形成剪接體（spliceosome）。\n- (D) 錯誤。三磷酸腺苷（ATP）和煙醯胺腺嘌呤二核苷酸（NAD⁺）並非第一型內含子剪接的必要能量來源，此反應不需 ATP 水解供能。",
+      "text": "**答案：（A）**\n\n**關鍵觀念**\n第一型內含子（group I intron）的剪接（splicing）屬於自我剪接（self-splicing）機制。\n此過程需要外部的鳥嘌呤核苷（guanine nucleoside）或鳥嘌呤核苷酸（guanine nucleotide）作為輔因子。\n該分子提供 3'-OH 基團攻擊內含子 5' 端，啟動轉酯反應（transesterification reaction）。\n此機制與真核生物前體信使核糖核酸（mRNA）的剪接過程完全不同。\n此反應不需蛋白質酵素參與催化。\n\n**選項解析**\n- (A) 正確。第一型內含子剪接依賴鳥嘌呤核苷或鳥嘌呤核苷酸的 3'-OH 進行親核攻擊。\n- (B) 錯誤。接合酶（ligase）主要用於連接去氧核糖核酸（DNA）片段，並非此類核糖核酸（RNA）剪接的主要催化因子。\n- (C) 錯誤。小核 RNAs（small nuclear RNAs）參與真核生物前體信使核糖核酸的剪接，形成剪接體（spliceosome）；第一型與第二型內含子都能自我剪接，不需要它。\n- (D) 錯誤。三磷酸腺苷（ATP）和菸鹼醯胺腺嘌呤二核苷酸（NAD⁺）並非第一型內含子剪接的必要能量來源，此反應不需 ATP 水解供能。",
       "level": "unchecked"
     },
     "84": {
@@ -349,11 +338,11 @@
       "level": "unchecked"
     },
     "86": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n真核生物基因表現涉及轉錄後修飾過程。信使核糖核酸 (mRNA) 的穩定性主要依賴 5' 端帽狀結構與 3' 端多聚腺苷酸尾。脫氧核糖核酸 (DNA) 上的胞嘧啶 - 鳥嘌呤島 (CpG island) 甲基化通常會抑制基因轉錄。組蛋白 (histones) 乙醯化程度則影響染色質開放狀態，進而調節表現。磷酸化 (phosphorylation) 作用常見於轉錄酶 (RNA polymerase) C 端結構域，非信使核糖核酸 末端修飾。\n\n**選項解析**\n- (A) 轉錄酶 II (RNA polymerase II) 負責合成信使核糖核酸，此敘述正確。\n- (B) 信使核糖核酸 的 3' 端會加上多聚腺苷酸尾，而非進行磷酸化以穩定結構，故本選項錯誤。\n- (C) 脫氧核糖核酸 上的 CpG island 甲基化會導致染色質緊縮，造成基因無法表現，此敘述正確。\n- (D) 組蛋白 乙醯化程度高時，染色質較鬆散，可促進基因的表現，此敘述正確。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n真核生物基因表現涉及轉錄後修飾過程。信使核糖核酸 (mRNA) 的穩定性主要依賴 5' 端帽狀結構與 3' 端多聚腺苷酸尾。去氧核糖核酸 (DNA) 上的胞嘧啶 - 鳥嘌呤島 (CpG island) 甲基化通常會抑制基因轉錄。組蛋白 (histones) 乙醯化程度則影響染色質開放狀態，進而調節表現。磷酸化 (phosphorylation) 作用常見於轉錄酶 (RNA polymerase) C 端結構域，非信使核糖核酸 末端修飾。\n\n**選項解析**\n- (A) 轉錄酶 II (RNA polymerase II) 負責合成信使核糖核酸，此敘述正確。\n- (B) 信使核糖核酸 的 3' 端會加上多聚腺苷酸尾，而非進行磷酸化以穩定結構，故本選項錯誤。\n- (C) 去氧核糖核酸 上的 CpG island 甲基化會導致染色質緊縮，造成基因無法表現，此敘述正確。\n- (D) 組蛋白 乙醯化程度高時，染色質較鬆散，可促進基因的表現，此敘述正確。",
       "level": "unchecked"
     },
     "87": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n糖解作用（glycolysis）是葡萄糖（glucose）在細胞質（cytosol）中分解為丙酮酸（pyruvate）的代謝途徑。此過程包含耗能階段與產能階段，整體呈現淨產生兩莫耳三磷酸腺苷（ATP）。為了達成此淨產量，反應物中必須消耗淨額的二磷酸腺苷（ADP）與無機磷酸根（inorganic phosphate）。整體反應式顯示，一莫耳葡萄糖需與兩莫耳煙醯胺腺嘌呤二核苷酸（NAD⁺）、兩莫耳 ADP 及兩莫耳無機磷酸根反應。\n\n**選項解析**\n- (A) 糖解作用中，前期消耗兩莫耳 ATP，後期產生四莫耳 ATP，淨結果為產生兩莫耳 ATP，而非需要四莫耳。\n- (B) 甘油醛-3-磷酸去氫酶（GAPDH）反應需氧化還原輔酶煙醯胺腺嘌呤二核苷酸（NAD⁺），一莫耳葡萄糖對應兩莫耳 NAD⁺，故選項數字錯誤。\n- (C) 在生成 1,3-二磷酸甘油酸（1,3-bisphosphoglycerate）步驟中，每莫耳三碳糖需結合一莫耳無機磷酸根，總計需兩莫耳，而非一莫耳。\n- (D) 由於前期消耗兩莫耳 ATP 產生兩莫耳 ADP，後期消耗四莫耳 ADP 產生四莫耳 ATP，淨結果為消耗兩莫耳 ADP 以合成淨額兩莫耳 ATP，故正確。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n糖解作用（glycolysis）是葡萄糖（glucose）在細胞質（cytosol）中分解為丙酮酸（pyruvate）的代謝途徑。此過程包含耗能階段與產能階段，整體呈現淨產生兩莫耳三磷酸腺苷（ATP）。為了達成此淨產量，反應物中必須消耗淨額的二磷酸腺苷（ADP）與無機磷酸根（inorganic phosphate）。整體反應式顯示，一莫耳葡萄糖需與兩莫耳菸鹼醯胺腺嘌呤二核苷酸（NAD⁺）、兩莫耳 ADP 及兩莫耳無機磷酸根反應。\n\n**選項解析**\n- (A) 糖解作用中，前期消耗兩莫耳 ATP，後期產生四莫耳 ATP，淨結果為產生兩莫耳 ATP，而非需要四莫耳。\n- (B) 甘油醛-3-磷酸去氫酶（GAPDH）反應需氧化還原輔酶菸鹼醯胺腺嘌呤二核苷酸（NAD⁺），一莫耳葡萄糖對應兩莫耳 NAD⁺，故選項數字錯誤。\n- (C) 在生成 1,3-二磷酸甘油酸（1,3-bisphosphoglycerate）步驟中，每莫耳三碳糖需結合一莫耳無機磷酸根，總計需兩莫耳，而非一莫耳。\n- (D) 由於前期消耗兩莫耳 ATP 產生兩莫耳 ADP，後期消耗四莫耳 ADP 產生四莫耳 ATP，淨結果為消耗兩莫耳 ADP 以合成淨額兩莫耳 ATP，故正確。",
       "level": "unchecked"
     },
     "88": {
@@ -393,22 +382,16 @@
       "level": "unchecked"
     },
     "98": {
-      "text": "**答案：（B）**\n\n**關鍵觀念**\n介白素（interleukin）屬於細胞激素（cytokine）家族。其訊息傳遞主要透過 JAK-STAT 路徑進行。受體（receptor）本身無酵素活性。它們與酪氨酸激酶（tyrosine kinase）相關聯。配體結合後，活化轉錄因子 STATs（signal transducers and activators of transcription）。磷酸化後的複合體進入細胞核（nucleus）。它們調節基因表現（gene expression）。\n\n**選項解析**\n- (A) 錯誤。介白素受體（interleukin receptor）並非絲胺酸激酶型受器（receptor serine kinase）。它們屬於酪氨酸激酶相關受體（tyrosine kinase-associated receptor）。\n- (B) 正確。訊息傳遞會活化轉錄因子 STATs（signal transducers and activators of transcription）。這些蛋白質磷酸化後進入細胞核。它們調節基因表現。\n- (C) 錯誤。環狀 AMP（cyclic AMP）主要參與 G 蛋白偶聯受體（G protein-coupled receptor）的訊息傳遞。介白素路徑不依賴 cAMP。\n- (D) 錯誤。G 蛋白（G protein）主要負責 G 蛋白偶聯受體反應。此處主要是 JAK 激酶（JAK kinase）參與，而非 G 蛋白。",
+      "text": "**答案：（B）**\n\n**關鍵觀念**\n介白素（interleukin）屬於細胞激素（cytokine）家族。其訊息傳遞主要透過 JAK-STAT 路徑進行。受體（receptor）本身無酵素活性。它們與酪胺酸激酶（tyrosine kinase）相關聯。配體結合後，活化轉錄因子 STATs（signal transducers and activators of transcription）。磷酸化後的複合體進入細胞核（nucleus）。它們調節基因表現（gene expression）。\n\n**選項解析**\n- (A) 錯誤。介白素受體（interleukin receptor）並非絲胺酸激酶型受器（receptor serine kinase）。它們屬於酪胺酸激酶相關受體（tyrosine kinase-associated receptor）。\n- (B) 正確。訊息傳遞會活化轉錄因子 STATs（signal transducers and activators of transcription）。這些蛋白質磷酸化後進入細胞核。它們調節基因表現。\n- (C) 錯誤。環狀 AMP（cyclic AMP）主要參與 G 蛋白偶聯受體（G protein-coupled receptor）的訊息傳遞。介白素路徑不依賴 cAMP。\n- (D) 錯誤。G 蛋白（G protein）主要負責 G 蛋白偶聯受體反應。此處主要是 JAK 激酶（JAK kinase）參與，而非 G 蛋白。",
       "level": "unchecked"
     },
     "99": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n糖皮質激素（glucocorticoids）屬於類固醇（steroid）荷爾蒙（hormone）。\n它們具有脂溶性，可直接通過細胞膜（cell membrane）。\n進入細胞（cell）後與胞漿受體（cytoplasmic receptor）結合形成複合體。\n此複合體進入細胞核（nucleus），結合在 脫氧核糖核酸（DNA）特定序列上調節轉錄。\n這類作用方式稱為基因體效應（genomic effect）。\n\n**選項解析**\n- (A) 錯誤，類固醇不先結合膜上受體，而是直接穿過膜。\n- (B) 錯誤，這描述的是肽類荷爾蒙（peptide hormones）的訊息傳遞路徑。\n- (C) 錯誤，必須先與受體結合才能調節基因轉錄。\n- (D) 正確，符合脂溶性荷爾蒙的作用機轉。\n藥物分子（drug molecule）需先與胞內受體結合後才具生物活性。\n此過程涉及激素與受體的親和性。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n糖皮質激素（glucocorticoids）屬於類固醇（steroid）荷爾蒙（hormone）。\n它們具有脂溶性，可直接通過細胞膜（cell membrane）。\n進入細胞（cell）後與胞漿受體（cytoplasmic receptor）結合形成複合體。\n此複合體進入細胞核（nucleus），結合在 去氧核糖核酸（DNA）特定序列上調節轉錄。\n這類作用方式稱為基因體效應（genomic effect）。\n\n**選項解析**\n- (A) 錯誤，類固醇不先結合膜上受體，而是直接穿過膜。\n- (B) 錯誤，這描述的是肽類荷爾蒙（peptide hormones）的訊息傳遞路徑。\n- (C) 錯誤，必須先與受體結合才能調節基因轉錄。\n- (D) 正確，符合脂溶性荷爾蒙的作用機轉。\n藥物分子（drug molecule）需先與胞內受體結合後才具生物活性。\n此過程涉及激素與受體的親和性。",
       "level": "unchecked"
     },
     "100": {
-      "text": "**答案：（D）**\n\n**關鍵觀念**\n基因選殖載體 (cloning vector) 的選擇取決於插入片段的大小。質體 (plasmid) 通常只能攜帶小於十個千鹼基對的 DNA (Deoxyribonucleic acid)。酵母人工染色體 (Yeast artificial chromosome, YAC) 則模擬真核生物染色體結構。YAC 結構包含著絲點 (Centromere) 與端粒序列 (Telomere sequence)。它能穩定維持較大的外源基因片段。\n\n**選項解析**\n- (A) 質體在宿主細胞 (host cell) 內的複製速率快，拷貝數多。YAC 的放大效果不如質體顯著。\n- (B) 轉化效率受實驗條件影響大，並非 YAC 相對於質體的明確優勢。\n- (C) 蛋白質合成效率取決於啟動子 (Promoter) 與調控序列 (Regulatory sequence) 的設計。這與載體能否選殖大片段無直接關聯。\n- (D) YAC 可容納一百至一千個千鹼基對的 DNA 片段。此容量遠超過一般質體載體的負荷極限。這是利用 YAC 作為選殖基因載體的主要優點。",
-      "level": "unchecked",
-      "terms": [
-        {
-          "en": "Centromere",
-          "correct": "著絲粒"
-        }
-      ]
+      "text": "**答案：（D）**\n\n**關鍵觀念**\n基因選殖載體 (cloning vector) 的選擇取決於插入片段的大小。質體 (plasmid) 通常只能攜帶小於十個千鹼基對的 DNA (Deoxyribonucleic acid)。酵母人工染色體 (Yeast artificial chromosome, YAC) 則模擬真核生物染色體結構。YAC 結構包含著絲粒 (Centromere) 與端粒序列 (Telomere sequence)。它能穩定維持較大的外源基因片段。\n\n**選項解析**\n- (A) 質體在宿主細胞 (host cell) 內的複製速率快，拷貝數多。YAC 的放大效果不如質體顯著。\n- (B) 轉化效率受實驗條件影響大，並非 YAC 相對於質體的明確優勢。\n- (C) 蛋白質合成效率取決於啟動子 (Promoter) 與調控序列 (Regulatory sequence) 的設計。這與載體能否選殖大片段無直接關聯。\n- (D) YAC 可容納一百至一千個千鹼基對的 DNA 片段。此容量遠超過一般質體載體的負荷極限。這是利用 YAC 作為選殖基因載體的主要優點。",
+      "level": "unchecked"
     }
   }
 }

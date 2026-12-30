@@ -1,0 +1,5485 @@
+{
+ "105020_1": {
+  "read": 96,
+  "fixes": {
+   "3": [
+    {
+     "kind": "error",
+     "old": "下小腦腳（inferior cerebellar peduncle）是連接橋腦與小腦的神經纖維束",
+     "new": "下小腦腳（inferior cerebellar peduncle）是連接延髓與小腦的神經纖維束",
+     "why": "連接橋腦的是中小腦腳"
+    },
+    {
+     "kind": "minor",
+     "old": "位於小腦後下方，主要參與前庭功能與平衡。",
+     "new": "位於小腦的前下側，主要參與前庭功能與平衡。",
+     "why": "絨球小結葉在小腦腹側"
+    },
+    {
+     "kind": "minor",
+     "old": "絨球結節葉（flocculonodular lobe）",
+     "new": "絨球小結葉（flocculonodular lobe）",
+     "why": "名稱"
+    }
+   ],
+   "4": [
+    {
+     "kind": "minor",
+     "old": "副交感神經核（parasympathetic nucleus）主要位於中腦（midbrain）與延髓（medulla oblongata）。",
+     "new": "副交感神經核（parasympathetic nucleus）位於中腦（midbrain）、橋腦（pons）與延髓（medulla oblongata）。",
+     "why": "上唾液核在橋腦"
+    },
+    {
+     "kind": "minor",
+     "old": "屬於軀體運動核（somatic motor nucleus），不參與自主神經",
+     "new": "支配由鰓弓發育來的咀嚼肌，屬於鰓弓運動核（branchial motor nucleus），不參與自主神經",
+     "why": "三叉神經運動核是特殊內臟（鰓弓）運動核"
+    },
+    {
+     "kind": "minor",
+     "old": "三叉神經運動核控制咀嚼肌（muscle of mastication），屬於軀體運動系統，非副交感神經核。",
+     "new": "三叉神經運動核控制咀嚼肌（muscle of mastication），非副交感神經核。",
+     "why": "同上"
+    }
+   ],
+   "7": [
+    {
+     "kind": "minor",
+     "old": "此神經節位於頸動脈鞘（carotid sheath）之外側，並未包埋於鞘內結構中。",
+     "new": "此神經節位於頸動脈鞘（carotid sheath）的後方，不在鞘內。",
+     "why": "「外側」容易誤會成側方"
+    },
+    {
+     "kind": "minor",
+     "old": "會與舌咽神經（CN IX）及迷走神經（CN X）的副交感纖維混合形成咽神經叢",
+     "new": "會與舌咽神經（CN IX）、迷走神經（CN X）的咽支共同形成咽神經叢",
+     "why": "咽支主要是感覺（IX）與運動（X）纖維"
+    },
+    {
+     "kind": "error",
+     "old": "這些節後神經纖維經頸內動脈叢（internal carotid plexus）延伸至深岩神經（deep petrosal nerve），最終透過三叉神經（CN V）分支到達唾液腺（salivary glands）進行血管收縮調節。",
+     "new": "到唾液腺的節後纖維沿外頸動脈叢（external carotid plexus）走，再隨三叉神經（CN V）的分支（例如到腮腺的耳顳神經）到達唾液腺（salivary glands）。",
+     "why": "深岩神經是到淚腺、鼻黏膜的路徑，不是唾液腺"
+    }
+   ],
+   "8": [
+    {
+     "kind": "error",
+     "old": "二腹肌三角由二腹肌（digastric muscle）前後腹與舌骨（hyoid bone）圍成。",
+     "new": "二腹肌三角由二腹肌（digastric muscle）前後腹與下頜骨下緣圍成。",
+     "why": "三邊是下頜骨下緣和二腹肌兩個肌腹"
+    },
+    {
+     "kind": "minor",
+     "old": "頦下三角（submental triangle）位於正中線下方，主要包含淋巴結（lymph node）而非腺體本體。",
+     "new": "頦下三角（submental triangle）位於下巴下方、兩側二腹肌前腹與舌骨之間，主要包含淋巴結（lymph node）而非腺體本體。",
+     "why": "位置寫得不清楚"
+    },
+    {
+     "kind": "minor",
+     "old": "此區位置較低，與題目描述不符，故不選。",
+     "new": "與題目描述不符，故不選。",
+     "why": "頦下三角的位置並沒有比較低"
+    }
+   ],
+   "11": [
+    {
+     "kind": "error",
+     "old": "此肌肉屬於咽縮肌群（pharyngeal constrictor muscles），不直接控制舌骨運動。",
+     "new": "此肌肉屬於咽部的縱走肌，止於咽壁與甲狀軟骨，不附著在舌骨。",
+     "why": "莖突咽肌不是咽縮肌"
+    },
+    {
+     "kind": "minor",
+     "old": "舌下神經支配頦舌骨肌（geniohyoid muscle），該肌肉起於頦棘止於舌骨，參與舌骨上提動作。",
+     "new": "舌下神經支配附著在舌骨的舌骨舌肌（hyoglossus）；頦舌骨肌（geniohyoid muscle）也由隨舌下神經走的 C1 纖維支配。",
+     "why": "頦舌骨肌的纖維來自 C1"
+    },
+    {
+     "kind": "minor",
+     "old": "包含下牙顎神經（inferior alveolar nerve），其分支支配下頜舌骨肌神經（nerve to mylohyoid），控制二腹肌前腹與下頜舌骨肌（mylohyoid muscle）。",
+     "new": "包含下齒槽神經（inferior alveolar nerve），其分支下頜舌骨肌神經（nerve to mylohyoid）支配二腹肌前腹與下頜舌骨肌（mylohyoid muscle）。",
+     "why": "譯名錯、句子不通"
+    }
+   ],
+   "14": [
+    {
+     "kind": "error",
+     "old": "此結構在形態學上屬於左葉，但位置獨立。",
+     "new": "此結構從外觀上劃歸右葉，但血液供應與膽汁引流屬於左肝。",
+     "why": "形態學上方形葉屬於右葉，功能上才屬於左葉"
+    },
+    {
+     "kind": "minor",
+     "old": "亦稱第四葉。",
+     "new": "相當於肝臟第四節（segment IV）的一部分。",
+     "why": "沒有「第四葉」這個說法"
+    }
+   ],
+   "15": [
+    {
+     "kind": "minor",
+     "old": "C7～T2 主要參與構成臂叢（brachial plexus），負責上肢的神經支配。",
+     "new": "C7～T2 的範圍和臂叢（brachial plexus，C5～T1）重疊，負責上肢的神經支配。",
+     "why": "臂叢是 C5–T1"
+    }
+   ],
+   "20": [
+    {
+     "kind": "minor",
+     "old": "這些神經在骨盆內形成後，需穿過特定通道離開骨盆腔。骶神經叢（sacral plexus）則位於臀區深部。",
+     "new": "股神經走在骨盆緣外側，從腹股溝韌帶下方進入大腿；閉孔神經沿骨盆側壁下行，經閉孔管離開。骶神經叢（sacral plexus）則位於骨盆後壁、梨狀肌的前方。",
+     "why": "腰神經叢在腰大肌內形成，不是骨盆內；薦神經叢在骨盆後壁"
+    }
+   ],
+   "21": [
+    {
+     "kind": "error",
+     "old": "是降結腸（descending colon）轉為直腸（rectum）的解剖位置。",
+     "new": "是乙狀結腸（sigmoid colon）轉為直腸（rectum）的解剖位置。",
+     "why": "降結腸寫錯"
+    },
+    {
+     "kind": "minor",
+     "old": "水平接近直腸上段起始處。",
+     "new": "水平仍屬於乙狀結腸的範圍。",
+     "why": "直腸從 S3 開始"
+    }
+   ],
+   "22": [
+    {
+     "kind": "minor",
+     "old": "它將子宮頸向後上方牽引，有助於維持後位穩定。\n此構造對防止子宮過度前傾亦有作用。",
+     "new": "它將子宮頸向後上方牽引，讓子宮體維持向前傾，是輔助的角色。\n題目問的是把子宮底往前拉的構造，所以不選。",
+     "why": "子宮薦韌帶把子宮頸往後拉，是幫助前傾，不是維持後位"
+    }
+   ],
+   "24": [
+    {
+     "kind": "minor",
+     "old": "這些肌肉主要位於小腿深層與淺層，最終匯集於跟骨（calcaneus）。",
+     "new": "這些肌肉都屬於小腿後側的淺層肌群，最終匯集於跟骨（calcaneus）。",
+     "why": "組成跟腱的都是淺層肌"
+    }
+   ],
+   "27": [
+    {
+     "kind": "minor",
+     "old": "小圓肌為旋轉套最外側肌肉，直接接受腋神經運動纖維支配。",
+     "new": "小圓肌位於旋轉套的後下方，直接接受腋神經運動纖維支配。",
+     "why": "「最外側」不正確"
+    }
+   ],
+   "28": [
+    {
+     "kind": "error",
+     "old": "拇指對掌肌（opponens pollicis）由正中神經深支支配",
+     "new": "拇指對掌肌（opponens pollicis）由正中神經返支（recurrent branch）支配",
+     "why": "支配魚際肌的是返支"
+    },
+    {
+     "kind": "minor",
+     "old": "內收拇指肌與手背骨間肌（interossei）。",
+     "new": "內收拇指肌與所有的骨間肌（interossei）。",
+     "why": "掌側、背側骨間肌都由尺神經支配"
+    }
+   ],
+   "30": [
+    {
+     "kind": "error",
+     "old": "前腭源自球狀突（median nasal process）融合。",
+     "new": "前腭源自內側鼻突（medial nasal prominences）融合成的上頜間段（intermaxillary segment）。",
+     "why": "名稱寫錯"
+    },
+    {
+     "kind": "error",
+     "old": "盲孔（foramen cecum）位於額骨（frontal bone）與篩骨（ethmoid bone）交界，非腭部標記。此處為舌盲孔位置，與甲狀舌管（thyroglossal duct）相關。",
+     "new": "盲孔（foramen cecum）有兩個：顱底的在額骨（frontal bone）與篩骨（ethmoid bone）交界；舌背的是甲狀舌管（thyroglossal duct）的遺跡。兩個都不是腭部標記。",
+     "why": "把顱底和舌頭的盲孔當成同一個"
+    },
+    {
+     "kind": "minor",
+     "old": "切牙孔（incisive foramen）",
+     "new": "門齒孔（incisive foramen）",
+     "why": "名稱"
+    }
+   ],
+   "32": [
+    {
+     "kind": "minor",
+     "old": "頭夾肌（splenius capitis muscle）位於頸後部，屬於背部淺層肌肉。",
+     "new": "頭夾肌（splenius capitis muscle）位於頸後部，屬於背部固有肌（intrinsic back muscles）的最淺一層。",
+     "why": "背部淺層肌（斜方肌等）是軸下區來的，會混淆"
+    },
+    {
+     "kind": "minor",
+     "old": "由臂叢神經（brachial plexus）腹側分支支配，源自軸下區肌節。",
+     "new": "由頸神經的腹側分支支配，源自軸下區肌節。",
+     "why": "中斜角肌由 C3–C8 腹側支直接支配"
+    }
+   ],
+   "37": [
+    {
+     "kind": "minor",
+     "old": "這些細胞形態特殊，形成連續的內層覆蓋物。",
+     "new": "這些細胞平行排列，彼此之間留有縫隙，讓血球擠過。",
+     "why": "和前面「擠過間隙」矛盾"
+    }
+   ],
+   "39": [
+    {
+     "kind": "error",
+     "old": "因此該處上皮（epithelium）以分泌黏液（mucus）的細胞為主，缺乏腺體（gastric glands）結構。",
+     "new": "因此該處的上皮（epithelium）和賁門腺（cardiac glands）都以分泌黏液（mucus）的細胞為主。",
+     "why": "賁門部有分泌黏液的賁門腺"
+    }
+   ],
+   "43": [
+    {
+     "kind": "error",
+     "old": "此菌不產生腸毒素，主要靠侵入黏膜（mucosa）造成損傷。",
+     "new": "此菌主要靠侵入黏膜（mucosa）造成損傷；痢疾志賀氏桿菌血清型 1 還會產生志賀毒素。",
+     "why": "和選項 (B) 矛盾"
+    }
+   ],
+   "44": [
+    {
+     "kind": "minor",
+     "old": "常潛伏於膽囊（gallbladder），易形成結石。",
+     "new": "常潛伏於膽囊（gallbladder），有膽結石的人比較容易變成帶原者。",
+     "why": "因果相反"
+    }
+   ],
+   "52": [
+    {
+     "kind": "minor",
+     "old": "细小病毒科",
+     "new": "細小病毒科",
+     "why": "簡體字",
+     "all": true
+    }
+   ],
+   "63": [
+    {
+     "kind": "error",
+     "old": "V-J joining 通常發生於輕鏈或重鏈後期，非最早事件。",
+     "new": "V-J joining 是輕鏈的重組（輕鏈沒有 D 片段），在重鏈完成後才進行。",
+     "why": "重鏈沒有 V-J joining"
+    },
+    {
+     "kind": "error",
+     "old": "重鏈基因座中 D-J joining 確實早於 V-DJ joining 過程。",
+     "new": "重鏈先進行 D-J joining，再進行 V-DJ joining；重鏈完成後，輕鏈才進行 V-J joining。",
+     "why": "沒有解釋到選項問的 V-J joining"
+    }
+   ],
+   "64": [
+    {
+     "kind": "error",
+     "old": "δ 重鏈（δ heavy chain）是在 B 細胞成熟後，發生類別轉換時才會表現。它通常與 µ 重鏈同時出現在成熟 B 細胞表面，作為成熟標記。",
+     "new": "δ 重鏈（δ heavy chain）在 B 細胞成熟時才表現，和 µ 重鏈同時出現在細胞表面。它來自同一段 RNA 的選擇性剪接（alternative splicing），不是類別轉換。",
+     "why": "IgD 不是類別轉換產生的"
+    },
+    {
+     "kind": "error",
+     "old": "在早期前 B 細胞階段，µ 重鏈基因首先重排成功並轉譯，形成膜結合型免疫球蛋白 M（IgM）。",
+     "new": "在前 B 細胞階段，µ 重鏈基因首先重排成功並轉譯，先和替代輕鏈（surrogate light chain）組成前 B 細胞受體；等輕鏈也重排完成，才形成膜上的 IgM。",
+     "why": "此時還沒有輕鏈，不會形成 IgM"
+    }
+   ],
+   "69": [
+    {
+     "kind": "error",
+     "old": "辨識細菌的脂多醣（lipopolysaccharide）或脂蛋白。",
+     "new": "辨識細菌的脂蛋白（diacyl lipopeptide）；辨識脂多醣（lipopolysaccharide）的是 TLR4。",
+     "why": "TLR2／TLR6 不辨識脂多醣"
+    }
+   ],
+   "70": [
+    {
+     "kind": "minor",
+     "old": "該基因編碼的產物是細胞（Cell）激素受體（Receptor）的共同γ鏈。",
+     "new": "該基因編碼細胞激素受體（cytokine receptor）的共同 γ 鏈。",
+     "why": "英文括號切在詞的中間"
+    },
+    {
+     "kind": "error",
+     "old": "缺乏此分子會導致 T 細胞與 B 細胞發育受阻，造成嚴重免疫缺損。",
+     "new": "缺乏此分子會讓 T 細胞與 NK 細胞無法發育；B 細胞數目正常，但沒有 T 細胞幫助，功能也不正常，造成嚴重免疫缺損。",
+     "why": "X-SCID 是 T−B+NK−"
+    }
+   ],
+   "76": [
+    {
+     "kind": "error",
+     "old": "成蟲通常隱藏在淋巴管（lymphatics）中，不會大量進入血液循環。因此患者末梢血液中微絲蟲（microfilaria）數量極少或缺失。",
+     "new": "微絲蟲（microfilaria）進入血液後，在肺部被過度的免疫反應清除。因此患者末梢血液中幾乎找不到微絲蟲。",
+     "why": "血中沒有微絲蟲是因為在肺部被清除"
+    },
+    {
+     "kind": "minor",
+     "old": "使用乙胺嗪（diethylcarbamazine）治療可有效殺滅成蟲並改善臨床症狀，是標準療法。",
+     "new": "使用 diethylcarbamazine 治療可清除微絲蟲、改善臨床症狀，是標準療法。",
+     "why": "DEC 主要殺微絲蟲"
+    }
+   ],
+   "79": [
+    {
+     "kind": "error",
+     "old": "主要透過直接接觸或性行為傳播，故無囊體期保護。",
+     "new": "只能靠滋養體直接傳播：腸道的經由糞口，陰道滴蟲經由性接觸。",
+     "why": "腸道的兩種不是性行為傳播"
+    }
+   ],
+   "80": [
+    {
+     "kind": "error",
+     "old": "並非身體虛弱老人。且暴露史通常為近期游泳，而非發病前一週。",
+     "new": "並非身體虛弱老人。「發病前一週曾經游泳」則是對的，潛伏期約 1～12 天。",
+     "why": "暴露確實多在發病前一週內"
+    }
+   ],
+   "82": [
+    {
+     "kind": "minor",
+     "old": "是細菌感染，經由鹿蜱或犬蜱叮咬傳染。",
+     "new": "是細菌感染，主要經由 Amblyomma americanum 等蜱叮咬傳染。",
+     "why": "人類艾利克次體症的主要病媒是 Amblyomma"
+    }
+   ],
+   "84": [
+    {
+     "kind": "minor",
+     "old": "此結果符合顯著性水準與信賴區間的互斥關係，故未達統計顯著",
+     "new": "0.01 對應的是更寬的 99% 信賴區間，一樣會包含零，故未達統計顯著",
+     "why": "「互斥關係」說法錯誤"
+    }
+   ],
+   "94": [
+    {
+     "kind": "minor",
+     "old": "例如矽（Silica）",
+     "new": "例如二氧化矽（Silica）",
+     "why": "矽是 silicon"
+    }
+   ]
+  }
+ },
+ "105020_2": {
+  "read": 98,
+  "fixes": {
+   "3": [
+    {
+     "kind": "minor",
+     "old": "的潛伏期主要反映神經傳導速度，而非刺激強度的編碼方式。",
+     "new": "的潛伏期反映感受器把刺激轉成電位要花的時間，不是編碼刺激強度的主要方式。",
+     "why": "感受器電位還沒進入神經傳導"
+    }
+   ],
+   "6": [
+    {
+     "kind": "minor",
+     "old": "負責產生自願性運動指令，屬於最高階層。",
+     "new": "負責把動作計畫轉成運動指令往下傳，層級高於脊髓。",
+     "why": "最高階是聯合皮質等負責計畫的區域，初級運動皮質屬於中階"
+    }
+   ],
+   "7": [
+    {
+     "kind": "minor",
+     "old": "大動脈平滑肌（large artery smooth muscle）雖有貝利斯效應（Bayliss effect），但小腸平滑肌對牽張的收縮反應更為典型且具生理意義。",
+     "new": "大動脈平滑肌（large artery smooth muscle）多屬多單位平滑肌（multiunit smooth muscle），主要靠神經與激素控制；牽張引發收縮的貝利斯效應（Bayliss effect）主要見於小動脈。",
+     "why": "貝利斯效應在小動脈，不是大動脈"
+    }
+   ],
+   "13": [
+    {
+     "kind": "error",
+     "old": "雖可感知血液酸鹼變化，但對二氧化碳分壓升高的反應較慢，非最主要機制。",
+     "new": "也會偵測血中的二氧化碳與氫離子，反應雖然較快，但對換氣增加的貢獻較小，非最主要機制。",
+     "why": "周邊化學感受器反應較快，不是較慢"
+    }
+   ],
+   "15": [
+    {
+     "kind": "error",
+     "old": "外胜肽酶則從胜肽鏈的 N-末端（N-terminal）開始，一次切下一個胺基酸。",
+     "new": "外胜肽酶則從胜肽鏈的末端開始切：胺基胜肽酶從 N-末端（N-terminal），羧基胜肽酶（carboxypeptidase）從 C-末端。",
+     "why": "外胜肽酶也包含從 C 端切的"
+    }
+   ],
+   "18": [
+    {
+     "kind": "minor",
+     "old": "計算時可能誤將除數或乘數顛倒，導致結果翻倍，非正確數值。",
+     "new": "可能誤把血比容也納入計算（144 ÷ 0.5），導致結果翻倍，非正確數值。",
+     "why": "288 是 144 除以血比容 0.5"
+    }
+   ],
+   "19": [
+    {
+     "kind": "error",
+     "old": "若上升代表水吸收少於溶質，這不符合生理事實。",
+     "new": "若上升代表水吸收得比溶質多，這不符合生理事實。",
+     "why": "方向相反"
+    },
+    {
+     "kind": "minor",
+     "old": "此機制確保水分隨溶質比例排出。",
+     "new": "此機制讓水分隨溶質等比例再吸收。",
+     "why": "是再吸收，不是排出"
+    }
+   ],
+   "20": [
+    {
+     "kind": "minor",
+     "old": "cholecalciferol 是膳食來源的維生素 D3（Vitamin D3）。",
+     "new": "cholecalciferol 是維生素 D3（Vitamin D3），由皮膚照光合成或從食物取得。",
+     "why": "皮膚合成的也是維生素 D3"
+    }
+   ],
+   "28": [
+    {
+     "kind": "error",
+     "old": "過量的質子（proton）會使胺基酸的羧基（carboxyl group）結合氫離子而帶正電。",
+     "new": "過量的質子（proton）會使胺基酸的羧基（carboxyl group）結合氫離子而失去負電。",
+     "why": "羧基質子化後是不帶電，不是帶正電"
+    },
+    {
+     "kind": "minor",
+     "old": "此描述指等電點時的離子狀態，但淨電荷為零而非呈現電荷等量分佈的性質。",
+     "new": "這是 pH 值等於 pI 時的狀態，此時淨電荷為零。",
+     "why": "句子前後矛盾"
+    }
+   ],
+   "30": [
+    {
+     "kind": "error",
+     "old": "隨後嘧啶環才會開環進入β-氧化途徑生成可溶性小分子。",
+     "new": "隨後嘧啶環才會還原、開環，生成 β-丙胺酸（β-alanine）、氨與二氧化碳。",
+     "why": "嘧啶降解不走 β-氧化"
+    }
+   ],
+   "38": [
+    {
+     "kind": "error",
+     "old": "此途徑同時生成還原型輔酶Ⅱ（NADPH）與 2,3-雙磷酸甘油酸（2,3-bisphosphoglycerate）。",
+     "new": "此途徑同時生成 NADH 與 2,3-雙磷酸甘油酸（2,3-bisphosphoglycerate）；NADPH 則來自五碳糖磷酸途徑。",
+     "why": "糖解作用不產生 NADPH"
+    }
+   ],
+   "42": [
+    {
+     "kind": "error",
+     "old": "載脂蛋白 C-I（Apo C-I）主要抑制卵磷脂膽固醇酰基轉移酶（LCAT）活性，不參與受體辨識。",
+     "new": "載脂蛋白 C-I（Apo C-I）會抑制膽固醇酯轉移蛋白（CETP），也會妨礙肝臟攝取脂蛋白，不是 LDL 受體的配體。",
+     "why": "Apo C-I 是活化 LCAT，不是抑制"
+    }
+   ],
+   "44": [
+    {
+     "kind": "error",
+     "old": "肝臟直接分泌的是 VLDL 或乳糜微粒。",
+     "new": "肝臟直接分泌的是 VLDL；乳糜微粒由小腸分泌。",
+     "why": "乳糜微粒不是肝臟分泌的"
+    }
+   ],
+   "52": [
+    {
+     "kind": "minor",
+     "old": "Isoniazid 經乙醯化酵素代謝，但此題重點在於區別血流限制特性。",
+     "new": "Isoniazid 經乙醯化代謝，在藥理學教科書（Katzung）也列為代謝快、清除率受肝血流限制的藥物。",
+     "why": "原句沒有說明為什麼不選"
+    }
+   ],
+   "53": [
+    {
+     "kind": "error",
+     "old": "氟康唑脂溶性高，可穿透血腦屏障",
+     "new": "氟康唑水溶性高、分子小，與血漿蛋白結合少，可穿透血腦屏障",
+     "why": "fluconazole 是水溶性的"
+    }
+   ],
+   "54": [
+    {
+     "kind": "error",
+     "old": "屬於烯丙胺類抗黴菌藥（Allylamine antifungal），主要抑制角質合成。",
+     "new": "屬於烯丙胺類抗黴菌藥（Allylamine antifungal），抑制 squalene epoxidase，阻斷麥角固醇合成。",
+     "why": "作用機轉寫錯"
+    },
+    {
+     "kind": "minor",
+     "old": "但僅針對皮質黴菌（Dermatophyte）",
+     "new": "但僅針對皮癬菌（Dermatophyte）",
+     "why": "名稱"
+    },
+    {
+     "kind": "minor",
+     "old": "此藥物針對皮質黴菌如灰指甲，",
+     "new": "此藥物主要用於皮癬菌造成的灰指甲，",
+     "why": "名稱"
+    }
+   ],
+   "57": [
+    {
+     "kind": "error",
+     "old": "氨甲環酸（Aminocaproic acid）屬於賴氨酸類似物（Lysine analog），可阻斷纖溶酶原（Plasminogen）活化。",
+     "new": "Aminocaproic acid 屬於離胺酸類似物（lysine analog），可阻斷纖溶酶原（Plasminogen）活化。",
+     "why": "中文名寫成另一個藥（tranexamic acid）"
+    },
+    {
+     "kind": "minor",
+     "old": "傳明酸（Tranexamic acid）也是賴氨酸類似物",
+     "new": "傳明酸（Tranexamic acid）也是離胺酸類似物",
+     "why": "台灣的譯名是離胺酸"
+    }
+   ],
+   "66": [
+    {
+     "kind": "error",
+     "old": "多巴胺 D₂ 受體 (Dopamine D₂ receptor) 主要在中樞神經系統 (central nervous system) 或血管平滑肌 (vascular smooth muscle)，非此處主要調節遞質釋出的受體。",
+     "new": "多巴胺 D₂ 受體 (Dopamine D₂ receptor) 除了在中樞神經系統 (central nervous system)，也存在於交感神經末梢，活化後抑制正腎上腺素釋放。",
+     "why": "交感神經末梢的 D₂ 是抑制性的突觸前受體"
+    },
+    {
+     "kind": "error",
+     "old": "位於心臟 (heart)，活化後抑制心跳，與交感神經末梢釋放正腎上腺素無關。",
+     "new": "除了位於心臟 (heart)、減慢心跳，也存在於交感神經末梢，活化後抑制正腎上腺素釋放。",
+     "why": "突觸前 M₂ 受體會抑制正腎上腺素釋放"
+    }
+   ],
+   "67": [
+    {
+     "kind": "minor",
+     "old": "毛果黴靈（Pilocarpine）",
+     "new": "Pilocarpine ",
+     "why": "查不到的譯名"
+    }
+   ],
+   "72": [
+    {
+     "kind": "minor",
+     "old": "完全吸收，無明顯首過效應阻礙。",
+     "new": "完全吸收，口服時有一部分會先在胃與肝被代謝（首過效應）。",
+     "why": "和後面「性別差異源於口服首過效應」矛盾"
+    }
+   ],
+   "73": [
+    {
+     "kind": "minor",
+     "old": "非洛沙明（Ferroxamine）並非治療此病的標準藥物，在藥理學教科書中無此適應症記載。",
+     "new": "這裡的 Ferroxamine 指鐵的螯合劑 deferoxamine，用於鐵中毒，不是抗寄生蟲藥。",
+     "why": "原句沒有說明這是什麼藥"
+    }
+   ],
+   "93": [
+    {
+     "kind": "error",
+     "old": "在大多數偶發性副甲狀腺腺瘤中呈現過度表現，是主要的致病機轉之一。",
+     "new": "在約四成的偶發性副甲狀腺腺瘤中過度表現（一部分是基因倒位造成的），是主要的致病機轉之一。",
+     "why": "約 40%，不是大多數"
+    }
+   ],
+   "100": [
+    {
+     "kind": "minor",
+     "old": "乾酪性壞死（Caseous necrosis）及肉芽腫（Granuloma）是結核病（Tuberculosis）特徵。",
+     "new": "乾酪性壞死（Caseous necrosis）是結核病（Tuberculosis）的特徵。過敏性肺炎也常見肉芽腫（Granuloma），但不會有乾酪性壞死。",
+     "why": "過敏性肺炎也有肉芽腫，原句會讓人以為沒有"
+    }
+   ]
+  }
+ },
+ "106020_1": {
+  "read": 99,
+  "fixes": {
+   "1": [
+    {
+     "kind": "minor",
+     "old": "血液最終流入內頸靜脈起始處或乙狀竇（sigmoid sinus）。",
+     "new": "血液流入內頸靜脈起始處。",
+     "why": "注入乙狀竇附近的是上岩竇"
+    }
+   ],
+   "2": [
+    {
+     "kind": "error",
+     "old": "路徑經三叉神經眼枝（ophthalmic branch）的鼻睫神經（nasociliary nerve），非第三顱神經直接控制。",
+     "new": "路徑先經三叉神經上頜枝的顴神經（zygomatic nerve），再加入眼枝的淚腺神經（lacrimal nerve），與第三顱神經無關。",
+     "why": "到淚腺不走鼻睫神經"
+    },
+    {
+     "kind": "minor",
+     "old": "耳聳節（otic ganglion）",
+     "new": "耳神經節（otic ganglion）",
+     "why": "錯字"
+    }
+   ],
+   "3": [
+    {
+     "kind": "error",
+     "old": "壁層胸膜的肋間部分可經前肋間靜脈引流至腋淋巴結（axillary lymph nodes），此為胸壁相關路徑的常見考點。",
+     "new": "壁層胸膜的淋巴多回流到胸壁的淋巴結，其中頸部胸膜（cervical pleura）有一部分會引流至腋淋巴結（axillary lymph nodes）。",
+     "why": "淋巴不是走靜脈；到腋淋巴結的是頸部胸膜"
+    }
+   ],
+   "4": [
+    {
+     "kind": "minor",
+     "old": "源自胸髓 T10-T11，主要支配腎上腺髓質（adrenal medulla）與腸道血管收縮。",
+     "new": "源自胸髓 T10-T11，主要支配中腸範圍的腸道與血管收縮。",
+     "why": "腎上腺髓質主要由內臟大神經支配"
+    }
+   ],
+   "9": [
+    {
+     "kind": "minor",
+     "old": "鼻煙區由拇長展肌（abductor pollicis longus）與拇短伸肌腱（extensor pollicis brevis）形成。",
+     "new": "鼻煙區的橈側邊界是拇長展肌（abductor pollicis longus）與拇短伸肌（extensor pollicis brevis）的肌腱，尺側邊界是拇長伸肌（extensor pollicis longus）的肌腱。",
+     "why": "漏了尺側邊界"
+    }
+   ],
+   "13": [
+    {
+     "kind": "error",
+     "old": "腳橋網狀核位於腦幹下部。",
+     "new": "腳橋網狀核位於中腦與橋腦交界的被蓋。",
+     "why": "位置寫錯"
+    }
+   ],
+   "17": [
+    {
+     "kind": "error",
+     "old": "容納後篩氣房（posterior ethmoidal air cells），非上頜竇開口。",
+     "new": "內有中篩氣房（middle ethmoidal air cells），非上頜竇開口。",
+     "why": "篩泡是中篩氣房造成的隆起"
+    }
+   ],
+   "20": [
+    {
+     "kind": "minor",
+     "old": "通常以右鎖骨關節（right sternoclavicular joint）為界，右側淋巴不經胸管。",
+     "new": "右側頭頸、右上肢與右胸的淋巴都走這條路，不經胸管。",
+     "why": "沒有以胸鎖關節為界的說法"
+    }
+   ],
+   "22": [
+    {
+     "kind": "minor",
+     "old": "此選項正確，因為約九成人群為右心優勢型，竇房結與房室結皆源自右冠狀動脈分支。",
+     "new": "此選項正確，多數人是右心優勢型，房室結由右冠狀動脈供應；竇房結也有約六成由右冠狀動脈供應。",
+     "why": "比例寫錯"
+    },
+    {
+     "kind": "error",
+     "old": "左迴旋支可供應部分竇房結，但非主流來源，且房室結絕非由左迴旋支單獨供應。",
+     "new": "左迴旋支可供應部分人的竇房結，左心優勢型的人連房室結也由它供應，但都不是多數；左前降支則不供應房室結。",
+     "why": "左心優勢型的房室結就是由左迴旋支供應"
+    }
+   ],
+   "28": [
+    {
+     "kind": "minor",
+     "old": "此構造主要作為肌肉附著點，將背部分為岡上窩",
+     "new": "此構造主要作為肌肉附著點，將肩胛骨背面分為岡上窩",
+     "why": "分的是肩胛骨背面"
+    },
+    {
+     "kind": "error",
+     "old": "斜方肌上束纖維確實附著於肩胛棘頂端及外側緣，此為正確敘述。",
+     "new": "斜方肌的中、下束纖維附著於肩峰與肩胛棘（上束附著於鎖骨外側），此為正確敘述。",
+     "why": "上束附著於鎖骨"
+    },
+    {
+     "kind": "error",
+     "old": "主要附著於肩胛骨內側角（medial angle）與上緣（superior border），並非肩胛棘。",
+     "new": "主要附著於肩胛骨上角（superior angle）與內側緣（medial border）的上段，並非肩胛棘。",
+     "why": "附著點寫錯"
+    }
+   ],
+   "32": [
+    {
+     "kind": "error",
+     "old": "然而頭部與眼部特定區域的橫紋肌（striated muscle）例外，源自神經外胚層（neuroectoderm）。",
+     "new": "虹膜的瞳孔括約肌與開大肌是例外：它們是平滑肌（smooth muscle），卻源自神經外胚層（neuroectoderm）。",
+     "why": "虹膜的肌肉是平滑肌；頭部的橫紋肌也來自中胚層"
+    }
+   ],
+   "38": [
+    {
+     "kind": "error",
+     "old": "食道全程缺乏漿膜（serosa），外層皆為纖維外膜（adventitia）。",
+     "new": "胸腔段的外層是纖維外膜（adventitia），沒有漿膜（serosa）；進入腹腔的一小段才有漿膜。",
+     "why": "腹腔段有漿膜"
+    },
+    {
+     "kind": "error",
+     "old": "上食道之外肌層混合骨骼肌與平滑肌，並非僅含平滑肌。",
+     "new": "上段食道的外肌層是骨骼肌，中段才混合骨骼肌與平滑肌，並非僅含平滑肌。",
+     "why": "混合的是中段"
+    }
+   ],
+   "39": [
+    {
+     "kind": "minor",
+     "old": "與含有膠體的吞噬囊泡融合形成自噬溶酶體。",
+     "new": "與含有膠體的內吞囊泡融合，形成次級溶酶體（secondary lysosome）。",
+     "why": "自噬是分解細胞自己的胞器"
+    },
+    {
+     "kind": "minor",
+     "old": "負責分解膠體中的酪氨酸殘基以釋放激素。",
+     "new": "負責切斷甲狀腺球蛋白的胜肽鍵以釋放激素。",
+     "why": "切的是胜肽鍵"
+    }
+   ],
+   "40": [
+    {
+     "kind": "minor",
+     "old": "它又稱為神經結晶體（Corpora arenacea），由鈣鹽與磷酸鹽沉積形成。",
+     "new": "它的學名是 corpora arenacea，由磷酸鈣與碳酸鈣沉積形成。",
+     "why": "中文名查不到出處"
+    },
+    {
+     "kind": "error",
+     "old": "可用於判斷骨齡或屍檢參考。",
+     "new": "在 X 光或電腦斷層上可以當作腦中線的標記。",
+     "why": "腦砂不用來判斷骨齡"
+    }
+   ],
+   "49": [
+    {
+     "kind": "error",
+     "old": "透過氧化還原反應產生次氯酸鹽來殺菌。",
+     "new": "用過氧化氫氧化硫氰酸根，產生次硫氰酸根（hypothiocyanite）來殺菌。",
+     "why": "產生次氯酸的是骨髓過氧化酶"
+    }
+   ],
+   "51": [
+    {
+     "kind": "error",
+     "old": "主要引起壞疽性筋膜炎（necrotizing fasciitis）。",
+     "new": "主要引起氣性壞疽（gas gangrene）。",
+     "why": "疾病名稱寫錯"
+    }
+   ],
+   "53": [
+    {
+     "kind": "error",
+     "old": "主要引起出血熱（hemorrhagic fever）或腎病候群（nephrotic syndrome），與下痢症狀無關。",
+     "new": "主要引起腎症候性出血熱（hemorrhagic fever with renal syndrome），下痢不是主要表現。",
+     "why": "不是腎病症候群"
+    }
+   ],
+   "58": [
+    {
+     "kind": "minor",
+     "old": "體溫下則轉為孢子囊（spherule）型態。",
+     "new": "體溫下則轉為球形體（spherule）型態。",
+     "why": "譯名"
+    },
+    {
+     "kind": "minor",
+     "old": "船錨狀出芽酵母（pilot wheel budding yeast）",
+     "new": "舵輪狀的多芽酵母（pilot wheel budding yeast）",
+     "why": "pilot wheel 是船的舵輪"
+    }
+   ],
+   "61": [
+    {
+     "kind": "minor",
+     "old": "主要引起甲癬或體癬，非兩型性。",
+     "new": "主要引起頭癬、鬚癬或體癬，非兩型性。",
+     "why": "這種菌來自牛，少見甲癬"
+    }
+   ],
+   "64": [
+    {
+     "kind": "error",
+     "old": "（Ig light chain RNA splicing）決定 Kappa（κ）或 Lambda（λ）型別。輕鏈不參與重鏈同型選擇，因此無法解釋 IgD 表現。",
+     "new": "（Ig light chain RNA splicing）與重鏈的種類無關，因此無法解釋 IgD 表現。輕鏈是 κ 或 λ，則取決於哪一個輕鏈基因重組成功。",
+     "why": "κ、λ 不是靠 RNA 剪接決定"
+    },
+    {
+     "kind": "minor",
+     "old": "此現象發生於骨髓成熟階段。",
+     "new": "此現象出現在 B 細胞成熟的階段。",
+     "why": "多在離開骨髓後才完成"
+    }
+   ],
+   "72": [
+    {
+     "kind": "error",
+     "old": "例如胎兒抗原在成人腫瘤 (Tumor) 中重新表現，稱為癌胚抗原。",
+     "new": "例如突變產生的新抗原（neoantigen）或致癌病毒的蛋白質。癌胚抗原在正常組織也會少量表現，屬於腫瘤相關抗原，不算特異性。",
+     "why": "癌胚抗原不是腫瘤特異性抗原"
+    }
+   ],
+   "75": [
+    {
+     "kind": "minor",
+     "old": "肺部結節病變常見於結核病或轉移性腫瘤。",
+     "new": "寄生蟲中會造成肺部 coin lesion 的是犬心絲蟲（Dirofilaria immitis）。",
+     "why": "補上這個敘述原本指的寄生蟲"
+    }
+   ],
+   "76": [
+    {
+     "kind": "minor",
+     "old": "感染初期幼蟲在腸道孵化，最早症狀為",
+     "new": "感染初期幼蟲在腸道脫囊並長為成蟲，最早症狀為",
+     "why": "旋毛蟲是胎生，幼蟲不是孵化出來的"
+    }
+   ],
+   "79": [
+    {
+     "kind": "minor",
+     "old": "是臺灣與亞洲地區引發片山熱的主要寄生蟲",
+     "new": "是東亞地區引發片山熱的主要寄生蟲",
+     "why": "臺灣的日本血吸蟲株不會在人體發育成熟"
+    }
+   ],
+   "85": [
+    {
+     "kind": "minor",
+     "old": "接受虛無假說通常發生在 p 值大於顯著水準時。",
+     "new": "p 值大於顯著水準時，則是無法拒絕虛無假說。",
+     "why": "統計上不說「接受」"
+    }
+   ],
+   "86": [
+    {
+     "kind": "minor",
+     "old": "計算公式為交集機率除以條件機率，即 P(AB) 除以 P(B)。",
+     "new": "計算公式為交集機率除以條件事件的機率，即 P(AB) 除以 P(B)。",
+     "why": "條件機率是算出來的結果"
+    }
+   ],
+   "88": [
+    {
+     "kind": "minor",
+     "old": "在右偏時應為最大值，而非最小。",
+     "new": "在右偏時應為最大值，而非居中。",
+     "why": "選項 B 的平均數排在中間"
+    }
+   ],
+   "97": [
+    {
+     "kind": "error",
+     "old": "患者已開始執行戒菸行為超過六個月。",
+     "new": "患者已開始戒菸，但還沒滿六個月；超過六個月就進入維持期 (maintenance phase)。",
+     "why": "超過六個月是維持期"
+    }
+   ],
+   "98": [
+    {
+     "kind": "minor",
+     "old": "此數值偏高，接近近年（如 2018 年後）的數據，非 2014 年水準。",
+     "new": "此數值偏高，非 2014 年水準。",
+     "why": "年份與數字對不上"
+    }
+   ],
+   "100": [
+    {
+     "kind": "minor",
+     "old": "（Tung Foundation）",
+     "new": "（John Tung Foundation）",
+     "why": "英文名稱"
+    },
+    {
+     "kind": "minor",
+     "old": "（Organ Donation and Transplant Registration Center）",
+     "new": "（Taiwan Organ Registry and Sharing Center）",
+     "why": "英文名稱"
+    },
+    {
+     "kind": "minor",
+     "old": "（Drug Injury Relief Foundation）",
+     "new": "（Taiwan Drug Relief Foundation）",
+     "why": "英文名稱"
+    },
+    {
+     "kind": "minor",
+     "old": "（Hospital Accreditation and Medical Quality Promotion Association）",
+     "new": "（Joint Commission of Taiwan）",
+     "why": "英文名稱"
+    }
+   ]
+  }
+ },
+ "106020_2": {
+  "read": 97,
+  "fixes": {
+   "2": [
+    {
+     "kind": "error",
+     "old": "導致左側腦視神經束受損，不影響右眼 (right eye) 內側視網膜 (retina)。此選項混淆了視網膜位置與對應視野的關係。",
+     "new": "導致左側腦視神經束受損，影響的是右眼 (right eye) 內側（鼻側）視網膜 (retina) 的訊號，右眼外側視網膜的訊號走右側視神經束，不受影響。",
+     "why": "右眼鼻側視網膜的纖維會交叉到左側視神經束"
+    }
+   ],
+   "6": [
+    {
+     "kind": "minor",
+     "old": "在小腦皮質中，只有顆粒細胞是主要的興奮性輸入來源。",
+     "new": "在這幾種小腦皮質的神經元中，只有顆粒細胞是興奮性的。",
+     "why": "輸入來源是苔狀纖維與攀爬纖維"
+    },
+    {
+     "kind": "minor",
+     "old": "會分泌穀氨酸（glutamate）",
+     "new": "會分泌麩胺酸（glutamate）",
+     "why": "台灣譯名"
+    },
+    {
+     "kind": "minor",
+     "old": "會分泌穀氨酸，軸突形成平行纖維。",
+     "new": "會分泌麩胺酸，軸突形成平行纖維。",
+     "why": "台灣譯名"
+    }
+   ],
+   "7": [
+    {
+     "kind": "minor",
+     "old": "富含血紅素（hemoglobin）與肌紅蛋白（myoglobin），",
+     "new": "富含肌紅蛋白（myoglobin）與微血管，",
+     "why": "紅肌的顏色來自肌紅蛋白，血紅素在紅血球裡"
+    }
+   ],
+   "14": [
+    {
+     "kind": "error",
+     "old": "其氣體分壓接近混合靜脈血，不如肺尖差異顯著。",
+     "new": "其氣體分壓接近體動脈血，不如肺尖差異顯著。",
+     "why": "肺中段接近整個肺的平均，也就是動脈血"
+    }
+   ],
+   "15": [
+    {
+     "kind": "minor",
+     "old": "這是因為胸廓擴張力大於肺臟回縮力。",
+     "new": "這是因為肺臟向內回縮、胸廓向外擴張，兩股力方向相反。",
+     "why": "不是哪一個比較大"
+    }
+   ],
+   "20": [
+    {
+     "kind": "minor",
+     "old": "中心體（Centriole）",
+     "new": "中心粒（Centriole）",
+     "why": "中心體是 centrosome"
+    }
+   ],
+   "21": [
+    {
+     "kind": "error",
+     "old": "由腦下垂體前葉的嗜酸性細胞分泌",
+     "new": "由腦下垂體前葉的嗜鹼性細胞（gonadotroph）分泌",
+     "why": "FSH 由嗜鹼性細胞分泌"
+    }
+   ],
+   "29": [
+    {
+     "kind": "minor",
+     "old": "在胰島β細胞中，此反應產生 ATP（adenosine triphosphate）。",
+     "new": "在胰島β細胞中，葡萄糖接著代謝產生 ATP（adenosine triphosphate）。",
+     "why": "葡萄糖激酶這一步是消耗 ATP"
+    }
+   ],
+   "32": [
+    {
+     "kind": "minor",
+     "old": "PRPP 轉氨酶（PRPP amidotransferase）",
+     "new": "PRPP 醯胺轉移酶（PRPP amidotransferase）",
+     "why": "不是轉胺酶"
+    }
+   ],
+   "35": [
+    {
+     "kind": "minor",
+     "old": "錯誤，擺動發生於反編碼子第一鹼基，非第三鹼基。第三鹼基通常嚴格遵循 Watson-Crick 配對規則。編碼子的第三位鹼基才是擺動位置。",
+     "new": "不是最佳詮釋。反編碼子的第三個鹼基確實照 Watson-Crick 配對，但擺動假說講的是反編碼子的第一個鹼基，它對到編碼子的第三個鹼基。",
+     "why": "選項的敘述本身沒錯，原句前後矛盾"
+    }
+   ],
+   "40": [
+    {
+     "kind": "error",
+     "old": "草乙酸（oxaloacetate）濃度變化亦影響代謝流向，涉及肝臟糖質新生優先級。",
+     "new": "草醯乙酸（oxaloacetate）是檸檬酸合成的受質，不足時循環會變慢，乙醯輔酶 A 轉去生成酮體。",
+     "why": "方向寫反"
+    },
+    {
+     "kind": "error",
+     "old": "草乙酸濃度高時，常伴隨肝臟糖質新生優先級提升，乙醯輔酶 A（acetyl-CoA）可能轉向酮體生成，減少進入三羧酸循環。",
+     "new": "官方答案把這個選項也列為正確。但一般觀念是草醯乙酸濃度高會促進檸檬酸合成，讓乙醯輔酶 A（acetyl-CoA）更容易進入循環；不足時才會轉向酮體生成。念觀念時以 (B) 為主。",
+     "why": "原句為了配合答案寫成相反的觀念"
+    }
+   ],
+   "45": [
+    {
+     "kind": "error",
+     "old": "此酵素必須依賴胺甲醯麩胺酸（N-acetylglutamate）作為",
+     "new": "此酵素必須依賴醋醯麩胺酸（N-acetylglutamate）作為",
+     "why": "胺甲醯麩胺酸是題目的藥，不是體內的活化劑"
+    },
+    {
+     "kind": "error",
+     "old": "當缺乏胺甲醯麩胺酸合成酶（N-acetylglutamate synthetase）時",
+     "new": "當缺乏醋醯麩胺酸合成酶（N-acetylglutamate synthetase）時",
+     "why": "同上"
+    }
+   ],
+   "47": [
+    {
+     "kind": "minor",
+     "old": "泛醣（ubiquinone）",
+     "new": "泛醌（ubiquinone）",
+     "why": "錯字"
+    }
+   ],
+   "56": [
+    {
+     "kind": "error",
+     "old": "(字數統計約 300 字左右，符合 250–450 字要求。所有專有名詞首次出現均已標註英文。)",
+     "new": "",
+     "why": "模型自己寫的說明，不是詳解"
+    }
+   ],
+   "57": [
+    {
+     "kind": "minor",
+     "old": "依他洛康 (etodolac) 偏向",
+     "new": "Etodolac 偏向",
+     "why": "中文名查不到出處"
+    }
+   ],
+   "60": [
+    {
+     "kind": "minor",
+     "old": "紅黴素類（macrolides）",
+     "new": "大環內酯類（macrolides）",
+     "why": "名稱"
+    }
+   ],
+   "62": [
+    {
+     "kind": "minor",
+     "old": "aztreonam（aztreonam）",
+     "new": "aztreonam",
+     "why": "英文重複"
+    },
+    {
+     "kind": "minor",
+     "old": "imipenem（imipenem）",
+     "new": "imipenem",
+     "why": "英文重複"
+    },
+    {
+     "kind": "minor",
+     "old": "nafcillin（nafcillin）",
+     "new": "nafcillin",
+     "why": "英文重複"
+    },
+    {
+     "kind": "minor",
+     "old": "bacitracin（bacitracin）",
+     "new": "bacitracin",
+     "why": "英文重複"
+    }
+   ],
+   "63": [
+    {
+     "kind": "error",
+     "old": "柔紅黴素（Doxorubicin）透過抑制",
+     "new": "Doxorubicin 透過抑制",
+     "why": "柔紅黴素是 daunorubicin，不是這個藥"
+    },
+    {
+     "kind": "error",
+     "old": "柔紅黴素屬於蒽環類抗生素",
+     "new": "Doxorubicin 屬於蒽環類抗生素",
+     "why": "同上"
+    },
+    {
+     "kind": "error",
+     "old": "長春花鹼（Vincristine）為微管蛋白抑制劑",
+     "new": "Vincristine 為微管蛋白抑制劑",
+     "why": "長春花鹼是 vinblastine"
+    },
+    {
+     "kind": "minor",
+     "old": "影響有絲分裂。",
+     "new": "影響有絲分裂。ABVD 的 V 其實是 vinblastine，機轉相同。",
+     "why": "題目寫 vincristine，補充避免記錯"
+    }
+   ],
+   "67": [
+    {
+     "kind": "error",
+     "old": "均為標準治療機轉，皆能提升血管平滑肌細胞",
+     "new": "均為標準治療機轉：前者阻斷內皮素造成的血管收縮，後兩者提升血管平滑肌細胞",
+     "why": "內皮素受體阻斷劑不會提升 cGMP"
+    }
+   ],
+   "70": [
+    {
+     "kind": "minor",
+     "old": "屬於三唑類藥物（Triptans）。",
+     "new": "屬於 triptan 類藥物。",
+     "why": "三唑類是另一類藥（triazoles）"
+    }
+   ],
+   "73": [
+    {
+     "kind": "error",
+     "old": "普拉克索（Ropinirole）是",
+     "new": "Ropinirole 是",
+     "why": "普拉克索是 pramipexole"
+    },
+    {
+     "kind": "minor",
+     "old": "安他命（Amantadine）能",
+     "new": "Amantadine 能",
+     "why": "中文名查不到出處"
+    },
+    {
+     "kind": "error",
+     "old": "苯海索（Benztropine）是",
+     "new": "Benztropine 是",
+     "why": "苯海索是 trihexyphenidyl"
+    }
+   ],
+   "78": [
+    {
+     "kind": "error",
+     "old": "螺旋體（spirochete）會造成樹皮樣肝（hepar lobatum）。",
+     "new": "會在肝臟形成梅毒腫（gumma），癒合後的瘢痕把肝臟分成好幾葉（hepar lobatum）。",
+     "why": "「樹皮樣」是梅毒性主動脈炎的外觀"
+    }
+   ],
+   "81": [
+    {
+     "kind": "minor",
+     "old": "無交界處瓣膜 (un-commissural valve) 並非人體主動脈瓣之標準解剖名稱或常見變異。",
+     "new": "單一交界的瓣膜 (unicommissural valve) 是少見的先天異常，多在兒童或年輕時就造成狹窄。",
+     "why": "這是真的存在的先天異常"
+    }
+   ],
+   "95": [
+    {
+     "kind": "error",
+     "old": "淋病與結核病多由尿道感染上行所致，通常先發生於副睪丸，而非直接侵犯睪丸。梅毒（syphilis）亦非典型從副睪丸開始，故本選項描述不符病理事實。",
+     "new": "淋病與結核病通常先發生於副睪丸，梅毒（syphilis）則先侵犯睪丸，本選項剛好寫反。",
+     "why": "原句沒有講出重點，結核病也不是由尿道上行"
+    }
+   ],
+   "96": [
+    {
+     "kind": "error",
+     "old": "一般而言，能培養出細菌的機率約為 50% 至 70%，並非 80-90%，故此敘述錯誤。骨頭活檢培養比血液培養準確，建議臨床診斷時參考影像學檢查。",
+     "new": "約有一半的病例培養不出細菌，故此敘述錯誤。80-90% 是培養陽性的病例中，金黃色葡萄球菌所占的比例。",
+     "why": "數字與教科書不符"
+    }
+   ],
+   "100": [
+    {
+     "kind": "error",
+     "old": "肺炎黴漿菌（Mycoplasma pneumoniae）感染會誘導產生冷凝集素（cold agglutinins）。",
+     "new": "全身性紅斑性狼瘡（SLE）病人常有抗磷脂抗體（antiphospholipid antibodies）。",
+     "why": "承上題的病是 SLE，整段寫成黴漿菌感染"
+    },
+    {
+     "kind": "error",
+     "old": "此試驗通常不會因冷凝集素而出現偽陽性結果。",
+     "new": "此試驗不會因抗磷脂抗體而出現偽陽性結果。",
+     "why": "同上"
+    },
+    {
+     "kind": "error",
+     "old": "其專一性較高，不受冷凝集素影響。",
+     "new": "其抗原不是心磷脂，不受抗磷脂抗體影響。",
+     "why": "同上"
+    },
+    {
+     "kind": "error",
+     "old": "肺炎黴漿菌感染產生的冷凝集素會與心磷脂抗原交叉反應。",
+     "new": "SLE 病人的抗磷脂抗體會與心磷脂抗原結合。",
+     "why": "同上"
+    }
+   ]
+  }
+ },
+ "106100_1": {
+  "read": 98,
+  "fixes": {
+   "5": [
+    {
+     "kind": "minor",
+     "old": "傳送至耳聶神經節（otic ganglion）",
+     "new": "傳送至耳神經節（otic ganglion）",
+     "why": "錯字"
+    }
+   ],
+   "15": [
+    {
+     "kind": "minor",
+     "old": "中腦與間腦的分界處在視束（optic tract）平面附近，此為國考常見區分點。",
+     "new": "中腦與間腦大致以後連合（posterior commissure）為界。",
+     "why": "分界寫錯"
+    },
+    {
+     "kind": "minor",
+     "old": "發生於中腦背側上部，屬於中腦構造。",
+     "new": "發生於中腦下段（下丘平面）的被蓋，屬於中腦構造。",
+     "why": "位置寫錯"
+    }
+   ],
+   "16": [
+    {
+     "kind": "minor",
+     "old": "是從中腦腹側核團發出，控制",
+     "new": "從中腦腹側的腳間窩穿出，控制",
+     "why": "核團在背側，是從腹側穿出"
+    }
+   ],
+   "17": [
+    {
+     "kind": "minor",
+     "old": "胸骨舌骨肌接受頸襻下根分支的",
+     "new": "胸骨舌骨肌接受頸襻分支的",
+     "why": "不是只有下根"
+    },
+    {
+     "kind": "minor",
+     "old": "肩胛舌骨肌亦由頸襻下根分支支配",
+     "new": "肩胛舌骨肌亦由頸襻分支支配",
+     "why": "上肌腹來自上根"
+    }
+   ],
+   "22": [
+    {
+     "kind": "error",
+     "old": "發出第九至十一對後肋間動脈。",
+     "new": "發出第三至十一對後肋間動脈。",
+     "why": "數字寫錯"
+    }
+   ],
+   "23": [
+    {
+     "kind": "minor",
+     "old": "左喉返神經繞經主動脈弓（aortic arch）向下，再上行至甲狀腺（thyroid gland），並非鎖骨下動脈。",
+     "new": "左喉返神經繞過主動脈弓（aortic arch）下方，再上行至喉部，並非鎖骨下動脈。",
+     "why": "喉返神經到喉部"
+    }
+   ],
+   "24": [
+    {
+     "kind": "error",
+     "old": "解剖學上，各瓣膜聽診區需與心臟實際位置相對應。",
+     "new": "瓣膜的投影位置和聽診區不同，要分開記。",
+     "why": "聽診區在血流方向的下游，不在瓣膜正上方"
+    },
+    {
+     "kind": "error",
+     "old": "約對齊第二肋間隙。",
+     "new": "平第二肋軟骨。",
+     "why": "胸骨角對到第二肋軟骨"
+    },
+    {
+     "kind": "error",
+     "old": "肺動脈瓣聽診區位於胸骨左緣第三肋間隙，符合標準解剖學定位。",
+     "new": "肺動脈瓣的投影位置在胸骨左緣第三肋附近；它的聽診區則在左側第二肋間。",
+     "why": "把投影位置當成聽診區"
+    }
+   ],
+   "25": [
+    {
+     "kind": "minor",
+     "old": "多注入脾靜脈或上腸繫膜靜脈（superior mesenteric vein），非直接受下腸繫膜阻塞影響。",
+     "new": "注入脾靜脈，不會因下腸繫膜靜脈阻塞而膨大。",
+     "why": "注入上腸繫膜靜脈的是右胃網膜靜脈"
+    }
+   ],
+   "30": [
+    {
+     "kind": "minor",
+     "old": "肱肌確實止於尺骨側，但肱二頭肌並非止於橈骨粗隆以外的位置，且兩者名稱在此處互換描述不精確。",
+     "new": "肱肌止於尺骨粗隆，不是橈骨粗隆；肱三頭肌則止於鷹嘴突。",
+     "why": "原句不通"
+    }
+   ],
+   "31": [
+    {
+     "kind": "minor",
+     "old": "與胸大肌（pectoralis major muscle）。",
+     "new": "與前鋸肌（serratus anterior muscle）。",
+     "why": "肩胛下動脈不供應胸大肌"
+    }
+   ],
+   "42": [
+    {
+     "kind": "minor",
+     "old": "血氧最低且易受毒物影響。",
+     "new": "血氧最低。",
+     "why": "和選項 D 矛盾"
+    },
+    {
+     "kind": "error",
+     "old": "第三區代謝酵素（metabolic enzymes）活性高但血氧低。對毒物敏感，且再生速度較慢。故視為反應最慢區域，敘述正確。",
+     "new": "毒物隨血液先到第一區，膽汁淤滯也先影響靠近膽管的第一區，所以第三區最慢出現變化，敘述正確。要經代謝活化才有毒的 acetaminophen 是例外，第三區受損最重。",
+     "why": "理由前後矛盾"
+    }
+   ],
+   "43": [
+    {
+     "kind": "minor",
+     "old": "的殺滅能力有限，常發生化生（metaplasia）現象。",
+     "new": "的殺滅能力有限；呼吸上皮長期受刺激則會發生化生（metaplasia）。",
+     "why": "化生和巨噬細胞無關"
+    }
+   ],
+   "52": [
+    {
+     "kind": "error",
+     "old": "此過程屬於聽覺傳導路徑的終點，隨後由",
+     "new": "此過程是聽覺傳導路徑的起點，隨後由",
+     "why": "寫反"
+    }
+   ],
+   "74": [
+    {
+     "kind": "error",
+     "old": "Vmax/Km 稱為比活性或專一性常數（specificity constant）。在低濃度下，反應速率 v 等於 (Vmax/Km) 乘以 [S]。因此此比值代表二級反應速率常數。",
+     "new": "在低濃度下，反應速率 v 等於 (Vmax/Km) 乘以 [S]，所以這個比值就是此時的反應速率常數（擬一級）。專一性常數（specificity constant）是 kcat/Km，不是 Vmax/Km。",
+     "why": "專一性常數是 kcat/Km"
+    }
+   ],
+   "75": [
+    {
+     "kind": "minor",
+     "old": "含有芳香環（aromatic ring）的胺基酸（amino acid）會在 280 nm 處有最大吸收值。",
+     "new": "含有芳香環（aromatic ring）的胺基酸（amino acid）會吸收紫外光，其中色胺酸與酪胺酸的吸收高峰接近 280 nm。",
+     "why": "苯丙胺酸的高峰不在 280 nm"
+    },
+    {
+     "kind": "minor",
+     "old": "具有芳香環結構，會吸收 280 nm 紫外光。雖然吸收強度較弱，但仍具此特性。",
+     "new": "具有芳香環結構，但吸收高峰約在 257 nm，在 280 nm 的吸收很弱。考選部答案只給 (B)。",
+     "why": "同上"
+    }
+   ],
+   "77": [
+    {
+     "kind": "minor",
+     "old": "此反應需五種維生素衍生物作為輔因子",
+     "new": "此反應需五種輔因子",
+     "why": "硫辛酸不是維生素"
+    }
+   ],
+   "87": [
+    {
+     "kind": "minor",
+     "old": "參與糖解作用（glycolysis）。也參與三羧酸循環（tricarboxylic acid cycle）。",
+     "new": "連接糖解作用（glycolysis）與三羧酸循環（tricarboxylic acid cycle）。",
+     "why": "它不屬於這兩個路徑"
+    }
+   ],
+   "88": [
+    {
+     "kind": "error",
+     "old": "乙醇代謝會大幅增加還原力，抑制乳酸脫氫酵素（lactate dehydrogenase）反應，阻斷糖新生導致無法生成葡萄糖。此外高濃度還原型輔酶 I（NADH）亦抑制糖新生關鍵酵素。此作用進一步阻礙代謝。",
+     "new": "乙醇代謝後變成乙醯輔酶 A（acetyl-CoA），無法淨合成葡萄糖。代謝產生的大量 NADH 還會把丙酮酸與草醯乙酸轉走，抑制糖新生，所以空腹喝酒容易低血糖。",
+     "why": "沒有講到不能變成葡萄糖的原因"
+    }
+   ],
+   "89": [
+    {
+     "kind": "minor",
+     "old": "重複單位的兩種雙醣成分。",
+     "new": "重複雙醣單位的兩種單醣。",
+     "why": "用詞"
+    }
+   ],
+   "93": [
+    {
+     "kind": "error",
+     "old": "第一步與最後一步在粒線體內進行，中間步驟則位於細胞質。",
+     "new": "前兩步（生成胺甲醯磷酸與瓜胺酸）在粒線體內進行，後面的步驟位於細胞質。",
+     "why": "最後一步在細胞質"
+    }
+   ]
+  }
+ },
+ "106100_2": {
+  "read": 96,
+  "fixes": {
+   "2": [
+    {
+     "kind": "error",
+     "old": "基因位於質體上，如 pXO1 與 pXO2 負責產毒。",
+     "new": "基因位於質體 pXO1 上；pXO2 帶的是莢膜基因。",
+     "why": "pXO2 是莢膜"
+    }
+   ],
+   "4": [
+    {
+     "kind": "error",
+     "old": "柯克斯氏體無鞭毛（flagellum），故非基因（gene）突變造成。",
+     "new": "柯克斯氏體無鞭毛（flagellum）；相改變是脂多醣（LPS）的合成基因缺失所致。",
+     "why": "相改變是 LPS 基因缺失造成的"
+    }
+   ],
+   "5": [
+    {
+     "kind": "minor",
+     "old": "雖可致尿道炎。但引發結膜炎的機率遠低於披衣菌。",
+     "new": "主要與骨盆腔發炎、產後發燒有關，通常不造成結膜炎。",
+     "why": "不是尿道炎的常見原因"
+    }
+   ],
+   "12": [
+    {
+     "kind": "error",
+     "old": "內會出現巨大的嗜酸性包涵體，周圍有暈圈。",
+     "new": "內會出現巨大的嗜鹼性包涵體，周圍有暈圈（貓頭鷹眼）。",
+     "why": "CMV 的核內包涵體是嗜鹼性"
+    }
+   ],
+   "14": [
+    {
+     "kind": "minor",
+     "old": "其組織形態是孢子囊（spherule）",
+     "new": "其組織形態是球形體（spherule）",
+     "why": "譯名"
+    }
+   ],
+   "23": [
+    {
+     "kind": "minor",
+     "old": "，與氣喘的 T_H2 反應無直接抑制關聯。",
+     "new": "。IFN-γ 其實會抑制 T_H2 分化，但 T_H1 不是調節性細胞，考選部答案 A、C 都給分。",
+     "why": "IFN-γ 會抑制 TH2"
+    }
+   ],
+   "24": [
+    {
+     "kind": "error",
+     "old": "JAK1 缺陷通常導致嚴重聯合免疫缺乏症（SCID）的變異型，不引起典型的高 IgE 表現。",
+     "new": "JAK1 突變極為罕見，不是高 IgE 症候群的常見原因；造成嚴重聯合免疫缺乏症（SCID）的是 JAK3 缺陷。",
+     "why": "SCID 是 JAK3"
+    }
+   ],
+   "31": [
+    {
+     "kind": "minor",
+     "old": "或龍蝦 (crayfish)",
+     "new": "或螯蝦 (crayfish)",
+     "why": "名稱"
+    }
+   ],
+   "40": [
+    {
+     "kind": "error",
+     "old": "本研究設計屬於前瞻性研究，主要比較兩種樣本處理方式對數據品質的影響。",
+     "new": "這是病例對照研究，題目比較兩種檢體測量方式對數據品質的影響。",
+     "why": "研究設計寫錯"
+    }
+   ],
+   "41": [
+    {
+     "kind": "minor",
+     "old": "水體富營養化（eutrophication）",
+     "new": "水體優養化（eutrophication）",
+     "why": "台灣用語"
+    }
+   ],
+   "44": [
+    {
+     "kind": "minor",
+     "old": "我國《工作場所容許暴露標準》",
+     "new": "我國《勞工作業場所容許暴露標準》",
+     "why": "法規名稱"
+    }
+   ],
+   "46": [
+    {
+     "kind": "error",
+     "old": "互相抵制原理（Mutual Resistance）並非行為改變的標準術語，此處不適用。",
+     "new": "互相抵制原理（reciprocal inhibition）是用相反的反應（例如放鬆）壓過不想要的反應（例如焦慮），與技能轉移無關。",
+     "why": "這是標準的行為改變術語"
+    }
+   ],
+   "50": [
+    {
+     "kind": "minor",
+     "old": "此敘述描述的是成本效益分析，而非成本效用分析。",
+     "new": "以金錢衡量產出的是 cost-benefit analysis，不是成本效用分析。",
+     "why": "中文「成本效益」在題目裡指另一種分析"
+    }
+   ],
+   "53": [
+    {
+     "kind": "error",
+     "old": "抑制碘有機化（iodine organification）及減少釋放是硫脲類藥物的次要效果。",
+     "new": "抑制碘有機化（iodine organification）又減少甲狀腺素釋放，是高劑量碘化物（iodides）的作用。",
+     "why": "減少釋放的是碘化物"
+    }
+   ],
+   "54": [
+    {
+     "kind": "minor",
+     "old": "會導致第二型醛固酮（Aldosterone）增多症",
+     "new": "會導致續發性醛固酮（Aldosterone）增多症",
+     "why": "secondary 是續發性"
+    }
+   ],
+   "58": [
+    {
+     "kind": "minor",
+     "old": "可卡因",
+     "new": "古柯鹼",
+     "why": "台灣用語",
+     "all": true
+    },
+    {
+     "kind": "minor",
+     "old": "古柯鹼具有降低食慾的作用，臨床曾用於肥胖治療。",
+     "new": "古柯鹼增加正腎上腺素與多巴胺的作用，會降低食慾。",
+     "why": "沒有根據"
+    }
+   ],
+   "59": [
+    {
+     "kind": "minor",
+     "old": "氟馬西泮（flurazepam）",
+     "new": "Flurazepam ",
+     "why": "查不到的譯名"
+    },
+    {
+     "kind": "minor",
+     "old": "去烷基氟馬西泮（desalkylflurazepam）",
+     "new": "desalkylflurazepam ",
+     "why": "查不到的譯名"
+    }
+   ],
+   "62": [
+    {
+     "kind": "minor",
+     "old": "若偏鹼性再吸收增加；若偏酸性則相反。未提及尿液 pH，故不準確。",
+     "new": "尿液通常偏酸，鹼性藥物容易離子化，較不易再吸收，故敘述錯誤。",
+     "why": "理由沒講清楚"
+    }
+   ],
+   "65": [
+    {
+     "kind": "minor",
+     "old": "帕尼妥昔單抗 (panitumumab) 錯誤。",
+     "new": "panitumumab 錯誤。",
+     "why": "中文藥名有誤"
+    }
+   ],
+   "68": [
+    {
+     "kind": "minor",
+     "old": "膽鈣化醇是維生素 D3（Vitamin D3）前驅物，安全性高",
+     "new": "膽鈣化醇就是維生素 D3（Vitamin D3），安全性高",
+     "why": "它就是維生素 D3"
+    }
+   ],
+   "70": [
+    {
+     "kind": "minor",
+     "old": "甲氧異丁醇（metaproterenol）是",
+     "new": "metaproterenol 是",
+     "why": "中文藥名有誤"
+    }
+   ],
+   "78": [
+    {
+     "kind": "minor",
+     "old": "是神經節苷脂酵素（ganglioside hydrolases）異常，引起神經元（neurons）損傷與死亡。",
+     "new": "缺乏 hexosaminidase A，GM2 神經節苷脂堆積，造成神經元（neurons）損傷與死亡。",
+     "why": "講清楚缺哪個酵素"
+    }
+   ],
+   "83": [
+    {
+     "kind": "minor",
+     "old": "此病好發於三十歲以下男性，且與尼古丁（Nicotine）暴露有強烈關聯。",
+     "new": "此病多在 35 歲以前發病，以男性為主，且與吸菸有強烈關聯。",
+     "why": "年齡"
+    },
+    {
+     "kind": "minor",
+     "old": "主要病理變化為肢體遠端小動脈（Arteriole）及靜脈",
+     "new": "主要病理變化為肢體遠端的中、小動脈（artery）及靜脈",
+     "why": "不是 arteriole"
+    },
+    {
+     "kind": "minor",
+     "old": "會呈現節段性非化膿性炎症反應。",
+     "new": "會呈現節段性發炎，血栓內可見嗜中性白血球聚集的微小膿瘍。",
+     "why": "血栓內有 microabscess"
+    }
+   ],
+   "84": [
+    {
+     "kind": "minor",
+     "old": "急性早幼粒细胞白血病（acute promyelocytic leukemia）",
+     "new": "急性前骨髓性白血病（acute promyelocytic leukemia）",
+     "why": "簡體字、台灣用語"
+    }
+   ],
+   "85": [
+    {
+     "kind": "error",
+     "old": "為前縱隔腔最常見的惡性腫瘤類別。",
+     "new": "是前縱隔腔常見的腫瘤之一。",
+     "why": "最常見的不是生殖細胞腫瘤"
+    }
+   ]
+  }
+ },
+ "107020_1": {
+  "read": 100,
+  "fixes": {
+   "1": [
+    {
+     "kind": "minor",
+     "old": "皮質（cortex）對腦幹（brainstem）的驅動具有抑制作用。",
+     "new": "額葉眼區是經由對側橋腦的 PPRF 驅動眼球水平轉動。",
+     "why": "原句不對"
+    },
+    {
+     "kind": "minor",
+     "old": "病變時眼睛會看向對側病灶方向。",
+     "new": "病變時兩眼偏向病灶的對側，所以右側 PPRF 受損會看向左側。",
+     "why": "原句不通"
+    }
+   ],
+   "5": [
+    {
+     "kind": "error",
+     "old": "肋骨角是胸骨與肋軟骨的交界處，非神經穿出點。",
+     "new": "肋骨角是肋骨後段轉彎的地方，在背側，非外側皮支穿出點。",
+     "why": "位置寫錯"
+    },
+    {
+     "kind": "minor",
+     "old": "位於胸廓前側，為前皮支（anterior cutaneous branch）穿出處。前皮支則於胸骨旁穿出，負責前胸壁感覺。",
+     "new": "位於胸廓前側；前皮支（anterior cutaneous branch）是在胸骨旁穿出，負責前胸壁感覺。",
+     "why": "前後矛盾"
+    }
+   ],
+   "12": [
+    {
+     "kind": "minor",
+     "old": "，屬於後丘腦（posterior thalamus）的一部分。",
+     "new": "，和松果體（pineal gland）相鄰。",
+     "why": "epithalamus 不是後丘腦"
+    }
+   ],
+   "13": [
+    {
+     "kind": "error",
+     "old": "其與薄束核（gracile nucleus）相鄰且位置較高。解剖上位於橄欖（olive）外側。",
+     "new": "薄束核（gracile nucleus）在內側，楔狀核在外側。",
+     "why": "位置寫錯"
+    }
+   ],
+   "17": [
+    {
+     "kind": "minor",
+     "old": "這些分支主要連接至第一、二、三頸脊神經。",
+     "new": "這些分支主要連接至第一到第四頸脊神經。",
+     "why": "C1–C4"
+    }
+   ],
+   "19": [
+    {
+     "kind": "error",
+     "old": "額骨的眶板（orbital plate）構成前顱窩的前部與頂部，",
+     "new": "額骨的眶板（orbital plate）構成前顱窩的底部，",
+     "why": "是底部"
+    }
+   ],
+   "25": [
+    {
+     "kind": "error",
+     "old": "屬胸廓內動脈（internal thoracic artery）分支，",
+     "new": "匯入胸廓內靜脈（internal thoracic vein），",
+     "why": "靜脈寫成動脈"
+    }
+   ],
+   "27": [
+    {
+     "kind": "error",
+     "old": "閉鎖為臍正中韌帶。",
+     "new": "遠端閉鎖成臍內側韌帶（medial umbilical ligament）。",
+     "why": "臍正中韌帶來自臍尿管"
+    },
+    {
+     "kind": "minor",
+     "old": "陰部動脈（pudendal artery）外陰部動脈源自股動脈（femoral artery）。",
+     "new": "陰部動脈（pudendal artery）有兩種：陰部內動脈來自內髂動脈，外陰部動脈來自股動脈（femoral artery）。",
+     "why": "原句不通"
+    },
+    {
+     "kind": "minor",
+     "old": "陰部動脈外陰部動脈源自股動脈，內髂動脈發出陰部內動脈（internal pudendal artery）。",
+     "new": "選項沒寫是哪一條：外陰部動脈源自股動脈，內髂動脈發出的是陰部內動脈（internal pudendal artery），所以也給分。",
+     "why": "原句不通"
+    }
+   ],
+   "29": [
+    {
+     "kind": "minor",
+     "old": "股動脈（femoral artery）是傳統且最常用的穿刺入口點。",
+     "new": "股動脈（femoral artery）是傳統的穿刺入口，現在也常用橈動脈。",
+     "why": "現況"
+    },
+    {
+     "kind": "error",
+     "old": "無法直接到達左心室（left ventricle）的冠狀動脈開口。",
+     "new": "到不了主動脈根部的冠狀動脈開口。",
+     "why": "開口不在左心室"
+    },
+    {
+     "kind": "minor",
+     "old": "位置較深且管徑細小，不適合進行介入性導管操作。",
+     "new": "同樣是靜脈，到不了冠狀動脈。",
+     "why": "小隱靜脈在淺層"
+    }
+   ],
+   "31": [
+    {
+     "kind": "minor",
+     "old": "位於椎管（vertebral canal）的前壁軟骨層表面。",
+     "new": "貼在椎體後面，構成椎管（vertebral canal）的前壁。",
+     "why": "原句不通"
+    }
+   ],
+   "33": [
+    {
+     "kind": "error",
+     "old": "及十二指腸（duodenum）遠端。",
+     "new": "及十二指腸（duodenum）近端。",
+     "why": "前腸到十二指腸近端"
+    },
+    {
+     "kind": "error",
+     "old": "屬於後腸（hindgut）衍生的盲腸（cecum）部分",
+     "new": "屬於中腸（midgut）衍生的盲腸（cecum）部分",
+     "why": "闌尾來自中腸"
+    },
+    {
+     "kind": "minor",
+     "old": "屬於中腸（midgut），由十二指腸遠端延伸至橫結腸（transverse colon）左側。",
+     "new": "屬於中腸（midgut）。中腸從十二指腸遠端到橫結腸（transverse colon）近端三分之二。",
+     "why": "主詞不清"
+    }
+   ],
+   "34": [
+    {
+     "kind": "error",
+     "old": "若缺乏此物質，女性內生殖器（internal genitalia）將無法形成。",
+     "new": "若缺乏此物質，副中腎管會繼續發育成子宮、輸卵管等女性內生殖器（internal genitalia）。",
+     "why": "寫反"
+    }
+   ],
+   "35": [
+    {
+     "kind": "error",
+     "old": "該膜最終參與形成橫膈膜（diaphragm）部分結構。",
+     "new": "該膜最終形成纖維性心包膜（fibrous pericardium）；參與形成橫膈膜（diaphragm）的是胸腹膜（pleuroperitoneal membrane）。",
+     "why": "兩種膜搞混"
+    }
+   ],
+   "42": [
+    {
+     "kind": "error",
+     "old": "其組織學特徵與小腸（small intestine）類似。",
+     "new": "其組織學特徵與大腸（large intestine）類似，沒有絨毛。",
+     "why": "像大腸"
+    }
+   ],
+   "48": [
+    {
+     "kind": "error",
+     "old": "這造成膜電位接近鈉離子的平衡電位（Equilibrium potential）。",
+     "new": "膜電位因此去極化，約 −40 mV。",
+     "why": "沒有到鈉的平衡電位"
+    }
+   ],
+   "50": [
+    {
+     "kind": "minor",
+     "old": "它透過視交叉上徑路（retinohypothalamic tract）進行調節。",
+     "new": "訊號經視網膜下視丘徑（retinohypothalamic tract）傳入。",
+     "why": "譯名"
+    }
+   ],
+   "53": [
+    {
+     "kind": "minor",
+     "old": "下視丘底核",
+     "new": "視丘下核",
+     "why": "subthalamic nucleus 不屬於下視丘",
+     "all": true
+    },
+    {
+     "kind": "minor",
+     "old": "其他基底核內的神經節（Ganglion）細胞多為抑制性",
+     "new": "其他基底核內的神經元多為抑制性",
+     "why": "用詞"
+    }
+   ],
+   "54": [
+    {
+     "kind": "error",
+     "old": "收縮啟動皆需此通道釋出鈣離子與肌動蛋白（actin）結合。",
+     "new": "收縮都需要它釋出鈣離子；鈣離子再與 troponin C（平滑肌是 calmodulin）結合，啟動收縮。",
+     "why": "鈣不是和 actin 結合"
+    },
+    {
+     "kind": "minor",
+     "old": "主要為電壓感受器（voltage sensor），在骨骼肌中不直接負責鈣離子內流。",
+     "new": "位在橫小管（T-tubule）膜上，不在肌漿網；它在骨骼肌主要是電壓感受器（voltage sensor）。",
+     "why": "選項錯在位置"
+    }
+   ],
+   "59": [
+    {
+     "kind": "minor",
+     "old": "在運動時反射閾值會調整，並非單純興奮以增加放電來提升心輸出量。",
+     "new": "放電增加會讓心跳變慢、血管擴張，反而降低心輸出量。",
+     "why": "理由沒講清楚"
+    },
+    {
+     "kind": "error",
+     "old": "②正確，呼吸加深加快可促進肺泡（alveoli）氣體交換效率。",
+     "new": "②正確，呼吸加深加快會加強胸腔的抽吸作用，增加靜脈回流。",
+     "why": "和心輸出量有關的是靜脈回流"
+    }
+   ],
+   "62": [
+    {
+     "kind": "minor",
+     "old": "本題依據考場更正答案，選出 A、B 兩項敘述。",
+     "new": "考選部更正答案為 A、B 都給分。",
+     "why": "用詞"
+    },
+    {
+     "kind": "minor",
+     "old": "教科書多指 II 型肺泡細胞（type II pneumocyte）為主分泌源。但本題修正後視為呼吸性細支氣管（respiratory bronchiole）具相關功能。",
+     "new": "主要由 II 型肺泡細胞（type II pneumocyte）分泌，呼吸性細支氣管（respiratory bronchiole）的 club cell 也會分泌類似的物質。",
+     "why": "說明給分的理由"
+    }
+   ],
+   "64": [
+    {
+     "kind": "minor",
+     "old": "小於六個碳的脂肪酸屬短鏈，可溶於水。",
+     "new": "中、短鏈脂肪酸（約 12 個碳以下）較易溶於水。",
+     "why": "題目問的是 10 個碳以下"
+    }
+   ],
+   "70": [
+    {
+     "kind": "error",
+     "old": "長期而言，壓力性鈉利尿機制啟動，平均動脈壓可逐漸回復至灌流前數值，故可能發生。",
+     "new": "考選部認為可能發生。不過教科書的說法是：壓力性鈉利尿讓尿鈉排泄恢復正常，只要醛固酮仍高，血壓就會維持偏高。",
+     "why": "逃逸後血壓仍高"
+    }
+   ],
+   "78": [
+    {
+     "kind": "minor",
+     "old": "亮氨酸拉鍊是轉錄因子的結構域，用於結合去氧核糖核酸。它並非 RNA 聚合酶的主要輔助因子，鋅指蛋白（zinc finger protein）較常與此功能相關。",
+     "new": "亮氨酸拉鍊靠 leucine 的疏水作用讓兩個轉錄因子結合在一起，不含鋅，也不是 RNA 聚合酶的輔助因子。含鋅的是鋅指蛋白（zinc finger protein）。",
+     "why": "沒講到不含鋅"
+    }
+   ],
+   "80": [
+    {
+     "kind": "minor",
+     "old": "此酵素參與中間反應，並非控制整體速率。",
+     "new": "6-phospho-gluco-lactonase 只負責中間的水解步驟，不控制整體速率。",
+     "why": "主詞不清"
+    }
+   ],
+   "86": [
+    {
+     "kind": "minor",
+     "old": "相鄰的含氮鹼基（nitrogenous base）之間",
+     "new": "互補的含氮鹼基（nitrogenous base）之間",
+     "why": "不是相鄰"
+    }
+   ],
+   "89": [
+    {
+     "kind": "minor",
+     "old": "若 C6 位伯醇基 (primary alcohol group) 氧化",
+     "new": "若 C6 位的一級醇基 (primary alcohol group) 氧化",
+     "why": "台灣用語"
+    },
+    {
+     "kind": "minor",
+     "old": "是 C6 位伯醇基氧化產物",
+     "new": "是 C6 位一級醇基的氧化產物",
+     "why": "台灣用語"
+    }
+   ],
+   "90": [
+    {
+     "kind": "error",
+     "old": "丙二酸（malonate）是該酵素的競爭性抑制劑，並非生理狀態下的正常代謝物。",
+     "new": "脂肪酸合成用的 malonyl-CoA 來自 acetyl-CoA 的羧化，不是來自丙二酸（malonate）。",
+     "why": "malonate 抑制的是 succinate dehydrogenase"
+    }
+   ],
+   "97": [
+    {
+     "kind": "error",
+     "old": "糖解作用",
+     "new": "肝醣分解",
+     "why": "glycogenolysis 不是糖解",
+     "all": true
+    }
+   ]
+  }
+ },
+ "107020_2": {
+  "read": 96,
+  "fixes": {
+   "5": [
+    {
+     "kind": "minor",
+     "old": "人類是該菌唯一的貯存宿主",
+     "new": "人類是該菌主要的貯存宿主",
+     "why": "動物也分離得到"
+    },
+    {
+     "kind": "minor",
+     "old": "無動物宿主。",
+     "new": "",
+     "why": "同上"
+    }
+   ],
+   "9": [
+    {
+     "kind": "minor",
+     "old": "β-內醯酶抑制劑（Beta-lactamase inhibitor）",
+     "new": "β-內醯胺酶抑制劑（Beta-lactamase inhibitor）",
+     "why": "漏字"
+    },
+    {
+     "kind": "minor",
+     "old": "磺胺競爭二氫葉酸合成酶（dihydropteroate synthase）",
+     "new": "磺胺競爭二氫蝶酸合成酶（dihydropteroate synthase）",
+     "why": "是另一個酵素"
+    }
+   ],
+   "12": [
+    {
+     "kind": "error",
+     "old": "屬於披膜病毒科（Picornaviridae）",
+     "new": "屬於小 RNA 病毒科（Picornaviridae）",
+     "why": "披膜病毒科是 Togaviridae"
+    }
+   ],
+   "14": [
+    {
+     "kind": "error",
+     "old": "雖結合唾液酸（sialic acid），但需特定鍵結方式，此選項不夠精確。不同亞型偏好不同鍵結位置，例如人類與禽類。",
+     "new": "結合的是唾液酸（sialic acid）；選項的中文寫成「水楊酸」（salicylic acid），並不正確。",
+     "why": "沒看出選項的中文寫錯"
+    }
+   ],
+   "15": [
+    {
+     "kind": "error",
+     "old": "故對脂溶劑敏感。",
+     "new": "故對脂溶劑有抵抗力。",
+     "why": "寫反"
+    }
+   ],
+   "16": [
+    {
+     "kind": "minor",
+     "old": "孢子囊頭（conidial head）",
+     "new": "分生孢子頭（conidial head）",
+     "why": "孢子囊是毛黴菌的構造"
+    }
+   ],
+   "26": [
+    {
+     "kind": "minor",
+     "old": "選項 D 中的抗體屬於診斷性自身抗體，並非治療用生物製劑。",
+     "new": "沒有用抗 DNA helicase 抗體治療紅斑性狼瘡的藥物。",
+     "why": "沒有根據"
+    },
+    {
+     "kind": "error",
+     "old": "並非治療用藥。而是硬皮病（scleroderma）相關的診斷性自身抗體（autoantibody）。不用於紅斑性狼瘡治療。",
+     "new": "並不是紅斑性狼瘡的治療用藥。紅斑性狼瘡常見的 anti-dsDNA 是病人自己產生的自體抗體（autoantibody），用來輔助診斷。",
+     "why": "硬皮症的是 anti-topoisomerase I"
+    }
+   ],
+   "28": [
+    {
+     "kind": "error",
+     "old": "Mycophenolate（麥考酚酸）抑制次黃嘌呤磷酸核糖轉移酵素，主要阻斷淋巴球嘧啶合成，",
+     "new": "Mycophenolate 抑制 inosine monophosphate dehydrogenase（IMPDH），阻斷淋巴球的嘌呤合成，",
+     "why": "酵素和路徑都寫錯"
+    }
+   ],
+   "29": [
+    {
+     "kind": "error",
+     "old": "卵囊 (oocyst) 可在腸道孵化",
+     "new": "蟲卵 (egg) 可在腸道孵化",
+     "why": "絛蟲沒有 oocyst"
+    }
+   ],
+   "31": [
+    {
+     "kind": "error",
+     "old": "僅約一點二至三公分長",
+     "new": "僅約 1～4 公釐長",
+     "why": "單位寫錯"
+    }
+   ],
+   "32": [
+    {
+     "kind": "minor",
+     "old": "其發育階段形成囊尾蚴（Cysticercoid）",
+     "new": "其發育階段形成擬囊尾蚴（Cysticercoid）",
+     "why": "囊尾蚴是 cysticercus"
+    }
+   ],
+   "42": [
+    {
+     "kind": "minor",
+     "old": "蒸氣萃取法利用加熱使污染物揮發後抽出。",
+     "new": "蒸氣萃取法用抽氣（負壓）把揮發性污染物抽出。",
+     "why": "不是靠加熱"
+    }
+   ],
+   "43": [
+    {
+     "kind": "minor",
+     "old": "NO₃₋-N",
+     "new": "NO₃⁻-N",
+     "why": "符號",
+     "all": true
+    }
+   ],
+   "49": [
+    {
+     "kind": "minor",
+     "old": "該法定義的「醫師（Physician）」範圍涵蓋所有執業於人體治療的醫事人員。",
+     "new": "該法所稱的「醫師（Physician）」包括醫師、中醫師與牙醫師。",
+     "why": "不是所有醫事人員"
+    }
+   ],
+   "50": [
+    {
+     "kind": "error",
+     "old": "都市型並非流行病學或人口統計學的標準分類名詞。",
+     "new": "都市型是青壯年大量遷入的地區，中段較寬。",
+     "why": "是標準分類"
+    },
+    {
+     "kind": "error",
+     "old": "農村型亦非描述人口年齡分佈的正式學術術語。",
+     "new": "農村型是青壯年外移的地區，中段較窄。",
+     "why": "同上"
+    }
+   ],
+   "51": [
+    {
+     "kind": "error",
+     "old": "水性孔道（aqueous pores）主要讓離子與極小分子通過，分子量上限遠低於 1,000。",
+     "new": "細胞之間的水性孔（aqueous pores）在部分組織可讓分子量 20,000～30,000 的分子通過，不只 1,000。",
+     "why": "寫反"
+    }
+   ],
+   "55": [
+    {
+     "kind": "error",
+     "old": "會抑制鈉氯共轉運體，",
+     "new": "會抑制鈉鉀氯共轉運體，",
+     "why": "鈉氯是 thiazide 的作用點"
+    }
+   ],
+   "57": [
+    {
+     "kind": "minor",
+     "old": "埃托拉昔（etodolac）",
+     "new": "Etodolac ",
+     "why": "查不到的譯名"
+    }
+   ],
+   "58": [
+    {
+     "kind": "minor",
+     "old": "鴉片受體（opioid receptors）被抑制後，",
+     "new": "鴉片類藥物對神經元的抑制突然消失，",
+     "why": "停藥不是受體被抑制"
+    }
+   ],
+   "63": [
+    {
+     "kind": "minor",
+     "old": "抑制二氫蝶啶合酶（dihydropteroate synthase）",
+     "new": "抑制二氫蝶酸合成酶（dihydropteroate synthase）",
+     "why": "名稱"
+    }
+   ],
+   "64": [
+    {
+     "kind": "error",
+     "old": "主要用於抗耐甲氧西林金黃色葡萄球菌（methicillin-resistant Staphylococcus aureus），",
+     "new": "主要用於會產生 penicillinase、但對 methicillin 敏感的金黃色葡萄球菌，對 MRSA 無效，",
+     "why": "寫反"
+    },
+    {
+     "kind": "error",
+     "old": "羧苄青黴素（ticarcillin）",
+     "new": "ticarcillin ",
+     "why": "羧苄青黴素是另一種藥 carbenicillin"
+    },
+    {
+     "kind": "minor",
+     "old": "僅對革蘭氏陽性菌（Gram-positive bacteria）有效，",
+     "new": "主要對革蘭氏陽性菌（Gram-positive bacteria）、奈瑟氏菌與螺旋體有效，",
+     "why": "不只陽性菌"
+    }
+   ],
+   "70": [
+    {
+     "kind": "minor",
+     "old": "乙醯胺咪（Ethosuximide）",
+     "new": "Ethosuximide ",
+     "why": "查不到這個中文藥名",
+     "all": true
+    },
+    {
+     "kind": "minor",
+     "old": "乙醯胺咪",
+     "new": " ethosuximide ",
+     "why": "同上",
+     "all": true
+    }
+   ],
+   "72": [
+    {
+     "kind": "error",
+     "old": "延長氯離子通道開放時間。",
+     "new": "增加氯離子通道開放的頻率。",
+     "why": "延長時間的是 barbiturate"
+    }
+   ],
+   "75": [
+    {
+     "kind": "minor",
+     "old": "其錐體外症候群風險高，且易引起姿勢性低血壓。",
+     "new": "它也會引起錐體外症候群（比 haloperidol 少），且易引起姿勢性低血壓。",
+     "why": "低效價藥物較少"
+    }
+   ],
+   "77": [
+    {
+     "kind": "error",
+     "old": "雖可致微血管（capillaries）擴張，但滲透性增加亦涉及其他介質，且此敘述不如 B 選項精確描述釋放機制。H₁受體（H₁ receptors）才是主要作用位點。",
+     "new": "組織胺擴張的是小動脈（arterioles），增加滲透性的是小靜脈（venules），不是微血管（capillaries）。",
+     "why": "理由寫錯"
+    }
+   ],
+   "80": [
+    {
+     "kind": "minor",
+     "old": "立克次體（Rickettsia tsutsugamushi）",
+     "new": "恙蟲病立克次體（Orientia tsutsugamushi）",
+     "why": "現在的學名"
+    }
+   ],
+   "84": [
+    {
+     "kind": "minor",
+     "old": "臨床上常以脾臟重量超過三千公克作為診斷特徵之一。",
+     "new": "脾臟重量可超過三千公克。",
+     "why": "不是診斷條件"
+    }
+   ],
+   "86": [
+    {
+     "kind": "minor",
+     "old": "這是診斷急性肺傷害（Acute Lung Injury）後期演變的關鍵依據。",
+     "new": "這是診斷的關鍵依據。",
+     "why": "透明膜是早期變化"
+    }
+   ],
+   "88": [
+    {
+     "kind": "error",
+     "old": "肺部大血管內血塊多為血栓形成，但臨床多見栓塞。",
+     "new": "肺部大血管內的血塊幾乎都是栓塞（embolism），不是原位血栓形成。",
+     "why": "前後矛盾"
+    }
+   ],
+   "98": [
+    {
+     "kind": "error",
+     "old": "在成人骨肉瘤極少發生於平骨（flat bone），主要仍集中於長骨的幹骺端區域。",
+     "new": "集中在長骨幹骺端的是青少年；25 歲以上的成人，發生在平骨（flat bone）和長骨的機率相近。",
+     "why": "成人的平骨並不少見"
+    }
+   ]
+  }
+ },
+ "107100_1": {
+  "read": 98,
+  "fixes": {
+   "1": [
+    {
+     "kind": "minor",
+     "old": "傳入軀幹與四肢的本體感覺（proprioception）",
+     "new": "傳入軀幹與下肢的本體感覺（proprioception）",
+     "why": "上肢走楔小腦徑"
+    }
+   ],
+   "3": [
+    {
+     "kind": "error",
+     "old": "支配甲舌骨肌（thyrohyoid muscle）與胸骨舌骨肌（sternohyoid muscle）",
+     "new": "支配胸骨舌骨肌（sternohyoid muscle）、胸骨甲狀肌（sternothyroid muscle）與肩胛舌骨肌（omohyoid muscle）",
+     "why": "甲舌骨肌由 C1 支配，不經頸襻"
+    }
+   ],
+   "4": [
+    {
+     "kind": "error",
+     "old": "頦舌肌主要作用於舌骨（hyoid bone），對顎骨影響較間接。",
+     "new": "選項 D 的中文「頦舌肌」是 genioglossus，英文 geniohyoid 則是頦舌骨肌，兩者不同。",
+     "why": "沒看出選項中英文不一致"
+    },
+    {
+     "kind": "error",
+     "old": "此肌肉主要上提舌骨，雖可間接輔助降頜，但對張口動作的直接貢獻較小。",
+     "new": "中文「頦舌肌」（genioglossus）只動舌頭，和張口無關；英文 geniohyoid 是頦舌骨肌，會協助張口。中英文對不上，考選部 A、D 都給分。",
+     "why": "同上"
+    },
+    {
+     "kind": "minor",
+     "old": "其神經來自第一頸神經前支（anterior ramus of C1）。",
+     "new": "頦舌骨肌由第一頸神經（C1）支配。",
+     "why": "同上"
+    }
+   ],
+   "7": [
+    {
+     "kind": "minor",
+     "old": "最終開口於十二指腸（duodenum）遠端的十二指腸大乳頭",
+     "new": "最終開口於十二指腸（duodenum）下行段的十二指腸大乳頭",
+     "why": "不在遠端"
+    }
+   ],
+   "8": [
+    {
+     "kind": "error",
+     "old": "右腳（right crus）與左腳（left crus）共同形成食道裂孔（esophageal hiatus）。",
+     "new": "食道裂孔（esophageal hiatus）由右腳（right crus）的肌纖維圍成；左右腳之間的是主動脈裂孔。",
+     "why": "和題目矛盾"
+    },
+    {
+     "kind": "error",
+     "old": "食道正確，右腳與左腳夾持形成裂孔供其通過。",
+     "new": "食道正確，右腳的肌纖維分開形成裂孔供其通過。",
+     "why": "同上"
+    },
+    {
+     "kind": "minor",
+     "old": "位於肝臟（liver）內。肝門靜脈在肝臟內匯入。",
+     "new": "它在胰臟頸部後方形成，經肝門進入肝臟（liver）。",
+     "why": "位置寫錯"
+    }
+   ],
+   "9": [
+    {
+     "kind": "error",
+     "old": "此處無腹膜（peritoneum）覆蓋。",
+     "new": "兩者表面都有腹膜（peritoneum），中間只隔著膀胱子宮陷凹。",
+     "why": "和前文矛盾"
+    },
+    {
+     "kind": "minor",
+     "old": "故器官間直接相鄰。",
+     "new": "這個陷凹平時是空的，所以互相緊貼。",
+     "why": "同上"
+    }
+   ],
+   "10": [
+    {
+     "kind": "minor",
+     "old": "兩者共同支配小腿後外側及小腳趾區域的表層感覺傳入。",
+     "new": "它傳遞小腿後外側及小腳趾區域的皮膚感覺。",
+     "why": "靜脈不傳感覺"
+    }
+   ],
+   "15": [
+    {
+     "kind": "minor",
+     "old": "的橋腦（pons）背外側區域",
+     "new": "的橋腦（pons）下段被蓋",
+     "why": "位置不對"
+    },
+    {
+     "kind": "error",
+     "old": "感覺由三叉神經節（trigeminal ganglion）傳入。",
+     "new": "本體感覺神經元的細胞本體在三叉神經中腦核（mesencephalic nucleus）。",
+     "why": "本體感覺不在三叉神經節"
+    }
+   ],
+   "16": [
+    {
+     "kind": "minor",
+     "old": "首先匯集形成穹窿（fimbria）。",
+     "new": "首先匯集形成 fimbria。",
+     "why": "穹窿是 fornix"
+    },
+    {
+     "kind": "error",
+     "old": "與背內側丘腦核（medial dorsal nucleus of thalamus），",
+     "new": "與韁核（habenular nuclei），",
+     "why": "丘腦髓紋連到韁核"
+    }
+   ],
+   "17": [
+    {
+     "kind": "error",
+     "old": "第六頸椎附近常見頸動脈分叉處，與本題無關。",
+     "new": "第六頸椎高度對應的是中頸神經節（middle cervical ganglion）。",
+     "why": "頸動脈分叉在第三、四頸椎"
+    }
+   ],
+   "19": [
+    {
+     "kind": "minor",
+     "old": "主要形成翼靜脈叢（pterygoid plexus），雖與海綿竇有交通，",
+     "new": "由翼靜脈叢（pterygoid plexus）匯集而成；翼靜脈叢雖與海綿竇有交通，",
+     "why": "方向相反"
+    }
+   ],
+   "22": [
+    {
+     "kind": "minor",
+     "old": "右側頭臂靜脈（right brachiocephalic vein）由左、右兩側匯合形成上腔靜脈（superior vena cava）。",
+     "new": "左、右頭臂靜脈（brachiocephalic vein）匯合形成上腔靜脈（superior vena cava）。",
+     "why": "語意不通"
+    },
+    {
+     "kind": "error",
+     "old": "此匯入點位於胸骨角（sternal angle）平面下方約 1.5 公分處。",
+     "new": "此匯入點位於右側第一肋軟骨下緣，在胸骨角（sternal angle）平面上方。",
+     "why": "和 A 的說明矛盾"
+    },
+    {
+     "kind": "minor",
+     "old": "胸骨角是重要的解剖標記，可用於定位上腔靜脈入口。",
+     "new": "上腔靜脈往下約在右側第三肋軟骨高度進入右心房。",
+     "why": "同上"
+    },
+    {
+     "kind": "error",
+     "old": "第三肋間位置過高，通常位於鎖骨下靜脈（subclavian vein）區域，非上腔靜脈形成處。",
+     "new": "第三肋間位置過低，上腔靜脈在第三肋軟骨高度已經進入右心房（right atrium）。",
+     "why": "高低寫反"
+    }
+   ],
+   "28": [
+    {
+     "kind": "minor",
+     "old": "屬於腹壁血管分支，主要供應",
+     "new": "主要供應",
+     "why": "源自股動脈"
+    }
+   ],
+   "31": [
+    {
+     "kind": "minor",
+     "old": "負責上臂及前臂感覺。",
+     "new": "負責前臂後側的感覺。",
+     "why": "範圍寫錯"
+    }
+   ],
+   "42": [
+    {
+     "kind": "error",
+     "old": "外膜覆蓋在膽囊大部分表面。部分與肝臟接觸處則無腹膜（peritoneum）覆蓋。漿膜（serosa）僅存在於部分區域。",
+     "new": "貼著肝臟的那一面是外膜，沒有腹膜（peritoneum）覆蓋；其餘大部分表面是漿膜（serosa）。",
+     "why": "寫反"
+    }
+   ],
+   "46": [
+    {
+     "kind": "error",
+     "old": "稱為精子成熟或獲能，非組織學上的成型過程。",
+     "new": "稱為精子成熟（maturation），不是成型過程；獲能（capacitation）則發生在女性生殖道。",
+     "why": "獲能不在副睪"
+    }
+   ],
+   "48": [
+    {
+     "kind": "minor",
+     "old": "横向",
+     "new": "橫向",
+     "why": "簡體字"
+    }
+   ],
+   "54": [
+    {
+     "kind": "error",
+     "old": "主要存在於副交感神經節（parasympathetic ganglion）或平滑肌（smooth muscle）。",
+     "new": "主要存在於副交感神經支配的器官，例如平滑肌（smooth muscle）、心肌與腺體。",
+     "why": "神經節主要是菸鹼型"
+    }
+   ],
+   "55": [
+    {
+     "kind": "error",
+     "old": "是平滑肌特有的鈣離子結合蛋白。",
+     "new": "是細胞質內的鈣離子結合蛋白，平滑肌靠它啟動收縮。",
+     "why": "各種細胞都有"
+    }
+   ],
+   "56": [
+    {
+     "kind": "error",
+     "old": "但此步驟主要活化凝血因子五（Factor V）作為輔因子，加速凝血酶生成，而非直接形成血塊結構。",
+     "new": "但它們和 factor VIIIa 一起活化的是凝血因子十（Factor X），不是凝血因子五（Factor V）；凝血因子五由凝血酶活化。",
+     "why": "活化對象寫錯"
+    }
+   ],
+   "58": [
+    {
+     "kind": "error",
+     "old": "鈣離子與肌動蛋白結合引發平滑肌收縮，",
+     "new": "鈣離子與 calmodulin 結合後引發平滑肌收縮，",
+     "why": "不是和肌動蛋白結合"
+    }
+   ],
+   "65": [
+    {
+     "kind": "minor",
+     "old": "氨離子 (Ammonium ion)",
+     "new": "銨離子 (Ammonium ion)",
+     "why": "用字"
+    }
+   ],
+   "68": [
+    {
+     "kind": "minor",
+     "old": "線粒體（mitochondria）",
+     "new": "粒線體（mitochondria）",
+     "why": "台灣用語"
+    }
+   ],
+   "70": [
+    {
+     "kind": "error",
+     "old": "主要受到促腎上腺皮質激素的分泌變化所調控，屬正回饋機制。",
+     "new": "主要受到促腎上腺皮質激素的分泌變化所調控；皮質醇再以負回饋抑制 CRH 與 ACTH。",
+     "why": "不是正回饋"
+    }
+   ],
+   "80": [
+    {
+     "kind": "minor",
+     "old": "此數值不正確，通常與 A-型 DNA 混淆。",
+     "new": "此數值不正確；3.6 是 α-helix 每一圈的胺基酸數。",
+     "why": "A 型不是 3.6 Å"
+    }
+   ],
+   "83": [
+    {
+     "kind": "error",
+     "old": "參與第二型內含子或真核生物前體信使核糖核酸的剪接，形成剪接體（spliceosome）。",
+     "new": "參與真核生物前體信使核糖核酸的剪接，形成剪接體（spliceosome）；第一型與第二型內含子都能自我剪接，不需要它。",
+     "why": "第二型也是自我剪接"
+    }
+   ],
+   "100": [
+    {
+     "kind": "minor",
+     "old": "結構包含著絲點 (Centromere)",
+     "new": "結構包含著絲粒 (Centromere)",
+     "why": "著絲點是 kinetochore"
+    }
+   ]
+  }
+ },
+ "107100_2": {
+  "read": 99,
+  "fixes": {
+   "10": [
+    {
+     "kind": "minor",
+     "old": "導致皮膚燙傷樣綜合徵狀（scalded skin syndrome）",
+     "new": "導致燙傷樣皮膚症候群（scalded skin syndrome）",
+     "why": "台灣用語"
+    }
+   ],
+   "14": [
+    {
+     "kind": "minor",
+     "old": "麻腮風三合一疫苗（MMR vaccine）",
+     "new": "麻疹、腮腺炎、德國麻疹混合疫苗（MMR vaccine）",
+     "why": "台灣用語"
+    }
+   ],
+   "15": [
+    {
+     "kind": "minor",
+     "old": "僅流感病毒例外在細胞核。",
+     "new": "流感病毒與反轉錄病毒例外，需要進入細胞核。",
+     "why": "不只流感病毒"
+    },
+    {
+     "kind": "error",
+     "old": "核糖核酸病毒複製需要自身攜帶的酵素（enzymes），宿主細胞缺乏相關聚合酶無法代勞。",
+     "new": "RNA 病毒用自己的 RNA 聚合酶複製基因體，但轉譯、蛋白質修飾等步驟仍需要宿主細胞的酵素（enzymes）。",
+     "why": "理由和結論相反"
+    }
+   ],
+   "17": [
+    {
+     "kind": "error",
+     "old": "銅板細胞（copper pennies cells）或夾板細胞（cubiform cells）",
+     "new": "銅板細胞（copper pennies）或 muriform cells",
+     "why": "沒有 cubiform cells 這個名稱"
+    }
+   ],
+   "19": [
+    {
+     "kind": "minor",
+     "old": "TCR 本身缺乏胞內區，",
+     "new": "TCR 的胞內區很短，",
+     "why": "不是沒有"
+    }
+   ],
+   "22": [
+    {
+     "kind": "minor",
+     "old": "主要表現為血小板低下與免疫球蛋白缺乏。",
+     "new": "主要表現為血小板低下、濕疹與反覆感染。",
+     "why": "不是免疫球蛋白缺乏"
+    }
+   ],
+   "26": [
+    {
+     "kind": "error",
+     "old": "參與肉芽腫（granuloma）形成。",
+     "new": "參與血管翳（pannus）形成。",
+     "why": "類風濕性關節炎的滑膜病變是 pannus"
+    }
+   ],
+   "29": [
+    {
+     "kind": "minor",
+     "old": "廣東住血線蟲主要寄生於肺動脈（pulmonary artery）。",
+     "new": "廣東住血線蟲的成蟲寄生於鼠類的肺動脈（pulmonary artery）。",
+     "why": "宿主沒寫清楚"
+    }
+   ],
+   "32": [
+    {
+     "kind": "error",
+     "old": "雖主要因吞食蟲卵引起腸道絛蟲症，但與豬宿主週期密切相關，非完全無關。",
+     "new": "吃進豬肉裡的囊尾幼蟲會得到腸道絛蟲症（taeniasis），成蟲排出的蟲卵再經自體感染，可造成囊蟲症。",
+     "why": "蟲卵引起的是囊蟲症"
+    },
+    {
+     "kind": "error",
+     "old": "透過生食蟹或蝸牛感染，雖非豬肉，但仍屬食物傳播途徑。",
+     "new": "主要透過生食淡水蟹、蝲蛄感染；豬可當它的 paratenic host，生食帶蟲豬肉也可能感染。",
+     "why": "不是蝸牛；和題目的關係沒寫到"
+    }
+   ],
+   "34": [
+    {
+     "kind": "minor",
+     "old": "幼蟎完成吸血後會掉落土壤化蛹，進入下一世代。",
+     "new": "幼蟎吸食組織液後掉落土壤，再發育成若蟎與成蟎。",
+     "why": "恙蟎不吸血、不化蛹"
+    },
+    {
+     "kind": "minor",
+     "old": "成蟎多取食植物種子，",
+     "new": "成蟎在土壤中自由生活，捕食小型節肢動物或蟲卵，",
+     "why": "食性寫錯"
+    }
+   ],
+   "37": [
+    {
+     "kind": "minor",
+     "old": "資料非正態時，",
+     "new": "資料不是常態分布時，",
+     "why": "台灣用語"
+    }
+   ],
+   "39": [
+    {
+     "kind": "error",
+     "old": "勝算比值僅約 0.67，",
+     "new": "勝算比值是 1.0，",
+     "why": "(100/300)÷(1/3)＝1"
+    }
+   ],
+   "43": [
+    {
+     "kind": "minor",
+     "old": "臭氧應為 O₃ 而非 NO₃，",
+     "new": "臭氧應為 O₃ 而非 O₂，二氧化氮應為 NO₂ 而非 NO₃，",
+     "why": "對錯選項"
+    }
+   ],
+   "47": [
+    {
+     "kind": "minor",
+     "old": "（Mental Health Care Act）",
+     "new": "（Mental Health Act）",
+     "why": "法規英文名稱"
+    },
+    {
+     "kind": "error",
+     "old": "於民國七十八年制定公布。",
+     "new": "於民國七十九年制定公布。",
+     "why": "年份寫錯"
+    }
+   ],
+   "49": [
+    {
+     "kind": "minor",
+     "old": "分娩屬於預防保健項目，保險對象無需自行付費。",
+     "new": "分娩是第 48 條列出的項目，免自行負擔費用。",
+     "why": "不是預防保健"
+    }
+   ],
+   "56": [
+    {
+     "kind": "minor",
+     "old": "阿爾普斯他丁（alprostadil）",
+     "new": "alprostadil ",
+     "why": "查不到這個中文藥名"
+    },
+    {
+     "kind": "error",
+     "old": "或動脈導管未閉（patent ductus arteriosus），非墮胎用藥。",
+     "new": "，或讓先天性心臟病新生兒的動脈導管（ductus arteriosus）保持暢通，非墮胎用藥。",
+     "why": "作用是維持暢通，不是治療"
+    },
+    {
+     "kind": "minor",
+     "old": "特羅帕司汀（treprostinil）",
+     "new": "treprostinil ",
+     "why": "查不到這個中文藥名"
+    }
+   ],
+   "57": [
+    {
+     "kind": "minor",
+     "old": "其結構類似氯壓定，",
+     "new": "其結構類似 clonidine，",
+     "why": "藥名"
+    }
+   ],
+   "58": [
+    {
+     "kind": "error",
+     "old": "納洛酮雖首選腸外給藥以達快速效果，但口服仍具生物利用度與臨床活性，故視為有效。",
+     "new": "考選部 A、C 都給分；但納洛酮口服後大多在肝臟首渡代謝掉，生體可用率很低，解毒要用注射或鼻噴。",
+     "why": "口服幾乎無效"
+    }
+   ],
+   "60": [
+    {
+     "kind": "minor",
+     "old": "常見副作用為紅人症候群（Red Man Syndrome）或腎毒性反應。",
+     "new": "副作用包括過敏反應與腎毒性，紅人症候群（Red Man Syndrome）比 vancomycin 少見。",
+     "why": "teicoplanin 較少見"
+    }
+   ],
+   "65": [
+    {
+     "kind": "error",
+     "old": "非諾貝特類（gemfibrozil）",
+     "new": "gemfibrozil ",
+     "why": "非諾貝特是另一種藥 fenofibrate"
+    },
+    {
+     "kind": "minor",
+     "old": "肝腸迴圈（enterohepatic circulation）",
+     "new": "腸肝循環（enterohepatic circulation）",
+     "why": "台灣用語"
+    }
+   ],
+   "66": [
+    {
+     "kind": "minor",
+     "old": "主要作用於心室肌，會降低收縮力，",
+     "new": "作用於心肌與血管平滑肌，會降低收縮力或影響傳導，",
+     "why": "不只心室肌"
+    }
+   ],
+   "70": [
+    {
+     "kind": "minor",
+     "old": "甲氧異丙腎上腺素（metaproterenol）",
+     "new": "metaproterenol ",
+     "why": "中文藥名有誤"
+    }
+   ],
+   "73": [
+    {
+     "kind": "minor",
+     "old": "谷氨酸",
+     "new": "麩胺酸",
+     "why": "台灣用語",
+     "all": true
+    }
+   ],
+   "75": [
+    {
+     "kind": "minor",
+     "old": "：常用於鉛、汞等重金屬（heavy metals）中毒之口服螯合療法，",
+     "new": "：即 penicillamine，主要用於銅過量（Wilson disease），也可用於鉛、汞等重金屬（heavy metals）中毒，",
+     "why": "主要用途是銅"
+    }
+   ],
+   "81": [
+    {
+     "kind": "error",
+     "old": "此現象多見於慢性壓力或特定藥物影響，非急性出血性休克的典型變化。",
+     "new": "休克時腎上腺皮質細胞是脂質耗竭（lipid depletion），不是脂肪堆積。",
+     "why": "方向寫反"
+    }
+   ],
+   "93": [
+    {
+     "kind": "minor",
+     "old": "第一型多發生於年輕女性，",
+     "new": "第一型的好發年齡較輕（約 55～65 歲），",
+     "why": "不是年輕女性"
+    }
+   ],
+   "96": [
+    {
+     "kind": "minor",
+     "old": "毛細管型星狀細胞瘤（Pilocytic Astrocytoma）",
+     "new": "毛狀星狀細胞瘤（Pilocytic Astrocytoma）",
+     "why": "名稱有誤"
+    }
+   ]
+  }
+ },
+ "108030_1": {
+  "read": 99,
+  "fixes": {
+   "1": [
+    {
+     "kind": "error",
+     "old": "紅核脊髓徑（rubrospinal tract）等。",
+     "new": "腹側脊髓小腦徑（ventral spinocerebellar tract）。",
+     "why": "紅核脊髓徑不進小腦"
+    }
+   ],
+   "3": [
+    {
+     "kind": "minor",
+     "old": "開口於半月裂孔後方之總管。",
+     "new": "開口於半月裂孔的後下部。",
+     "why": "語意不通"
+    }
+   ],
+   "9": [
+    {
+     "kind": "minor",
+     "old": "它沿著脛骨前緣上行至小腿內側。",
+     "new": "它經內踝前方上行至小腿內側。",
+     "why": "位置不對"
+    },
+    {
+     "kind": "error",
+     "old": "它由股靜脈分支匯集而成。",
+     "new": "它由脛前靜脈與脛後靜脈匯合而成，往上延續為股靜脈。",
+     "why": "方向寫反"
+    }
+   ],
+   "12": [
+    {
+     "kind": "error",
+     "old": "雖歸類於邊緣系統。主要功能在於情緒記憶與恐懼反應，在經典記憶傳導迴路中的角色較間接。",
+     "new": "是考選部的答案，但它一般也算邊緣系統的核心構造，負責情緒與恐懼記憶；和其他選項的差別是它不在佩茲迴路裡。",
+     "why": "沒說清楚它本來就屬於邊緣系統"
+    }
+   ],
+   "14": [
+    {
+     "kind": "minor",
+     "old": "最終由動眼神經核（Edinger-Westphal nucleus）",
+     "new": "最終由動眼神經副核（Edinger-Westphal nucleus）",
+     "why": "名稱"
+    }
+   ],
+   "15": [
+    {
+     "kind": "minor",
+     "old": "小腦快核",
+     "new": "小腦頂核",
+     "why": "名稱",
+     "all": true
+    },
+    {
+     "kind": "minor",
+     "old": "絨球結節葉（flocculonodular lobe）",
+     "new": "絨球小結葉（flocculonodular lobe）",
+     "why": "名稱"
+    }
+   ],
+   "17": [
+    {
+     "kind": "error",
+     "old": "主要控制眼球運動及調節功能，與淚腺無關。",
+     "new": "主要控制瞳孔收縮與水晶體調節，與淚腺無關。",
+     "why": "不控制眼球運動"
+    }
+   ],
+   "21": [
+    {
+     "kind": "minor",
+     "old": "主要支配胸壁側面與下肺葉外側。",
+     "new": "主要支配胸壁、肋胸膜與橫膈周邊的壁層胸膜。",
+     "why": "肺葉不是肋間神經支配"
+    }
+   ],
+   "23": [
+    {
+     "kind": "minor",
+     "old": "肋膜反折線（pleural reflection）在第九肋高度，劍突下進針可避開此區域。",
+     "new": "左側肋膜反折線（pleural reflection）在第四肋軟骨高度往左偏，胸骨左下緣的心包膜沒有肋膜覆蓋，劍突下進針可避開肋膜。",
+     "why": "高度不對"
+    },
+    {
+     "kind": "minor",
+     "old": "靠近膈神經（phrenic nerve）走行區，可能導致膈肌麻痺。",
+     "new": "仍在右側肋膜腔（pleural cavity）範圍內，容易刺破肋膜。",
+     "why": "沒回答題目問的肋膜"
+    }
+   ],
+   "26": [
+    {
+     "kind": "minor",
+     "old": "體幹神經",
+     "new": "體神經",
+     "why": "名稱",
+     "all": true
+    }
+   ],
+   "27": [
+    {
+     "kind": "error",
+     "old": "其附著點位於子頸與膀胱（bladder）間。",
+     "new": "它從子宮頸與陰道穹窿外側延伸到骨盆側壁。",
+     "why": "附著位置寫錯"
+    },
+    {
+     "kind": "minor",
+     "old": "子頸",
+     "new": "子宮頸",
+     "why": "漏字",
+     "all": true
+    }
+   ],
+   "28": [
+    {
+     "kind": "minor",
+     "old": "骶叢（sacral plexus）",
+     "new": "薦神經叢（sacral plexus）",
+     "why": "名稱"
+    }
+   ],
+   "29": [
+    {
+     "kind": "error",
+     "old": "主要供應大腿後群肌肉（posterior thigh muscles）。",
+     "new": "主要供應髖關節周圍與大腿前、內側的肌肉；大腿後群肌肉由深股動脈的穿通支供應。",
+     "why": "供應範圍寫錯"
+    },
+    {
+     "kind": "error",
+     "old": "後者非源自深股動脈，錯誤。",
+     "new": "後者也源自深股動脈，不是股動脈，錯誤。",
+     "why": "寫反"
+    }
+   ],
+   "32": [
+    {
+     "kind": "minor",
+     "old": "孕激素",
+     "new": "黃體素",
+     "why": "名稱",
+     "all": true
+    }
+   ],
+   "33": [
+    {
+     "kind": "error",
+     "old": "最終橫中隔會移至胸骨柄（manubrium sterni）水平。",
+     "new": "到第八週，橫膈背側部分已下降到第一腰椎高度。",
+     "why": "位置寫錯"
+    }
+   ],
+   "38": [
+    {
+     "kind": "minor",
+     "old": "由濃縮的染色質（chromatin）與蛋白質（protein）組成。",
+     "new": "主要由 rRNA、rDNA 與蛋白質（protein）組成。",
+     "why": "組成不對"
+    },
+    {
+     "kind": "error",
+     "old": "這是具有雙層膜構造的細胞器。",
+     "new": "這是具有單層膜構造的胞器。",
+     "why": "內質網是單層膜"
+    }
+   ],
+   "39": [
+    {
+     "kind": "minor",
+     "old": "線粒體（mitochondria）",
+     "new": "粒線體（mitochondria）",
+     "why": "台灣用語"
+    }
+   ],
+   "49": [
+    {
+     "kind": "minor",
+     "old": "基底核包含尾狀核、殼核（Putamen）與丘腦底核（Subthalamic nucleus）。",
+     "new": "基底核包含尾狀核、殼核（Putamen）、蒼白球、視丘下核（Subthalamic nucleus）與黑質。",
+     "why": "漏列、名稱"
+    },
+    {
+     "kind": "minor",
+     "old": "尾狀核屬於邊緣系統（Limbic system）的基底核部分。",
+     "new": "尾狀核屬於基底核，和前額葉、邊緣系統（Limbic system）有迴路連結。",
+     "why": "不屬於邊緣系統"
+    }
+   ],
+   "50": [
+    {
+     "kind": "error",
+     "old": "位於視神經盤鼻側，",
+     "new": "位於視神經盤顳側，",
+     "why": "寫反"
+    },
+    {
+     "kind": "minor",
+     "old": "兩者位置不同，功能亦不相同。",
+     "new": "題目的英文應為 macula lutea；macula densa 是腎臟的緻密斑。",
+     "why": "沒看出英文寫錯"
+    }
+   ],
+   "51": [
+    {
+     "kind": "error",
+     "old": "三磷酸腺苷酶活性較低但足以維持快速收縮反應。",
+     "new": "三磷酸腺苷酶活性在骨骼肌中最低，收縮慢但不易疲勞；仍比平滑肌高。",
+     "why": "不是快速收縮"
+    }
+   ],
+   "55": [
+    {
+     "kind": "minor",
+     "old": "此時房室瓣 (Atrioventricular valve) 開啟，",
+     "new": "舒張期時房室瓣 (Atrioventricular valve) 開啟，",
+     "why": "前一句講的是收縮期"
+    }
+   ],
+   "56": [
+    {
+     "kind": "error",
+     "old": "會加速鈣離子回收。這會降低胞質鈣離子濃度，減少收縮力。",
+     "new": "會加速鈣離子回收，主要是讓心肌更快放鬆；但肌漿網的鈣離子存量也會增加，不能說它一定降低收縮力。考選部的答案是 C。",
+     "why": "說法太絕對"
+    }
+   ],
+   "64": [
+    {
+     "kind": "minor",
+     "old": "繼續分解為單醣。",
+     "new": "分解為雙醣與寡醣，再由刷狀緣酵素分解為單醣。",
+     "why": "澱粉酶不產生單醣"
+    },
+    {
+     "kind": "error",
+     "old": "脂肪可被胃酸（Gastric acid）乳化，並由脂酶（Lipase）分解為脂肪酸。",
+     "new": "脂肪在小腸由膽鹽（bile salts）乳化，再由胰脂肪酶（pancreatic lipase）分解。",
+     "why": "胃酸不會乳化脂肪"
+    }
+   ],
+   "66": [
+    {
+     "kind": "error",
+     "old": "丙酸根（Propionate）",
+     "new": "丁酸根（butyrate）",
+     "why": "四個碳是丁酸"
+    }
+   ],
+   "68": [
+    {
+     "kind": "minor",
+     "old": "主要受下視丘（suprachiasmatic nucleus）調控",
+     "new": "主要受下視丘的視交叉上核（suprachiasmatic nucleus）調控",
+     "why": "名稱"
+    }
+   ],
+   "69": [
+    {
+     "kind": "minor",
+     "old": "膽固醇必須進入粒線體（mitochondrion）基質才能進行轉化反應。",
+     "new": "膽固醇必須送到粒線體（mitochondrion）內膜才能進行轉化反應。",
+     "why": "和 C 矛盾"
+    }
+   ],
+   "77": [
+    {
+     "kind": "minor",
+     "old": "巨幼貧血（megaloblastic anemia）",
+     "new": "巨母紅血球性貧血（megaloblastic anemia）",
+     "why": "名稱"
+    },
+    {
+     "kind": "minor",
+     "old": "其中心為二價鈷離子，",
+     "new": "其中心為鈷離子，",
+     "why": "氧化態不固定"
+    }
+   ],
+   "84": [
+    {
+     "kind": "error",
+     "old": "才主要由 DNA 聚合酶 I（DNA polymerase I）負責延伸。",
+     "new": "主要由 DNA 聚合酶 III 負責延伸，DNA 聚合酶 I（DNA polymerase I）負責移除引子與填補空隙。",
+     "why": "原核生物是 III"
+    }
+   ],
+   "85": [
+    {
+     "kind": "minor",
+     "old": "翻譯",
+     "new": "轉譯",
+     "why": "台灣用語",
+     "all": true
+    }
+   ],
+   "86": [
+    {
+     "kind": "error",
+     "old": "Dam 甲基轉移酵素（Dam methylase）在複製後立即作用於模板股。",
+     "new": "模板股在複製前就已經被 Dam 甲基轉移酵素（Dam methylase）甲基化。",
+     "why": "順序寫錯"
+    }
+   ],
+   "90": [
+    {
+     "kind": "minor",
+     "old": "與β-丙氨酸。",
+     "new": "與β-丙胺酸（β-alanine）。",
+     "why": "台灣用語"
+    }
+   ],
+   "91": [
+    {
+     "kind": "minor",
+     "old": "谷氨酸（Glutamic acid）",
+     "new": "麩胺酸（Glutamic acid）",
+     "why": "台灣用語"
+    }
+   ],
+   "93": [
+    {
+     "kind": "minor",
+     "old": "它沒有α-胺基結構可形成谷氨酸。",
+     "new": "它是 β-酮酸，不是 α-酮酸。",
+     "why": "理由不對"
+    },
+    {
+     "kind": "minor",
+     "old": "谷氨酸",
+     "new": "麩胺酸",
+     "why": "台灣用語",
+     "all": true
+    }
+   ],
+   "94": [
+    {
+     "kind": "error",
+     "old": "色胺酸在肝臟（liver）與腦部（brain）經羥化酶作用，",
+     "new": "色胺酸在腸道的腸嗜鉻細胞與腦部（brain）經羥化酶作用，",
+     "why": "不在肝臟"
+    }
+   ],
+   "96": [
+    {
+     "kind": "minor",
+     "old": "線粒體（mitochondria）",
+     "new": "粒線體（mitochondria）",
+     "why": "台灣用語"
+    }
+   ]
+  }
+ },
+ "108030_2": {
+  "read": 99,
+  "fixes": {
+   "6": [
+    {
+     "kind": "minor",
+     "old": "聚谷胺酸（polyglutamate）",
+     "new": "聚麩胺酸（polyglutamate）",
+     "why": "台灣用語"
+    }
+   ],
+   "9": [
+    {
+     "kind": "minor",
+     "old": "鏈黴菌素類（streptogramin）",
+     "new": "streptogramin B 類",
+     "why": "容易和 streptomycin（鏈黴素）混淆"
+    }
+   ],
+   "12": [
+    {
+     "kind": "error",
+     "old": "它不含核酸（Nucleic acid），因此缺乏抗原決定簇（Antigenic determinant）。",
+     "new": "它不含核酸（Nucleic acid），胺基酸序列又和宿主自己的正常蛋白質相同。",
+     "why": "沒有抗原性的原因寫錯"
+    },
+    {
+     "kind": "error",
+     "old": "因為缺少核酸結構，傳染性蛋白質通常不具有明顯的抗原性。",
+     "new": "它的胺基酸序列和宿主自己的正常蛋白質相同，會被當成自體蛋白質，通常不具有明顯的抗原性。",
+     "why": "原因寫錯"
+    }
+   ],
+   "16": [
+    {
+     "kind": "minor",
+     "old": "馬爾尼菲青黴菌（Talaromyces marneffii）",
+     "new": "馬爾尼菲青黴菌（Talaromyces marneffei）",
+     "why": "拼字"
+    },
+    {
+     "kind": "error",
+     "old": "在低溫環境下會形成絲狀菌（hyphae）。此時亦產生關節孢子（arthroconidia）。在高溫人體內則轉變為類酵母菌（yeast-like）型態。",
+     "new": "在低溫環境下會形成絲狀菌（hyphae），並產生分生孢子（conidia）。37℃ 時菌絲會斷裂成關節孢子（arthroconidia），再轉變為類酵母菌（yeast-like）型態。",
+     "why": "關節孢子是 37℃ 轉型時產生"
+    },
+    {
+     "kind": "error",
+     "old": "在 25℃培養時，菌絲會斷裂形成關節孢子，這是其特徵之一。",
+     "new": "在 37℃ 轉型時，菌絲會斷裂形成關節孢子，這是其特徵之一。",
+     "why": "溫度寫反"
+    }
+   ],
+   "19": [
+    {
+     "kind": "minor",
+     "old": "的 脫氧核糖核酸（DNA）序列",
+     "new": "的去氧核糖核酸（DNA）序列",
+     "why": "台灣用語"
+    }
+   ],
+   "21": [
+    {
+     "kind": "minor",
+     "old": "顆粒酵素（granzyme），直接破壞靶細胞膜結構。此因子會降低免疫反應強度，",
+     "new": "顆粒酶（granzyme），讓靶細胞凋亡。TGF-β 則會降低免疫反應強度，",
+     "why": "指代不清"
+    }
+   ],
+   "23": [
+    {
+     "kind": "error",
+     "old": "黏膜上皮細胞將二個 IgA 分子（molecule）連接，形成穩定的二聚體。",
+     "new": "漿細胞先用 J chain 把二個 IgA 分子（molecule）接成穩定的二聚體，再由黏膜上皮細胞運送到表面。",
+     "why": "二聚體在漿細胞裡形成"
+    }
+   ],
+   "29": [
+    {
+     "kind": "minor",
+     "old": "此症候群稱為異嗜性胃炎（Anisakiasis）。",
+     "new": "此疾病稱為海獸胃線蟲症（Anisakiasis）。",
+     "why": "名稱"
+    }
+   ],
+   "34": [
+    {
+     "kind": "error",
+     "old": "嗜碘阿米巴（Iodamoeba bütschlii）滋養體（trophozoites）雖具肝醣泡（glycogen vacuole），但此非臨床鑑別重點。該特徵易與其他阿米巴混淆。",
+     "new": "嗜碘阿米巴（Iodamoeba bütschlii）的大肝醣泡（glycogen vacuole）出現在囊體（cyst），不是滋養體（trophozoites）。",
+     "why": "沒指出錯在哪裡"
+    },
+    {
+     "kind": "minor",
+     "old": "男同性戀者及啟智院生因衛生習慣或接觸方式，感染風險顯著較高。此為流行病學重要事實，涉及糞口傳播途徑。",
+     "new": "痢疾阿米巴經糞口傳播，口肛接觸與機構內的集體生活都會增加感染機會，因此這些族群的風險較高。",
+     "why": "原因寫得不清楚"
+    },
+    {
+     "kind": "error",
+     "old": "此結構由核糖核酸組成，可用碘染色觀察。",
+     "new": "此結構由核糖體聚集而成，碘染色看不清楚，要用三色染色（trichrome stain）觀察。",
+     "why": "染色法寫錯"
+    }
+   ],
+   "37": [
+    {
+     "kind": "error",
+     "old": "此類疾病包含鼠疫、霍亂與天花等嚴重威脅公共衛生之疾病。",
+     "new": "此類疾病包含天花、鼠疫、狂犬病與 SARS 等嚴重威脅公共衛生之疾病。",
+     "why": "霍亂是第二類"
+    },
+    {
+     "kind": "error",
+     "old": "日本腦炎（Japanese Encephalitis）屬於第二類傳染病，需於二十四小時內通報。",
+     "new": "日本腦炎（Japanese Encephalitis）屬於第三類傳染病，需於一週內通報。",
+     "why": "分類寫錯"
+    },
+    {
+     "kind": "error",
+     "old": "梅毒（Syphilis）屬於第二類傳染病，需於二十四小時內通報。",
+     "new": "梅毒（Syphilis）屬於第三類傳染病，需於一週內通報。",
+     "why": "分類寫錯"
+    },
+    {
+     "kind": "error",
+     "old": "例如炭疽病（Anthrax）亦屬此類，需高度警惕。",
+     "new": "炭疽病（Anthrax）與霍亂（Cholera）則屬於第二類。",
+     "why": "分類寫錯"
+    }
+   ],
+   "41": [
+    {
+     "kind": "minor",
+     "old": "與題干彙整資料不符",
+     "new": "與題幹的彙整資料不符",
+     "why": "錯字"
+    }
+   ],
+   "43": [
+    {
+     "kind": "error",
+     "old": "可抵禦的最低劑量。",
+     "new": "可抵禦的最高劑量。",
+     "why": "寫反"
+    },
+    {
+     "kind": "error",
+     "old": "非致癌物則以參考劑量是否超過閾值作為判斷標準。",
+     "new": "非致癌物則看暴露劑量除以參考劑量的比值（危害商數，hazard quotient），小於 1 代表可接受。",
+     "why": "判斷方式寫錯"
+    }
+   ],
+   "44": [
+    {
+     "kind": "error",
+     "old": "小黑蚊通常指蠓科昆蟲，如台灣蠓（Culicoides formosanus），不傳播登革病毒。",
+     "new": "小黑蚊是蠓科的台灣鋏蠓（Forcipomyia taiwana），不傳播登革病毒。",
+     "why": "學名寫錯"
+    }
+   ],
+   "45": [
+    {
+     "kind": "error",
+     "old": "八小時共暴露八百分鐘。",
+     "new": "八小時共暴露八十分鐘。",
+     "why": "數字寫錯"
+    },
+    {
+     "kind": "error",
+     "old": "再除以四十八十分鐘總工時",
+     "new": "再除以四百八十分鐘總工時",
+     "why": "數字寫錯"
+    },
+    {
+     "kind": "minor",
+     "old": "六十分 ppm",
+     "new": "六十 ppm",
+     "why": "多字"
+    }
+   ],
+   "47": [
+    {
+     "kind": "error",
+     "old": "這是世界衛生組織（World Health Organization）對亞洲人過重的定義，非肥胖標準。",
+     "new": "這是世界衛生組織（World Health Organization）一般成人的過重標準，非臺灣的肥胖標準。",
+     "why": "不是亞洲人的標準"
+    },
+    {
+     "kind": "minor",
+     "old": "此數值高於實際定義，通常用於更嚴重的肥胖分級參考，非初篩切點。",
+     "new": "此數值高於實際定義，也不是肥胖分級的切點（中度肥胖從 30 起）。",
+     "why": "沒有這個切點"
+    }
+   ],
+   "49": [
+    {
+     "kind": "minor",
+     "old": "的需求彈性。",
+     "new": "的需求。",
+     "why": "增加的是需求，不是彈性"
+    }
+   ],
+   "52": [
+    {
+     "kind": "minor",
+     "old": "DNA（脫氧核糖核酸）烷基化劑",
+     "new": "DNA 烷基化劑",
+     "why": "台灣用語"
+    }
+   ],
+   "56": [
+    {
+     "kind": "minor",
+     "old": "髓袢昇支粗段（thick ascending limb）",
+     "new": "亨利氏環上升支粗段（thick ascending limb）",
+     "why": "台灣用語"
+    }
+   ],
+   "59": [
+    {
+     "kind": "minor",
+     "old": "特羅普司汀（treprostinil）為穩定型",
+     "new": "Treprostinil 為穩定型",
+     "why": "查不到的譯名"
+    },
+    {
+     "kind": "minor",
+     "old": "特羅普司汀是 PGI₂ 致效劑",
+     "new": "Treprostinil 是 PGI₂ 致效劑",
+     "why": "查不到的譯名"
+    },
+    {
+     "kind": "error",
+     "old": "阿爾普斯他定（alprostadil）屬於前列腺素 E₁（PGE₁）類似物，用於動脈導管未閉（patent ductus arteriosus）。",
+     "new": "Alprostadil 就是前列腺素 E₁（PGE₁），用於維持新生兒動脈導管（ductus arteriosus）暢通。",
+     "why": "是維持暢通，不是治療動脈導管未閉"
+    }
+   ],
+   "61": [
+    {
+     "kind": "error",
+     "old": "羧苄西林（Ticarcillin）屬於",
+     "new": "Ticarcillin 屬於",
+     "why": "羧苄西林是 carbenicillin"
+    }
+   ],
+   "72": [
+    {
+     "kind": "minor",
+     "old": "僅少部分經肝臟（Liver）代謝。",
+     "new": "少部分在血液中水解，幾乎不經肝臟（Liver）代謝。",
+     "why": "代謝部位"
+    },
+    {
+     "kind": "minor",
+     "old": "僅少部分經肝臟代謝，故此敘述錯誤。",
+     "new": "幾乎不經肝臟代謝，故此敘述錯誤。",
+     "why": "代謝部位"
+    },
+    {
+     "kind": "minor",
+     "old": "glutamate（穀氨酸）",
+     "new": "glutamate（麩胺酸）",
+     "why": "台灣用語"
+    }
+   ],
+   "75": [
+    {
+     "kind": "error",
+     "old": "二巰基丙磺酸鈉 (sodium dimercaptosuccinate) 可用於",
+     "new": "即 DMPS（2,3-dimercaptopropane-1-sulfonate），可用於",
+     "why": "英文寫成 succimer"
+    },
+    {
+     "kind": "error",
+     "old": "去鐵酮 (deferasirox) 是一種鐵螯合劑",
+     "new": "是一種口服鐵螯合劑",
+     "why": "去鐵酮是 deferiprone"
+    },
+    {
+     "kind": "minor",
+     "old": "離子交換樹脂 (ion exchange resin)",
+     "new": "離子交換劑（ion exchanger）",
+     "why": "不是樹脂"
+    }
+   ],
+   "80": [
+    {
+     "kind": "minor",
+     "old": "白細胞介素 -10",
+     "new": "介白素-10",
+     "why": "台灣用語",
+     "all": true
+    }
+   ],
+   "81": [
+    {
+     "kind": "minor",
+     "old": "轉甲蛋白",
+     "new": "轉甲狀腺素蛋白",
+     "why": "名稱",
+     "all": true
+    }
+   ],
+   "82": [
+    {
+     "kind": "minor",
+     "old": "此組合漏掉瀰漫性血管內凝血，且包含巨大血管瘤，但邏輯不全面。",
+     "new": "此組合漏掉③瀰漫性血管內凝血。",
+     "why": "語意不通"
+    }
+   ],
+   "85": [
+    {
+     "kind": "minor",
+     "old": "格蘭茲曼氏血栓形成不良症（Glanzmann thrombasthenia）",
+     "new": "Glanzmann 血小板無力症（Glanzmann thrombasthenia）",
+     "why": "名稱"
+    }
+   ],
+   "97": [
+    {
+     "kind": "minor",
+     "old": "（activating mutations），與惡性程度相關。",
+     "new": "（activating mutations）。",
+     "why": "沒有根據"
+    }
+   ],
+   "98": [
+    {
+     "kind": "minor",
+     "old": "是朊病毒病（Prion disease）",
+     "new": "是普里昂病（Prion disease）",
+     "why": "台灣用語"
+    }
+   ],
+   "99": [
+    {
+     "kind": "minor",
+     "old": "屬自體免疫血管炎（vasculitis），眼部病變多為視網膜血管阻塞而非肉芽腫。",
+     "new": "屬全身性自體免疫疾病，眼部病變多為視網膜血管炎（vasculitis）或血管阻塞，而非肉芽腫。",
+     "why": "狼瘡不是血管炎的一種"
+    }
+   ]
+  }
+ },
+ "108100_1": {
+  "read": 100,
+  "fixes": {
+   "3": [
+    {
+     "kind": "error",
+     "old": "口腔（oral cavity）與翼腭窩無直接解剖通道。此選項不符合實際骨性結構連結。",
+     "new": "翼腭窩往下經腭大管（greater palatine canal）與口腔（oral cavity）相通。此方向為下方，非後上方。",
+     "why": "有通道，只是方向不對"
+    }
+   ],
+   "6": [
+    {
+     "kind": "minor",
+     "old": "錯誤，此動脈源自腹主動脈，並非從髂外動脈（external iliac artery）發出。",
+     "new": "錯誤，此動脈從髂外血管（external iliac vessels）的前方跨過，進入骨盆腔。",
+     "why": "沒回答選項"
+    }
+   ],
+   "9": [
+    {
+     "kind": "error",
+     "old": "等前臂屈肌群。",
+     "new": "等上臂前側肌群。",
+     "why": "部位寫錯"
+    }
+   ],
+   "12": [
+    {
+     "kind": "minor",
+     "old": "反射手動反應。",
+     "new": "反射性轉動。",
+     "why": "語意不通"
+    }
+   ],
+   "13": [
+    {
+     "kind": "error",
+     "old": "丘腦腹外側核（ventral posterolateral nucleus）",
+     "new": "丘腦腹後外側核（ventral posterolateral nucleus）",
+     "why": "腹外側核是另一個核"
+    }
+   ],
+   "14": [
+    {
+     "kind": "minor",
+     "old": "位於間腳窩前方，但不屬於該凹陷內的結構。",
+     "new": "到橋腦上緣分成兩條大腦後動脈，不在間腳窩內。",
+     "why": "位置不對"
+    },
+    {
+     "kind": "minor",
+     "old": "位置較低且靠下，",
+     "new": "位置較低且靠前，",
+     "why": "重複"
+    }
+   ],
+   "18": [
+    {
+     "kind": "minor",
+     "old": "它主要引流至椎靜脈叢（vertebral venous plexus）或乙狀竇。",
+     "new": "它主要匯入竇匯（confluence of sinuses），也和椎靜脈叢（vertebral venous plexus）相通。",
+     "why": "流向不對"
+    }
+   ],
+   "19": [
+    {
+     "kind": "minor",
+     "old": "位於鎖骨下動脈（subclavian artery）第一段後方。",
+     "new": "由鎖骨下動脈（subclavian artery）第一段的上緣發出。",
+     "why": "位置不對"
+    },
+    {
+     "kind": "minor",
+     "old": "兩者皆源自鎖骨下動脈第一段。",
+     "new": "兩者都是鎖骨下動脈的分支。",
+     "why": "右側肋頸幹多由第二段發出"
+    }
+   ],
+   "20": [
+    {
+     "kind": "minor",
+     "old": "位於右心房（Right atrium）內側的心臟骨架（fibrous skeleton of heart）中。",
+     "new": "位於心房中隔（interatrial septum）下方、靠右心房（Right atrium）這一側。",
+     "why": "不在心臟骨架裡"
+    }
+   ],
+   "21": [
+    {
+     "kind": "minor",
+     "old": "稱為氣管支氣管淋巴結（tracheobronchial nodes）。",
+     "new": "稱為下氣管支氣管淋巴結（inferior tracheobronchial nodes）。",
+     "why": "名稱不完整"
+    }
+   ],
+   "22": [
+    {
+     "kind": "minor",
+     "old": "屬於中上位，通常直接匯入奇靜脈。",
+     "new": "通常經右上肋間靜脈（right superior intercostal vein）匯入奇靜脈。",
+     "why": "不是直接匯入"
+    }
+   ],
+   "23": [
+    {
+     "kind": "error",
+     "old": "通常對應 T4 椎骨水平，而非 C7 椎骨。",
+     "new": "通常對應 T2–T3 椎骨水平，而非 C7 椎骨。",
+     "why": "高度寫錯"
+    },
+    {
+     "kind": "error",
+     "old": "而是第四肋軟骨連接處。",
+     "new": "它是第二肋軟骨連接處。",
+     "why": "肋軟骨寫錯"
+    },
+    {
+     "kind": "error",
+     "old": "用於定位肝臟（liver）上界及胃底（fundus of stomach）。此處也是腹腔穿刺的參考點之一。",
+     "new": "用於定位肝臟（liver）上界、橫膈中央腱與心臟下緣。",
+     "why": "對應構造寫錯"
+    }
+   ],
+   "26": [
+    {
+     "kind": "minor",
+     "old": "在胚胎期間男女皆有，形成納氏管（Canal of Nuck）。",
+     "new": "在胚胎期間男女皆有；女性若沒有閉合，稱為納氏管（Canal of Nuck）。",
+     "why": "語意不清"
+    },
+    {
+     "kind": "minor",
+     "old": "腹橫筋膜形成深環的開口邊緣。後壁亦由該筋膜構成，符合解剖學定義，故為正確選項。",
+     "new": "腹橫筋膜在深環處構成腹股溝管頂部（roof）的外側 1/3，後壁也由它構成，故為正確選項。",
+     "why": "沒解釋選項"
+    }
+   ],
+   "27": [
+    {
+     "kind": "error",
+     "old": "這能防止尿液混入並確保通道開放。",
+     "new": "防止尿液混入與精液逆流，靠的是內尿道括約肌（internal urethral sphincter）收縮。",
+     "why": "機轉寫錯"
+    }
+   ],
+   "28": [
+    {
+     "kind": "minor",
+     "old": "它附著於骨盆側壁。",
+     "new": "它附著於坐骨結節與坐骨支。",
+     "why": "附著點"
+    }
+   ],
+   "29": [
+    {
+     "kind": "minor",
+     "old": "其接受坐骨神經（sciatic nerve）分支支配，非閉孔神經。",
+     "new": "其由薦神經叢（sacral plexus）分出的股方肌神經支配，非閉孔神經。",
+     "why": "神經來源"
+    },
+    {
+     "kind": "minor",
+     "old": "源自骶叢（sacral plexus）。",
+     "new": "也源自薦神經叢。",
+     "why": "台灣用語"
+    }
+   ],
+   "33": [
+    {
+     "kind": "error",
+     "old": "構成橫膈的主要肌肉層（muscle layer），與題目相關。",
+     "new": "在成人橫膈只占後外側的一小部分，也是組成構造之一。",
+     "why": "肌肉層主要來自體壁"
+    }
+   ],
+   "36": [
+    {
+     "kind": "error",
+     "old": "玻璃體血管（hyaloid vessels）系統會逐漸退化。視網膜中央動脈和靜脈（central artery and vein of retina）源自中胚層（mesoderm）血管侵入視柄（optic stalk）。",
+     "new": "玻璃體血管（hyaloid vessels）的遠側端會逐漸退化，近側端則保留下來，成為視網膜中央動脈和靜脈（central artery and vein of retina）。",
+     "why": "來源寫錯"
+    },
+    {
+     "kind": "error",
+     "old": "視網膜中央動脈和靜脈源自中胚層血管侵入視柄，而非玻璃體血管的衍生物。玻璃體血管主要退化形成維氏管（Cloquet canal），不直接成為永久血管，故此敘述錯誤。",
+     "new": "視網膜中央動脈和靜脈源自玻璃體血管的近側端，不是遠側端。遠側端會退化，留下玻璃體管（hyaloid canal，又稱 Cloquet canal），故此敘述錯誤。",
+     "why": "來源寫錯"
+    }
+   ],
+   "48": [
+    {
+     "kind": "minor",
+     "old": "少突膠質細胞",
+     "new": "寡突膠細胞",
+     "why": "台灣用語",
+     "all": true
+    },
+    {
+     "kind": "minor",
+     "old": "儲存糖原（glycogen）",
+     "new": "儲存肝醣（glycogen）",
+     "why": "台灣用語"
+    }
+   ],
+   "49": [
+    {
+     "kind": "error",
+     "old": "視丘前核",
+     "new": "頂蓋前核",
+     "why": "pretectal nucleus 不是視丘的核",
+     "all": true
+    }
+   ],
+   "61": [
+    {
+     "kind": "minor",
+     "old": "漢德爾效應（Haldane effect）",
+     "new": "Haldane 效應",
+     "why": "譯名"
+    },
+    {
+     "kind": "minor",
+     "old": "漢德爾效應",
+     "new": "Haldane 效應",
+     "why": "譯名",
+     "all": true
+    }
+   ],
+   "63": [
+    {
+     "kind": "error",
+     "old": "釋放的是去甲腎上腺素 (Norepinephrine) 而非乙醯膽鹼。",
+     "new": "釋放的是去甲腎上腺素 (Norepinephrine)，不是 epinephrine，而且會抑制直腸收縮。",
+     "why": "比較的對象寫錯"
+    },
+    {
+     "kind": "minor",
+     "old": "骶髓 (Sacral cord)",
+     "new": "薦髓 (Sacral cord)",
+     "why": "台灣用語"
+    }
+   ],
+   "64": [
+    {
+     "kind": "error",
+     "old": "膽汁輔因子（colipase）的前驅物（procolipase）會被",
+     "new": "Colipase 的前驅物（procolipase）由胰臟分泌，會被",
+     "why": "colipase 來自胰臟，不是膽汁"
+    },
+    {
+     "kind": "minor",
+     "old": "脫氧核糖核酸酶（deoxyribonuclease）",
+     "new": "去氧核糖核酸酶（deoxyribonuclease）",
+     "why": "台灣用語"
+    }
+   ],
+   "65": [
+    {
+     "kind": "error",
+     "old": "亨氏管上升段粗枝利用鈉-氯協同運輸蛋白（Na⁺-Cl⁻ cotransporter）將離子移出至間質（interstitium），而非分泌至腎小管管腔（renal tubule lumen）。",
+     "new": "亨氏管上升段粗枝用的是鈉-鉀-氯協同運輸蛋白（Na⁺-K⁺-2Cl⁻ cotransporter），把離子從管腔再吸收到間質（interstitium），而非分泌至腎小管管腔（renal tubule lumen）。",
+     "why": "運輸蛋白寫錯"
+    }
+   ],
+   "68": [
+    {
+     "kind": "minor",
+     "old": "進而引發去極化而非促進分泌的直接步驟。",
+     "new": "才會去極化、促進分泌；通道打開反而抑制分泌。",
+     "why": "語意不通"
+    }
+   ],
+   "69": [
+    {
+     "kind": "error",
+     "old": "主要回應心室擴張，",
+     "new": "主要回應心房擴張，",
+     "why": "部位寫錯"
+    }
+   ],
+   "71": [
+    {
+     "kind": "minor",
+     "old": "抑制黃體分解（luteolysis）並非催產素的主要功能，此與黃體素（progesterone）相關，故錯誤。",
+     "new": "催產素會促進 PGF₂α 分泌，有助於黃體分解（luteolysis），不是抑制，故錯誤。",
+     "why": "理由不對"
+    }
+   ],
+   "85": [
+    {
+     "kind": "error",
+     "old": "主要構成軟骨素硫酸鹽（chondroitin sulfate）的骨架。",
+     "new": "不是黏多醣常見的重複單位；含半乳糖的硫酸角質素（keratan sulfate），搭配的是 N-乙醯葡糖胺。",
+     "why": "和 D 矛盾"
+    }
+   ],
+   "86": [
+    {
+     "kind": "minor",
+     "old": "胰高血糖素（glucagon）",
+     "new": "升糖素（glucagon）",
+     "why": "台灣用語"
+    }
+   ],
+   "87": [
+    {
+     "kind": "error",
+     "old": "它主要活化磷酸果糖激酶（phosphofructokinase）。",
+     "new": "它會活化下游的丙酮酸激酶（pyruvate kinase）。",
+     "why": "活化對象寫錯"
+    }
+   ],
+   "88": [
+    {
+     "kind": "error",
+     "old": "此步驟不產生高能鍵。",
+     "new": "此步驟只是脫水，不會產生三磷酸腺苷。",
+     "why": "這一步會形成高能的 PEP"
+    }
+   ],
+   "89": [
+    {
+     "kind": "minor",
+     "old": "甲酮戊二酸（α-ketoglutarate）",
+     "new": "α-酮戊二酸（α-ketoglutarate）",
+     "why": "名稱"
+    }
+   ],
+   "94": [
+    {
+     "kind": "error",
+     "old": "草酸乙醯輔酶 A（oxaloacetate）",
+     "new": "草醯乙酸（oxaloacetate）",
+     "why": "名稱寫成別的物質"
+    },
+    {
+     "kind": "error",
+     "old": "導致草酸乙醯輔酶 A 缺乏。",
+     "new": "導致草醯乙酸缺乏。",
+     "why": "名稱寫成別的物質"
+    }
+   ],
+   "99": [
+    {
+     "kind": "minor",
+     "old": "是直接克隆生物體的完整 脫氧核糖核酸（DNA）序列。",
+     "new": "是直接選殖生物體完整的去氧核糖核酸（DNA）序列。",
+     "why": "台灣用語"
+    },
+    {
+     "kind": "error",
+     "old": "補體 DNA（cDNA）",
+     "new": "互補 DNA（cDNA）",
+     "why": "補體是免疫學的 complement"
+    },
+    {
+     "kind": "minor",
+     "old": "成為小片段以便克隆。",
+     "new": "成為小片段以便選殖。",
+     "why": "台灣用語"
+    }
+   ],
+   "100": [
+    {
+     "kind": "minor",
+     "old": "互補脫氧核醣核酸（cDNA）",
+     "new": "互補 DNA（cDNA）",
+     "why": "名稱"
+    },
+    {
+     "kind": "minor",
+     "old": "製成互補脫氧核醣核酸，",
+     "new": "製成互補 DNA，",
+     "why": "名稱"
+    }
+   ]
+  }
+ },
+ "108100_2": {
+  "read": 99,
+  "fixes": {
+   "1": [
+    {
+     "kind": "error",
+     "old": "索狀因子（cord factor）主要與結核桿菌之毒力相關，非奴卡氏菌屬之特徵，故非最佳選項。",
+     "new": "索狀因子（cord factor）也是奴卡氏菌屬的毒力因子，能阻止吞噬體與溶小體融合，故敘述錯誤。",
+     "why": "奴卡氏菌會產生 cord factor"
+    }
+   ],
+   "5": [
+    {
+     "kind": "error",
+     "old": "因毒素穿透力較差。不易誘發高效價抗體。皮膚感染較少引發全身性免疫反應。",
+     "new": "因溶血素 O 會被皮膚脂質中的膽固醇（cholesterol）抑制，不易誘發高效價抗體，要改測 anti-DNase B。",
+     "why": "原因寫錯"
+    }
+   ],
+   "7": [
+    {
+     "kind": "minor",
+     "old": "通常需要兩週以上才能形成可見菌落。",
+     "new": "需要七天以上才能形成可見菌落，結核桿菌要 3–8 週。",
+     "why": "分類的界線是七天"
+    }
+   ],
+   "11": [
+    {
+     "kind": "minor",
+     "old": "風疹病毒（Rubella virus）才易導致先天性風疹綜合症，",
+     "new": "德國麻疹病毒（Rubella virus）才易導致先天性德國麻疹症候群，",
+     "why": "台灣用語"
+    }
+   ],
+   "12": [
+    {
+     "kind": "minor",
+     "old": "線粒體（mitochondria）",
+     "new": "粒線體（mitochondria）",
+     "why": "台灣用語"
+    }
+   ],
+   "14": [
+    {
+     "kind": "minor",
+     "old": "鉀氫氧化鉀（KOH）",
+     "new": "氫氧化鉀（KOH）",
+     "why": "多字"
+    }
+   ],
+   "23": [
+    {
+     "kind": "minor",
+     "old": "單靠細胞激素不足以誘導特異性免疫球蛋白 G1（immunoglobulin G1）抗體產生，描述錯誤。",
+     "new": "而且小鼠要轉換成免疫球蛋白 G1（immunoglobulin G1）需要 IL-4，描述錯誤。",
+     "why": "沒說到關鍵的 IL-4"
+    }
+   ],
+   "26": [
+    {
+     "kind": "minor",
+     "old": "高親和力自體反應性克隆",
+     "new": "高親和力的自體反應性株落",
+     "why": "台灣用語"
+    }
+   ],
+   "28": [
+    {
+     "kind": "minor",
+     "old": "抗白細胞介素 -5（IL-5）",
+     "new": "抗介白素-5（IL-5）",
+     "why": "台灣用語"
+    }
+   ],
+   "30": [
+    {
+     "kind": "minor",
+     "old": "此病變主要由犬鉤蟲（Ancylostoma caninum）的幼蟲引起。",
+     "new": "此病變由貓、犬鉤蟲的幼蟲引起，例如巴西鉤蟲（Ancylostoma braziliense）與犬鉤蟲（Ancylostoma caninum）。",
+     "why": "不只一種"
+    }
+   ],
+   "31": [
+    {
+     "kind": "minor",
+     "old": "可能導致中樞神經系統（Central nervous system），但",
+     "new": "可能侵犯中樞神經系統（Central nervous system），但",
+     "why": "漏字"
+    }
+   ],
+   "33": [
+    {
+     "kind": "minor",
+     "old": "則位於東非與南非。",
+     "new": "則位於東非與非洲南部。",
+     "why": "容易誤會成南非共和國"
+    },
+    {
+     "kind": "error",
+     "old": "蘇丹境內主要為羅得西亞錐蟲。岡比亞錐蟲並未在此分佈。兩者地理範圍不重疊。",
+     "new": "蘇丹境內流行的是岡比亞錐蟲。目前同時有兩種錐蟲分布的國家是烏干達（Uganda）。",
+     "why": "兩種寫反"
+    }
+   ],
+   "34": [
+    {
+     "kind": "error",
+     "old": "羅馬尼亞徵象（Romaña's sign）",
+     "new": "Romaña 徵象（Romaña's sign）",
+     "why": "Romaña 是人名，不是羅馬尼亞"
+    }
+   ],
+   "35": [
+    {
+     "kind": "minor",
+     "old": "內進行裂殖生殖（schizogony）。",
+     "new": "內，以出芽方式（budding）無性生殖。",
+     "why": "生殖方式"
+    }
+   ],
+   "44": [
+    {
+     "kind": "minor",
+     "old": "是局部或整體換氣最常見的目的之一。",
+     "new": "是整體換氣最主要的目的。",
+     "why": "局部排氣是直接抽走污染物"
+    }
+   ],
+   "48": [
+    {
+     "kind": "error",
+     "old": "則關注計畫結束後的短期健康指標改變。衝擊評價（Impact Evaluation）評估計畫對社區或群體的長期影響。",
+     "new": "則關注健康狀態與生活品質的長期改變。衝擊評價（Impact Evaluation）評估計畫的立即影響，例如知識、態度與行為的改變。",
+     "why": "兩種寫反"
+    },
+    {
+     "kind": "error",
+     "old": "錯誤。衝擊評價評估計畫對社區或群體的長期影響。",
+     "new": "錯誤。衝擊評價評估計畫對知識、態度與行為的立即影響。",
+     "why": "寫反"
+    }
+   ],
+   "51": [
+    {
+     "kind": "error",
+     "old": "腸道致病性大腸桿菌（Enterotoxigenic Escherichia coli）",
+     "new": "腸毒素型大腸桿菌（Enterotoxigenic Escherichia coli）",
+     "why": "腸道致病性是 EPEC"
+    }
+   ],
+   "52": [
+    {
+     "kind": "minor",
+     "old": "屬於 分子標靶（mTOR）抑制劑",
+     "new": "屬於 mTOR 抑制劑",
+     "why": "名稱"
+    },
+    {
+     "kind": "minor",
+     "old": "腎毒性較環孢靈低。",
+     "new": "同樣有腎毒性。",
+     "why": "說法不可靠"
+    }
+   ],
+   "54": [
+    {
+     "kind": "error",
+     "old": "此機轉會減少鈣離子重吸收，",
+     "new": "此機轉會增加鈣離子重吸收，",
+     "why": "寫反"
+    }
+   ],
+   "55": [
+    {
+     "kind": "minor",
+     "old": "奈多羅米爾（nedocromil）屬於",
+     "new": "Nedocromil 屬於",
+     "why": "查不到的譯名"
+    },
+    {
+     "kind": "minor",
+     "old": "奈多羅米爾為肥大細胞",
+     "new": "Nedocromil 為肥大細胞",
+     "why": "查不到的譯名"
+    },
+    {
+     "kind": "minor",
+     "old": "阿爾布特羅爾（albuterol）",
+     "new": "Albuterol",
+     "why": "查不到的譯名"
+    }
+   ],
+   "56": [
+    {
+     "kind": "minor",
+     "old": "布斯匹隆（Buspirone）",
+     "new": "Buspirone",
+     "why": "查不到的譯名"
+    }
+   ],
+   "59": [
+    {
+     "kind": "minor",
+     "old": "髓質酸（mycolic acid）",
+     "new": "黴菌酸（mycolic acid）",
+     "why": "名稱"
+    }
+   ],
+   "60": [
+    {
+     "kind": "error",
+     "old": "它們會與血紅素（hemoglobin）競爭白蛋白（albumin）結合位置。",
+     "new": "它們會與膽紅素（bilirubin）競爭白蛋白（albumin）結合位置。",
+     "why": "競爭對象寫錯"
+    },
+    {
+     "kind": "error",
+     "old": "磺胺類抗生素會取代血紅素上的膽紅素結合位置。",
+     "new": "磺胺類抗生素會把膽紅素從白蛋白上擠下來。",
+     "why": "結合對象寫錯"
+    }
+   ],
+   "64": [
+    {
+     "kind": "minor",
+     "old": "合成孕激素（progestin）",
+     "new": "合成黃體素（progestin）",
+     "why": "台灣用語"
+    }
+   ],
+   "66": [
+    {
+     "kind": "minor",
+     "old": "線粒體",
+     "new": "粒線體",
+     "why": "台灣用語",
+     "all": true
+    }
+   ],
+   "69": [
+    {
+     "kind": "minor",
+     "old": "因此可能引發痙攣（spasm）。此項不是其作用。",
+     "new": "因此可能引發痙攣（spasm），抗痙攣不是其作用。",
+     "why": "指代不清"
+    }
+   ],
+   "70": [
+    {
+     "kind": "minor",
+     "old": "D-dimethylcysteine 並非臨床用於汞中毒的標準解毒藥物名稱。",
+     "new": "D-dimethylcysteine 就是 penicillamine，主要用於排銅，例如威爾森氏症（Wilson disease），不是急性無機汞鹽中毒的用藥。",
+     "why": "沒說明是什麼藥"
+    }
+   ],
+   "75": [
+    {
+     "kind": "error",
+     "old": "為脂蛋白主要結構蛋白，與前蛋白轉化酶枯草溶菌素 9（PCSK9）抑制劑相關，不直接受依折麥布影響。",
+     "new": "為脂蛋白主要結構蛋白，是 mipomersen 的作用標的，不直接受依折麥布影響。",
+     "why": "標的寫錯"
+    }
+   ],
+   "85": [
+    {
+     "kind": "minor",
+     "old": "才是急性發炎的表現。",
+     "new": "才是感染或慢性發炎的表現。",
+     "why": "急性發炎主要是急性期蛋白上升"
+    },
+    {
+     "kind": "minor",
+     "old": "急性發炎（acute inflammation）通常引起多株丙型球蛋白血症，而非單株。",
+     "new": "急性發炎（acute inflammation）主要讓急性期蛋白上升；發炎造成的丙型球蛋白增加也是多株，而非單株。",
+     "why": "急性發炎主要是急性期蛋白上升"
+    }
+   ],
+   "93": [
+    {
+     "kind": "minor",
+     "old": "沉積在腎小球基底膜（glomerular basement membrane）的上方。",
+     "new": "沉積在腎小球基底膜（glomerular basement membrane）的上皮側（subepithelial）。",
+     "why": "位置"
+    }
+   ]
+  }
+ },
+ "109020_1": {
+  "read": 99,
+  "fixes": {
+   "5": [
+    {
+     "kind": "error",
+     "old": "此裂隙連接眼眶（orbit）深部與顱中窩（middle cranial fossa）。\n容許動眼神經（oculomotor nerve）等結構通過。",
+     "new": "眶上裂連接眼眶（orbit）與顱中窩（middle cranial fossa），容許動眼神經（oculomotor nerve）等結構通過。\n眶下裂則連接眼眶與翼腭窩（pterygopalatine fossa）、顳下窩（infratemporal fossa），通過的是上頜神經的分支。",
+     "why": "原句接在眶下裂後面，把眶上裂的位置和通過的神經寫給了眶下裂"
+    }
+   ],
+   "8": [
+    {
+     "kind": "error",
+     "old": "起源位置位於腹腔動脈幹（celiac trunk）分叉點的下方附近。",
+     "new": "起源位置在腹腔動脈幹（celiac trunk）的上方附近，緊貼橫膈下方。",
+     "why": "膈下動脈在腹腔動脈幹上方發出"
+    }
+   ],
+   "9": [
+    {
+     "kind": "minor",
+     "old": "第一層為腹外斜肌腱膜（aponeurosis of external oblique muscle）。第二層為提睪肌（cremaster muscle）。第三層為腹橫筋膜（transversalis fascia）。",
+     "new": "第一層為外精索筋膜（external spermatic fascia），來自腹外斜肌腱膜。第二層為提睪肌筋膜（cremasteric fascia），來自腹內斜肌。第三層為內精索筋膜（internal spermatic fascia），來自腹橫筋膜。",
+     "why": "原句寫的是三層的來源，不是筋膜的名稱"
+    }
+   ],
+   "10": [
+    {
+     "kind": "error",
+     "old": "同源於女性尿道旁腺（Skene's glands）",
+     "new": "同源於女性的前庭大腺（Bartholin's glands）",
+     "why": "尿道球腺對應前庭大腺；Skene 腺對應前列腺"
+    }
+   ],
+   "19": [
+    {
+     "kind": "error",
+     "old": "換言之，副交感路徑是通過動眼神經的下部纖維傳遞至眼外肌（extraocular muscles）。",
+     "new": "換言之，副交感路徑經由動眼神經下分支，最後到達眼內肌（睫狀肌與瞳孔括約肌）。",
+     "why": "副交感支配眼內肌，不是眼外肌"
+    },
+    {
+     "kind": "error",
+     "old": "節後纖維（postganglionic fibers）則經長睫狀神經（long ciliary nerve）返回眼球控制收縮。",
+     "new": "節後纖維（postganglionic fibers）則經短睫狀神經（short ciliary nerves）進入眼球控制收縮。",
+     "why": "長睫狀神經走的是感覺與交感纖維"
+    }
+   ],
+   "20": [
+    {
+     "kind": "minor",
+     "old": "此結構屬於心包（pericardium）內的重要解剖標記，用於區分縱隔腔（mediastinum）的區域。",
+     "new": "此結構位於心包（pericardium）外、上縱隔的下緣附近，左側喉返神經就從它的外側繞過主動脈弓。",
+     "why": "動脈韌帶在心包外"
+    }
+   ],
+   "24": [
+    {
+     "kind": "error",
+     "old": "喉返神經（recurrent laryngeal nerve）在胸腔內沿氣管旁下行，位置靠近肺門。左側喉返神經（left recurrent laryngeal nerve）繞過主動脈弓（aortic arch），右側繞過鎖骨下動脈（subclavian artery）。",
+     "new": "左側喉返神經（left recurrent laryngeal nerve）在胸腔內繞過主動脈弓（aortic arch），位置靠近左肺門；右側繞過鎖骨下動脈（subclavian artery）。兩側繞過血管後，都沿氣管與食道之間的溝往上走到喉部。",
+     "why": "喉返神經繞過血管後是上行，不是下行"
+    }
+   ],
+   "31": [
+    {
+     "kind": "minor",
+     "old": "亦屬遠排腕骨，位於中排位置。",
+     "new": "亦屬遠排腕骨，不與橈骨相關節。",
+     "why": "腕骨只有近排、遠排，沒有中排"
+    },
+    {
+     "kind": "minor",
+     "old": "三角骨與豆狀骨位於尺側，主要與橈骨遠端之關節盤（articular disc）相關節，不直接接觸橈骨體。",
+     "new": "三角骨與豆狀骨位於尺側。三角骨隔著關節盤（articular disc）與尺骨相對，豆狀骨只與三角骨相關節，兩者平常都不直接接觸橈骨。",
+     "why": "和關節盤相關節的只有三角骨"
+    }
+   ],
+   "32": [
+    {
+     "kind": "minor",
+     "old": "中膈 (septum transversum)",
+     "new": "橫中隔 (septum transversum)",
+     "why": "名稱"
+    }
+   ],
+   "33": [
+    {
+     "kind": "error",
+     "old": "第三咽溝（third pharyngeal groove）參與形成胸腺（thymus）和甲狀旁腺下葉（inferior parathyroid glands）。與外聽道無關。",
+     "new": "第三咽溝（third pharyngeal groove）會被第二咽弓蓋住而消失。形成胸腺（thymus）和下甲狀旁腺（inferior parathyroid glands）的是第三咽囊（pharyngeal pouch），不是咽溝。",
+     "why": "把咽囊的衍生物寫給了咽溝"
+    },
+    {
+     "kind": "error",
+     "old": "第四咽溝（fourth pharyngeal groove）參與形成甲狀旁腺上葉（superior parathyroid glands）。不會形成外聽道結構。",
+     "new": "第四咽溝（fourth pharyngeal groove）同樣會消失。形成上甲狀旁腺（superior parathyroid glands）的是第四咽囊。",
+     "why": "把咽囊的衍生物寫給了咽溝"
+    }
+   ],
+   "37": [
+    {
+     "kind": "error",
+     "old": "類上皮細胞（epithelioid cell）是活化後的巨噬細胞（macrophage）。它們形態類似上皮細胞（epithelial cell），但缺乏真正的細胞極性（cellular polarity）。因此不具備上皮組織（epithelial tissue）特有的游離面與基底膜結構。此為組織學鑑別重點。",
+     "new": "類上皮組織（epithelioid tissue）的細胞和上皮細胞（epithelial cell）一樣緊密排列，有側區和基底區，但沒有游離表面。常見的例子是腎上腺皮質、胰島、黃體等內分泌組織。不要和肉芽腫裡的類上皮細胞（活化的巨噬細胞）搞混。",
+     "why": "整段講成肉芽腫的類上皮細胞；題目問的是組織學的類上皮組織"
+    },
+    {
+     "kind": "error",
+     "old": "類上皮細胞沒有游離表面（free surface），因為它們不形成覆蓋層或管腔內襯。此敘述錯誤，故選 A。",
+     "new": "類上皮組織的細胞被其他細胞或結締組織包圍，不形成覆蓋層或管腔內襯，所以沒有游離表面（free surface）。此敘述錯誤，故選 A。",
+     "why": "配合關鍵觀念改寫"
+    },
+    {
+     "kind": "error",
+     "old": "類上皮細胞之間有緊密連接，可視為具有側區（lateral domain）特徵。此敘述相對正確。",
+     "new": "相鄰的細胞緊密相貼、有細胞間連接，具有側區（lateral domain）。此敘述正確。",
+     "why": "配合關鍵觀念改寫"
+    },
+    {
+     "kind": "error",
+     "old": "雖然缺乏極性，但形態上仍可辨識出類似基底區（basal domain）的結構方向。此敘述在比較下較非主要錯誤。",
+     "new": "細胞朝向結締組織的一側是基底區（basal domain）。此敘述正確。",
+     "why": "配合關鍵觀念改寫"
+    },
+    {
+     "kind": "error",
+     "old": "類上皮細胞通常聚集於肉芽腫（granuloma）內，不直接附著於基底膜（basement membrane），但在選項比較中 A 最明顯錯誤。",
+     "new": "基底區與基底膜（basement membrane）接觸，這點和一般上皮相同。此敘述正確。",
+     "why": "配合關鍵觀念改寫"
+    }
+   ],
+   "38": [
+    {
+     "kind": "error",
+     "old": "橫小管（T-tubules）在平滑肌中較少見，且主要參與興奮收縮耦聯（excitation-contraction coupling），不直接固著細絲。",
+     "new": "平滑肌沒有橫小管（T-tubules）。橫小管見於骨骼肌與心肌，負責興奮收縮耦聯（excitation-contraction coupling），也不固著細絲。",
+     "why": "平滑肌沒有橫小管（107020_1 #38 考過）"
+    }
+   ],
+   "39": [
+    {
+     "kind": "minor",
+     "old": "屬於閉鎖型結構，血管內皮間存在裂隙。新生血球必須穿透內皮（endothelium）細胞層才能進入血液循環。",
+     "new": "屬於封閉型。新生血球必須穿透內皮（endothelium）才能進入血液循環，擠過內皮細胞時會形成暫時的開口。",
+     "why": "血球是穿過內皮細胞，不是走細胞間的裂隙"
+    },
+    {
+     "kind": "minor",
+     "old": "骨髓竇狀內皮細胞間有裂隙，允許成熟血球遷移。",
+     "new": "成熟的血球穿過竇狀血管的內皮細胞，進入循環。",
+     "why": "同上"
+    }
+   ],
+   "40": [
+    {
+     "kind": "error",
+     "old": "雖然神經內膜中確實存在纖維母細胞（fibroblast），但關於膠原纖維合成來源的特定定義在此題中被判定為不精確，故選此項。",
+     "new": "神經內膜裡的纖維母細胞（fibroblast）很少，膠原纖維大部分由許旺細胞（Schwann cell）合成，故選此項。",
+     "why": "原句沒有說明原因；依組織學教科書與官方答案"
+    }
+   ],
+   "43": [
+    {
+     "kind": "minor",
+     "old": "壁細胞（parietal cell）位於胃底腺（gastric gland）深部，負責分泌鹽酸活化酵素並促進維生素 B12 吸收。",
+     "new": "壁細胞（parietal cell）多在胃底腺（gastric gland）的頸部與上半部，負責分泌鹽酸，以及幫助維生素 B12 吸收的內在因子。",
+     "why": "腺體深部主要是主細胞"
+    }
+   ],
+   "45": [
+    {
+     "kind": "error",
+     "old": "具纖毛（cilia）與基細胞（basal cell）。",
+     "new": "具靜纖毛（stereocilia，其實是長的微絨毛）與基細胞（basal cell）。",
+     "why": "輸精管上皮是靜纖毛，不是會擺動的纖毛"
+    }
+   ],
+   "50": [
+    {
+     "kind": "error",
+     "old": "這代表左眼的內側與右眼的外側視野缺失，而非雙眼外側。",
+     "new": "這代表左眼的外側與右眼的內側視野缺失，而非雙眼外側。",
+     "why": "左側同向性偏盲：左眼的顳側、右眼的鼻側"
+    }
+   ],
+   "57": [
+    {
+     "kind": "minor",
+     "old": "低強度活動先使用肌纖維（Muscle fibers），高強度活動才動用快肌纖維。",
+     "new": "低強度活動先使用慢肌纖維（slow fibers），高強度活動才動用快肌纖維。",
+     "why": "漏了「慢」"
+    },
+    {
+     "kind": "error",
+     "old": "慢氧化糖酵解纖維（Fast-oxidative-glycolytic fibers）介於中間強度。",
+     "new": "快氧化糖酵解纖維（Fast-oxidative-glycolytic fibers）介於中間強度。",
+     "why": "快寫成慢"
+    }
+   ],
+   "64": [
+    {
+     "kind": "error",
+     "old": "因胰島素分泌滯後所致。",
+     "new": "因胰島素分泌過多所致。",
+     "why": "和前面「胰島素過度分泌」矛盾"
+    }
+   ],
+   "74": [
+    {
+     "kind": "error",
+     "old": "色胺酸（Tryptophan）、酪胺酸（Tyrosine）與苯丙胺酸（Phenylalanine）具有共軛雙鍵系統（conjugated double bond system）。\n這些分子能吸收波長約 280 nm 的光線。",
+     "new": "色胺酸（Tryptophan）與酪胺酸（Tyrosine）的側鏈能吸收波長約 280 nm 的光線。\n苯丙胺酸（Phenylalanine）的吸收峰在 257 nm 附近，對 280 nm 幾乎沒有貢獻。",
+     "why": "苯丙胺酸不吸收 280 nm"
+    },
+    {
+     "kind": "error",
+     "old": "與組織胺酸（Histidine）均缺乏芳香環（aromatic ring）結構。",
+     "new": "與組織胺酸（Histidine）都不吸收 280 nm。組織胺酸雖然有咪唑環，吸收波長比 280 nm 短得多。",
+     "why": "組織胺酸的咪唑環也是芳香環"
+    }
+   ],
+   "76": [
+    {
+     "kind": "minor",
+     "old": "分為六大類。",
+     "new": "分為七大類（2018 年增加了第七類移位酶 translocase，以前是六大類）。",
+     "why": "2018 年起是七大類"
+    }
+   ],
+   "79": [
+    {
+     "kind": "error",
+     "old": "紫外光吸收值在此時會增加百分之五十。",
+     "new": "紫外光吸收值（260 nm）在完全變性時約增加 40%，在熔解溫度時增加到一半。",
+     "why": "變性百分比和吸光值的增加幅度搞混"
+    }
+   ],
+   "82": [
+    {
+     "kind": "minor",
+     "old": "主要穩定解開後的 DNA 雙股。",
+     "new": "主要穩定解開後的單股 DNA。",
+     "why": "穩定的是單股"
+    }
+   ],
+   "84": [
+    {
+     "kind": "error",
+     "old": "此過程需特定起始因子協助識別啟動子區域。",
+     "new": "此過程需起始因子協助辨識 5' 端帽，再往下游找到起始密碼子。",
+     "why": "啟動子是轉錄用的"
+    }
+   ],
+   "91": [
+    {
+     "kind": "minor",
+     "old": "心臟毒性類固醇 (Cardiotonic steroid)",
+     "new": "強心類固醇 (Cardiotonic steroid)",
+     "why": "意思寫反"
+    }
+   ],
+   "92": [
+    {
+     "kind": "error",
+     "old": "肝臟粒線體內的 HMG-CoA 合成酶催化 HMG-CoA 轉為乙酰乙酸（acetoacetate）。",
+     "new": "肝臟粒線體內的 HMG-CoA 合成酶把乙醯乙醯輔酶 A 與乙醯輔酶 A 合成 HMG-CoA，再由 HMG-CoA 裂解酶（HMG-CoA lyase）分解出乙醯乙酸（acetoacetate）。",
+     "why": "把裂解酶的反應寫給了合成酶"
+    }
+   ],
+   "94": [
+    {
+     "kind": "minor",
+     "old": "谷草轉氨酶 (GOT)",
+     "new": "麩胺酸草醋酸轉胺酶 (GOT)",
+     "why": "台灣用語"
+    },
+    {
+     "kind": "minor",
+     "old": "谷丙轉氨酶 (GPT)",
+     "new": "麩胺酸丙酮酸轉胺酶 (GPT)",
+     "why": "台灣用語"
+    }
+   ]
+  }
+ },
+ "109020_2": {
+  "read": 99,
+  "fixes": {
+   "1": [
+    {
+     "kind": "error",
+     "old": "預防主要靠傷口處理與破傷風類毒素（tetanus toxoid）接種。",
+     "new": "預防主要靠妥善的傷口處理與清創；破傷風類毒素（tetanus toxoid）只能預防破傷風。",
+     "why": "破傷風類毒素不能預防氣性壞疽"
+    }
+   ],
+   "3": [
+    {
+     "kind": "minor",
+     "old": "主要引起斑疹傷寒類疾病（Rickettsial diseases）。",
+     "new": "引起落磯山斑疹熱（Rocky Mountain spotted fever）。",
+     "why": "疾病名稱"
+    }
+   ],
+   "7": [
+    {
+     "kind": "error",
+     "old": "引起的壞死性筋膜炎（necrotizing fasciitis）有關。",
+     "new": "引起的氣性壞疽（gas gangrene）有關。",
+     "why": "疾病寫錯"
+    }
+   ],
+   "8": [
+    {
+     "kind": "error",
+     "old": "經壁蝽（Ixodes tick）傳播，感染粒細胞（granulocyte）",
+     "new": "經硬蜱（Ixodes tick）傳播，感染顆粒球（granulocyte）",
+     "why": "硬蜱寫成壁蝽"
+    }
+   ],
+   "10": [
+    {
+     "kind": "error",
+     "old": "感染後常可見嗜酸性包涵體（inclusion body）形成於細胞核中。",
+     "new": "感染後常可見嗜鹼性包涵體（inclusion body）形成於細胞核中。",
+     "why": "腺病毒的核內包涵體是嗜鹼性"
+    },
+    {
+     "kind": "minor",
+     "old": "腺病毒屬於無外套膜（envelope）的非包膜病毒，基因組為線型雙股脫氧核醣核酸（DNA）。",
+     "new": "腺病毒沒有外套膜（envelope），基因體為線型雙股去氧核醣核酸（DNA）。",
+     "why": "台灣用語"
+    },
+    {
+     "kind": "error",
+     "old": "在細胞核內可觀察到嗜酸性包涵體形成。",
+     "new": "在細胞核內可觀察到嗜鹼性包涵體形成。",
+     "why": "腺病毒的核內包涵體是嗜鹼性"
+    },
+    {
+     "kind": "error",
+     "old": "但缺乏脂質外套膜，故對溶血劑敏感。",
+     "new": "但沒有外套膜，所以能抵抗乙醚（ether）等脂溶性溶劑。",
+     "why": "寫反"
+    }
+   ],
+   "11": [
+    {
+     "kind": "minor",
+     "old": "屬於黃病毒科（Flavivirus）。",
+     "new": "屬於黃病毒科（Flaviviridae）。",
+     "why": "科名"
+    }
+   ],
+   "12": [
+    {
+     "kind": "minor",
+     "old": "肝炎 C 病毒（hepatitis C virus）",
+     "new": "C 型肝炎病毒（hepatitis C virus）",
+     "why": "名稱"
+    }
+   ],
+   "21": [
+    {
+     "kind": "minor",
+     "old": "發生在前期 B 細胞之後的階段，並非具有 pre-B cell receptor 時的即時特性。",
+     "new": "發生在細胞停止分裂、pre-B cell receptor 消失之後，並非具有 pre-B cell receptor 時的特性。",
+     "why": "時間點不清楚"
+    },
+    {
+     "kind": "minor",
+     "old": "的特徵，此時尚未完成輕鏈重組。",
+     "new": "的特徵；前期 B 細胞尚未完成輕鏈重組，表面沒有 IgM。",
+     "why": "指代不清"
+    }
+   ],
+   "23": [
+    {
+     "kind": "minor",
+     "old": "第四類輔助型 T 細胞",
+     "new": "CD4 輔助型 T 細胞",
+     "why": "名稱",
+     "all": true
+    }
+   ],
+   "24": [
+    {
+     "kind": "error",
+     "old": "血清中主要為單體型 IgA，腸道則為二聚體，兩者結構與比例均不一致。",
+     "new": "血清中的 IgA 大多是 IgA1 亞型，腸道（尤其大腸）的 IgA2 比例明顯較高，兩者比例不一致。",
+     "why": "沒回答到亞型比例"
+    },
+    {
+     "kind": "error",
+     "old": "主要是 IL-4 與 TGF-beta，非 IL-12。",
+     "new": "主要是 TGF-beta，IL-5 也能促進分泌，非 IL-12。",
+     "why": "IL-4 是轉換成 IgE"
+    }
+   ],
+   "26": [
+    {
+     "kind": "minor",
+     "old": "MAG-1 並非曲妥珠單抗的作用標的，此分子與神經髓鞘（myelin sheath）相關，與乳癌免疫療法無直接關聯。",
+     "new": "MAG-1 並非曲妥珠單抗的作用標的。",
+     "why": "無法確認的說法"
+    }
+   ],
+   "27": [
+    {
+     "kind": "minor",
+     "old": "阿雷姆圖（Alemtuzumab）是",
+     "new": "Alemtuzumab 是",
+     "why": "查不到的譯名"
+    },
+    {
+     "kind": "minor",
+     "old": "多克隆抗體",
+     "new": "多株抗體",
+     "why": "台灣用語"
+    }
+   ],
+   "40": [
+    {
+     "kind": "minor",
+     "old": "標準誤（Standard Error）是用來估計母體參數的變異，而非描述樣本本身的分散情況。",
+     "new": "標準誤（Standard Error）是樣本平均值的標準差，反映抽樣誤差，而非描述樣本本身的分散情況。",
+     "why": "說法不精確"
+    }
+   ],
+   "48": [
+    {
+     "kind": "minor",
+     "old": "部分敏感數據因隱私或法律因素，較少列入核心監測項目。",
+     "new": "指標分成健康、健康服務、環境與社會經濟四類，本題只問健康指標。",
+     "why": "理由不對"
+    },
+    {
+     "kind": "error",
+     "old": "墮胎率（abortion rate）涉及隱私及各地法律規範差異較大。",
+     "new": "墮胎率（abortion rate）其實也是 WHO 健康城市的指標，",
+     "why": "理由不對"
+    },
+    {
+     "kind": "error",
+     "old": "因此通常不列為健康城市的主要監測指標，故選此項。",
+     "new": "但歸在社會經濟指標，不屬於健康指標，故選此項。",
+     "why": "理由不對"
+    }
+   ],
+   "53": [
+    {
+     "kind": "minor",
+     "old": "甲狀旁腺激素（parathyroid hormone）",
+     "new": "副甲狀腺素（parathyroid hormone）",
+     "why": "名稱"
+    },
+    {
+     "kind": "minor",
+     "old": "過氧化酶增殖物活化受體γ（PPAR-γ）",
+     "new": "過氧化體增殖物活化受體 γ（PPAR-γ）",
+     "why": "名稱"
+    }
+   ],
+   "59": [
+    {
+     "kind": "minor",
+     "old": "納洛芬（nalbuphine）屬於",
+     "new": "Nalbuphine 屬於",
+     "why": "查不到的譯名"
+    },
+    {
+     "kind": "error",
+     "old": "此類藥物通常用於阿片類成癮治療或術後鎮痛。",
+     "new": "Nalbuphine 常用於術後鎮痛；對 μ 受體致效劑成癮的人會引發戒斷症狀。",
+     "why": "不用於成癮治療"
+    },
+    {
+     "kind": "minor",
+     "old": "納洛芬是混合性",
+     "new": "Nalbuphine 是混合性",
+     "why": "查不到的譯名"
+    }
+   ],
+   "61": [
+    {
+     "kind": "minor",
+     "old": "增加藥物在血液中的游離型（free form）會提高脂溶性，反而有利於再回收進入血液。",
+     "new": "游離型（free form）是沒有和血漿蛋白結合的藥物，NaHCO₃ 的作用不是增加游離型。",
+     "why": "free form 解釋錯"
+    }
+   ],
+   "63": [
+    {
+     "kind": "error",
+     "old": "此機轉特別適用於腸球菌（enterococci）感染治療。因為腸球菌細胞壁較厚，需先破壞才能讓藥物進入。",
+     "new": "腸球菌（enterococci）對頭孢菌素天生有抗藥性，臨床上是用 ampicillin 或 penicillin 加胺基糖苷類；本題只考這個協同機轉。",
+     "why": "會誤以為頭孢菌素能治腸球菌"
+    },
+    {
+     "kind": "error",
+     "old": "二者併用對腸球菌有協同殺菌效果。這是藥理學經典的藥物交互作用。",
+     "new": "β-內醯胺類加胺基糖苷類是藥理學經典的協同作用。",
+     "why": "會誤以為頭孢菌素能治腸球菌"
+    }
+   ],
+   "64": [
+    {
+     "kind": "error",
+     "old": "雖亦受此酵素影響。但在藥物交互作用之經典考題中，6-巰基嘌呤為最標準答案。",
+     "new": "主要由 TPMT 甲基化代謝，不靠黃嘌呤氧化酶，併用 allopurinol 不需要減量。",
+     "why": "代謝途徑寫錯"
+    }
+   ],
+   "65": [
+    {
+     "kind": "minor",
+     "old": "此激素促進細胞增殖。",
+     "new": "此細胞激素促進 T 細胞增殖。",
+     "why": "用詞"
+    }
+   ],
+   "66": [
+    {
+     "kind": "minor",
+     "old": "類紅斑性狼瘡（systemic lupus erythematosus）通常由藥物",
+     "new": "類紅斑性狼瘡（lupus-like syndrome）通常由藥物",
+     "why": "名稱"
+    },
+    {
+     "kind": "minor",
+     "old": "對乙醯氨基酚（acetaminophen）",
+     "new": "乙醯胺酚（acetaminophen）",
+     "why": "台灣用語"
+    }
+   ],
+   "73": [
+    {
+     "kind": "minor",
+     "old": "等戒酒反應。",
+     "new": "等不適反應（disulfiram reaction）。",
+     "why": "容易誤會成戒斷"
+    }
+   ],
+   "74": [
+    {
+     "kind": "error",
+     "old": "此類藥物透過雙硫鍵結合重金屬離子，",
+     "new": "此類藥物以硫醇基結合重金屬離子，",
+     "why": "不是雙硫鍵"
+    },
+    {
+     "kind": "error",
+     "old": "unithiol（二巰基丙醇）含有",
+     "new": "unithiol（DMPS）含有",
+     "why": "二巰基丙醇是 dimercaprol"
+    },
+    {
+     "kind": "error",
+     "old": "銣（thallium）",
+     "new": "鉈（thallium）",
+     "why": "銣是 rubidium"
+    }
+   ],
+   "77": [
+    {
+     "kind": "error",
+     "old": "會自然萎縮，例如胸腺（thymus）。",
+     "new": "會自然萎縮，例如脊索（notochord）與甲狀舌管（thyroglossal duct）。",
+     "why": "胸腺是青春期後才退化"
+    }
+   ],
+   "78": [
+    {
+     "kind": "minor",
+     "old": "多數為散髮性",
+     "new": "多數為散發性",
+     "why": "錯字"
+    }
+   ],
+   "80": [
+    {
+     "kind": "minor",
+     "old": "亞鐵螫合酶",
+     "new": "亞鐵螯合酶",
+     "why": "錯字"
+    }
+   ],
+   "81": [
+    {
+     "kind": "minor",
+     "old": "乳癌中 BRAF V600E 突變發生率僅約百分之二至五，頻率最低",
+     "new": "乳癌很少出現 BRAF V600E 突變，頻率最低",
+     "why": "數字偏高"
+    }
+   ],
+   "82": [
+    {
+     "kind": "minor",
+     "old": "引發靜止性水腫，",
+     "new": "引發淋巴水腫（lymphedema），",
+     "why": "名稱"
+    }
+   ],
+   "86": [
+    {
+     "kind": "minor",
+     "old": "病理上認為起源於蝶竇（sphenoid sinus）與鼻後孔（choanae）之間的富含纖維血管的間質（stroma）。",
+     "new": "一般認為起源於鼻腔後外側壁、蝶腭孔（sphenopalatine foramen）附近富含纖維血管的間質（stroma）。",
+     "why": "位置"
+    },
+    {
+     "kind": "minor",
+     "old": "，位置靠近蝶竇外側壁。",
+     "new": "，位置靠近蝶腭孔。",
+     "why": "位置"
+    }
+   ],
+   "90": [
+    {
+     "kind": "error",
+     "old": "此腫瘤多位於胰臟頭部，常呈網狀結構。",
+     "new": "此腫瘤多位於胰臟體尾部，切面呈蜂巢狀的小囊。",
+     "why": "位置寫錯"
+    }
+   ],
+   "91": [
+    {
+     "kind": "minor",
+     "old": "是口腔最常見的惡性腫瘤來源。",
+     "new": "是口腔最常見的惡性腫瘤。",
+     "why": "多字"
+    },
+    {
+     "kind": "minor",
+     "old": "愛潑斯坦 - 巴爾卡病毒（Epstein-Barr virus）",
+     "new": "EB 病毒（Epstein-Barr virus）",
+     "why": "名稱"
+    }
+   ],
+   "95": [
+    {
+     "kind": "error",
+     "old": "外陰部乳房外柏哲德氏病部分為原發性皮膚腺癌（primary cutaneous adenocarcinoma），並非大多數伴隨潛在侵襲癌，此敘述較不正確。約半數病例可能與深部內臟惡性腫瘤相關，而非直接源自乳腺。",
+     "new": "外陰部乳房外柏哲德氏病大多侷限在表皮與附近的毛囊、汗腺，只有少數合併潛在的侵襲癌，此敘述較不正確。乳頭的柏哲德氏病則幾乎都有底下的乳癌。",
+     "why": "比例寫錯"
+    }
+   ]
+  }
+ },
+ "109100_1": {
+  "read": 100,
+  "fixes": {
+   "2": [
+    {
+     "kind": "error",
+     "old": "位於膜性迷路內側。",
+     "new": "位於骨迷路內、膜性迷路（蝸管）之外。",
+     "why": "位置寫反"
+    },
+    {
+     "kind": "minor",
+     "old": "外淋巴透過耳蝸導管（cochlear aqueduct）與",
+     "new": "外淋巴透過耳蝸導水管（cochlear aqueduct）與",
+     "why": "名稱，蝸管是 cochlear duct"
+    }
+   ],
+   "3": [
+    {
+     "kind": "minor",
+     "old": "破裂孔充滿軟骨，血液無法通過。",
+     "new": "破裂孔下方由軟骨封住，內頸動脈只從它的上方越過。",
+     "why": "語意不通"
+    },
+    {
+     "kind": "minor",
+     "old": "外旋神經位於動脈下方。",
+     "new": "外旋神經位於動脈的外側。",
+     "why": "位置"
+    }
+   ],
+   "6": [
+    {
+     "kind": "error",
+     "old": "主要支配腹外斜肌（external oblique muscle）及恥骨上區皮膚",
+     "new": "主要支配腹內斜肌、腹橫肌及恥骨上區皮膚",
+     "why": "支配的肌肉寫錯"
+    }
+   ],
+   "7": [
+    {
+     "kind": "minor",
+     "old": "儲精囊（seminal vesicle）是膀胱下動脈的主要分支之一，阻塞會造成缺血。",
+     "new": "儲精囊（seminal vesicle）由膀胱下動脈的分支供血，阻塞會造成缺血。",
+     "why": "語意不通"
+    },
+    {
+     "kind": "minor",
+     "old": "該動脈通常源自膀胱下動脈。",
+     "new": "該動脈可源自膀胱上動脈或膀胱下動脈。",
+     "why": "來源"
+    }
+   ],
+   "9": [
+    {
+     "kind": "error",
+     "old": "此神經源自腰叢（lumbar plexus）分支，",
+     "new": "此神經源自薦神經叢（sacral plexus, L4–S1），",
+     "why": "神經叢寫錯"
+    }
+   ],
+   "10": [
+    {
+     "kind": "minor",
+     "old": "陰道突",
+     "new": "鞘狀突",
+     "why": "名稱",
+     "all": true
+    }
+   ],
+   "11": [
+    {
+     "kind": "minor",
+     "old": "此韌帶位於子宮闊韌帶（broad ligament of uterus）下緣內側。",
+     "new": "此韌帶走在子宮闊韌帶（broad ligament of uterus）的兩層之間。",
+     "why": "位置"
+    },
+    {
+     "kind": "minor",
+     "old": "固韌帶（gubernaculum）",
+     "new": "引帶（gubernaculum）",
+     "why": "名稱"
+    },
+    {
+     "kind": "error",
+     "old": "它將卵巢固定於骨盆側壁與子宮之間。",
+     "new": "把卵巢連到骨盆側壁的是懸韌帶（suspensory ligament）。",
+     "why": "和懸韌帶混淆"
+    },
+    {
+     "kind": "minor",
+     "old": "（fallopian tube）結構而非卵巢與子宮間接。",
+     "new": "（fallopian tube），不連接卵巢與子宮。",
+     "why": "語意不通"
+    }
+   ],
+   "12": [
+    {
+     "kind": "error",
+     "old": "是前臂深層肌肉（muscle）之一",
+     "new": "是前臂淺層肌肉（muscle）之一",
+     "why": "層次寫錯"
+    },
+    {
+     "kind": "error",
+     "old": "主要附著於橈骨粗隆（radial tuberosity），",
+     "new": "附著於橈骨外側面中段，",
+     "why": "橈骨粗隆是肱二頭肌的止點"
+    }
+   ],
+   "15": [
+    {
+     "kind": "minor",
+     "old": "交叉至對側白質前索（anterior funiculus）上行。",
+     "new": "交叉至對側的前外側白質（anterolateral system）上行。",
+     "why": "位置"
+    }
+   ],
+   "16": [
+    {
+     "kind": "error",
+     "old": "前隔區（septal area）位於間腦（diencephalon）前部，主要參與邊緣系統調節，不屬於外側嗅覺皮質。",
+     "new": "前隔區（septal area）位於下視丘前方，屬於端腦的內側嗅覺區（medial olfactory area）。",
+     "why": "不在間腦"
+    },
+    {
+     "kind": "error",
+     "old": "前隔區位於間腦前部，主要參與邊緣系統調節，不屬於外側嗅覺皮質。",
+     "new": "前隔區屬於內側嗅覺區，參與邊緣系統調節，不屬於外側嗅覺區。",
+     "why": "不在間腦"
+    }
+   ],
+   "19": [
+    {
+     "kind": "error",
+     "old": "其分支如咽升動脈（ascending pharyngeal artery）僅為次要供血",
+     "new": "其分支腭降動脈（descending palatine artery）僅為次要供血",
+     "why": "咽升動脈是頸外動脈的分支"
+    }
+   ],
+   "21": [
+    {
+     "kind": "error",
+     "old": "該血管穿過顴弓表面向下走行。",
+     "new": "淺顳動脈在耳前跨過顴弓向上走行。",
+     "why": "方向寫反"
+    }
+   ],
+   "24": [
+    {
+     "kind": "error",
+     "old": "壁層肋膜（parietal pleura）覆蓋於肺臟（lung）表面及胸廓內側，",
+     "new": "壁層肋膜（parietal pleura）貼在胸廓內側，覆蓋肺臟（lung）表面的是臟層肋膜；",
+     "why": "壁層、臟層混淆"
+    }
+   ],
+   "27": [
+    {
+     "kind": "error",
+     "old": "髂腹股溝神經（iliohypogastric nerve）主要穿過腹橫肌（transversus abdominis muscle）或經腹股溝管淺環（superficial inguinal ring）。它不主要通過外側弓狀韌帶下方進入腹腔。",
+     "new": "iliohypogastric nerve 是髂腹下神經，從腰大肌外側緣穿出，走過腰方肌前面再穿過腹橫肌（transversus abdominis muscle），不經過外側弓狀韌帶下方。",
+     "why": "寫成髂腹股溝神經的走向"
+    }
+   ],
+   "31": [
+    {
+     "kind": "minor",
+     "old": "這些肌肉構成枕下三角（suboccipital triangle）的邊界。",
+     "new": "枕下三角（suboccipital triangle）由大後頭直肌、上頭斜肌與下頭斜肌圍成。",
+     "why": "小後頭直肌不是邊界"
+    },
+    {
+     "kind": "error",
+     "old": "起自下位胸椎（thoracic vertebra）與上位腰椎（lumbar vertebra）。",
+     "new": "起自上位胸椎（thoracic vertebra）的橫突。",
+     "why": "起點寫錯"
+    }
+   ],
+   "32": [
+    {
+     "kind": "minor",
+     "old": "但羊水（amniotic fluid）過多難以被母體察覺。",
+     "new": "但胎兒還小、動作太弱，難以被母體察覺。",
+     "why": "原因不對"
+    }
+   ],
+   "35": [
+    {
+     "kind": "error",
+     "old": "或動脈導管（ductus arteriosus）分流至心臟",
+     "new": "或靜脈導管（ductus venosus）分流至心臟",
+     "why": "寫成動脈導管"
+    }
+   ],
+   "36": [
+    {
+     "kind": "minor",
+     "old": "之間的葉組織",
+     "new": "之間的間葉組織",
+     "why": "名稱",
+     "all": true
+    }
+   ],
+   "38": [
+    {
+     "kind": "error",
+     "old": "收縮時會隨細胞長度拉長而改變形狀。",
+     "new": "收縮時會隨細胞縮短而扭成螺旋狀（corkscrew）。",
+     "why": "收縮是縮短，不是拉長"
+    }
+   ],
+   "44": [
+    {
+     "kind": "minor",
+     "old": "位於皮質與髓質交界處附近，非髓質深部構造。",
+     "new": "位於皮質、緊貼腎小體的血管極，非髓質構造。",
+     "why": "位置"
+    }
+   ],
+   "53": [
+    {
+     "kind": "minor",
+     "old": "耳囊",
+     "new": "球囊",
+     "why": "名稱",
+     "all": true
+    }
+   ],
+   "54": [
+    {
+     "kind": "minor",
+     "old": "這使得單一位能產生",
+     "new": "這使得單一單位平滑肌能產生",
+     "why": "漏字"
+    },
+    {
+     "kind": "error",
+     "old": "多單位平滑肌同樣可對機械刺激做出反應。",
+     "new": "多單位平滑肌則不會因拉長而收縮。",
+     "why": "寫反"
+    }
+   ],
+   "58": [
+    {
+     "kind": "minor",
+     "old": "此題依據考卷更正說明，A 與 C 均被列為可能影響壓力的變因。",
+     "new": "此題考選部更正後，A 與 C 都給分。",
+     "why": "說清楚"
+    },
+    {
+     "kind": "error",
+     "old": "加強心臟幫浦功能（Heart pump function）涉及收縮力改變，依題目設定視為導致壓力變化之因素。",
+     "new": "考選部更正後也給分；不過依一般生理學，心臟收縮力變強會把血打出去，右心房壓通常是下降。",
+     "why": "沒說明和一般觀念衝突"
+    },
+    {
+     "kind": "error",
+     "old": "並降低周邊阻力（Peripheral resistance），依題目設定視為導致壓力變化之因素。",
+     "new": "、降低周邊阻力（Peripheral resistance）後，血液更容易從動脈流到靜脈，靜脈回流增加，右心房壓上升。",
+     "why": "沒說出原因"
+    }
+   ],
+   "63": [
+    {
+     "kind": "minor",
+     "old": "由空腸（Jejunum）黏膜細胞分泌。",
+     "new": "由十二指腸與空腸（Jejunum）黏膜的 M 細胞分泌。",
+     "why": "漏了十二指腸"
+    }
+   ],
+   "77": [
+    {
+     "kind": "minor",
+     "old": "留下活化的乙醯基結構，即對應 aldehyde group。",
+     "new": "留下活化的乙醛（hydroxyethyl-TPP），即對應 aldehyde group。",
+     "why": "乙醯基不是醛基"
+    },
+    {
+     "kind": "minor",
+     "old": "轉移至硫辛酸（lipoamide）",
+     "new": "轉移至硫辛醯胺（lipoamide）",
+     "why": "硫辛酸是 lipoic acid"
+    }
+   ],
+   "87": [
+    {
+     "kind": "minor",
+     "old": "但每莫耳葡萄糖產生五莫耳 CO₂並非其主要定義功能，且通常指完全氧化過程。",
+     "new": "但每莫耳葡萄糖-6-磷酸走一次只產生 1 莫耳 CO₂，不是 5 莫耳。",
+     "why": "沒說出正確數字"
+    }
+   ],
+   "88": [
+    {
+     "kind": "minor",
+     "old": "軟骨素硫酸鹽 D（dermatan sulfate）",
+     "new": "硫酸皮膚素（dermatan sulfate）",
+     "why": "名稱"
+    }
+   ],
+   "89": [
+    {
+     "kind": "minor",
+     "old": "S-腺苷甲硫胺素（S-adenosylmethionine）",
+     "new": "S-腺苷甲硫胺酸（S-adenosylmethionine）",
+     "why": "胺素是維生素 B1"
+    }
+   ],
+   "92": [
+    {
+     "kind": "minor",
+     "old": "煙酰胺",
+     "new": "菸鹼醯胺",
+     "why": "台灣用語",
+     "all": true
+    }
+   ],
+   "95": [
+    {
+     "kind": "minor",
+     "old": "煙醯胺腺嘌呤二核苷酸",
+     "new": "菸鹼醯胺腺嘌呤二核苷酸",
+     "why": "台灣用語"
+    }
+   ],
+   "99": [
+    {
+     "kind": "minor",
+     "old": "皮質醇 (glucocorticoids)",
+     "new": "糖皮質素 (glucocorticoids)",
+     "why": "名稱"
+    }
+   ]
+  }
+ },
+ "109100_2": {
+  "read": 98,
+  "fixes": {
+   "3": [
+    {
+     "kind": "error",
+     "old": "（Class B β-lactamase）屬於金屬蛋白酶（metalloprotease）。",
+     "new": "（Class B β-lactamase）是靠鋅離子作用的金屬 β-內醯胺酶（metallo-β-lactamase）。",
+     "why": "不是蛋白酶"
+    },
+    {
+     "kind": "error",
+     "old": "正確。B 級β-內酰胺酶在結構分類上屬於蛋白酶（protease）家族中的金屬蛋白酶類。",
+     "new": "考選部視為正確。A、C、D 級 β-內醯胺酶和 PBP 同屬絲胺酸蛋白酶（serine protease）家族；B 級則靠鋅離子作用，機轉不同。",
+     "why": "不是金屬蛋白酶"
+    }
+   ],
+   "4": [
+    {
+     "kind": "error",
+     "old": "它們能抑制細胞壁（cell wall）合成或干擾核糖核酸（RNA）合成來殺菌。",
+     "new": "它們分別抑制黴菌酸（mycolic acid）與阿拉伯半乳聚醣（arabinogalactan）的合成，都是破壞細胞壁（cell wall）。",
+     "why": "都不是抑制 RNA 合成"
+    }
+   ],
+   "8": [
+    {
+     "kind": "minor",
+     "old": "消化球菌（Peptostreptococcus）",
+     "new": "消化鏈球菌（Peptostreptococcus）",
+     "why": "名稱"
+    }
+   ],
+   "12": [
+    {
+     "kind": "error",
+     "old": "病毒偏好感染造血幹細胞 (hematopoietic stem cell)，",
+     "new": "病毒偏好感染紅血球前驅細胞 (erythroid progenitor cell)，",
+     "why": "感染的細胞寫錯"
+    },
+    {
+     "kind": "error",
+     "old": "B19 持續感染造血幹細胞，造成慢性貧血 (anemia) 或再生不良性貧血。",
+     "new": "B19 持續感染紅血球前驅細胞，造成慢性貧血 (anemia)，也就是純紅血球再生不良 (pure red cell aplasia)。",
+     "why": "感染的細胞寫錯"
+    },
+    {
+     "kind": "minor",
+     "old": "無法在非分裂細胞中存活。",
+     "new": "無法在非分裂細胞中複製。",
+     "why": "用詞"
+    }
+   ],
+   "13": [
+    {
+     "kind": "minor",
+     "old": "建議改用滅活疫苗（inactivated vaccine）",
+     "new": "建議改用不活化疫苗（inactivated vaccine）",
+     "why": "台灣用語"
+    }
+   ],
+   "17": [
+    {
+     "kind": "error",
+     "old": "製黴菌素（amphotericin B）",
+     "new": "兩性黴素 B（amphotericin B）",
+     "why": "製黴菌素是 nystatin"
+    }
+   ],
+   "18": [
+    {
+     "kind": "minor",
+     "old": "主要由白血球或纖維母細胞（fibroblast）產生。",
+     "new": "主要由白血球產生，尤其是漿細胞樣樹突細胞；纖維母細胞（fibroblast）主要產生干擾素-beta。",
+     "why": "alpha、beta 來源不同"
+    }
+   ],
+   "27": [
+    {
+     "kind": "error",
+     "old": "睪丸（testis）屬於免疫特權部位，此處抗原不易引發免疫反應，但題目問的是辨識機轉而非耐受機制。",
+     "new": "睪丸（testis）屬於免疫特權部位，T 淋巴球對睪丸的蛋白質沒有建立耐受性。腫瘤表現這類癌睪丸抗原（cancer-testis antigen，例如 MAGE）時，反而能產生辨識它們的 T 淋巴球。",
+     "why": "沒說出選項錯在哪裡"
+    }
+   ],
+   "30": [
+    {
+     "kind": "error",
+     "old": "是台灣及亞洲地區常見的致病原，可引發此急性症候群。",
+     "new": "主要流行於中國、菲律賓與印尼（台灣的品系只感染動物），可引發此急性症候群。",
+     "why": "台灣沒有本土人體病例"
+    }
+   ],
+   "33": [
+    {
+     "kind": "minor",
+     "old": "平均直徑約為十至二十微米。",
+     "new": "平均直徑約為十五至二十五微米。",
+     "why": "和痢疾阿米巴的大小重疊"
+    }
+   ],
+   "34": [
+    {
+     "kind": "error",
+     "old": "可由硬蜱（hard tick）叮咬傳播。",
+     "new": "可由軟蜱（soft tick）叮咬傳播。",
+     "why": "是軟蜱"
+    },
+    {
+     "kind": "error",
+     "old": "由硬蜱屬（Ornithodoros）傳播。",
+     "new": "由軟蜱（Ornithodoros）傳播。",
+     "why": "是軟蜱"
+    }
+   ],
+   "42": [
+    {
+     "kind": "error",
+     "old": "天冬胺酸（Asparagine）",
+     "new": "天門冬醯胺（Asparagine）",
+     "why": "天冬胺酸是 aspartic acid"
+    }
+   ],
+   "50": [
+    {
+     "kind": "error",
+     "old": "但與英國比較需視年度數據而定，非主要特色描述。",
+     "new": "也低於英國，所以「高於英國」是錯的。",
+     "why": "臺灣的比率比英國低"
+    }
+   ],
+   "52": [
+    {
+     "kind": "error",
+     "old": "會抑制免疫系統（immune system）。",
+     "new": "會活化免疫反應，可能引起肝炎急性發作。",
+     "why": "寫反"
+    }
+   ],
+   "53": [
+    {
+     "kind": "minor",
+     "old": "普魯卡嗪 (procarbazine) 確實",
+     "new": "Procarbazine 確實",
+     "why": "查不到的譯名"
+    },
+    {
+     "kind": "minor",
+     "old": "維克瑞斯丁 (vincristine)",
+     "new": "vincristine",
+     "why": "查不到的譯名"
+    },
+    {
+     "kind": "minor",
+     "old": "普魯卡嗪屬於 MOPP",
+     "new": "Procarbazine 屬於 MOPP",
+     "why": "查不到的譯名"
+    }
+   ],
+   "58": [
+    {
+     "kind": "minor",
+     "old": "部分藥物亦拮抗維體蛋白（vitronectin）受體。",
+     "new": "部分藥物亦拮抗 vitronectin 受體。",
+     "why": "查不到的譯名"
+    },
+    {
+     "kind": "minor",
+     "old": "此藥亦拮抗維體蛋白受體，",
+     "new": "此藥亦拮抗 vitronectin 受體，",
+     "why": "查不到的譯名"
+    }
+   ],
+   "59": [
+    {
+     "kind": "minor",
+     "old": "為孕激素（progestogen）",
+     "new": "為黃體素類藥物（progestogen）",
+     "why": "台灣用語"
+    }
+   ],
+   "65": [
+    {
+     "kind": "minor",
+     "old": "甲基苯匹啶（methylphenidate）為",
+     "new": "Methylphenidate 為",
+     "why": "查不到的譯名"
+    }
+   ],
+   "69": [
+    {
+     "kind": "error",
+     "old": "tiotidine 並非標準藥物名稱，且無促醒機制，不適用於此適應症。",
+     "new": "tiotidine 是 H2 受體（H₂ receptor）拮抗劑，沒有促醒作用，不適用於此適應症。",
+     "why": "是真的藥名"
+    },
+    {
+     "kind": "minor",
+     "old": "三吡拉定（triprolidine）",
+     "new": "Triprolidine ",
+     "why": "查不到的譯名"
+    },
+    {
+     "kind": "minor",
+     "old": "皮托利桑特（pitolisant）",
+     "new": "Pitolisant ",
+     "why": "查不到的譯名"
+    }
+   ],
+   "70": [
+    {
+     "kind": "minor",
+     "old": "溴隱亭能活化下視丘（hypothalamus）分泌的多巴胺受體，抑制腦下垂體前葉（anterior pituitary）釋放泌乳素。",
+     "new": "溴隱亭活化腦下垂體前葉（anterior pituitary）泌乳細胞上的多巴胺 D2 受體，抑制泌乳素釋放。",
+     "why": "受體在腦下垂體"
+    },
+    {
+     "kind": "minor",
+     "old": "甲硫色胺（methysergide）為",
+     "new": "Methysergide 為",
+     "why": "查不到的譯名"
+    }
+   ],
+   "71": [
+    {
+     "kind": "minor",
+     "old": "常用於維持導管動脈（Ductus arteriosus）導通",
+     "new": "常用於維持動脈導管（Ductus arteriosus）暢通",
+     "why": "名稱"
+    },
+    {
+     "kind": "minor",
+     "old": "塞列昔帕（Selexipag）",
+     "new": "Selexipag ",
+     "why": "查不到的譯名"
+    },
+    {
+     "kind": "minor",
+     "old": "阿爾普斯他定（Alprostadil）",
+     "new": "Alprostadil ",
+     "why": "查不到的譯名"
+    }
+   ],
+   "72": [
+    {
+     "kind": "error",
+     "old": "的藥物為氯吡啶 (Clonidine)。此藥用於降血壓或鎮痛，非肌肉鬆弛。",
+     "new": "的藥物有 clonidine（降血壓）與 tizanidine（中樞性肌肉鬆弛劑），不是 baclofen 的機轉。",
+     "why": "名稱寫錯；α₂ 致效劑也有肌肉鬆弛劑"
+    }
+   ],
+   "82": [
+    {
+     "kind": "error",
+     "old": "主要侵犯顱內大動脈（intracranial large arteries），較少引起腹主動脈瘤。",
+     "new": "主要侵犯頸動脈的顱外分支（例如顳動脈）與主動脈弓，較少引起腹主動脈瘤。",
+     "why": "不是顱內動脈"
+    }
+   ],
+   "86": [
+    {
+     "kind": "minor",
+     "old": "圓柱型（onychocytic）",
+     "new": "圓柱型（cylindrical，又稱 oncocytic）",
+     "why": "拼錯"
+    },
+    {
+     "kind": "error",
+     "old": "其中倒生型為最常見亞型，好發於中年男性患者。",
+     "new": "其中倒生型最重要，容易往下侵犯與復發；三型都好發於 30–60 歲的男性。",
+     "why": "和教科書不符"
+    },
+    {
+     "kind": "error",
+     "old": "倒生型才是發生率最高的亞型。圓柱型較少見。與人類乳突病毒（human papillomavirus）關聯性非唯一特徵。",
+     "new": "圓柱型最少見。和第 6、11 型人類乳突病毒（human papillomavirus）有關的是外生型與倒生型。",
+     "why": "沒說出選項錯在哪裡"
+    },
+    {
+     "kind": "error",
+     "old": "外生型並非最常見亞型。好發年齡與性別特徵描述不精確。倒生型才符合中年男性。",
+     "new": "好發於 30–60 歲的男性，不是 20～30 歲。",
+     "why": "和教科書不符"
+    }
+   ],
+   "88": [
+    {
+     "kind": "minor",
+     "old": "周圍有煙塵沉積。",
+     "new": "腔內有含色素的巨噬細胞（smoker's macrophages）。",
+     "why": "病理特徵"
+    }
+   ],
+   "89": [
+    {
+     "kind": "minor",
+     "old": "外殼蛋白（envelope protein）",
+     "new": "外套膜蛋白（envelope protein）",
+     "why": "名稱"
+    }
+   ],
+   "91": [
+    {
+     "kind": "minor",
+     "old": "此病常與胰臟炎有關。",
+     "new": "酒精常見的是引起胰臟炎；此病的風險因子還有大手術、嚴重創傷與燒傷。",
+     "why": "指代不清"
+    }
+   ],
+   "94": [
+    {
+     "kind": "minor",
+     "old": "這代表細胞膜（cell membrane）凹陷進入核內。",
+     "new": "這是核膜（nuclear membrane）向內凹陷造成的。",
+     "why": "是核膜"
+    },
+    {
+     "kind": "minor",
+     "old": "這是由於染色質排列改變所致。",
+     "new": "這是核膜內摺造成的。",
+     "why": "原因不對"
+    }
+   ],
+   "99": [
+    {
+     "kind": "minor",
+     "old": "它與 SOD1 酵素（SOD1 enzyme）或 Tau 蛋白（Tau protein）不同。",
+     "new": "有 SOD1 突變的家族性病例則是 SOD1 堆積，都不是 Tau 蛋白（Tau protein）。",
+     "why": "SOD1 也會堆積"
+    }
+   ],
+   "100": [
+    {
+     "kind": "error",
+     "old": "受染細胞會出現核腫大及嗜酸性包涵體形成。",
+     "new": "受染的寡樹突細胞核會腫大，內有毛玻璃樣、兩染性（amphophilic）的病毒包涵體。",
+     "why": "不是嗜酸性"
+    }
+   ]
+  }
+ }
+}

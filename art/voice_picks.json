@@ -609,12 +609,14 @@
     "take": "ok"
    }
   },
-  "line-A_s3": {
+  "line-A_s3/1231": {
    "zhixun-correct-004": {
-    "take": null
+    "take": null,
+    "note": "誘導劑的「導」沒講好"
    },
    "zhixun-streak-005": {
-    "take": null
+    "take": null,
+    "note": "跟其他學姊炫耀的「姊」沒說好"
    }
   }
  }

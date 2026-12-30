@@ -551,6 +551,14 @@
     "take": null,
     "note": "可是謝謝，我只能對著照片說。這句話聽起來怪怪的，改一下吧"
    }
+  },
+  "line-R_s1c": {
+   "jingcheng-story-4-02": {
+    "take": 11
+   },
+   "jingcheng-story-2-08": {
+    "take": 9
+   }
   }
  },
  "ying": {
@@ -603,6 +611,9 @@
   },
   "line-A_s3": {
    "zhixun-correct-004": {
+    "take": null
+   },
+   "zhixun-streak-005": {
     "take": null
    }
   }

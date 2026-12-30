@@ -101,7 +101,7 @@
       "lines": [
         { "speaker": "narration", "text": "學期末的大體老師感恩儀式。家屬都離開以後，教室裡只剩你們兩個在收花。" },
         { "speaker": "jingcheng", "id": "jingcheng-story-4-01", "expression": "normal", "text": "每年這一天，我都會想起我的第一位大體老師。" },
-        { "speaker": "jingcheng", "id": "jingcheng-story-4-02", "expression": "sad", "text": "他教我的東西，比哪一本圖譜都多。可是謝謝，我只能對著照片說。" },
+        { "speaker": "jingcheng", "id": "jingcheng-story-4-02", "expression": "sad", "text": "他教我的東西，比哪一本圖譜都多。可是想跟他說謝謝，只能對著照片了。" },
         { "speaker": "player", "text": "學姊每年都把他教的東西教給下一屆。他應該會知道吧。" },
         { "speaker": "narration", "text": "她沒有回答，把最後一束花插進花瓶，轉了一下角度，讓花朝著照片。" },
         { "speaker": "jingcheng", "id": "jingcheng-story-4-03", "expression": "shy", "text": "……謝謝你陪我。這半年，在這間很冷的教室。" },

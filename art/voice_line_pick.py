@@ -54,7 +54,8 @@ VERSION = 7    # examine() 的算法改了就加一：舊的結果只重算發�
 CASUAL = {'ong': 'eng', 'uo': 'e ou', 've': 'ie', 'u': 'ou', 'ui': 'ei', 'uan': 'an', 'uang': 'ang', 'ou': 'e', 'uai': 'ai', 'iao': 'ia', 'un': 'en',
           'in': 'ing', 'ing': 'in', 'en': 'eng', 'eng': 'en'}
 # 語氣詞、常和後面的字連在一起念的字（「這樣」「不要」「那」念 nei、「可愛」），還有注音本來就有兩種的（「梗塞」、台灣也念 ㄏㄢˋ 的「和」），都不算
-LOOSE = set('這那哪不了的呢啦喔耶欸囉嗯哎唉齁哦啊吧嘛呀喂可塞著酵和')
+LOOSE = set('這那哪不了的呢啦喔耶欸囉嗯哎唉齁哦啊吧嘛呀喂可塞著和')
+BOTH = {'酵': 'j x'}  # 兩種念法都可以的聲母（ㄐㄧㄠˋ、ㄒㄧㄠˋ）；其他的要抓（12/31 溫芷薰的「酵素」有一次像「尿素」）
 
 
 def expected(raw):
@@ -306,7 +307,7 @@ def blurred(us, r):
 
 def mumbled(t):
     """念糊的字。台灣人平常就會那樣念的（CASUAL、LOOSE）不算"""
-    return [o for o in t.get('off', []) if o[0] not in LOOSE and (o[3] > OFF_CASUAL or o[2] not in CASUAL.get(o[1], '').split())]
+    return [o for o in t.get('off', []) if o[0] not in LOOSE and o[2] not in BOTH.get(o[0], '').split() and (o[3] > OFF_CASUAL or o[2] not in CASUAL.get(o[1], '').split())]
 
 
 def spoken_syllables(text):

@@ -620,11 +620,14 @@
    }
   },
   "line-A_s3": {
-   "zhixun-correct-004": {
-    "take": null
-   },
    "zhixun-streak-005": {
     "take": 27
+   }
+  },
+  "line-A_s3/1231b": {
+   "zhixun-correct-004": {
+    "take": null,
+    "note": "代謝的謝念錯，酵素變尿素"
    }
   }
  }

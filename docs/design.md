@@ -564,11 +564,16 @@ Supabase（登入、進度、排行榜）← GitHub Pages 做不到的部分
 **聲音（10/20 先做好播放功能，音檔還沒有）**：Roger 決定 BGM 和配音都用 AI 生成，不找真人；配音要台灣腔、符合人設。程式在 `web/src/audio.ts`（播放）、`audioRules.ts`（規則與測試）、`SoundSettings.tsx`（標題列的 🔇）。
 
 - **預設靜音**：朋友多半在圖書館或通勤時用。打開後可以分別調音效、音樂、語音的音量，存在瀏覽器。瀏覽器要使用者點過畫面才准出聲，所以第一次點擊時才建立 AudioContext。分頁切到背景時整個暫停。
+- **iPhone 的聲音**（12/31，Roger 回報：要關掉靜音模式才有聲音；從別的 App 切回來有時沒聲音）：
+  - 靜音模式：iOS 上網頁的 Web Audio 預設跟著靜音鍵走（[WebKit 237322](https://bugs.webkit.org/show_bug.cgi?id=237322)）。iOS 17 起設 `navigator.audioSession.type = 'playback'` 可以不管靜音鍵，但先不用：開聲音的設定會記住，在家開過的人之後在圖書館打開，手機靜音也會出聲；推論也可能打斷正在聽的音樂。改成說清楚：iPhone、iPad 的聲音面板、「怎麼玩」、邀請文都提醒要先關掉靜音模式。
+  - 切回來沒聲音：系統中斷後 AudioContext 的狀態是 `interrupted`，以前只處理 `suspended`，怎麼點都不會恢復。現在只要不是播放中，回到前景和每次點畫面都會試著恢復，失敗了下次再試。
+  - Safari 還有一種錯誤：狀態是播放中，時間卻不動（[263627](https://bugs.webkit.org/show_bug.cgi?id=263627)、[276687](https://bugs.webkit.org/show_bug.cgi?id=276687)）。切回來後檢查 0.8 秒，不動就先暫停再恢復，還是不動就換一個新的 AudioContext（`audio.ts` 的 `checkStuck`）。
+  - 這些狀況電腦上只能模擬（`smoke.test.ts` 的「聲音：切到別的 App 再回來」），實際有沒有好要用 iPhone 試。
 - **音效**：答對、答錯、連對、升階、收到訊息、送禮，用 Web Audio 的振盪器即時合成，不用音檔、沒有授權問題。一般模式也有。
 - **BGM**：只在角色模式；模擬考作答中不放，和考場一樣。曲目 id：`map`（地圖、排行榜、模擬考首頁、依考卷刷題）、`library`（錯題複習）、`theme_<角色 id>`（和她讀書、她的劇情），劇情可以用 `bgm` 欄位另外指定。換曲時淡入淡出，並等 0.4 秒再換：畫面切換常常短暫經過別的畫面（劇情播完、題目載入前會回到地圖一下），不等的話會來回切。用 AudioBufferSourceNode 循環，接縫比 `<audio loop>` 乾淨，可以指定 `loopStart`、`loopEnd`。
 - **語音**：當面的反應台詞（回合開始、答對、答錯等）、模擬考高分、收禮和收到服裝的台詞，用台詞 id 對應 `data/audio/voice/<id>.mp3`。有 `{player}` 的台詞錄兩個版本（`<id>.m.mp3` 學弟、`<id>.f.mp3` 學妹）。學姊傳的訊息是文字，不配音。劇情台詞還沒有 id，配音做出來時再加。語音播放時 BGM 降到四成。
 - **記憶體**（11/20）：解碼後的音檔很大（80 秒的立體聲 BGM 約 28 MB），全部留著的話七首聽一輪就超過 190 MB，手機 Safari 可能直接關掉分頁。所以只留最近用過的：BGM 兩首、語音 24 句（`audioRules.ts` 的 `keepRecent`），丟掉的再用到時從 service worker 的快取重新解碼。立繪則相反：陪讀和劇情會先預載會用到的表情（`CharacterStage.tsx` 的 `usePreloadPortraits`），第一次換表情才不會空白一下。
-- **音檔清單** `data/audio/manifest.json`：沒列的曲目、語音不會去抓，所以音檔還沒做好時不會一直 404。BGM 七首 11/06 填入；語音還是空的，聲音面板的語音顯示「製作中」。
+- **音檔清單** `data/audio/manifest.json`：沒列的曲目、語音不會去抓，所以音檔還沒做好時不會一直 404。BGM 七首 11/06 填入，語音 12/31 五位都有了。
 - **之後要做的**：在 3070 用 ACE-Step 1.5（MIT 授權）生成 BGM；配音用 BreezyVoice（台灣華語，10/22 查過是 Apache-2.0）。參考音檔可以先用 Qwen3-TTS 的 VoiceDesign（Apache-2.0，用文字描述生成聲音）做，再交給 BreezyVoice 念台詞。每位學姊先生成幾個候選聲音，Roger 挑一個定案當公版參考音檔，之後的台詞都照它念；參考音檔可以依表情各一段（平常、害羞、嘴硬……），台詞是什麼表情就用哪一段。
 - **BGM 候選（10/31）**：`art/bgm.py` 用 ACE-Step 1.5 的 2B turbo（8GB 照官方建議：INT8 量化、CPU offload、不載 LM）生成，環境是 `art/ace-step/`（clone，`uv sync`，不進 repo）。七首各四個 seed、每首 100 秒，3070 上一首約 13 秒。模型權重和程式都是 MIT，model card 寫明生成的音樂可以商用。挑曲目時看三件事：沒有人聲、音量沒有突然變大、放著讀書不會分心。連續生成會累積記憶體，一次 10 首以內（見 `art/bgm.py` 開頭）。
   - Roger 試聽評分（11/06，10 分滿分；其他五首還沒聽）：`map` s1 8、s2 7、s3 8、s4 5（有很不舒服的聲音，吉他和弦沒弄好）；`library` s1 6、s2 7、s3 5（有些連音很奇怪）、s4 6；`theme_jingcheng` s1 8、s2 8、s3 8、s4 5；`theme_yiqing` 四首都很難聽；`theme_ying` s1 6（後半段很奇怪）、s2 7、s3 7、s4 5（太刺耳）；`theme_zhixun` s1 7、s2 7、s3 6、s4 5；`theme_fei` s1 6、s2 5、s3 6、s4 4。

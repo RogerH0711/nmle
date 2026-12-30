@@ -14,6 +14,11 @@ export function inAppBrowser(ua: string, standalone = false): string | null {
   return /; wv\)/.test(ua) || (/AppleWebKit\//.test(ua) && !/Safari\//.test(ua)) ? 'App' : null
 }
 
+/** iPhone、iPad：靜音模式開著時，網頁的聲音也會一起關掉。iPad 的 user agent 和 Mac 一樣，用觸控分辨 */
+export function hasSilentMode(ua: string, touchPoints: number): boolean {
+  return /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && touchPoints > 1)
+}
+
 /**
  * 蘋果的 Safari。有用 Safari 的日子累積七天都沒在這個網站點過東西，網站存的資料（作答紀錄也在裡面）會被整個刪掉
  * （webkit.org/blog/10218）。從主畫面打開的不算，那裡的資料不會這樣刪。

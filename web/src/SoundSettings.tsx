@@ -1,5 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { setAudio, sfx, useAudio } from './audio'
+import { hasSilentMode } from './browserRules'
+
+const SILENT_MODE = hasSilentMode(navigator.userAgent, navigator.maxTouchPoints)
 
 /** 標題列的「聲音」按鈕：總開關和三個聲道的音量。預設靜音 */
 export function SoundSettings() {
@@ -70,6 +73,7 @@ export function SoundSettings() {
           {slider('sfx', '音效', true)}
           {slider('bgm', '音樂', hasBgm)}
           {slider('voice', '語音', hasVoice)}
+          {SILENT_MODE && <p className="sound-note">沒有聲音？先關掉靜音模式。</p>}
           <p className="sound-note">音樂只在角色模式播放，模擬考時不播。音樂和語音由 AI 生成。</p>
         </div>
       )}

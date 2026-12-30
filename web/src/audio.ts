@@ -8,6 +8,7 @@ import type { PlayerTitle } from './player'
 // - 瀏覽器要使用者點過畫面才准出聲，所以第一次點擊或按鍵時才建立 AudioContext。
 // - 音效用振盪器即時合成，不用音檔；BGM 和語音的音檔列在 data/audio/manifest.json，沒列的就不播。
 // - 分頁切到背景時整個暫停；語音播放時 BGM 調小聲。
+// - iPhone 切到別的 App 再回來，聲音會被系統中斷，要自己恢復（wake、checkStuck）。
 
 const SETTINGS_KEY = 'nmle.audio.v1'
 const FADE = 1.2 // BGM 換曲時淡入淡出的秒數
@@ -78,10 +79,15 @@ let sfxGain: GainNode
 let bgmGain: GainNode
 let voiceGain: GainNode
 
+let suspect = false // 剛從背景回來，或被系統中斷過：可能卡住，恢復後要檢查
+
 function unlock() {
   if (!settings.enabled) return
   if (!ctx) {
     ctx = new AudioContext()
+    ctx.onstatechange = () => {
+      if (ctx?.state === 'interrupted') suspect = true
+    }
     const bus = (v: number) => {
       const g = ctx!.createGain()
       g.gain.value = v
@@ -92,19 +98,81 @@ function unlock() {
     bgmGain = bus(settings.bgm)
     voiceGain = bus(settings.voice)
   }
-  if (ctx.state !== 'suspended') void applyBgm()
-  else if (!document.hidden) void ctx.resume().then(() => applyBgm())
+  wake()
 }
 
-for (const type of ['pointerdown', 'keydown'] as const) window.addEventListener(type, unlock, { capture: true })
+/**
+ * 讓聲音繼續。iPhone 切到別的 App 再回來時，狀態是 interrupted 而不是 suspended，也要自己恢復。
+ * 系統還不准出聲時 resume() 會等著或失敗，下次點畫面再試
+ */
+function wake() {
+  const c = ctx
+  if (!c || !settings.enabled || document.hidden) return
+  const resumed = c.state === 'running' ? Promise.resolve() : c.resume()
+  resumed
+    .then(() => {
+      void applyBgm()
+      if (suspect) void checkStuck(c)
+    })
+    .catch(() => {})
+}
+
+const sleep = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms))
+const STUCK_MS = 800 // 藍牙耳機剛接上時也會慢半拍，太短會誤判
+
+/** 狀態說在播放，時間卻不動 */
+async function stuck(c: AudioContext) {
+  const t = c.currentTime
+  await sleep(STUCK_MS)
+  return c === ctx && c.state === 'running' && !document.hidden && c.currentTime === t
+}
+
+let checking = false
+
+/**
+ * Safari 的錯誤（bugs.webkit.org 263627、276687）：切回來後狀態是 running，時間卻不動、沒有聲音。
+ * 先暫停再恢復；還是不動就丟掉，下次點畫面時換一個新的
+ */
+async function checkStuck(c: AudioContext) {
+  if (checking) return
+  checking = true
+  suspect = false
+  try {
+    if (await stuck(c)) {
+      await Promise.race([c.suspend().then(() => c.resume()), sleep(STUCK_MS)])
+      if (await stuck(c)) {
+        ctx = null
+        current = null
+        stopVoice()
+        await c.close()
+      }
+    }
+  } catch {
+    suspect = true // 這時候不准動，下次點畫面再檢查
+  } finally {
+    checking = false
+  }
+}
+
+// iPhone 上手指按下去（pointerdown）還不算「使用者點過」，放開後的 click 才算
+for (const type of ['pointerdown', 'click', 'keydown'] as const) window.addEventListener(type, unlock, { capture: true })
 
 document.addEventListener('visibilitychange', () => {
-  if (!ctx) return
-  if (document.hidden) void ctx.suspend()
-  else if (settings.enabled) void ctx.resume().then(() => applyBgm())
+  if (document.hidden) {
+    ctx?.suspend().catch(() => {})
+    return
+  }
+  suspect = true
+  wake()
 })
 
 const running = () => !!ctx && ctx.state === 'running' && settings.enabled
+
+/** 剛切回來、剛點第一下時聲音還在恢復，等一下下再決定能不能播 */
+async function ready() {
+  if (!running() && ctx && settings.enabled && !document.hidden) await Promise.race([ctx.resume().catch(() => {}), sleep(500)])
+  return running()
+}
 
 function applyVolumes() {
   if (!ctx) return
@@ -123,7 +191,10 @@ function loadBuffer(kind: keyof typeof KEEP, path: string, version?: string) {
     fetch(dataUrl(`audio/${path}`, version))
       .then((r) => (r.ok ? r.arrayBuffer() : Promise.reject(new Error(String(r.status)))))
       .then((b) => ctx!.decodeAudioData(b))
-      .catch(() => null),
+      .catch(() => {
+        buffers[kind].delete(path) // 下載到一半切走、斷線：不要記成沒有，下次再試
+        return null
+      }),
   )
 }
 
@@ -213,6 +284,7 @@ async function applyBgm() {
 
 let voice: AudioBufferSourceNode | null = null
 let voicePlaying = false
+let voiceEnded: (() => void) | null = null // 讓等這句念完的人（劇情的自動播放）繼續
 // 每次停止或要播新的一句就加一：音檔還在下載時換了句子，下載完的舊句子就不播
 let voiceRequest = 0
 
@@ -220,6 +292,8 @@ export function stopVoice() {
   voiceRequest++
   voice?.stop()
   voice = null
+  voiceEnded?.() // 聲音暫停或卡住時 onended 不會來，不能讓劇情一直等
+  voiceEnded = null
   if (!voicePlaying) return
   voicePlaying = false
   applyVolumes()
@@ -241,19 +315,20 @@ async function voiceVersions(): Promise<Record<string, string>> {
 export async function playVoice(lineId: string | null, player: PlayerTitle): Promise<boolean> {
   stopVoice()
   const request = voiceRequest
-  if (!lineId || !running()) return false
-  const key = voiceKeys(lineId, player).find((k) => manifest.voice.includes(k))
-  if (!key) return false
+  const key = lineId && voiceKeys(lineId, player).find((k) => manifest.voice.includes(k))
+  if (!key || !(await ready())) return false
   const buffer = await loadBuffer('voice', `voice/${key}.mp3`, (await voiceVersions())[key])
   if (!buffer || !running() || request !== voiceRequest) return false
   const source = ctx!.createBufferSource()
   source.buffer = buffer
   source.connect(voiceGain)
   const ended = new Promise<boolean>((resolve) => {
+    voiceEnded = () => resolve(true)
     source.onended = () => {
       resolve(true)
       if (voice !== source) return
       voice = null
+      voiceEnded = null
       voicePlaying = false
       applyVolumes()
     }

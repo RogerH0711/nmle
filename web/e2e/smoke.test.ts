@@ -276,6 +276,107 @@ test('語音：播過的離線也聽得到，用自己的快取，不會擠掉�
   await ctx.close()
 })
 
+test('聲音：切到別的 App 再回來，被系統中斷、恢復失敗、卡住都會自己好', { skip: WEBKIT && '測試用的 WebKit 不一定有音效裝置' }, async () => {
+  const ctx = await newContext()
+  await ctx.addInitScript(() => {
+    localStorage.setItem('nmle.audio.v1', JSON.stringify({ enabled: true, bgm: 0, sfx: 0, voice: 0 }))
+    // 模擬 iPhone：interrupted＝被系統中斷，要 resume() 才會好；refuse＝接下來幾次 resume() 失敗；frozen＝狀態是播放中，時間卻不動
+    const sim = { made: 0, notes: 0, state: '', interrupted: false, refuse: 0, frozen: null as AudioContext | null, last: null as AudioContext | null }
+    Object.assign(window, { sim })
+    const getter = (name: 'state' | 'currentTime') => Object.getOwnPropertyDescriptor(BaseAudioContext.prototype, name)!.get!
+    const [state, time] = [getter('state'), getter('currentTime')]
+    const { resume } = AudioContext.prototype
+    window.AudioContext = class extends AudioContext {
+      constructor() {
+        super()
+        sim.made++
+        sim.last = this
+      }
+      get state(): AudioContextState {
+        return sim.interrupted ? 'interrupted' : state.call(this)
+      }
+      get currentTime(): number {
+        return sim.frozen === this ? 1 : time.call(this)
+      }
+      resume() {
+        if (sim.refuse > 0) {
+          sim.refuse--
+          return Promise.reject(new DOMException('Failed to start the audio device', 'InvalidStateError'))
+        }
+        sim.interrupted = false
+        return resume.call(this)
+      }
+    }
+    const start = OscillatorNode.prototype.start
+    OscillatorNode.prototype.start = function (...args) {
+      sim.notes++
+      return start.apply(this, args)
+    }
+  })
+  const page = await open(ctx)
+  type Sim = { made: number; notes: number; interrupted: boolean; refuse: number; frozen: AudioContext | null; last: AudioContext | null }
+  const sim = () => page.evaluate(() => { const s = (window as unknown as { sim: Sim }).sim; return { made: s.made, notes: s.notes, state: s.last?.state } })
+  const set = (kind: 'interrupted' | 'refused' | 'frozen') =>
+    page.evaluate((k) => {
+      const s = (window as unknown as { sim: Sim }).sim
+      if (k === 'frozen') s.frozen = s.last
+      else s.interrupted = true
+      if (k === 'refused') s.refuse = 2 // 一次點擊會試兩次：按下、放開
+    }, kind)
+  const isRunning = () => waitUntil(page, async () => (window as unknown as { sim: Sim }).sim.last?.state === 'running')
+  /** 切到別的 App 再回來 */
+  const away = () =>
+    page.evaluate(async () => {
+      for (const hidden of [true, false]) {
+        Object.defineProperty(document, 'hidden', { configurable: true, get: () => hidden })
+        document.dispatchEvent(new Event('visibilitychange'))
+        await new Promise((r) => setTimeout(r, 100))
+      }
+    })
+  /** 答一題，回傳有沒有答對或答錯的音效 */
+  const answer = async () => {
+    const before = (await sim()).notes
+    await page.locator('button.option').first().click()
+    await page.locator('.feedback').waitFor()
+    const { notes } = await sim()
+    await page.getByRole('button', { name: /下一題/ }).first().click()
+    await page.locator('.feedback').waitFor({ state: 'detached' })
+    return notes > before
+  }
+  await page.locator('button.option').first().waitFor()
+  await page.locator('.stem').click() // 第一次點畫面，聲音才會打開
+  await isRunning()
+  assert.equal(await answer(), true, '平常有音效')
+
+  await set('interrupted')
+  await page.locator('.stem').click()
+  await isRunning()
+  assert.equal(await answer(), true, '被系統中斷，點一下就恢復')
+
+  await set('refused')
+  await page.locator('.stem').click()
+  assert.equal((await sim()).state, 'interrupted')
+  await page.locator('.stem').click()
+  await isRunning()
+  assert.equal(await answer(), true, '第一次恢復失敗，再點一次就好')
+  assert.equal((await sim()).made, 1)
+
+  await away()
+  await isRunning()
+  assert.equal(await answer(), true, '切走再回來，正常恢復的不用換')
+  await page.waitForTimeout(1200)
+  assert.equal((await sim()).made, 1)
+
+  await set('frozen')
+  await away()
+  await waitUntil(page, async () => (window as unknown as { sim: Sim }).sim.last?.state === 'closed')
+  await page.locator('.stem').click()
+  await isRunning()
+  assert.equal((await sim()).made, 2)
+  assert.equal(await answer(), true, '卡住的換一個新的')
+  await ctx.close()
+})
+
 test('陪讀時先預載她的全部表情：第一次換表情不會空白一下', async () => {
   const ctx = await newContext({ characterMode: true })
   const page = await open(ctx)

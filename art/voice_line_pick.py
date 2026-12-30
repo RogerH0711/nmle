@@ -459,13 +459,26 @@ def set_pauses(y, sr, gaps):
     return np.concatenate([*out, y[last:]])
 
 
+def only_quiet(y, sr, at, secs, wav=''):
+    """trim.json 要剪的那段只能是安靜的，裡面有說話的聲音就停下來。
+    12/31 Roger：「乙醯輔酶A的A不見了」：安靜的只有 0.23 秒，寫成 0.45 秒，後面的「A」整個被剪掉"""
+    n = int(0.02 * sr)
+    level = np.array([np.sqrt(np.mean(y[i:i + n] ** 2)) for i in range(0, len(y) - n, n)])
+    db = 20 * np.log10(level / np.percentile(level, 95) + 1e-9)
+    inside = db[round((at + 0.04) / 0.02):round((at + secs - 0.04) / 0.02)]  # 頭尾可以碰到前後的字
+    if (inside > -18).sum() >= 2:
+        raise ValueError(f'{wav}：{at} 秒起的 {secs} 秒裡有說話的聲音，不能剪（trim.json）')
+
+
 def finish(wav, t):
     """錄音 → 成品：停頓、句首、句尾裡不是說話的聲音改成安靜（voice_hush.py），再把停頓補到夠長。回傳 (聲音, 取樣率)
     <設定>/trim.json：{<key>_t<第幾次>: [[開始, 停幾秒, 留幾秒]]}，沒有標點卻停下來的地方剪短
-    （12/26 Roger：「乙醯輔酶跟 A 的空格太長」，那裡停了 0.44 秒，其他次是 0.06 秒）"""
+    （12/26 Roger：「乙醯輔酶跟 A 的空格太長」）"""
     y, sr = sf.read(wav, dtype='float32')
     trim = Path(wav).parent / 'trim.json'
     cuts = json.loads(trim.read_text(encoding='utf-8')).get(Path(wav).stem, []) if trim.exists() else []
+    for a, n, _ in cuts:
+        only_quiet(y, sr, a, n, wav)
     gaps = t['gaps'] + [{'at': a, 'secs': n, 'need': keep, 'keep': keep} for a, n, keep in cuts]
     return set_pauses(hush(y, sr, t)[0], sr, sorted(gaps, key=lambda g: g['at'])), sr
 

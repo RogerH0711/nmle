@@ -421,6 +421,21 @@
   "line-I_s9b-curl": {
    "yiqing-wrong-009": {
     "take": 26
+   },
+   "yiqing-correct-014": {
+    "take": 9
+   },
+   "yiqing-outfit-001.m": {
+    "take": 41
+   },
+   "yiqing-outfit-001.f": {
+    "take": 41
+   },
+   "yiqing-outfit-002": {
+    "take": 25
+   },
+   "yiqing-story-3-06.m": {
+    "take": 9
    }
   },
   "line-I_s9b-curl/1225": {
@@ -471,6 +486,16 @@
    },
    "yiqing-correct-014": {
     "take": null
+   }
+  },
+  "line-I_s9b-curl/1231": {
+   "yiqing-story-1-03": {
+    "take": null,
+    "note": "乙醯輔酶A的A不見了"
+   },
+   "yiqing-story-3-01": {
+    "take": null,
+    "note": "啊，傘放在社辦的啊唸起來太平淡了，沒有情緒"
    }
   }
  },

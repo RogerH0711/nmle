@@ -14,10 +14,17 @@
 
 **發布應用程式（現在就能做）**
 
-1. 直接打開 <https://console.cloud.google.com/auth/audience>，左上角確認專案是 `nmle`。不要從首頁的選單找，容易走到用不到的產品（12/31 走到 Cloud Run，那裡什麼都不用開）。
-2. 這是「Google 驗證平台」（Google Auth Platform）的「目標對象」（Audience）頁。「發布狀態」（Publishing status）是「測試中」的話，按「發布應用程式」（Publish app）再確認。沒有這個按鈕、狀態也不是「測試中」，就是已經發布了。
-3. 顯示權限不足、或按鈕不能按：按右上角的頭像，換成當初建立這個專案的 Google 帳號。
-4. 用一個沒登入過網站的 Google 帳號試一次登入。
+網站用的專案在 Roger 的**學校帳號**（12/31 從外面確認：專案編號 `511917289572`，10/14 起沒換過）。右上角的頭像要先換成學校帳號，左上角確認專案是 `nmle`。不要從首頁的選單找，容易走到用不到的產品（12/31 走到 Cloud Run，那裡什麼都不用開）。
+
+1. 打開 <https://console.cloud.google.com/auth/branding>，先填完品牌設定，沒填完不能發布（12/31 遇到）：
+   - 應用程式名稱：醫師一階攻略。要和網站一致
+   - 應用程式標誌：先不要上傳，上傳了就要送 Google 驗證
+   - 應用程式首頁：`https://nmle.me/`
+   - 隱私權政策連結、服務條款連結：都填 `https://nmle.me/privacy.html`（使用條款在同一頁）
+   - 已授權網域：`nmle.me` 和 `gppcwxkhkzfogdfudebu.supabase.co`
+   - 開發人員聯絡資訊：常看的信箱，Google 通知用，使用者看不到
+2. 打開 <https://console.cloud.google.com/auth/audience>。「發布狀態」（Publishing status）是「測試中」的話，按「發布應用程式」（Publish app）再確認。
+3. 用一個沒登入過網站的 Google 帳號試一次登入。
 
 我們只要 Email、名稱、大頭貼這三項基本資料，官方說明寫這種情況**不強制**做應用程式驗證。沒做品牌驗證的話，同意畫面只顯示網域，不顯示網站名稱和 logo，登入照常能用。
 
@@ -33,7 +40,7 @@
 - [ ] 首頁在自己擁有、而且用 Search Console 驗證過的網域上。`github.io` 不是我們的網域，所以要等搬家（推論）
 - [x] 首頁說明網站的用途，不能只有登入畫面（12/23，`web/index.html` 的靜態介紹）
 - [x] 首頁有隱私權政策的連結，政策在同一個網域、不用登入就能看（12/23）
-- [ ] Branding 頁填：首頁 `https://nmle.me/`、隱私權政策 `https://nmle.me/privacy.html`，Authorized domains 加 `nmle.me`
+- [ ] Branding 頁填好（上面第 1 步），這時再上傳標誌
 
 步驟：Branding（品牌）→ Verify Branding。自動判定通常幾分鐘，轉人工約 2–3 個工作天。通過後 7 天內要按 Publish branding。
 

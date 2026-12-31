@@ -4,7 +4,7 @@
 import type { ExamFile, Index, PaperInfo, Question } from './types.ts'
 import { LEVELS, parseExplanation, type ExplanationLevel } from './explanationText.ts'
 import { STATIC_PAGE_CSP } from './csp.ts'
-import { SITE } from './site.ts'
+import { CONTACT, SITE } from './site.ts'
 import { perExam, type TopicsData } from './topics.ts'
 import { plainScripts, splitScripts } from './scriptText.ts'
 
@@ -363,7 +363,7 @@ ${SHOTS.map(
 <p>這個網站沒有用 AI 產生圖片的功能，也不能上傳照片。Google 帳號的資料和大頭貼不會用在任何圖片上。</p>
 
 <h2>聯絡</h2>
-<p>有問題或建議，到 <a href="https://github.com/RogerH0711/nmle/issues">GitHub Issues</a> 留言。題目有錯，在網站上按那一題的「回報疑義」。</p>
+<p>有問題或建議，寄信到 <a href="mailto:${CONTACT}">${CONTACT}</a>。題目有錯，在網站上按那一題的「回報疑義」。</p>
 
 <section lang="en">
 <h2>About this app</h2>

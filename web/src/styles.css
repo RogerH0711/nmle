@@ -2609,6 +2609,20 @@ button.danger {
   border-top: 1px dashed var(--line);
 }
 
+/* 通常一下就載入好：先留位子（和「看詳解」一樣高，下面的內容不會跳），0.4 秒後還沒好才顯示文字 */
+.explanation-loading {
+  display: flex;
+  align-items: center;
+  min-height: 36px;
+  font-size: 0.85rem;
+  color: var(--muted);
+  animation: explanation-loading 0.4s step-end both;
+}
+
+@keyframes explanation-loading {
+  from { visibility: hidden; }
+}
+
 .explanation-badge {
   font-size: 0.75rem;
   padding: 1px 8px;

@@ -35,6 +35,14 @@ function loadFile(paperId: string): Promise<ExplanationFile | null> {
   return p
 }
 
+/**
+ * 題目一出來就先下載這份考卷的詳解（約 35 KB），作答後馬上看得到。和學姊讀書時一回合 20 題平均來自 13 份考卷，
+ * 作答後才下載的話，網路慢時幾乎每題都要等。失敗不用理會：作答後會再試，還是不行才說明
+ */
+export function preloadExplanation(questionId: string) {
+  loadFile(paperOf(questionId)).catch(() => {})
+}
+
 export async function loadExplanation(questionId: string, number: number): Promise<{ model: string; item: Explanation } | null> {
   const file = await loadFile(paperOf(questionId))
   const item = file?.questions[String(number)]

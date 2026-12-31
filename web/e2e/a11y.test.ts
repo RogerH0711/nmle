@@ -182,9 +182,17 @@ for (const [variant, options] of Object.entries(VARIANTS)) {
       })(),
       (async () => {
         const ctx = await context({ characterMode: false, serviceWorkers: false })
-        await ctx.route('**/explanations/*.json*', (r) => r.abort())
+        let fail = () => {}
+        const slow = new Promise<void>((resolve) => (fail = resolve))
+        await ctx.route('**/explanations/*.json*', async (r) => {
+          await slow
+          await r.abort()
+        })
         const page = await open(ctx)
         await page.locator('button.option').first().click()
+        await page.getByText('詳解載入中').waitFor()
+        await check(page, '作答後：詳解載入中')
+        fail()
         await page.getByText('詳解載入失敗').waitFor()
         await check(page, '作答後：詳解載入失敗')
         await ctx.route('**/questions/*.json*', (r) => r.abort())

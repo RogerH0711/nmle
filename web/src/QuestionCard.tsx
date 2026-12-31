@@ -1,7 +1,9 @@
+import { useEffect } from 'react'
 import type { Index, Letter, Question } from './types'
 import { dataUrl } from './bank'
 import { subtopicName, subtopicOf, useSubtopics } from './subtopics'
 import { ExplanationPanel } from './ExplanationPanel'
+import { preloadExplanation } from './explanations'
 import { AskAi } from './AskAi'
 import { ReportButton } from './Report'
 import { shownQuestion, toShown, type Order as OptionOrder } from './options'
@@ -46,6 +48,7 @@ export function QuestionCard(props: {
   const paper = index.papers.find((p) => q.id.startsWith(p.id + '_'))
   const subtopics = useSubtopics(dataUrl('subtopics.json'))
   const topic = subtopics ? subtopicName(subtopics, q.subject, subtopicOf(subtopics, q.id)) : null
+  useEffect(() => preloadExplanation(q.id), [q.id])
 
   return (
     <div className="card">

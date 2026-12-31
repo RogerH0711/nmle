@@ -7,11 +7,11 @@ import { RichText } from './RichText'
 
 /**
  * 作答後的「看詳解」：AI 生成，預設收合，按了才展開。
- * 依比對結果標示分級；這份考卷或這題沒有詳解時不顯示任何東西。
+ * 依比對結果標示分級；這份考卷或這題沒有詳解時不顯示任何東西。還在下載時說明一下，不然看起來像沒有詳解。
  */
 // order：選項打亂時畫面上的順序，詳解的字母跟著換（options.ts）
 export function ExplanationPanel({ questionId, number, order }: { questionId: string; number: number; order?: Order }) {
-  const [data, setData] = useState<{ model: string; item: Explanation } | null>(null)
+  const [data, setData] = useState<{ model: string; item: Explanation } | null>() // undefined：還在下載；null：沒有詳解
   const [open, setOpen] = useState(false)
   const [failed, setFailed] = useState(false)
   const [attempt, setAttempt] = useState(0)
@@ -22,17 +22,19 @@ export function ExplanationPanel({ questionId, number, order }: { questionId: st
     setFailed(false)
     loadExplanation(questionId, number)
       .then((d) => alive && setData(d))
-      .catch(() => {
-        if (!alive) return
-        setData(null)
-        setFailed(true)
-      })
+      .catch(() => alive && setFailed(true))
     return () => {
       alive = false
     }
   }, [questionId, number, attempt])
 
   if (failed) return <LoadError what="詳解" onRetry={retry} />
+  if (data === undefined)
+    return (
+      <div className="explanation">
+        <span className="explanation-loading">詳解載入中…</span>
+      </div>
+    )
   if (!data) return null
   const { item, model } = data
   const level = LEVELS[item.level]

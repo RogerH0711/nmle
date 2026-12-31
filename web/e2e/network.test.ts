@@ -150,6 +150,35 @@ test('題庫、常考排行、詳解載入失敗：都能再試一次', async ()
   await ctx.close()
 })
 
+test('詳解先下載：題目一出來就下載，按下答案時斷線也看得到', async () => {
+  const ctx = await newContext({ serviceWorkers: false })
+  const downloaded = ctx.waitForEvent('requestfinished', { predicate: (r) => r.url().includes('/explanations/'), timeout: 10_000 })
+  const page = await open(ctx)
+  await question(page).waitFor()
+  await downloaded
+  await block(ctx, '**/explanations/*.json*')
+  await answerExplained(page)
+  await page.getByRole('button', { name: '看詳解（AI 生成）' }).waitFor({ timeout: 2000 })
+  await ctx.close()
+})
+
+test('詳解下載得慢：先說「詳解載入中」，不會看起來像沒有詳解', async () => {
+  const ctx = await newContext({ serviceWorkers: false })
+  let release = () => {}
+  const held = new Promise<void>((resolve) => (release = resolve))
+  await ctx.route('**/explanations/*.json*', async (r) => {
+    await held
+    await r.continue()
+  })
+  const page = await open(ctx)
+  await answerExplained(page)
+  await page.getByText('詳解載入中').waitFor({ timeout: 3000 })
+  release()
+  await page.getByRole('button', { name: '看詳解（AI 生成）' }).waitFor()
+  assert.equal(await page.getByText('詳解載入中').count(), 0)
+  await ctx.close()
+})
+
 test('離線：網站更新後還沒下載新的題庫檔，先用存著的舊版', async () => {
   const ctx = await newContext()
   const page = await open(ctx)

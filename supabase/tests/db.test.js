@@ -3,6 +3,7 @@
 import { before, describe, test } from 'node:test'
 import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
+import { readFileSync } from 'node:fs'
 import { answer, applyMigration, applySeed, as, createDb, createUser, migrations, readSeed, seeds, syncedOnTime, tryAs } from './helpers.js'
 
 const ROGER = '11111111-1111-4111-8111-111111111111' // 排行榜上線前就登入過的使用者
@@ -1278,6 +1279,44 @@ describe('線上錯誤回報（client_errors）', () => {
         assert.ok(!t.ok || t.res.affectedRows === 0, sql)
       }
     }
+  })
+})
+
+describe('supabase/README.md 裡貼到 Dashboard 執行的查詢', () => {
+  // 資料表改了欄位、忘了改文件，會在這裡先發現
+  const readme = readFileSync(new URL('../README.md', import.meta.url), 'utf8')
+  const queries = [...readme.matchAll(/^ *```sql\n([\s\S]*?)^ *```/gm)].map((m) => m[1])
+  const daily = queries.find((q) => q.includes('最近 14 天'))
+
+  test('每一段都跑得動，而且只讀資料、一段只有一個查詢', async () => {
+    assert.ok(queries.length >= 5, `只找到 ${queries.length} 段`)
+    for (const q of queries) {
+      assert.match(q.replace(/^ *--.*\n/gm, '').trim(), /^(select|with)\b[^;]*;$/, q)
+      await db.query(q)
+    }
+  })
+
+  test('每天的狀況：第一次來、新帳號、回報、出錯各算在對的日子，測試用的 dev 不算', async () => {
+    const own = await createDb()
+    for (const m of migrations) await applyMigration(own, m)
+    const today = `(now() at time zone 'Asia/Taipei')::date`
+    const OLD = 'abababab-0000-4000-8000-000000000011'
+    const NEW = 'abababab-0000-4000-8000-000000000012'
+    const DEV = 'abababab-0000-4000-8000-000000000013'
+    await own.exec(`insert into public.usage_daily (device_id, day, answered, character_mode, signed_in, build) values
+      ('${OLD}', ${today} - 1, 3, true, false, 'aaaaaaa'), ('${OLD}', ${today}, 5, true, true, 'aaaaaaa'),
+      ('${NEW}', ${today}, 0, false, false, null), ('${DEV}', ${today}, 100, true, true, 'dev')`)
+    await createUser(own, A, '新來的')
+    await own.exec(`insert into public.reports (id, device_id, question_id, reason) values (gen_random_uuid(), gen_random_uuid(), '115090_1_001', 'typo')`)
+    await own.exec(`insert into public.client_errors (build, fingerprint, browser, kind, message, last_seen) values
+      ('aaaaaaa', '1', 'x', 'error', 'x', now() - interval '1 day'), ('dev', '2', 'x', 'error', 'x', now())`)
+    const rows = (await own.query(daily)).rows.map(({ 日期, ...r }) => (assert.match(日期, /^\d\d\/\d\d$/), Object.values(r).map(Number)))
+    //                             打開 第一次 作答 題數 角色 登入 帳號 回報 出錯
+    assert.deepEqual(rows[0], [2, 1, 1, 5, 1, 1, 1, 1, 0])
+    assert.deepEqual(rows[1], [1, 1, 1, 3, 1, 0, 0, 0, 1])
+    assert.equal(rows.length, 14)
+    assert.ok(rows.slice(2).flat().every((n) => n === 0))
+    await own.close()
   })
 })
 

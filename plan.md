@@ -16,7 +16,7 @@ git config --global user.email "265466983+RogerH0711@users.noreply.github.com"
 
 ## 目前狀態
 
-網址：https://nmle.me/ （12/31 從 https://rogerh0711.github.io/nmle/ 搬過來，舊網址會轉過去）。還沒公開，剩下的步驟在 `docs/launch.md`。10/18 起幾位朋友在用（邀請訊息 `docs/invite.md`）。
+網址：https://nmle.me/ （12/31 從 https://rogerh0711.github.io/nmle/ 搬過來，舊網址會轉過去）。**12/31 晚上在 Dcard 醫師板公開**（貼文內容在 `docs/invite.md`）。10/18 起幾位朋友先用過。
 
 已上線（括號是 `docs/design.md` 的段落）：
 
@@ -69,11 +69,11 @@ git config --global user.email "265466983+RogerH0711@users.noreply.github.com"
 2. **全面檢查剩下的項目**（`reports/improvement-review.md`，狀態在開頭的表）：
    - 先問 Roger 要不要：一般模式的能力值（32）、匿名計數（36）。
 3. **詳解的下一步**（先問 Roger）：110–115 年「已比對」的 1,939 題沒有逐題讀過，只比對過結論。抽查過的錯誤比例見「詳解與題目正確率」。
-4. **語音先下載的收尾**（12/31 發現，不影響使用）：在地圖畫面也會先下載題目的語音，用不到，網路慢時還會搶頻寬；音效裝置卡住時念不完，劇情的自動播放會一直等。
-5. **之後再說**：好感度門檻與書籤賺法（等實際升階速度的資料）、劇情 CG（要先訓練 LoRA）。
+4. **之後再說**：好感度門檻與書籤賺法（等實際升階速度的資料）、劇情 CG（要先訓練 LoRA）。
 
 **Roger**
 
+- **公開後的頭幾天每天看一次**：`supabase/README.md`「查使用統計」的第一段查詢，一次看到幾個人來、寫幾題、有沒有回報和出錯；Dcard 的留言也看一下。有問題就貼給 Claude。
 - **線上資料備份**：最近一次 12/31（存在家裡 Windows 的 `~/nmle-backups`）。每週一次、`db:push` 有新 migration 之前也跑（`supabase/README.md`「備份線上資料」）。
 - **Supabase Pro**：12/31 用 75 美元的額度升級，付到 3 月底左右。續用的話之後每月從卡片扣 25 美元；不續用就在 2027/3/25 前先備份、再改回免費方案，並改掉隱私權頁的備份說明。
 - **看線上錯誤**：每次部署隔天、還有每週備份時，照 `supabase/README.md`「查線上錯誤」查一次。
@@ -82,14 +82,7 @@ git config --global user.email "265466983+RogerH0711@users.noreply.github.com"
 - 搬到 `nmle.me`、登入確認正常後，發一次通知給朋友（搬家和配音一起講）：草稿在 `docs/invite.md` 最後面。
 - 看五位學姊的劇本、調整語氣（10/25：之後再說）。
 
-## 公開前要完成
-
-確認朋友真的會用、題庫錯誤修得差不多之後才公開（Dcard）。理由見 `docs/design.md`「公開與作品集」。暱稱、伺服器判分、回報與免責、出處標示、隱私權政策、刪除帳號、README、登入說明、CAPTCHA、security review、題庫抽檢都已完成。步驟和規定整理在 `docs/launch.md`，剩下：
-
-- [x] Google 登入：品牌驗證通過並發布（12/31）
-- [x] 搬到自訂網域 `nmle.me`（security review L3）：12/31 完成
-- [x] 確認 Dcard 站規與醫師板板規：12/31 Roger 看過公告，沒問題
-- [ ] Roger 看過 `data/privacy.html`（12/23 加了全站正確率那一項）
+- 看過 `data/privacy.html`（12/23 加了全站正確率、12/31 改了聯絡方式和備份說明）。
 
 ## 里程碑
 
@@ -98,7 +91,7 @@ git config --global user.email "265466983+RogerH0711@users.noreply.github.com"
 | 0–2 | 題庫 pipeline、核心功能、排行榜與角色 | 完成（10/15） |
 | **關卡：朋友開始使用** | 開始累積使用數據 | 10/18 起 |
 | 3. 完整遊戲 | 劇情、商店、BGM、配音（完成）；劇情 CG | 進行中 |
-| 4. 公開與作品集 | 上面「公開前要完成」 | 朋友用 1–2 個月後 |
+| 4. 公開與作品集 | Dcard 公開（12/31 完成）；履歷上的寫法（`docs/design.md`「公開與作品集」） | 進行中 |
 | **關卡：醫師一階考試** | 116 年第二次（七月，日期還沒公告；考選部公告後改 `web/src/goal.ts` 的 `EXAMS`）。12/23 Roger：一月那次來不及，以七月為主 | |
 
 ## 開工時注意

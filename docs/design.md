@@ -603,6 +603,8 @@ Supabase（登入、進度、排行榜）← GitHub Pages 做不到的部分
   - 劇情：先下載她後面的 3 句；快到選項時，加上每個選項後的第一句（`storyRules.ts` 的 `upcomingVoices`）。
   - 開場、結束、收禮的台詞還是當場下載：事前不知道會說哪一句，平常約 0.5 秒。聲音關著、語音音量是 0 就不先下載。
   - `manifest.json` 原本只載一次，失敗的話整場沒有音樂和語音；現在下次點畫面、要念台詞時會再試。
+  - 停在地圖或別的畫面時不先下載題目的語音：還不知道會不會寫那一題，網路慢時還會搶頻寬。
+- **音效裝置沒有回應**（12/31，`audio.ts` 的 `playVoice`）：同一天遇到 USB 音效卡卡住，`AudioContext` 說在播放，時間卻不走、語音永遠念不完，劇情的自動播放停在第一句。現在 3 秒沒動就當作沒念、繼續往下，下次點畫面換一個新的，裝置換好就有聲音，不用重新整理。量過卡住的裝置剛開始還是會跳 0.01 秒，所以要走到等待時間的十分之一才算有動（`audioRules.ts` 的 `clockMoves`）。瀏覽器測試一律不經過真的音效裝置（`web/e2e/helpers.ts` 的 `--disable-audio-output`），結果才不會跟著電腦的喇叭變。
 - **之後要做的**：在 3070 用 ACE-Step 1.5（MIT 授權）生成 BGM；配音用 BreezyVoice（台灣華語，10/22 查過是 Apache-2.0）。參考音檔可以先用 Qwen3-TTS 的 VoiceDesign（Apache-2.0，用文字描述生成聲音）做，再交給 BreezyVoice 念台詞。每位學姊先生成幾個候選聲音，Roger 挑一個定案當公版參考音檔，之後的台詞都照它念；參考音檔可以依表情各一段（平常、害羞、嘴硬……），台詞是什麼表情就用哪一段。
 - **BGM 候選（10/31）**：`art/bgm.py` 用 ACE-Step 1.5 的 2B turbo（8GB 照官方建議：INT8 量化、CPU offload、不載 LM）生成，環境是 `art/ace-step/`（clone，`uv sync`，不進 repo）。七首各四個 seed、每首 100 秒，3070 上一首約 13 秒。模型權重和程式都是 MIT，model card 寫明生成的音樂可以商用。挑曲目時看三件事：沒有人聲、音量沒有突然變大、放著讀書不會分心。連續生成會累積記憶體，一次 10 首以內（見 `art/bgm.py` 開頭）。
   - Roger 試聽評分（11/06，10 分滿分；其他五首還沒聽）：`map` s1 8、s2 7、s3 8、s4 5（有很不舒服的聲音，吉他和弦沒弄好）；`library` s1 6、s2 7、s3 5（有些連音很奇怪）、s4 6；`theme_jingcheng` s1 8、s2 8、s3 8、s4 5；`theme_yiqing` 四首都很難聽；`theme_ying` s1 6（後半段很奇怪）、s2 7、s3 7、s4 5（太刺耳）；`theme_zhixun` s1 7、s2 7、s3 6、s4 5；`theme_fei` s1 6、s2 5、s3 6、s4 4。
@@ -826,7 +828,7 @@ galgame 最常看的是臉，所以選 Animagine。兩位角色的 `scrubs` 常�
 - 離線優先的同步設計、Row Level Security、從作答紀錄推算的複習排程。
 - 實際使用數據（見「專案概要」的成功指標）。
 
-公開前要完成的十項清單與進度在 `plan.md`「公開前要完成」。
+12/31 晚上在 Dcard 醫師板公開，公開前的檢查表和 Dcard 的規定在 `docs/launch.md`，貼文在 `docs/invite.md`。
 
 **標誌與網站圖示（12/31，`art/logo.mjs`、`art/icons.py`）**：五片愛心花瓣排成一朵櫻花，每片一位學姊，背景是封面的天空。Roger 從三個選項選的（另外兩個是深藍底、只有愛心的簡潔版），Google 登入頁和網站圖示用同一張。
 

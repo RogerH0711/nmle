@@ -1,6 +1,6 @@
 import { useSyncExternalStore } from 'react'
 import { dataUrl } from './bank'
-import { keepRecent, normalizeAudio, voiceKeys, type AudioSettings } from './audioRules'
+import { clockMoves, keepRecent, normalizeAudio, voiceKeys, type AudioSettings } from './audioRules'
 import type { PlayerTitle } from './player'
 
 // 聲音：音效、BGM、語音三個聲道，全部走 Web Audio。
@@ -131,11 +131,11 @@ function wake() {
 const sleep = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms))
 const STUCK_MS = 800 // 藍牙耳機剛接上時也會慢半拍，太短會誤判
 
-/** 狀態說在播放，時間卻不動 */
-async function stuck(c: AudioContext) {
+/** 狀態說在播放，時間卻沒有在走 */
+async function stuck(c: AudioContext, ms = STUCK_MS) {
   const t = c.currentTime
-  await sleep(STUCK_MS)
-  return c === ctx && c.state === 'running' && !document.hidden && c.currentTime === t
+  await sleep(ms)
+  return c === ctx && c.state === 'running' && !document.hidden && !clockMoves(t, c.currentTime, ms)
 }
 
 let checking = false
@@ -370,5 +370,14 @@ export async function playVoice(lineId: string | null, player: PlayerTitle): Pro
   voicePlaying = true
   applyVolumes()
   source.start()
-  return ended
+  // 音效裝置沒有回應時（12/31 遇到 USB 音效卡卡住）時間不會動，onended 也不會來：當作沒念，劇情的自動播放才不會一直等；
+  // 下次點畫面時照 checkStuck 的做法換一個新的，裝置換好就有聲音，不用重新整理。等 3 秒：藍牙喇叭從待機醒來也要一兩秒
+  const dead = stuck(ctx!, 3000).then((yes) => {
+    if (!yes || voice !== source) return ended
+    voiceEnded = null
+    stopVoice()
+    suspect = true
+    return false
+  })
+  return Promise.race([ended, dead])
 }

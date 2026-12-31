@@ -174,19 +174,42 @@ test('離線：網站更新後還沒下載新的題庫檔，先用存著的舊�
 // ---------- 語音 ----------
 const NO_AUDIO = { skip: WEBKIT && '測試用的 WebKit 不一定有 MP3 解碼和音效裝置' }
 
-/** 開著聲音的角色模式。played：念了幾句（BGM 是循環播放的，不算）；ready：哪些語音下載好了 */
-async function openWithVoice(seenStories: string[], before?: (ctx: BrowserContext) => Promise<unknown>) {
+/**
+ * 開著聲音的角色模式。played：念了幾句（BGM 是循環播放的，不算）；ready：哪些語音下載好了。
+ * deadDevice：模擬音效裝置沒有回應，第一個 AudioContext 說在播放，時間卻不動、也不會念完，之後新開的才正常；silent：這樣沒念出來的有幾句
+ */
+async function openWithVoice(seenStories: string[], { before, deadDevice = false }: { before?: (ctx: BrowserContext) => Promise<unknown>; deadDevice?: boolean } = {}) {
   const ctx = await newContext({ characterMode: true, serviceWorkers: false })
-  await ctx.addInitScript((seen: string[]) => {
+  await ctx.addInitScript(({ seen, deadDevice }: { seen: string[]; deadDevice: boolean }) => {
     localStorage.setItem('nmle.audio.v1', JSON.stringify({ enabled: true, bgm: 0, sfx: 0, voice: 0.1 }))
     localStorage.setItem('nmle.story.seen.v1', JSON.stringify(seen))
+    const dead = new WeakSet<BaseAudioContext>()
+    if (deadDevice) {
+      const Real = window.AudioContext
+      let first = true
+      window.AudioContext = class extends Real {
+        constructor() {
+          super()
+          if (first) dead.add(this)
+          first = false
+        }
+      }
+      const time = Object.getOwnPropertyDescriptor(BaseAudioContext.prototype, 'currentTime')!.get!
+      Object.defineProperty(BaseAudioContext.prototype, 'currentTime', {
+        get(this: BaseAudioContext) {
+          return dead.has(this) ? 0 : time.call(this)
+        },
+      })
+    }
     const start = AudioBufferSourceNode.prototype.start
     AudioBufferSourceNode.prototype.start = function (...args) {
       const { dataset } = document.documentElement
-      if (!this.loop) dataset.voices = String(Number(dataset.voices ?? 0) + 1)
-      return start.apply(this, args)
+      const silent = dead.has(this.context)
+      const key = silent ? 'silent' : 'voices'
+      if (!this.loop) dataset[key] = String(Number(dataset[key] ?? 0) + 1)
+      return silent ? start.call(this, 1e9) : start.apply(this, args)
     }
-  }, seenStories)
+  }, { seen: seenStories, deadDevice })
   const ready: string[] = []
   ctx.on('requestfinished', (r) => {
     const id = /\/audio\/voice\/([^/]+)\.mp3/.exec(r.url())?.[1]
@@ -202,8 +225,20 @@ async function openWithVoice(seenStories: string[], before?: (ctx: BrowserContex
     }
   }
   const visit = () => page.getByRole('button', { name: /顏緋/ }).first().click()
-  return { ctx, page, played, downloaded, visit }
+  return { ctx, page, ready, played, downloaded, visit }
 }
+
+test('停在地圖時不先下載題目的語音：還不知道會不會寫，網路慢時會搶頻寬', NO_AUDIO, async () => {
+  const { ctx, page, ready, played, visit } = await openWithVoice(['fei-0'])
+  await map(page).waitFor()
+  await page.mouse.click(5, 5) // 點過畫面，聲音才會打開
+  await page.waitForLoadState('networkidle')
+  await page.waitForTimeout(500)
+  assert.deepEqual(ready, [])
+  await visit()
+  await played(1)
+  await ctx.close()
+})
 
 test('語音先下載：題目一出來就下載好答對、答錯各會說的那句，按下答案時斷線也念得出來', NO_AUDIO, async () => {
   const { ctx, page, played, downloaded, visit } = await openWithVoice(['fei-0'])
@@ -234,11 +269,28 @@ test('語音先下載：劇情播到前面時，後面幾句已經下載好，�
 
 test('音檔清單第一次載不到：點一下畫面就自己再試，語音照樣念', NO_AUDIO, async () => {
   let failed = 0
-  const { ctx, page, played, visit } = await openWithVoice(['fei-0'], (c) =>
-    c.route('**/audio/manifest.json*', (r) => (failed++ ? r.continue() : r.abort('internetdisconnected'))))
+  const { ctx, page, played, visit } = await openWithVoice(['fei-0'], {
+    before: (c) => c.route('**/audio/manifest.json*', (r) => (failed++ ? r.continue() : r.abort('internetdisconnected'))),
+  })
   await map(page).waitFor()
   assert.ok(failed >= 1, '第一次有擋到')
   await visit()
+  await played(1)
+  await ctx.close()
+})
+
+test('音效裝置沒有回應：劇情的自動播放照樣往下；裝置換好後點幾下就有聲音，不用重新整理', NO_AUDIO, async () => {
+  const { ctx, page, played, visit } = await openWithVoice([], { deadDevice: true })
+  const count = (key: 'silent' | 'voices') => page.evaluate((key) => Number(document.documentElement.dataset[key] ?? 0), key)
+  await page.emulateMedia({ reducedMotion: 'reduce' }) // 台詞整句出現，不用等打字
+  await visit()
+  await page.getByRole('button', { name: '自動' }).click()
+  await page.waitForFunction(() => Number(document.documentElement.dataset.silent ?? 0) >= 2, undefined, { timeout: 15_000 })
+  for (let i = 0; i < 20 && !(await count('voices')); i++) {
+    await page.keyboard.press('ArrowRight') // 焦點還在「自動」上，按 Enter 會變成關掉自動播放
+    await page.keyboard.press('1') // 遇到選項就選第一個
+    await page.waitForTimeout(400)
+  }
   await played(1)
   await ctx.close()
 })

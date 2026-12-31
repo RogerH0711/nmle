@@ -76,3 +76,9 @@ export function keepRecent<V>(cache: Map<string, V>, key: string, limit: number,
   }
   return value
 }
+
+/**
+ * AudioContext 的時間有沒有在走，ms 是量的間隔。音效裝置沒有回應時，剛開始和恢復的時候還是會跳 0.01 秒左右
+ * （12/31 在卡住的 USB 音效卡上量到的），所以要走到間隔的十分之一才算
+ */
+export const clockMoves = (before: number, after: number, ms: number) => after - before >= ms / 10_000

@@ -39,7 +39,9 @@ before(async () => {
   // 除了測試的網站，瀏覽器一律連不到外面：proxy 指向測試用的伺服器，它不會轉送。newContext 也會擋 Supabase，
   // 但 WebKit 的網頁歸 service worker 管之後，Playwright 攔不到請求，只靠它會把測試資料送進線上的使用統計
   const options: LaunchOptions = { proxy: { server: SITE, bypass: 'localhost' } }
-  browser = WEBKIT ? await webkit.launch(options) : await chromium.launch({ ...options, channel: process.env.E2E_CHANNEL })
+  // 不經過真的音效裝置：測試時不會出聲，也不受這台電腦的音效卡影響（12/31 USB 音效卡卡住，聲音的測試跟著失敗）
+  const args = ['--disable-audio-output']
+  browser = WEBKIT ? await webkit.launch(options) : await chromium.launch({ ...options, args, channel: process.env.E2E_CHANNEL })
 })
 
 after(async () => {

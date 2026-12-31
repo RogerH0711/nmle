@@ -421,11 +421,11 @@ export default function App() {
     })
   }
   useEffect(() => {
-    if (!stageCharacter || !current || picked) return
+    if (onMap || view !== 'quiz' || !stageCharacter || !current || picked) return // 在地圖上時還不知道會不會寫這一題
     const right = nextStreak(streak, true, STREAK_EVERY).situation
     void preloadVoice([right, 'wrong' as const].map((s) => answerReaction(stageCharacter, s, current).voiceId), PLAYER)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [stageCharacter, current, picked, streak, lines, reaction])
+  }, [onMap, view, stageCharacter, current, picked, streak, lines, reaction])
 
   const { playRef, navRef, revealNext } = useRunScroll(run)
 

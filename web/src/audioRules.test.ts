@@ -1,7 +1,7 @@
 // 聲音的規則。執行：npm test
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { chooseBgm, DEFAULT_AUDIO, keepRecent, namedVoiceId, normalizeAudio, voiceKeys } from './audioRules.ts'
+import { chooseBgm, clockMoves, DEFAULT_AUDIO, keepRecent, namedVoiceId, normalizeAudio, voiceKeys } from './audioRules.ts'
 
 test('設定：預設靜音；壞掉或超出範圍的值改回預設或夾在 0–1', () => {
   assert.equal(DEFAULT_AUDIO.enabled, false)
@@ -48,4 +48,12 @@ test('解碼後的音檔只留最近用過的幾個：用到的移到最後，�
   assert.deepEqual([...cache.keys()], ['map', 'story'])
   get('library')
   assert.deepEqual(made, ['map', 'library', 'story', 'library'])
+})
+
+test('時間有沒有在走：卡住的裝置會跳 0.01 秒，不算有走；正常播放、慢半拍才開始的都算', () => {
+  assert.equal(clockMoves(0, 0, 800), false)
+  assert.equal(clockMoves(0, 0.01, 800), false)
+  assert.equal(clockMoves(0.02, 0.03, 3000), false)
+  assert.equal(clockMoves(1.2, 2, 800), true)
+  assert.equal(clockMoves(0, 0.3, 800), true) // 藍牙耳機剛接上，慢了半秒才開始
 })

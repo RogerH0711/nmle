@@ -43,4 +43,5 @@ test('快捷按鈕的考試日期格式正確；預估的日期認得出來', ()
     assert.equal(isEstimated(e.date), !!e.estimated)
   }
   assert.equal(isEstimated(null), false)
+  assert.deepEqual(EXAMS.map((e) => e.date), EXAMS.map((e) => e.date).sort()) // 近的排前面
 })

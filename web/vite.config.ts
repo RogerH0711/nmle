@@ -54,6 +54,7 @@ const versionedData = {
 //   免得打斷作答。沒有 skipWaiting 的話要等網站的分頁全部關掉，一直開著分頁的人會停在舊版（12/25 修）。
 const pwa = VitePWA({
   registerType: 'autoUpdate',
+  includeManifestIcons: false,
   injectRegister: 'script', // 外部的 registerSW.js；'inline' 會被 CSP 擋下
   manifest: {
     name: '醫師一階攻略～五位學姊陪你考過～',
@@ -72,7 +73,7 @@ const pwa = VitePWA({
     ],
   },
   workbox: {
-    globPatterns: ['index.html', 'assets/*.{js,css}', 'icons/*.png'],
+    globPatterns: ['index.html', 'assets/*.{js,css}', 'icons/favicon-*.png'], // 主畫面的大圖示共 850 KB，安裝時系統自己會下載
     globIgnores: ['assets/supabase-*.js'],
     skipWaiting: true,
     navigateFallback: 'index.html',

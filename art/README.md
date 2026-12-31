@@ -15,7 +15,7 @@
 | 立繪局部修改 | `portrait_props.py`（道具）、`recolor.py`（顏緋的顏色） |
 | 劇情背景、校園地圖 | `backgrounds.ipynb`（Colab） |
 | 封面 | `cover_restyle.py`；Logo 是 `cover_logo.html` |
-| 網站圖示 | `icons.py` |
+| 標誌與網站圖示 | `logo.mjs`（原圖）、`icons.py`（縮成各種大小） |
 | BGM | `bgm.py` 生成 → `bgm_listen.py` 試聽頁 → `bgm_loop.py` 切循環點、匯出 |
 | 配音：抽參考聲音 | `voice_design.py`（聲音描述；Qwen 生成）、`voice_design_breeze.py`（Breeze 生成）→ `voice_ref_accent.py`（篩捲舌、台灣讀音、念錯率）→ `voice_denoise.py`（參考聲音有雜訊時先降噪） |
 | 配音：挑聲音、量產前聽一遍 | `voice_cast.py`、`voice_cast3.py`、`voice_cast4.py`（一頁聽完，分別是第二、三、四輪）；`voice_ref_pick.py` 是 12/23 的挑選頁，音高等函式仍在使用 |

@@ -1,58 +1,46 @@
 """網站圖示：分頁的 favicon、加到手機主畫面的圖示（web manifest）、iPhone 的 apple-touch-icon。
 
-橘色圓角方塊上一個白色的「醫」。字型用 Windows 的微軟正黑體粗體；Mac 上要換成系統有的中文字型。
+原圖是 art/logo*.webp、logo-hearts.png（由 art/logo.mjs 產生）：大的用五位學姊的標誌，分頁太小、臉會糊掉，用同樣排列的五顆愛心。
 輸出到 data/icons/，網站的 index.html 和 web manifest（web/vite.config.ts）會用到。
 
 用法：python art/icons.py（需要 Pillow）
 """
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw
 
-OUT = Path(__file__).resolve().parent.parent / "data" / "icons"
-FONT = "C:/Windows/Fonts/msjhbd.ttc"
-TOP = (232, 119, 46)     # --accent
-BOTTOM = (184, 86, 26)   # --accent-strong
-TEXT = "醫"
+ROOT = Path(__file__).resolve().parent.parent
+SRC = ROOT / "art"
+OUT = ROOT / "data" / "icons"
 
 
-def draw(size: int, *, maskable: bool = False, radius: float = 0.22) -> Image.Image:
-    """maskable：Android 會把圖示裁成圓形或其他形狀，底色要鋪滿、字放在中間 80% 的安全區內"""
-    scale = 4  # 先畫大再縮小，邊緣比較平滑
-    s = size * scale
-    bg = Image.new("RGB", (s, s))
-    px = bg.load()
-    for y in range(s):
-        t = y / (s - 1)
-        c = tuple(round(a + (b - a) * t) for a, b in zip(TOP, BOTTOM))
-        for x in range(s):
-            px[x, y] = c
-    mask = Image.new("L", (s, s), 0)
-    if maskable:
-        mask.paste(255, (0, 0, s, s))
-    else:
-        ImageDraw.Draw(mask).rounded_rectangle((0, 0, s - 1, s - 1), radius=int(s * radius), fill=255)
-    img = Image.new("RGBA", (s, s), (0, 0, 0, 0))
-    img.paste(bg, (0, 0), mask)
-
-    d = ImageDraw.Draw(img)
-    font = ImageFont.truetype(FONT, int(s * (0.5 if maskable else 0.66)))
-    box = d.textbbox((0, 0), TEXT, font=font)
-    w, h = box[2] - box[0], box[3] - box[1]
-    d.text(((s - w) / 2 - box[0], (s - h) / 2 - box[1]), TEXT, font=font, fill="white")
-    return img.resize((size, size), Image.LANCZOS)
+def icon(name: str, size: int, radius: float = 0.0) -> Image.Image:
+    """縮到 size；radius 是圓角占邊長的比例，0 是滿版"""
+    img = Image.open(SRC / name).convert("RGB")
+    small = img.resize((size, size), Image.LANCZOS)
+    if not radius:
+        return small
+    mask = Image.new("L", img.size, 0)  # 用原圖的大小畫圓角再縮小，邊緣比較平滑
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, img.width - 1, img.height - 1), radius=int(img.width * radius), fill=255)
+    small.putalpha(mask.resize((size, size), Image.LANCZOS))
+    return small
 
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    draw(192).save(OUT / "icon-192.png")
-    draw(512).save(OUT / "icon-512.png")
-    draw(512, maskable=True).save(OUT / "maskable-512.png")
-    # iPhone 自己會加圓角，給滿版的
-    draw(180, maskable=True).convert("RGB").save(OUT / "apple-touch-icon.png")
-    draw(48, radius=0.18).save(OUT / "favicon-48.png")
-    draw(32, radius=0.18).save(OUT / "favicon-32.png")
-    print("寫入", OUT)
+    for name, img in {
+        "icon-192": icon("logo.webp", 192, 0.22),
+        "icon-512": icon("logo.webp", 512, 0.22),
+        # Android 會裁成圓形或其他形狀：底圖鋪滿，花縮在中間 80% 的安全區內
+        "maskable-512": icon("logo-maskable.webp", 512),
+        # iPhone 自己會加圓角，給滿版的
+        "apple-touch-icon": icon("logo.webp", 180),
+        "favicon-48": icon("logo-hearts.png", 48, 0.18),
+        "favicon-32": icon("logo-hearts.png", 32, 0.18),
+    }.items():
+        path = OUT / f"{name}.png"
+        img.save(path, optimize=True)
+        print(path.name, f"{path.stat().st_size / 1024:.0f} KB")
 
 
 if __name__ == "__main__":

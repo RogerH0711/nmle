@@ -61,6 +61,7 @@ jobs:
   build:
     needs: test
     runs-on: ubuntu-latest
+    timeout-minutes: 15 # 平常 2–3 分鐘；下載瀏覽器卡住時自己停，不要佔著部署（沒設的話是 6 小時）
     permissions:
       contents: read
       pages: write # configure-pages 要讀 Pages 設定
@@ -107,6 +108,7 @@ jobs:
     needs: build
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
+    timeout-minutes: 10 # 平常 3 分鐘；12/31 下載 WebKit 時卡了 24 分鐘
     steps:
       - uses: actions/checkout@v7
 

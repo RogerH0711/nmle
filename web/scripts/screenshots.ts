@@ -1,7 +1,7 @@
-// 重拍 README 的截圖（docs/screenshots/）。畫面改了就重跑，先 build：
+// 重拍 README 的截圖（docs/screenshots/）和介紹頁的截圖（data/screenshots/，about.html 用）。畫面改了就重跑，先 build：
 //   npm run build --prefix web && npm run screenshots --prefix web      # 本機沒裝 Chromium 就在前面加 E2E_CHANNEL=msedge
 // 作答紀錄和排行榜是下面編的示範資料，Supabase 是假的（e2e/fakeSupabase.ts），不會碰到線上資料庫。
-import { readFileSync, writeFileSync } from 'node:fs'
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import type { AddressInfo } from 'node:net'
 import { fileURLToPath } from 'node:url'
 import { chromium, type BrowserContextOptions, type Locator, type Page } from 'playwright'
@@ -10,6 +10,7 @@ import { FakeSupabase } from '../e2e/fakeSupabase.ts'
 import { encodeAnswers, type StoredAnswer } from '../src/answerStorage.ts'
 import type { MockRecord } from '../src/mock.ts'
 import type { Outfit } from '../src/outfitRules.ts'
+import type { Run } from '../src/run.ts'
 import { SESSION_KEY } from '../src/session.ts'
 import type { ExamFile, Index, Letter, Question } from '../src/types.ts'
 
@@ -88,9 +89,20 @@ const SITE = `http://localhost:${(server.httpServer.address() as AddressInfo).po
 const browser = await chromium.launch({ channel: process.env.E2E_CHANNEL, proxy: { server: SITE, bypass: 'localhost' } }) // 除了這個網站都連不到
 const converter = await browser.newPage()
 
-/** 存成 webp。瀏覽器只會截 PNG，所以在空白頁面用 canvas 轉 */
-async function save(name: string, target: Page | Locator) {
-  const png = (await target.screenshot({ animations: 'disabled' })).toString('base64')
+/** 存成 webp */
+const save = async (name: string, target: Page | Locator) => write(`docs/screenshots/${name}.webp`, await target.screenshot({ animations: 'disabled' }))
+
+/** 介紹頁的圖：截 box 這一塊的上半部，去掉外框（頁面上另外畫框）。四張同一個比例，排在一起才整齊 */
+async function saveAbout(name: string, page: Page, box: Locator) {
+  await page.evaluate(() => window.scrollTo(0, 0))
+  const { x, y, width } = (await box.boundingBox())!
+  const clip = { x: x + 1, y: y + 1, width: width - 2, height: (width - 2) * ABOUT_RATIO }
+  await write(`data/screenshots/${name}.webp`, await page.screenshot({ animations: 'disabled', clip }))
+}
+
+/** 瀏覽器只會截 PNG，所以在空白頁面用 canvas 轉 */
+async function write(file: string, shot: Buffer) {
+  const png = shot.toString('base64')
   const webp = await converter.evaluate(async (data) => {
     const image = await createImageBitmap(await (await fetch(`data:image/png;base64,${data}`)).blob())
     const canvas = new OffscreenCanvas(image.width, image.height)
@@ -103,19 +115,19 @@ async function save(name: string, target: Page | Locator) {
     })
   }, png)
   const bytes = Buffer.from(webp, 'base64')
-  writeFileSync(path(`../../docs/screenshots/${name}.webp`), bytes)
-  console.log(`docs/screenshots/${name}.webp  ${(bytes.length / 1024).toFixed(0)} KB`)
+  writeFileSync(path(`../../${file}`), bytes)
+  console.log(`${file}  ${(bytes.length / 1024).toFixed(0)} KB`)
 }
 
-/** 有示範紀錄的瀏覽器。signedIn：登入的人（排行榜要登入才看得到），他沒有這台裝置上的紀錄 */
-async function visit(options: BrowserContextOptions, { signedIn = false, stories = SEEN, mocks = [] as MockRecord[] } = {}): Promise<Page> {
+/** 有示範紀錄的瀏覽器。questions：一打開就是這幾題（一般模式）。signedIn：登入的人（排行榜要登入才看得到），他沒有這台裝置上的紀錄 */
+async function visit(options: BrowserContextOptions, { signedIn = false, stories = SEEN, mocks = [] as MockRecord[], characterMode = true, questions = [] as string[] } = {}): Promise<Page> {
   const ctx = await browser.newContext({ colorScheme: 'dark', ...options })
   const db = new FakeSupabase()
   await db.install(ctx)
   await ctx.route(/rpc\/leaderboard_weekly/, (r) => r.fulfill({ json: LEADERBOARD, headers: { 'access-control-allow-origin': '*' } }))
   const user = db.addUser('demo@users.invalid', 'demo-password', '學弟')
   await ctx.addInitScript(
-    ([answers, session, stories, mocks]) => {
+    ([answers, session, stories, mocks, characterMode, run]) => {
       if (localStorage.getItem('nmle.player.v1')) return
       let seed = 20 // 抽到的題目、台詞每次都一樣
       Math.random = () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646
@@ -123,6 +135,8 @@ async function visit(options: BrowserContextOptions, { signedIn = false, stories
       localStorage.setItem('nmle.guide.seen.v1', '1')
       localStorage.setItem('nmle.player.v1', '學弟')
       localStorage.setItem('nmle.shuffleOptions', '0')
+      localStorage.setItem('nmle.characterMode', characterMode)
+      if (run) localStorage.setItem('nmle.run.v2', run)
       localStorage.setItem('nmle.story.seen.v1', stories)
       localStorage.setItem('nmle.answers.v2.anon', answers)
       localStorage.setItem('nmle.mocks.v1.anon', mocks)
@@ -133,6 +147,8 @@ async function visit(options: BrowserContextOptions, { signedIn = false, stories
       signedIn ? [SESSION_KEY, JSON.stringify(db.session(user))] : null,
       JSON.stringify(stories),
       JSON.stringify(mocks),
+      characterMode ? '1' : '0',
+      questions.length ? JSON.stringify({ kind: 'list', paperId: null, subject: 'all', order: 'seq', queue: questions, pos: 0, picks: {} } satisfies Run) : '',
     ] as const,
   )
   const page = await ctx.newPage()
@@ -176,6 +192,8 @@ async function answerNice(page: Page) {
 const DESKTOP = { viewport: { width: 1080, height: 980 } }
 const WIDE = { viewport: { width: 1080, height: 900 } }
 const PHONE = { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true }
+const ABOUT = { ...PHONE, viewport: { width: 390, height: 1600 }, colorScheme: 'light' as const } // 介紹頁：畫面拉長，要截的範圍一次看得到
+const ABOUT_RATIO = 908 / 712 // 和 src/staticPages.ts 的 width、height 一樣；剛好截到「正解」那一行、排行的第 7 列，不會切到一半
 
 const shots: Record<string, () => Promise<void>> = {
   async story() {
@@ -288,6 +306,42 @@ const shots: Record<string, () => Promise<void>> = {
     await answerNice(page)
     await settle(page)
     await save('mobile_quiz', page)
+  },
+
+  /** 介紹頁的四張（src/staticPages.ts 的 SHOTS） */
+  async about() {
+    mkdirSync(path('../../data/screenshots'), { recursive: true })
+    await Promise.all([
+      (async () => {
+        const q = all.find((q) => q.id === '115020_1_053')! // 題目和選項都短，詳解比對過，放得進一張圖
+        const page = await visit(ABOUT, { characterMode: false, questions: [q.id] })
+        await page.locator('button.option').nth(LETTERS.indexOf(q.answers[0])).click()
+        await page.getByRole('button', { name: '看詳解（AI 生成）' }).click()
+        await settle(page)
+        await saveAbout('quiz', page, page.locator('.card').first())
+      })(),
+      (async () => {
+        const page = await visit(ABOUT, { characterMode: false, mocks: [demoMock()] })
+        await page.getByRole('button', { name: '模擬考', exact: true }).click()
+        await page.locator('.mock-status .link').first().click()
+        await page.locator('.mock-result').waitFor()
+        await settle(page)
+        await saveAbout('mock', page, page.locator('.mock-result'))
+      })(),
+      (async () => {
+        const page = await visit(ABOUT, { characterMode: false })
+        await page.getByRole('button', { name: '題庫', exact: true }).click()
+        await page.getByRole('button', { name: '常考排行' }).click()
+        await settle(page)
+        await saveAbout('topics', page, page.locator('.topics'))
+      })(),
+      (async () => {
+        const page = await visit(ABOUT)
+        await settle(page)
+        await page.getByRole('button', { name: '關閉通知' }).click()
+        await saveAbout('map', page, page.locator('.campus-map-img'))
+      })(),
+    ])
   },
 }
 

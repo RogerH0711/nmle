@@ -1,4 +1,4 @@
-// SEO 靜態頁的 HTML（不依賴瀏覽器環境）。build 後由 scripts/static-pages.ts 寫進 dist/q/。
+// SEO 靜態頁和介紹頁的 HTML（不依賴瀏覽器環境）。build 後由 scripts/static-pages.ts 寫進 dist/q/ 和 dist/about.html。
 // 網站本體是單頁應用，Google 看到的幾乎是空白頁；這些頁面把題目、正解、詳解直接寫在 HTML 裡，
 // 讓搜「某藥名 醫師國考」的人找得到，再點進網站刷題。做法見 docs/design.md「公開與作品集」的 SEO。
 import type { ExamFile, Index, PaperInfo, Question } from './types.ts'
@@ -34,6 +34,7 @@ export const paperLabel = (p: PaperInfo) => `${p.year} 年${p.session ? `第 ${p
 
 export const paperPath = (paperId: string) => `q/${paperId}.html`
 export const TOPICS_PATH = 'q/topics.html'
+export const ABOUT_PATH = 'about.html'
 export const questionPath = (q: Question) => `q/${q.id.slice(0, q.id.lastIndexOf('_'))}/${q.number}.html`
 
 // 每題、每份考卷、常考排行的上一層
@@ -71,6 +72,14 @@ ul.list li{padding:8px 0;border-bottom:1px solid var(--line)}
 table{width:100%;border-collapse:collapse}
 th,td{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.about h1{font-size:1.9rem;margin-bottom:4px}
+.about h2{font-size:1.25rem;margin:36px 0 8px}
+.about h3{font-size:1rem;margin:10px 0 2px}
+.about .lead{font-size:1.15rem;margin:0 0 8px}
+.about li{margin:4px 0}
+.shots{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:24px 20px}
+.shots img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px}
+.shots p{margin:0}
 footer{margin-top:24px;font-size:.8rem;color:var(--muted)}
 `
 
@@ -133,6 +142,7 @@ ${opts.refresh ? '<meta http-equiv="refresh" content="0; url={root}">\n' : ''}<m
 <meta property="og:title" content="${esc(opts.title)}">
 <meta property="og:description" content="${esc(opts.description)}">
 <meta property="og:image" content="${SITE}cover-og.jpg">
+<link rel="icon" type="image/png" sizes="32x32" href="{root}icons/favicon-32.png">
 <link rel="stylesheet" href="{root}q/style.css">
 ${opts.jsonLd ? jsonLdScript(opts.jsonLd) + '\n' : ''}</head>
 <body>
@@ -144,6 +154,7 @@ ${opts.body}
 <footer>
 <p>非官方題庫。試題與答案取自考選部公開的歷屆試題，正解以考選部公告（含更正答案）為準。題目由程式從 PDF 解析，可能有誤，發現問題請到網站上按「回報疑義」。詳解由 AI 生成，沒有經過人工審核，和課本或官方答案不同時以課本與考選部為準。</p>
 <p><a href="{root}">${NAME}</a>：用歷屆試題刷題、錯題複習、模擬考，免費，不登入也能用。</p>
+<p><a href="{root}${ABOUT_PATH}">關於這個網站</a>・<a href="{root}privacy.html">隱私權政策與使用條款</a></p>
 </footer>
 </div>
 </body>
@@ -284,6 +295,84 @@ ${index.papers
     path: 'q/index.html',
     crumb: '',
     body,
+  })
+}
+
+// 介紹頁的四張截圖（data/screenshots/，scripts/screenshots.ts 拍的，712×908）
+const SHOTS = [
+  ['quiz', '題目畫面：選了正確的選項，下面寫著答對了和正解', '刷題', '作答後馬上看正解和詳解。答錯的題目隔幾天會再回來考你。'],
+  ['mock', '模擬考成績：總分、各科得分與平均每題用時', '模擬考', '一份考卷 100 題、限時 2 小時，和正式考試一樣。交卷後看各科得分，以及哪幾題花最久。'],
+  ['topics', '常考排行：每個主題平均每次考試出幾題', '常考排行', '各科最常考的主題、藥物與病原，平均每次考幾題。點一列就能刷那些題目。'],
+  ['map', '校園地圖：五位學姊各在自己的地點', '學姊陪讀', '五位虛構的角色各負責幾科，答對、答錯都會回應你。不想看可以關掉，只留題目。'],
+]
+
+/**
+ * 介紹頁：這是什麼網站、Google 登入會用到哪些資料、角色圖片怎麼來的。total 是可以作答的題數。
+ * Google 登入的品牌驗證要求首頁寫清楚這些。網站打開只有封面和「開始」（封面維持乾淨是 Roger 的決定），
+ * 所以另外做一頁，Google 那邊的「應用程式首頁」填這一頁。
+ * 寫的都要是真的，改功能時一起改；登入的部分要和 data/privacy.html 一致。英文那段給 Google 的審查人員看。
+ */
+export function aboutPage(index: Index, total: number) {
+  const years = index.papers.map((p) => p.year)
+  const [first, last] = [Math.min(...years), Math.max(...years)]
+  const count = total.toLocaleString('en-US')
+  const description = `準備醫師第一階段考試（一階國考）的免費刷題網站：考選部 ${first}–${last} 年歷屆試題 ${count} 題，有正解、詳解、錯題複習、模擬考和常考排行。`
+  return page({
+    title: `關於${NAME}：醫師一階歷屆試題的免費刷題網站`,
+    description,
+    path: ABOUT_PATH,
+    crumb: ' › 關於這個網站',
+    jsonLd: {
+      '@context': 'https://schema.org',
+      '@type': 'WebApplication',
+      name: NAME,
+      url: SITE,
+      description,
+      inLanguage: 'zh-Hant',
+      applicationCategory: 'EducationalApplication',
+      operatingSystem: 'Web',
+      isAccessibleForFree: true,
+      offers: { '@type': 'Offer', price: 0, priceCurrency: 'TWD' },
+    },
+    body: `<div class="about">
+<h1>${NAME}</h1>
+<p class="lead">準備醫師第一階段考試（一階國考）的免費刷題網站。</p>
+<p>收錄考選部 ${first}–${last} 年公開的歷屆試題，共 ${count} 題，每題都有正解，多數附詳解。個人製作、非官方，沒有廣告，不登入也能用。</p>
+<p><a class="cta" href="{root}">開始刷題</a></p>
+
+<h2>可以做什麼</h2>
+<ul class="shots">
+${SHOTS.map(
+  ([file, alt, title, text], i) =>
+    `<li><img src="{root}screenshots/${file}.webp" width="712" height="908" alt="${esc(alt)}"${i ? ' loading="lazy"' : ''}><h3>${title}</h3><p>${text}</p></li>`,
+).join('\n')}
+</ul>
+
+<h2>Google 登入會用到哪些資料</h2>
+<p>登入是選用的，用來在不同裝置同步作答紀錄、參加排行榜。可以用 Google 登入，也可以自己取帳號密碼。</p>
+<ul>
+<li>用 Google 登入時，本站只會收到你的 Email、名稱和大頭貼網址，只用來認出這是你的帳號。</li>
+<li>這些資料不會顯示給其他使用者，不會販售或分享，也不會交給 AI。</li>
+<li>本站看不到你的信件、相簿和雲端硬碟，也拿不到你的 Google 密碼。</li>
+<li>登入後可以自己刪除帳號和雲端上的作答紀錄。</li>
+</ul>
+<p>完整內容見<a href="{root}privacy.html">隱私權政策與使用條款</a>。</p>
+
+<h2>角色圖片怎麼來的</h2>
+<p>五位學姊都是虛構的成年人，不是真人。立繪、服裝和背景是製作網站時先用 AI 畫好的固定圖檔，每個人看到的都一樣。</p>
+<p>這個網站沒有用 AI 產生圖片的功能，也不能上傳照片。Google 帳號的資料和大頭貼不會用在任何圖片上。</p>
+
+<h2>聯絡</h2>
+<p>有問題或建議，到 <a href="https://github.com/RogerH0711/nmle/issues">GitHub Issues</a> 留言。題目有錯，在網站上按那一題的「回報疑義」。</p>
+
+<section lang="en">
+<h2>About this app</h2>
+<p>${NAME} is a free, unofficial practice site for Stage 1 of Taiwan’s Medical Licensing Examination. It has ${count} past exam questions published by the Ministry of Examination (${first + 1911}–${last + 1911}). You can answer questions with explanations, review your mistakes, take timed mock exams, and see which topics come up most often. No sign-in is needed.</p>
+<p>Google Sign-In is optional. The site receives only your name, email address and profile picture URL, and uses them only to recognize your account so that your study progress syncs across devices. This data is never sold, shared, or sent to any AI service. You can delete your account at any time.</p>
+<p>The five study companions are fictional adults, not real people. Their pictures were drawn in advance with AI tools and are fixed files that look the same for everyone. The site has no AI image generation and does not accept photo uploads.</p>
+<p><a href="{root}privacy.html">Privacy policy and terms of use</a> (in Chinese)</p>
+</section>
+</div>`,
   })
 }
 

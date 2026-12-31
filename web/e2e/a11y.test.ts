@@ -209,7 +209,7 @@ for (const [variant, options] of Object.entries(VARIANTS)) {
         await check(topics, '常考排行')
         const page = await open(ctx, 'privacy.html')
         await check(page, '隱私權政策')
-        for (const path of ['q/index.html', 'q/topics.html', 'q/115090_1.html', 'q/115090_1/56.html', '404.html']) {
+        for (const path of ['about.html', 'q/index.html', 'q/topics.html', 'q/115090_1.html', 'q/115090_1/56.html', '404.html']) {
           await page.goto(new URL(path, page.url()).href)
           await page.locator('details').evaluateAll((ds) => ds.forEach((d) => ((d as HTMLDetailsElement).open = true)))
           await check(page, path)

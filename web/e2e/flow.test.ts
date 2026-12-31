@@ -190,7 +190,7 @@ test('來過的人：首頁由 service worker 打開，其他網址直接連網�
   await page.waitForFunction(() => !!navigator.serviceWorker.controller)
   const fromWorker = async (path: string) => (await page.goto(SITE + path))?.fromServiceWorker()
   assert.equal(await fromWorker('?a=1'), true)
-  for (const path of ['no-such-page', 'q/115090_1/56.html', 'privacy.html']) assert.equal(await fromWorker(path), false, path)
+  for (const path of ['no-such-page', 'q/115090_1/56.html', 'about.html', 'privacy.html']) assert.equal(await fromWorker(path), false, path)
   await page.goto(`${SITE}404.html`)
   await page.getByRole('link', { name: /首頁|開始刷題/ }).first().waitFor()
   await ctx.close()

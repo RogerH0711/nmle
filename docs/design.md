@@ -439,14 +439,14 @@ Supabase（登入、進度、排行榜）← GitHub Pages 做不到的部分
   - GitHub Pages 的 CDN 不看查詢字串（12/23 實測：換了 `?t=` 還是 `X-Cache: HIT`），剛部署完用新網址可能抓到舊檔案。所以 service worker 存進快取前先算下載內容的 SHA-256，和 `?v=` 不一致就只用這一次、不存（`vite.config.ts` 的 `versionedData`）。沒有把雜湊放進檔名：部署後舊檔名會變 404，還開著舊版的分頁會載入失敗。
   - 語音的雜湊另外放（12/25，`web/src/voiceVersions.ts`）：五位的語音全部上線後約 660 個檔案，和其他檔案的雜湊一起放在主程式裡，每個人開站都要多載約 7 KB（gzip），但聲音預設是關的。所以獨立成一個檔案，播第一句語音時才載入。service worker 也讓語音用自己的快取 `nmle-voice`（最多 800 個），和圖片、BGM 共用 500 個的話，聽多了會把題目附圖和立繪擠出去，離線時看不到。
 - CSP（10/25，`web/src/csp.ts`）：GitHub Pages 不能設 HTTP header，用 `<meta>`。網站本體只在 build 時加（`vite.config.ts` 的 plugin；開發伺服器會插入 inline script 和 HMR 的 websocket）；script 只允許自己和 Turnstile，連線只允許自己和 Supabase，`style-src` 留著 `'unsafe-inline'`（Turnstile 的互動驗證沒辦法在沙盒裡完整測）。SEO 靜態頁和 `privacy.html` 不允許任何 script。新增外部服務要加進 `csp.ts`，`csp.test.ts` 會檢查 Supabase、Turnstile 的網址和程式一致。`frame-ancestors` 用 `<meta>` 設不了，擋不了被嵌進 iframe。
-- 共用網域（10/25）：`rogerh0711.github.io` 底下還有 `K-Map-Practice`、`Serenity_Tracker`，同一個 origin 的頁面讀得到這個網站的 localStorage（含 Supabase 的登入權杖）。那兩個目前沒有第三方 script，風險低；要徹底分開得換 origin（例如 GitHub organization），網址會變，等 Roger 決定（見 plan.md）。
+- 共用網域（10/25）：`rogerh0711.github.io` 底下還有 `K-Map-Practice`、`Serenity_Tracker`，同一個 origin 的頁面讀得到這個網站的 localStorage（含 Supabase 的登入權杖）。那兩個目前沒有第三方 script，風險低；12/31 搬到 `nmle.me` 後就分開了。
 - 自訂網域 `nmle.me`（11/05 決定並註冊，Namecheap 學生方案）：網域設在 **`nmle` 這個 repo**，不是使用者網站 `RogerH0711.github.io`。設在使用者網站的話，帳號底下所有專案網站都會搬到 `nmle.me/<repo>/`，還是同一個 origin。
   - 程式裡的正式網址只有 `web/src/site.ts`（11/20 集中）：分享預覽（`index.html` 的佔位字串由 `vite.config.ts` 代換）、SEO 靜態頁、sitemap 都從它讀，`site.test.ts` 擋住其他地方寫死網址。網站本身用相對路徑，換網域不用改。
   - **不要用 Namecheap 的「GitHub Pages」自動設定**：11/05 它自己建了 `RogerH0711.github.io` repo 和 `CNAME`，帳號底下的網站全部被 301 轉到還沒生效的 `nmle.me`，網站中斷約半小時。刪掉 repo 後，GitHub 的 CDN 還繼續送快取的 301（超過 20 分鐘都沒過期），重新部署該網站才清掉（`nmle` 用 Actions 的 Run workflow，從 branch 發布的 repo 推一個 commit）。DNS 記錄手動加，Namecheap 的 GitHub 授權用完就撤銷。
   - 設了自訂網域，GitHub 會把舊的 `github.io` 網址整個 301 轉走，所以「請先登入保存紀錄」的公告要在切換**之前**上線。
   - 12/31 Roger 決定公開前先搬，不掛一到兩週的公告：只有幾位朋友在用，直接傳訊息；公開後才搬會影響更多人。步驟在 `docs/launch.md`。公告只在舊網址顯示（`MOVE` 的 `from`）。
   - 11/05 之後 `nmle.me` 的 DNS 一直指到 GitHub Pages，卻沒有 repo 認領，也沒驗證過網域，別人可以拿去放自己的網站（12/31 發現，當時沒有人用）。所以搬家的第一步是在 GitHub 驗證網域。
-  - **來過的人不會被轉走**（12/23 用本機伺服器實測）：瀏覽器裡的 service worker 會直接從快取打開舊網站，更新 service worker 又碰到轉址而失敗，會一直停在舊版。所以公告（`web/src/MoveNotice.tsx`、`move.ts`，日期在 `site.ts` 的 `MOVE`，現在是 null、不顯示）有兩段：日期之前提醒登入或下載備份，每天可以按掉一次；隔天起由舊網站自己顯示「已經搬到新網址」，按不掉，題庫載入失敗時也會出現。切換前沒打開過網站的常客拿不到公告，只能靠另外通知。
+  - **來過的人不會被轉走**（12/23 用本機伺服器實測）：瀏覽器裡的 service worker 會直接從快取打開舊網站，更新 service worker 又碰到轉址而失敗，會一直停在舊版。所以公告（`web/src/MoveNotice.tsx`、`move.ts`，日期在 `site.ts` 的 `MOVE`，12/31 起生效）有兩段：日期之前提醒登入或下載備份，每天可以按掉一次；隔天起由舊網站自己顯示「已經搬到新網址」，按不掉，題庫載入失敗時也會出現。切換前沒打開過網站的常客拿不到公告，只能靠另外通知。
   - 301 沒有快取標頭，瀏覽器可能一直記著：`nmle.me/nmle/` 放了一頁轉回首頁（`staticPages.ts` 的 `oldPathPage`），11/05 被轉過的人和舊連結都接得住。
   - service worker 回應的網址有兩條（`vite.config.ts` 的 `navigateFallbackAllowlist`）：首頁，以及舊網址的 `/nmle/?…`。後者是給還從快取打開舊網站的人：在那裡按 Google 登入，轉回來的 `/nmle/?code=…` 要由它回應，否則會被轉到新網址，登不進去。`/nmle/` 沒有帶參數時不接，新網址上才會到轉址頁。12/31 用兩個本機伺服器模擬過搬家前後。
 - 每次作答的重算（12/23）：好感度、錯題複習、書籤都從全部紀錄推算，慢在反覆解析日期。`review.ts` 的 `timeOf`、`dayOf` 用 WeakMap 記住每筆的時間和本地日期，`byTime` 遇到已排好的紀錄不再排序；存檔編碼也用它。電腦上量到 6,200 筆從 55 ms 降到 21 ms、25,000 筆從 298 ms 降到 118 ms（手機沒量）。沒改成增量更新：每次都從紀錄重算才不會和紀錄對不上，目前的筆數夠用。
@@ -823,12 +823,19 @@ galgame 最常看的是臉，所以選 Animagine。兩位角色的 `scrubs` 常�
 
 公開前要完成的十項清單與進度在 `plan.md`「公開前要完成」。
 
+**介紹頁 `about.html`（12/31，`staticPages.ts` 的 `aboutPage`）**：這是什麼網站、可以做什麼（四張截圖）、Google 登入會用到哪些資料、角色圖片怎麼來的，最後一段英文。網站頁尾、靜態頁頁尾都有連結。
+
+- 為什麼做：Google 登入的品牌驗證要求首頁寫清楚用途和資料怎麼用，12/31 第一次因此沒過（`docs/launch.md`「品牌驗證」）。網站打開只有封面和「開始」，Roger 要封面維持乾淨，所以不動封面，另外做一頁，Google 那邊的「應用程式首頁」填它。
+- 考慮過在封面下面接一段介紹，往下捲才看得到。沒採用，封面會多出捲軸，審查的人第一眼還是只看到封面。
+- 寫的都要是真的：沒有用 AI 產生圖片的功能、不能上傳照片（唯一能選檔案的地方是匯入備份的 JSON，分享圖是在瀏覽器裡拼的）、Google 的資料不交給 AI。加了這類功能要一起改這一頁和 `data/privacy.html`。
+- 題數、年份從題庫算。截圖在 `data/screenshots/`，用 `npm run screenshots --prefix web -- about` 重拍。
+
 **SEO（10/25 完成，`web/src/staticPages.ts`、`web/scripts/static-pages.ts`）**：網站是 React 單頁應用，Google 爬進來看到的幾乎是空白頁，題目搜不到。`npm run build` 在 vite build 之後產生靜態頁：
 
 - `q/index.html` 總覽、每份考卷一頁 `q/<考卷>.html`（題目列表）、每題一頁 `q/<考卷>/<題號>.html`，加上常考排行 `q/topics.html`，共 4,243 頁（12/23），CSS 共用 `q/style.css`；另外產生 `sitemap.xml`。
 - 每題一頁是為了讓標題對到搜尋：標題用題幹開頭加「醫師一階 113 年第 1 次 醫學(一) 第 45 題」，描述放題幹和選項。正解和 AI 詳解放在收合的 `<details>` 裡（Google 讀得到，讀者要點開），跟題庫頁「正解預設收合」一致。
 - 每頁都有「在網站上看這題、刷整份考卷」連回 `#/bank/<考卷>/<題號>`；網站頁尾有「歷屆試題總覽」連到靜態頁，讓爬蟲從首頁找得到。
-- `index.html` 的 `#root` 裡有一段靜態介紹和隱私權政策、歷屆試題、常考排行的連結（12/23），React 載入後換掉。給不跑程式的爬蟲看，也是 Google 品牌驗證對首頁的要求。
+- `index.html` 的 `#root` 裡有一段靜態介紹和介紹頁、隱私權政策、歷屆試題、常考排行的連結（12/23），React 載入後換掉。給不跑程式的爬蟲看。
 - 打錯網址有 404 頁（12/24，`staticPages.ts` 的 `notFoundPage`，產生 `dist/404.html`）：連回首頁、歷屆試題總覽和題庫搜尋。
 - `robots.txt`（12/31，`staticPages.ts` 的 `robots`）：搬到自己的網域後放得了，全部可以爬，並寫明 sitemap 的位置。以前在 `rogerh0711.github.io/nmle/` 底下，根目錄不是這個 repo 管的，只能在 Google Search Console 手動提交 sitemap。
 - **結構化資料（10/25，`questionJsonLd`）**：每題頁的 `<head>` 有一段 schema.org JSON-LD，考卷頁和總覽頁沒有。

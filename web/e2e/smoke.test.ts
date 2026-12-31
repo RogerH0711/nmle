@@ -532,7 +532,7 @@ test('首頁的 HTML 不跑程式也有用途說明和隱私權政策連結', as
   const page = await ctx.newPage()
   await page.goto(SITE)
   assert.match((await page.locator('#root').textContent()) ?? '', /歷屆試題刷題/)
-  for (const name of ['隱私權政策與使用條款', '歷屆試題總覽', '常考主題排行']) {
+  for (const name of ['關於這個網站', '隱私權政策與使用條款', '歷屆試題總覽', '常考主題排行']) {
     const href = await page.getByRole('link', { name }).getAttribute('href')
     assert.equal((await ctx.request.get(new URL(href!, SITE).href)).status(), 200, name)
   }

@@ -6,8 +6,8 @@
 
 1. 備份線上資料（`npm run db:backup`），再推 migration（`npm run db:push`）。12/23 做過一次；之後每週備份一次。
 2. Google 登入按「發布應用程式」。不用等網域，現在就能做。
-3. 搬到 `nmle.me`（12/31 進行中）。
-4. Google 品牌驗證。要先有自己的網域，所以排在搬家後面。
+3. 搬到 `nmle.me`（12/31 完成）。
+4. Google 品牌驗證。要先有自己的網域，所以排在搬家後面。12/31 第一次沒過，改好後重送。
 5. 看過 Dcard 的規定，發文。
 
 ## Google 登入
@@ -26,7 +26,7 @@
    - 聯絡資訊填個人 Gmail，使用者看不到
 4. [x] **品牌**。<https://console.cloud.google.com/auth/branding>，沒填完不能發布：
    - 標誌先不要上傳，上傳了就要送 Google 驗證
-   - 首頁 `https://nmle.me/`；隱私權政策、服務條款都填 `https://nmle.me/privacy.html`（使用條款在同一頁）
+   - 首頁 `https://nmle.me/about.html`（介紹頁，不要填網站首頁，原因見下面「品牌驗證」）；隱私權政策、服務條款都填 `https://nmle.me/privacy.html`（使用條款在同一頁）
    - 已授權網域：`nmle.me` 和 `gppcwxkhkzfogdfudebu.supabase.co`
 5. [ ] **發布**。<https://console.cloud.google.com/auth/audience> → 發布應用程式 → 確認。
 6. [x] **用戶端**。<https://console.cloud.google.com/auth/clients/create>：類型「網頁應用程式」，名稱 `nmle-supabase`，JavaScript 來源留空，重新導向 URI 填 `https://gppcwxkhkzfogdfudebu.supabase.co/auth/v1/callback`。建立後的視窗先不要關，用戶端密碼只顯示這一次。
@@ -46,10 +46,11 @@
 
 做了之後，同意畫面會顯示「醫師一階攻略」和 logo，不再是 `gppcwxkhkzfogdfudebu.supabase.co` 那串（12/31 Roger 覺得看起來不安全）。Supabase 的自訂網域也能改掉，每月 10 美元，先不用。如果 Google 因為 Supabase 的網域不給過，可以改成登入後直接回 `nmle.me`（Google 的 implicit flow 加 `signInWithIdToken`），不用花錢。Google 要求：
 
-- [ ] 首頁在自己擁有、而且用 Search Console 驗證過的網域上。`github.io` 不是我們的網域，所以要等搬家（推論）
-- [x] 首頁說明網站的用途，不能只有登入畫面（12/23，`web/index.html` 的靜態介紹）
-- [x] 首頁有隱私權政策的連結，政策在同一個網域、不用登入就能看（12/23）
-- [ ] Branding 頁填好（上面第 1 步），這時再上傳標誌
+- [x] 首頁在自己擁有、而且用 Search Console 驗證過的網域上（12/31）
+- [x] 首頁說明網站的用途、為什麼要用 Google 的資料，並連到隱私權政策（12/31，介紹頁 `about.html`）
+- [ ] Branding 頁的「應用程式首頁」改成 `https://nmle.me/about.html`，上傳標誌
+
+**12/31 第一次沒過**：「無法確認您的應用程式是否符合規定。請更新首頁，清楚說明應用程式的用途，並確保應用程式不會使用 Google API 生成 AI NCII（未經當事人同意的 AI 私密影像）」。當時填的首頁是 `https://nmle.me/`，程式載入後畫面上只有封面圖和「開始」，看不到用途和隱私權政策，靜態介紹又強調「幫她們換造型」（這是從外面看到的，Google 沒有說明實際原因）。封面要維持乾淨，所以另外做了介紹頁 `about.html`，把 Google 那邊的首頁改填它；官方說明寫明可以換另一個有說明用途的首頁。做法見 `design.md`「公開與作品集」的介紹頁。
 
 步驟：Branding（品牌）→ Verify Branding。自動判定通常幾分鐘，轉人工約 2–3 個工作天。通過後 7 天內要按 Publish branding。
 
@@ -66,9 +67,9 @@
    - 回 GitHub 按 Verify。還沒好就等幾分鐘再按，官方說最慢 24 小時。
 3. [x] **Supabase** 的 Authentication → URL Configuration：Site URL 改成 `https://nmle.me/`；Redirect URLs 加一筆 `https://nmle.me/`。舊的留著，還在用舊網址的人才登入得了。
 4. [x] **Cloudflare Turnstile**：選原本的 widget → Settings → Hostname Management → Add Hostnames，加 `nmle.me`，舊的留著。沒加的話，帳號密碼登入會一直停在人機驗證。
-5. [ ] `git push`，等 [Actions](https://github.com/RogerH0711/nmle/actions) 變綠色勾勾。
-6. [ ] **`nmle` 這個 repo** 的 Settings → Pages：Custom domain 填 `nmle.me`，按 Save。等下面出現 DNS check successful，再勾 Enforce HTTPS。HTTPS 憑證官方說最多等一小時，還不能勾就晚點再來。設在這個 repo，不是 `RogerH0711.github.io`（理由見 `design.md`「技術架構」）。
-7. [ ] 跟 Claude 說一聲，從外面檢查：憑證、舊網址有沒有轉過來、Supabase 和 Turnstile 的設定。
+5. [x] `git push`，等 [Actions](https://github.com/RogerH0711/nmle/actions) 變綠色勾勾。
+6. [x] **`nmle` 這個 repo** 的 Settings → Pages：Custom domain 填 `nmle.me`，按 Save。等下面出現 DNS check successful，再勾 Enforce HTTPS。HTTPS 憑證官方說最多等一小時，還不能勾就晚點再來。設在這個 repo，不是 `RogerH0711.github.io`（理由見 `design.md`「技術架構」）。
+7. [x] 跟 Claude 說一聲，從外面檢查：憑證、舊網址有沒有轉過來、Supabase 和 Turnstile 的設定。12/31 都正常，`http`、`www` 和舊網址都會轉到 `https://nmle.me/`。憑證到 2027-03-31，GitHub 會自動續；網域到 2027-11-05，要自己續約。
 8. [ ] 用手機和電腦打開 `https://nmle.me/`，各登入、登出一次（Google 和帳號密碼都試）。
 9. [ ] 傳訊息給朋友。
 10. [ ] Search Console：`nmle.me` 12/31 用個人帳號加好了（TXT 記錄在 Namecheap，不要刪）。還要提交 `https://nmle.me/sitemap.xml`，不急。
@@ -96,4 +97,4 @@ Dcard 擋自動讀取，下面幾頁要自己打開看。把內容貼給 Claude 
 
 - Google 驗證與品牌：<https://support.google.com/cloud/answer/13463073>、<https://support.google.com/cloud/answer/13464321>、<https://support.google.com/cloud/answer/13464323>
 - 發布狀態與目標對象：<https://support.google.com/cloud/answer/15549945>、<https://support.google.com/cloud/answer/15549049>
-- 品牌驗證的要求：<https://developers.google.com/identity/protocols/oauth2/production-readiness/brand-verification>
+- 品牌驗證的要求：<https://developers.google.com/identity/protocols/oauth2/production-readiness/brand-verification>、<https://support.google.com/cloud/answer/13807376>（首頁）

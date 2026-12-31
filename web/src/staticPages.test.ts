@@ -1,7 +1,7 @@
 // SEO 靜態頁的 HTML。執行：npm test
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { notFoundPage, oldPathPage, paperPage, questionPage, questionPath, robots, sitemap, topicsPage } from './staticPages.ts'
+import { ABOUT_PATH, aboutPage, notFoundPage, oldPathPage, paperPage, questionPage, questionPath, robots, sitemap, topicsPage } from './staticPages.ts'
 import { SITE } from './site.ts'
 import type { ExamFile, Index, PaperInfo, Question } from './types.ts'
 
@@ -60,6 +60,19 @@ test('robots.txt 指到 sitemap；舊路徑自動回首頁；只有要轉走的�
   assert.match(oldPathPage(), /<meta http-equiv="refresh" content="0; url=\.\.\/">/)
   assert.match(oldPathPage(), /<a href="\.\.\/">按這裡回首頁刷題<\/a>/)
   for (const html of [notFoundPage(), questionPage(q(1), paper, index, undefined)]) assert.ok(!html.includes('http-equiv="refresh"'))
+})
+
+// Google 登入的品牌驗證看的就是這一頁：名稱和同意畫面一致、寫清楚用途和資料怎麼用、連到隱私權政策
+test('介紹頁：名稱、用途、Google 登入的資料、圖片來源、隱私權政策，不用跑程式就看得到', () => {
+  const html = aboutPage({ subjects: {}, papers: [paper, { ...paper, year: 105 }] }, 4199)
+  assert.ok(html.includes('<h1>醫師一階攻略</h1>') && html.includes('105–113 年公開的歷屆試題，共 4,199 題'))
+  assert.match(html, /只會收到你的 Email、名稱和大頭貼網址/)
+  assert.match(html, /沒有用 AI 產生圖片的功能，也不能上傳照片/)
+  assert.match(html, /<section lang="en">[\s\S]*published by the Ministry of Examination \(2016–2024\)/)
+  assert.ok(html.includes('<a href="privacy.html">隱私權政策與使用條款</a>') && html.includes(`<link rel="canonical" href="${SITE}${ABOUT_PATH}">`))
+  assert.deepEqual(html.match(/<script(?! type="application\/ld\+json")/g), null, 'CSP 不允許程式')
+  assert.equal(jsonLd(html)[0]['@type'], 'WebApplication')
+  assert.ok(!html.includes('{root}'))
 })
 
 /** 從頁面取出所有 JSON-LD 並解析（解析失敗就是格式錯） */

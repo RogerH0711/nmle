@@ -32,7 +32,7 @@
 | M5 | 中 | 登入相關設定只在 Dashboard，repo 裡的 `config.toml` 與文件不一致（密碼長度 6 vs 8） | 密碼長度、CAPTCHA 已確認（10/25），其餘待確認 |
 | L1 | 低 | 暱稱沒有伺服器端的內容檢查：純空白、RTL 控制字元、冒用別人的暱稱 | 已修（`20261025220000_display_name_rules.sql`）；同名沒擋，改用 `hidden` 處理 |
 | L2 | 低 | 排行榜函式的門檻參數由前端決定，`min_daily = 1` 可以看到所有人的活躍狀況 | 已修（同上） |
-| L3 | 低 | `rogerh0711.github.io` 是共用 origin，登入權杖存在 localStorage；沒有 CSP | CSP 已加；共用 origin 等 Roger 決定 |
+| L3 | 低 | `rogerh0711.github.io` 是共用 origin，登入權杖存在 localStorage；沒有 CSP | 已修（CSP 10/25；12/31 搬到 `nmle.me`，不再共用 origin） |
 | L4 | 低 | `answers.synced_at`、`profiles.created_at` 可以由前端指定或修改 | 已修（synced_at 在 `20261025180000`，created_at 在 `20261025220000`） |
 | L5 | 低 | 刪除帳號與登出後，這台裝置上還留有資料；刪除時有 race | 已修（`web/src/account.ts`） |
 | L6 | 低 | 帳號名稱可以被列舉（註冊時回「已經有人用了」） | 推論 |
@@ -56,6 +56,8 @@ Bug 與效能（B1–B7）在後半段。
 **10/25 修正（七）**：L3。CSP 加在 build 出來的 `index.html`（`web/src/csp.ts`，由 `web/vite.config.ts` 加進去；開發伺服器不加）、SEO 靜態頁（不允許任何 script）和 `privacy.html`。script 只能來自自己和 Turnstile，連線只能到自己和 Supabase。用 Playwright 走過角色模式地圖與劇情、作答、聲音、題庫搜尋、排行榜、登入對話框（真的載入 Turnstile）、靜態頁，網站本身沒有違規；故意插入外部 script 會被擋下。`style-src` 保留 `'unsafe-inline'`：試過拿掉也正常，但沙盒連不到 Cloudflare 的驗證主機，Turnstile 互動驗證的流程沒辦法完整測。
 `frame-ancestors` 不能用 `<meta>` 設定，GitHub Pages 又不能加 header，所以擋不了被別的網站用 iframe 嵌入（clickjacking）；刪除帳號要自己輸入「刪除」，影響有限。
 共用 origin 沒辦法用程式解決：10/25 查過 `rogerh0711.github.io` 底下還有 `K-Map-Practice`、`Serenity_Tracker` 兩個網站，都是單一 HTML 檔、script 全部內嵌，沒有載入第三方 script，目前風險低。要徹底分開得換 origin（例如開一個 GitHub organization，網址變成 `<組織名>.github.io/nmle`，免費），但網址會變（Search Console、OAuth 的 Redirect URL、Turnstile 的主機名稱、朋友手上的連結都要改），等 Roger 決定；在那之前，同一個帳號底下的網站不要載入第三方 script、不要顯示別人提供的內容。
+
+**12/31**：網站搬到 `https://nmle.me/`，不再和其他 GitHub Pages 網站共用 origin。還從瀏覽器快取打開舊網址的人，登入權杖仍在舊的 origin，所以上面那兩條在大家都換到新網址之前照舊。
 
 **10/25 上線**：5 個 migration 由 Roger `npm run db:push` 套用，確認線上舊版前端正常後合併 [RogerH0711/nmle#9](https://github.com/RogerH0711/nmle/pull/9)，GitHub Actions 部署成功；線上首頁有 CSP，Roger 實測帳號密碼登入（含 Turnstile）正常。
 
@@ -255,7 +257,7 @@ React 會把暱稱當文字輸出，**沒有 XSS**（排行榜 `web/src/Leaderbo
 
 **建議修法**：函式不收參數，門檻寫死在 SQL（前端的 `WEEKLY_MIN_ANSWERS`、`STREAK_MIN_DAILY` 改成只用來顯示說明）；或在函式裡 `greatest(min_daily, 10)`。
 
-### L3　共用 origin、沒有 CSP（CSP 已加，共用 origin 待決定）
+### L3　共用 origin、沒有 CSP（已修）
 
 **事實**：
 
@@ -371,7 +373,7 @@ Authentication：
 - [x] Sign In / Providers → Email：「Secure email change」開啟（M2 的補強，不能取代 trigger）。
 - [x] Attack Protection：「Enable Captcha protection」開啟、provider 是 Turnstile、secret key 已填。驗證：不帶 `captchaToken` 呼叫 `signInWithPassword` 要回 `captcha_failed`（10/25 確認通過）。
 - [x] Anonymous sign-ins 關閉；Phone、Magic link 等沒用到的 provider 關閉。
-- [x] URL Configuration：Site URL 是 `https://rogerh0711.github.io/nmle/`；Redirect URLs 只有這個網址與本機開發用的 localhost，沒有 `https://*.github.io/**` 這類萬用字元。
+- [x] URL Configuration：Site URL 是 `https://nmle.me/`；Redirect URLs 只有這個網址、舊網址 `https://rogerh0711.github.io/nmle/`（給還從快取打開舊網站的人登入）與本機開發用的 localhost（12/31 搬家時改），沒有 `https://*.github.io/**` 這類萬用字元。
 - [x] Rate Limits：登入／註冊的每 IP 限制維持預設或更嚴（10/26 Roger 確認都是預設值）。
 
 其他：

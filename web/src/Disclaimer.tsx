@@ -10,8 +10,10 @@ export function Disclaimer() {
         角色立繪、背景音樂與配音為 AI 生成（立繪 Animagine XL 4.0，去背使用 BRIA RMBG-2.0，CC BY-NC 4.0；音樂 ACE-Step 1.5；配音 Breeze TTS 2）。網站會記錄匿名的使用統計（隨機的裝置代碼和每天作答題數）和程式出錯的訊息，不含個人資料。
       </p>
       <p>
+        {/* 介紹頁、歷屆試題頁是 build 時產生的靜態頁（scripts/static-pages.ts），開發伺服器沒有 */}
+        <a href={`${import.meta.env.BASE_URL}about.html`}>關於這個網站</a>
+        {' ・ '}
         <a href={`${import.meta.env.BASE_URL}privacy.html`}>隱私權政策與使用條款</a>
-        {/* 靜態的歷屆試題頁（build 時產生，給搜尋引擎收錄；scripts/static-pages.ts） */}
         {' ・ '}
         <a href={`${import.meta.env.BASE_URL}q/index.html`}>歷屆試題總覽</a>
         {' ・ '}

@@ -14,9 +14,10 @@
 
 **發布應用程式（現在就能做）**
 
-1. 打開 Google Cloud Console，選這個專案，左邊選 Google Auth Platform。
-2. 選 Audience（目標對象），在 Publishing status 按 Publish app（發布應用程式）。
-3. 狀態變成 In production 就完成。用一個沒登入過的 Google 帳號試一次登入。
+1. 直接打開 <https://console.cloud.google.com/auth/audience>，左上角確認專案是 `nmle`。不要從首頁的選單找，容易走到用不到的產品（12/31 走到 Cloud Run，那裡什麼都不用開）。
+2. 這是「Google 驗證平台」（Google Auth Platform）的「目標對象」（Audience）頁。「發布狀態」（Publishing status）是「測試中」的話，按「發布應用程式」（Publish app）再確認。沒有這個按鈕、狀態也不是「測試中」，就是已經發布了。
+3. 顯示權限不足、或按鈕不能按：按右上角的頭像，換成當初建立這個專案的 Google 帳號。
+4. 用一個沒登入過網站的 Google 帳號試一次登入。
 
 我們只要 Email、名稱、大頭貼這三項基本資料，官方說明寫這種情況**不強制**做應用程式驗證。沒做品牌驗證的話，同意畫面只顯示網域，不顯示網站名稱和 logo，登入照常能用。
 

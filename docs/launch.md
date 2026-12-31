@@ -18,22 +18,22 @@
 
 開一個無痕視窗，只登入個人 Gmail，第 1–6 步都在裡面做，才不會跑到學校帳號。
 
-1. [ ] **Google 群組**，當支援信箱，登入頁才不會露出個人信箱。<https://groups.google.com> → 建立群組：名稱「醫師一階攻略」，群組電子郵件 `nmle-me`。搜尋群組、查看會話群組選「群組成員」，加入群組選「僅限受邀的使用者」，張貼內容選「網路上的所有人」。
-2. [ ] **新專案**。<https://console.cloud.google.com/projectcreate>，名稱 `nmle-me`。不用信用卡。建好後左上角換到這個專案。
-3. [ ] **同意畫面**。<https://console.cloud.google.com/auth/overview> → 開始使用：
+1. [x] **Google 群組**，當支援信箱，登入頁才不會露出個人信箱。<https://groups.google.com> → 建立群組：名稱「醫師一階攻略」，群組電子郵件 `nmle-me`。搜尋群組、查看會話群組選「群組成員」，加入群組選「僅限受邀的使用者」，張貼內容選「網路上的所有人」。
+2. [x] **新專案**。<https://console.cloud.google.com/projectcreate>，名稱 `nmle-me`。不用信用卡。建好後左上角換到這個專案。
+3. [x] **同意畫面**。<https://console.cloud.google.com/auth/overview> → 開始使用：
    - 應用程式名稱「醫師一階攻略」，支援電子郵件選剛才的群組
    - 目標對象選「**外部**」。不要選「個人」（Personal），選了只有自己能登入，而且改不回來
    - 聯絡資訊填個人 Gmail，使用者看不到
-4. [ ] **品牌**。<https://console.cloud.google.com/auth/branding>，沒填完不能發布：
+4. [x] **品牌**。<https://console.cloud.google.com/auth/branding>，沒填完不能發布：
    - 標誌先不要上傳，上傳了就要送 Google 驗證
    - 首頁 `https://nmle.me/`；隱私權政策、服務條款都填 `https://nmle.me/privacy.html`（使用條款在同一頁）
    - 已授權網域：`nmle.me` 和 `gppcwxkhkzfogdfudebu.supabase.co`
 5. [ ] **發布**。<https://console.cloud.google.com/auth/audience> → 發布應用程式 → 確認。
-6. [ ] **用戶端**。<https://console.cloud.google.com/auth/clients/create>：類型「網頁應用程式」，名稱 `nmle-supabase`，JavaScript 來源留空，重新導向 URI 填 `https://gppcwxkhkzfogdfudebu.supabase.co/auth/v1/callback`。建立後的視窗先不要關，用戶端密碼只顯示這一次。
-7. [ ] **換到 Supabase**。平常的視窗打開 <https://supabase.com/dashboard/project/gppcwxkhkzfogdfudebu/auth/providers?provider=Google>，Client IDs 和 Client Secret (for OAuth) 都換成新的，其他不要動，按 Save。密碼只貼在這裡，不要傳給 Claude、不要進 repo。
+6. [x] **用戶端**。<https://console.cloud.google.com/auth/clients/create>：類型「網頁應用程式」，名稱 `nmle-supabase`，JavaScript 來源留空，重新導向 URI 填 `https://gppcwxkhkzfogdfudebu.supabase.co/auth/v1/callback`。建立後的視窗先不要關，用戶端密碼只顯示這一次。
+7. [x] **換到 Supabase**。平常的視窗打開 <https://supabase.com/dashboard/project/gppcwxkhkzfogdfudebu/auth/providers?provider=Google>，Client IDs 和 Client Secret (for OAuth) 都換成新的，其他不要動，按 Save。密碼只貼在這裡，不要傳給 Claude、不要進 repo。
 8. [ ] **測試**。在網站登出，再用原本的 Google 帳號登入，確認紀錄還在。再用一個沒登入過網站的 Google 帳號試一次。
 
-學校帳號的專案先留著，有問題可以換回去；確定沒問題之後再刪。
+第 1–7 步 12/31 做完，新專案編號 `559752702274`，從外面看登入頁的支援信箱是 `nmle-me@googlegroups.com`。學校帳號的專案先留著，有問題可以換回去；確定沒問題之後再刪。
 
 我們只要 Email、名稱、大頭貼這三項基本資料，官方說明寫這種情況**不強制**做應用程式驗證。沒做品牌驗證的話，同意畫面只顯示網域，不顯示網站名稱和 logo，登入照常能用。
 
@@ -44,7 +44,7 @@
 
 **品牌驗證（搬到 `nmle.me` 之後）**
 
-做了之後，同意畫面會顯示「醫師一階攻略」和 logo。Google 要求：
+做了之後，同意畫面會顯示「醫師一階攻略」和 logo，不再是 `gppcwxkhkzfogdfudebu.supabase.co` 那串（12/31 Roger 覺得看起來不安全）。Supabase 的自訂網域也能改掉，每月 10 美元，先不用。如果 Google 因為 Supabase 的網域不給過，可以改成登入後直接回 `nmle.me`（Google 的 implicit flow 加 `signInWithIdToken`），不用花錢。Google 要求：
 
 - [ ] 首頁在自己擁有、而且用 Search Console 驗證過的網域上。`github.io` 不是我們的網域，所以要等搬家（推論）
 - [x] 首頁說明網站的用途，不能只有登入畫面（12/23，`web/index.html` 的靜態介紹）
@@ -57,21 +57,21 @@
 
 12/31 Roger 決定今天就搬，搬完再公開。原本要先掛一到兩週公告，現在只有幾位朋友在用，改成直接傳訊息（`docs/invite.md`「搬家與配音通知」）。程式已經改好，照下面的順序設定：
 
-1. [ ] **GitHub 驗證網域**。先做這一步：`nmle.me` 現在指到 GitHub，但還沒有人認領，別人可以拿去放自己的網站。
+1. [x] **GitHub 驗證網域**。先做這一步：`nmle.me` 現在指到 GitHub，但還沒有人認領，別人可以拿去放自己的網站。
    - 打開 <https://github.com/settings/pages>（是帳號的設定，不是 repo 的），按 Add a domain，填 `nmle.me`，會給一筆 TXT 記錄。
-2. [ ] **Namecheap** 的 Advanced DNS。手動改，**不要用它的「GitHub Pages」自動設定**（11/05 讓所有網站中斷過）。
+2. [x] **Namecheap** 的 Advanced DNS。手動改，**不要用它的「GitHub Pages」自動設定**（11/05 讓所有網站中斷過）。
    - 新增 TXT Record：Host 填 `_github-pages-challenge-RogerH0711`，Value 貼 GitHub 給的那串。以後也不要刪。
    - `www` 那筆 CNAME 的 Value 從 `nmle.me` 改成 `rogerh0711.github.io`。
    - `@` 的四筆 A Record（185.199.108–111.153）11/05 就設好了，不用動。
    - 回 GitHub 按 Verify。還沒好就等幾分鐘再按，官方說最慢 24 小時。
-3. [ ] **Supabase** 的 Authentication → URL Configuration：Site URL 改成 `https://nmle.me/`；Redirect URLs 加一筆 `https://nmle.me/`。舊的留著，還在用舊網址的人才登入得了。
-4. [ ] **Cloudflare Turnstile**：選原本的 widget → Settings → Hostname Management → Add Hostnames，加 `nmle.me`，舊的留著。沒加的話，帳號密碼登入會一直停在人機驗證。
+3. [x] **Supabase** 的 Authentication → URL Configuration：Site URL 改成 `https://nmle.me/`；Redirect URLs 加一筆 `https://nmle.me/`。舊的留著，還在用舊網址的人才登入得了。
+4. [x] **Cloudflare Turnstile**：選原本的 widget → Settings → Hostname Management → Add Hostnames，加 `nmle.me`，舊的留著。沒加的話，帳號密碼登入會一直停在人機驗證。
 5. [ ] `git push`，等 [Actions](https://github.com/RogerH0711/nmle/actions) 變綠色勾勾。
 6. [ ] **`nmle` 這個 repo** 的 Settings → Pages：Custom domain 填 `nmle.me`，按 Save。等下面出現 DNS check successful，再勾 Enforce HTTPS。HTTPS 憑證官方說最多等一小時，還不能勾就晚點再來。設在這個 repo，不是 `RogerH0711.github.io`（理由見 `design.md`「技術架構」）。
 7. [ ] 跟 Claude 說一聲，從外面檢查：憑證、舊網址有沒有轉過來、Supabase 和 Turnstile 的設定。
 8. [ ] 用手機和電腦打開 `https://nmle.me/`，各登入、登出一次（Google 和帳號密碼都試）。
 9. [ ] 傳訊息給朋友。
-10. [ ] Search Console 加 `nmle.me`（選「網域」，用 TXT 記錄驗證），提交 `https://nmle.me/sitemap.xml`。不急，公開後再做也可以。
+10. [ ] Search Console：`nmle.me` 12/31 用個人帳號加好了（TXT 記錄在 Namecheap，不要刪）。還要提交 `https://nmle.me/sitemap.xml`，不急。
 
 搬家後 `web/src/site.ts` 的 `MOVE` 要留著：來過的人瀏覽器會直接從快取打開舊網站（12/23 實測），不會被轉走，靠它顯示「已經搬到 nmle.me」。
 

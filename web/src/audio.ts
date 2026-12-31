@@ -9,6 +9,7 @@ import type { PlayerTitle } from './player'
 // - 音效用振盪器即時合成，不用音檔；BGM 和語音的音檔列在 data/audio/manifest.json，沒列的就不播。
 // - 分頁切到背景時整個暫停；語音播放時 BGM 調小聲。
 // - iPhone 切到別的 App 再回來，聲音會被系統中斷，要自己恢復（wake、checkStuck）。
+// - 語音輪到那一句才下載的話，網路一慢就來不及念，所以先下載接下來可能會念的（preloadVoice）。
 
 const SETTINGS_KEY = 'nmle.audio.v1'
 const FADE = 1.2 // BGM 換曲時淡入淡出的秒數
@@ -63,14 +64,23 @@ export function setAudio(patch: Partial<AudioSettings>) {
   if (!settings.enabled) stopVoice()
 }
 
-void fetch(dataUrl('audio/manifest.json'))
-  .then((r) => (r.ok ? (r.json() as Promise<Partial<Manifest>>) : ({} as Partial<Manifest>)))
-  .then((m) => {
-    manifest = { bgm: m.bgm ?? {}, voice: m.voice ?? [] }
-    emit()
-    void applyBgm()
-  })
-  .catch(() => {})
+let loading: Promise<void> | null = null
+
+/** 載入音檔清單。沒有它就整場沒有音樂和語音，所以載不到（斷線、網路慢）時不要記住，下次點畫面、要念台詞時再試 */
+function loadManifest(): Promise<void> {
+  loading ??= fetch(dataUrl('audio/manifest.json'))
+    .then((r) => (r.ok ? (r.json() as Promise<Partial<Manifest>>) : Promise.reject(new Error(String(r.status)))))
+    .then((m) => {
+      manifest = { bgm: m.bgm ?? {}, voice: m.voice ?? [] }
+      emit()
+      void applyBgm()
+    })
+    .catch(() => {
+      loading = null
+    })
+  return loading
+}
+void loadManifest()
 
 // ---------- AudioContext ----------
 
@@ -83,6 +93,7 @@ let suspect = false // 剛從背景回來，或被系統中斷過：可能卡住
 
 function unlock() {
   if (!settings.enabled) return
+  void loadManifest()
   if (!ctx) {
     ctx = new AudioContext()
     ctx.onstatechange = () => {
@@ -308,6 +319,26 @@ async function voiceVersions(): Promise<Record<string, string>> {
   }
 }
 
+/** 這句台詞的語音檔名（不含副檔名），沒有錄的是 undefined */
+const voiceKey = (lineId: string, player: PlayerTitle) => voiceKeys(lineId, player).find((k) => manifest.voice.includes(k))
+
+/**
+ * 先下載接下來可能會念的句子。輪到那一句才下載的話，網路一慢就來不及：玩家已經按到下一句，那句就不念了
+ * （12/31 遇到的：網路掉封包，整段都沒有語音）。聲音關著、語音調到 0 就不下載，不浪費流量
+ */
+export async function preloadVoice(lineIds: (string | null)[], player: PlayerTitle) {
+  if (!settings.enabled || !settings.voice) return
+  await loadManifest()
+  const keys = lineIds.flatMap((id) => (id && voiceKey(id, player)) || [])
+  if (!keys.length) return
+  const versions = await voiceVersions()
+  for (const key of keys) {
+    if (ctx) void loadBuffer('voice', `voice/${key}.mp3`, versions[key])
+    // 重新整理後還沒點過畫面，不能解碼：先下載，等一下從瀏覽器的快取拿
+    else void fetch(dataUrl(`audio/voice/${key}.mp3`, versions[key])).then((r) => r.arrayBuffer()).catch(() => {})
+  }
+}
+
 /**
  * 播這句台詞的語音（有的話）。同時只有一句，新的會打斷舊的。
  * 播完（或被打斷）時 resolve true；沒有語音、聲音關著、下載途中被換掉時 resolve false。劇情的自動播放用來等語音念完
@@ -315,7 +346,9 @@ async function voiceVersions(): Promise<Record<string, string>> {
 export async function playVoice(lineId: string | null, player: PlayerTitle): Promise<boolean> {
   stopVoice()
   const request = voiceRequest
-  const key = lineId && voiceKeys(lineId, player).find((k) => manifest.voice.includes(k))
+  if (!lineId || !settings.enabled) return false
+  await Promise.race([loadManifest(), sleep(3000)]) // 清單下載太久就先當作沒有語音，不要卡住劇情的自動播放
+  const key = voiceKey(lineId, player)
   if (!key || !(await ready())) return false
   const buffer = await loadBuffer('voice', `voice/${key}.mp3`, (await voiceVersions())[key])
   if (!buffer || !running() || request !== voiceRequest) return false

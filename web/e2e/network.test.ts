@@ -3,7 +3,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import type { BrowserContext, Page } from 'playwright'
-import { answerExplained, newContext, open, problems, waitForCachedQuestions } from './helpers.ts'
+import { answerExplained, newContext, open, problems, waitForCachedQuestions, WEBKIT } from './helpers.ts'
 
 const question = (page: Page) => page.locator('button.option').first()
 const stem = (page: Page) => page.locator('.stem').first().textContent()
@@ -168,6 +168,78 @@ test('離線：網站更新後還沒下載新的題庫檔，先用存著的舊�
   await ctx.setOffline(true)
   await page.reload()
   await question(page).waitFor({ timeout: 10_000 })
+  await ctx.close()
+})
+
+// ---------- 語音 ----------
+const NO_AUDIO = { skip: WEBKIT && '測試用的 WebKit 不一定有 MP3 解碼和音效裝置' }
+
+/** 開著聲音的角色模式。played：念了幾句（BGM 是循環播放的，不算）；ready：哪些語音下載好了 */
+async function openWithVoice(seenStories: string[], before?: (ctx: BrowserContext) => Promise<unknown>) {
+  const ctx = await newContext({ characterMode: true, serviceWorkers: false })
+  await ctx.addInitScript((seen: string[]) => {
+    localStorage.setItem('nmle.audio.v1', JSON.stringify({ enabled: true, bgm: 0, sfx: 0, voice: 0.1 }))
+    localStorage.setItem('nmle.story.seen.v1', JSON.stringify(seen))
+    const start = AudioBufferSourceNode.prototype.start
+    AudioBufferSourceNode.prototype.start = function (...args) {
+      const { dataset } = document.documentElement
+      if (!this.loop) dataset.voices = String(Number(dataset.voices ?? 0) + 1)
+      return start.apply(this, args)
+    }
+  }, seenStories)
+  const ready: string[] = []
+  ctx.on('requestfinished', (r) => {
+    const id = /\/audio\/voice\/([^/]+)\.mp3/.exec(r.url())?.[1]
+    if (id) ready.push(id)
+  })
+  await before?.(ctx)
+  const page = await open(ctx)
+  const played = (n: number) => page.waitForFunction((n) => Number(document.documentElement.dataset.voices ?? 0) >= n, n, { timeout: 5000 })
+  const downloaded = async (what: string, n: number) => {
+    for (let i = 0; ready.filter((id) => id.startsWith(what)).length < n; i++) {
+      assert.ok(i < 100, `等了 5 秒，${what} 開頭的語音只下載了：${ready.join('、') || '沒有'}`)
+      await page.waitForTimeout(50)
+    }
+  }
+  const visit = () => page.getByRole('button', { name: /顏緋/ }).first().click()
+  return { ctx, page, played, downloaded, visit }
+}
+
+test('語音先下載：題目一出來就下載好答對、答錯各會說的那句，按下答案時斷線也念得出來', NO_AUDIO, async () => {
+  const { ctx, page, played, downloaded, visit } = await openWithVoice(['fei-0'])
+  await visit()
+  await question(page).waitFor()
+  await played(1) // 開場的那句
+  await downloaded('fei-correct', 1)
+  await downloaded('fei-wrong', 1)
+  await block(ctx, '**/audio/voice/**')
+  await question(page).click()
+  await played(2)
+  await ctx.close()
+})
+
+test('語音先下載：劇情播到前面時，後面幾句已經下載好，斷線也接著念', NO_AUDIO, async () => {
+  const { ctx, page, played, downloaded, visit } = await openWithVoice([])
+  await visit()
+  await page.getByRole('dialog').first().waitFor()
+  await downloaded('fei-story-0', 3)
+  await block(ctx, '**/audio/voice/**')
+  for (let i = 0; i < 12 && !(await page.evaluate(() => Number(document.documentElement.dataset.voices ?? 0) >= 2)); i++) {
+    await page.keyboard.press('Enter')
+    await page.waitForTimeout(150)
+  }
+  await played(2)
+  await ctx.close()
+})
+
+test('音檔清單第一次載不到：點一下畫面就自己再試，語音照樣念', NO_AUDIO, async () => {
+  let failed = 0
+  const { ctx, page, played, visit } = await openWithVoice(['fei-0'], (c) =>
+    c.route('**/audio/manifest.json*', (r) => (failed++ ? r.continue() : r.abort('internetdisconnected'))))
+  await map(page).waitFor()
+  assert.ok(failed >= 1, '第一次有擋到')
+  await visit()
+  await played(1)
   await ctx.close()
 })
 

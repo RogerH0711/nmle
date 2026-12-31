@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { User } from '@supabase/supabase-js'
 import type { Index, Letter, Question } from './types'
 import { dataUrl, loadIndex, loadPaper, loadQuestions, paperLabel, paperOf, questionMap } from './bank'
@@ -42,7 +42,7 @@ import {
   boughtOutfits, loadOutfits, nextOutfit, outfitsOf, outfitStatus, pickOutfitLine, switchOutfitUser, useOutfits, wear, type Outfit, type OutfitStatus,
 } from './outfits'
 import { FittingRoom, NextOutfit } from './FittingRoom'
-import { playVoice, setBgm, sfx } from './audio'
+import { playVoice, preloadVoice, setBgm, sfx } from './audio'
 import { chooseBgm, namedVoiceId } from './audioRules'
 import { SoundSettings } from './SoundSettings'
 import { QuestionBank } from './QuestionBank'
@@ -208,10 +208,11 @@ export default function App() {
   const stageOf = (c: Character) => affections.get(c.id)?.stage ?? 0
 
   // rival：吃醋時代入的那位；question：剛作答那題的題幹加選項，知識台詞看它有沒有對到關鍵字；
-  // awayMs：離上次作答多久，久沒上線的台詞代入 {hours}、{minutes}（lineRules.ts）
+  // awayMs：離上次作答多久，久沒上線的台詞代入 {hours}、{minutes}（lineRules.ts）；random：抽台詞用的亂數
   const react = (character: Character, situation: Situation, key: string,
-    { rival, question, awayMs }: { rival?: { id: string; name: string }; question?: string; awayMs?: number } = {}): StageReaction => {
-    const line = pickCharacterLine(lines[character.id] ?? [], situation, stageOf(character), reaction?.lineId ?? null, question)
+    { rival, question, awayMs, random }: { rival?: { id: string; name: string }; question?: string; awayMs?: number; random?: () => number } = {},
+  ): StageReaction => {
+    const line = pickCharacterLine(lines[character.id] ?? [], situation, stageOf(character), reaction?.lineId ?? null, question, random)
     const text = line ? fillPlayer(line.text, PLAYER).replaceAll('{rival}', rival?.name ?? '別的學姊') : null
     return {
       key,
@@ -409,6 +410,23 @@ export default function App() {
       ? characters.find((c) => c.id === run.subject)
       : characterForSubject(characters, current?.subject ?? null)
 
+  // 作答的反應：每題的亂數先擲好，題目一出來就知道答對、答錯各會說哪一句，語音先下載，按下答案時抽到的還是那一句
+  const dice = useRef({ id: '', rolls: [0, 0, 0] })
+  const answerReaction = (character: Character, situation: Situation, q: Question) => {
+    if (dice.current.id !== q.id) dice.current = { id: q.id, rolls: dice.current.rolls.map(() => Math.random()) }
+    let i = 0
+    return react(character, situation, q.id, {
+      question: [q.stem, ...q.options].join('\n'),
+      random: () => dice.current.rolls[i++ % dice.current.rolls.length],
+    })
+  }
+  useEffect(() => {
+    if (!stageCharacter || !current || picked) return
+    const right = nextStreak(streak, true, STREAK_EVERY).situation
+    void preloadVoice([right, 'wrong' as const].map((s) => answerReaction(stageCharacter, s, current).voiceId), PLAYER)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [stageCharacter, current, picked, streak, lines, reaction])
+
   const { playRef, navRef, revealNext } = useRunScroll(run)
 
   // shown：畫面上按的字母（鍵盤 1–4、A–D 也是），換回原本的字母再記錄
@@ -425,9 +443,7 @@ export default function App() {
       const { streak: now, situation } = nextStreak(streak, ok, STREAK_EVERY)
       setStreak(now)
       sfx(situation)
-      if (stageCharacter) {
-        setReaction(react(stageCharacter, situation, current.id, { question: [current.stem, ...current.options].join('\n') }))
-      }
+      if (stageCharacter) setReaction(answerReaction(stageCharacter, situation, current))
     },
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [run, current, picked, optionOrder, streak, stageCharacter, lines, reaction, marks],

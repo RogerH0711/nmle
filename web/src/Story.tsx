@@ -1,12 +1,12 @@
 import { useEffect, useState } from 'react'
-import { playVoice, stopVoice } from './audio'
+import { playVoice, preloadVoice, stopVoice } from './audio'
 import { useDialog } from './dialog'
 import { fillPlayer, type Character } from './characters'
 import { Portrait, usePreloadPortraits } from './CharacterStage'
 import { goalText, STAGE_NAMES, type Affection } from './affection'
 import type { PlayerTitle } from './player'
 import { backgroundUrl, sceneId, storyTimeline, type Scene, type StoryLine } from './stories'
-import { sceneExpressions } from './storyRules'
+import { sceneExpressions, upcomingVoices } from './storyRules'
 
 // 背景圖還沒做好時改用漸層色，載入失敗的不要每次重抓
 const missingBg = new Set<string>()
@@ -90,6 +90,11 @@ export function StoryPlayer(props: {
   }, [lineKey, voiceId, fast, player])
   useEffect(() => stopVoice, [])
   const voiceDone = voiced?.key === lineKey
+  // 後面幾句先下載，按到的時候才念得出來。用字串當依賴：timeline 每次都是新的陣列
+  const upcoming = fast ? '' : upcomingVoices(timeline, pos, character.id).join()
+  useEffect(() => {
+    if (upcoming) void preloadVoice(upcoming.split(','), player)
+  }, [upcoming, player])
 
   const next = () => {
     if (choosing || backlog) return

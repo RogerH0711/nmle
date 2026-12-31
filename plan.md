@@ -8,7 +8,7 @@
 
 ## 換電腦
 
-12/31 整理過 git 歷史，commit 編號全部換了。Mac 上的舊資料夾**不要 `git pull` 或 `git push`**：先確認裡面沒有還沒推的改動，再重新 clone 一份。每台電腦都要設定匿名信箱：
+12/31 整理過 git 歷史，commit 編號全部換了。Mac 上的舊資料夾**不要 `git pull` 或 `git push`**：先確認裡面沒有還沒推的改動，再重新 clone 一份。其他公開的 repo 當天也整理過，做法一樣（家裡 Windows 的 `GitHubCode` 裡有 `digital-logic-notes`、`td235-photo-assistant`、`td235-rag` 三個舊資料夾）。每台電腦都要設定匿名信箱（家裡 Windows 和 WSL 12/31 設好了）：
 
 ```bash
 git config --global user.email "265466983+RogerH0711@users.noreply.github.com"

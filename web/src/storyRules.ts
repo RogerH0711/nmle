@@ -13,3 +13,14 @@ export function sceneExpressions(lines: StoryLine[], characterId: string): strin
   walk(lines)
   return [...out]
 }
+
+/**
+ * 接下來會念到的台詞 id，讓配音先下載：她後面的幾句；後面不夠、停在還沒選的選項時，加上每個選項後她的第一句。
+ * timeline 是 stories.ts 的 storyTimeline 攤平的順序，pos 是正在播的那一句
+ */
+export function upcomingVoices(timeline: StoryLine[], pos: number, characterId: string, count = 3): string[] {
+  const hers = (lines: StoryLine[]) => lines.flatMap((l) => (l.speaker === characterId && l.id ? [l.id] : []))
+  const next = hers(timeline.slice(pos + 1)).slice(0, count)
+  if (next.length === count) return next
+  return [...next, ...(timeline.at(-1)?.options ?? []).flatMap((o) => hers(o.lines).slice(0, 1))]
+}

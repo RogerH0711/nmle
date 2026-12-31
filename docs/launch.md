@@ -12,19 +12,28 @@
 
 ## Google 登入
 
-**發布應用程式（現在就能做）**
+**搬到個人帳號並發布（12/31 進行中）**
 
-網站用的專案在 Roger 的**學校帳號**（12/31 從外面確認：專案編號 `511917289572`，10/14 起沒換過）。右上角的頭像要先換成學校帳號，左上角確認專案是 `nmle`。不要從首頁的選單找，容易走到用不到的產品（12/31 走到 Cloud Run，那裡什麼都不用開）。
+原本的專案在 Roger 的學校帳號（專案編號 `511917289572`），登入頁按一下網域名稱就會顯示學校信箱，看得到學號。12/31 Roger 決定換到個人帳號。大家的紀錄會留著：Google 給每個使用者的識別碼換了用戶端也一樣，Supabase 靠它認人。已經登入的人不會被登出。
 
-1. 打開 <https://console.cloud.google.com/auth/branding>，先填完品牌設定，沒填完不能發布（12/31 遇到）：
-   - 應用程式名稱：醫師一階攻略。要和網站一致
-   - 應用程式標誌：先不要上傳，上傳了就要送 Google 驗證
-   - 應用程式首頁：`https://nmle.me/`
-   - 隱私權政策連結、服務條款連結：都填 `https://nmle.me/privacy.html`（使用條款在同一頁）
+開一個無痕視窗，只登入個人 Gmail，第 1–6 步都在裡面做，才不會跑到學校帳號。
+
+1. [ ] **Google 群組**，當支援信箱，登入頁才不會露出個人信箱。<https://groups.google.com> → 建立群組：名稱「醫師一階攻略」，群組電子郵件 `nmle-me`。搜尋群組、查看會話群組選「群組成員」，加入群組選「僅限受邀的使用者」，張貼內容選「網路上的所有人」。
+2. [ ] **新專案**。<https://console.cloud.google.com/projectcreate>，名稱 `nmle-me`。不用信用卡。建好後左上角換到這個專案。
+3. [ ] **同意畫面**。<https://console.cloud.google.com/auth/overview> → 開始使用：
+   - 應用程式名稱「醫師一階攻略」，支援電子郵件選剛才的群組
+   - 目標對象選「**外部**」。不要選「個人」（Personal），選了只有自己能登入，而且改不回來
+   - 聯絡資訊填個人 Gmail，使用者看不到
+4. [ ] **品牌**。<https://console.cloud.google.com/auth/branding>，沒填完不能發布：
+   - 標誌先不要上傳，上傳了就要送 Google 驗證
+   - 首頁 `https://nmle.me/`；隱私權政策、服務條款都填 `https://nmle.me/privacy.html`（使用條款在同一頁）
    - 已授權網域：`nmle.me` 和 `gppcwxkhkzfogdfudebu.supabase.co`
-   - 開發人員聯絡資訊：常看的信箱，Google 通知用，使用者看不到
-2. 打開 <https://console.cloud.google.com/auth/audience>。「發布狀態」（Publishing status）是「測試中」的話，按「發布應用程式」（Publish app）再確認。
-3. 用一個沒登入過網站的 Google 帳號試一次登入。
+5. [ ] **發布**。<https://console.cloud.google.com/auth/audience> → 發布應用程式 → 確認。
+6. [ ] **用戶端**。<https://console.cloud.google.com/auth/clients/create>：類型「網頁應用程式」，名稱 `nmle-supabase`，JavaScript 來源留空，重新導向 URI 填 `https://gppcwxkhkzfogdfudebu.supabase.co/auth/v1/callback`。建立後的視窗先不要關，用戶端密碼只顯示這一次。
+7. [ ] **換到 Supabase**。平常的視窗打開 <https://supabase.com/dashboard/project/gppcwxkhkzfogdfudebu/auth/providers?provider=Google>，Client IDs 和 Client Secret (for OAuth) 都換成新的，其他不要動，按 Save。密碼只貼在這裡，不要傳給 Claude、不要進 repo。
+8. [ ] **測試**。在網站登出，再用原本的 Google 帳號登入，確認紀錄還在。再用一個沒登入過網站的 Google 帳號試一次。
+
+學校帳號的專案先留著，有問題可以換回去；確定沒問題之後再刪。
 
 我們只要 Email、名稱、大頭貼這三項基本資料，官方說明寫這種情況**不強制**做應用程式驗證。沒做品牌驗證的話，同意畫面只顯示網域，不顯示網站名稱和 logo，登入照常能用。
 

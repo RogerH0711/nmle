@@ -1,7 +1,7 @@
 // SEO 靜態頁的 HTML。執行：npm test
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { paperPage, questionPage, questionPath, sitemap, topicsPage } from './staticPages.ts'
+import { notFoundPage, oldPathPage, paperPage, questionPage, questionPath, robots, sitemap, topicsPage } from './staticPages.ts'
 import { SITE } from './site.ts'
 import type { ExamFile, Index, PaperInfo, Question } from './types.ts'
 
@@ -53,6 +53,13 @@ test('考卷頁：只列可出題的題目', () => {
 test('sitemap 用絕對網址', () => {
   assert.equal(sitemap(['', 'q/index.html']).match(/<loc>/g)?.length, 2)
   assert.ok(sitemap(['q/index.html']).includes(`<loc>${SITE}q/index.html</loc>`))
+})
+
+test('robots.txt 指到 sitemap；舊路徑自動回首頁；只有要轉走的頁面才轉', () => {
+  assert.ok(robots().includes(`Sitemap: ${SITE}sitemap.xml`))
+  assert.match(oldPathPage(), /<meta http-equiv="refresh" content="0; url=\.\.\/">/)
+  assert.match(oldPathPage(), /<a href="\.\.\/">按這裡回首頁刷題<\/a>/)
+  for (const html of [notFoundPage(), questionPage(q(1), paper, index, undefined)]) assert.ok(!html.includes('http-equiv="refresh"'))
 })
 
 /** 從頁面取出所有 JSON-LD 並解析（解析失敗就是格式錯） */

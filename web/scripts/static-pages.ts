@@ -1,11 +1,13 @@
 // build 後產生 SEO 靜態頁：dist/q/index.html、每份考卷 dist/q/<考卷>.html、每題 dist/q/<考卷>/<題號>.html，
-// 找不到頁面時的 dist/404.html，以及 dist/sitemap.xml。HTML 的內容在 src/staticPages.ts。執行：npm run build（vite build 之後自動跑）
+// 找不到頁面時的 dist/404.html、舊路徑 dist/nmle/index.html，以及 dist/sitemap.xml、dist/robots.txt。
+// HTML 的內容在 src/staticPages.ts。執行：npm run build（vite build 之後自動跑）
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import type { ExamFile, Index } from '../src/types.ts'
 import {
-  indexPage, notFoundPage, paperPage, paperPath, questionPage, questionPath, sitemap, STYLE, TOPICS_PATH, topicsPage, type ExplanationData,
+  indexPage, notFoundPage, oldPathPage, paperPage, paperPath, questionPage, questionPath, robots, sitemap, STYLE, TOPICS_PATH, topicsPage,
+  type ExplanationData,
 } from '../src/staticPages.ts'
 import type { TopicsData } from '../src/topics.ts'
 
@@ -27,6 +29,8 @@ write('q/index.html', indexPage(index))
 write(TOPICS_PATH, topicsPage(index, read<TopicsData>('topics.json')))
 write('q/style.css', STYLE)
 write('404.html', notFoundPage())
+write('nmle/index.html', oldPathPage())
+write('robots.txt', robots())
 
 for (const p of index.papers) {
   const file = read<ExamFile>(p.file)

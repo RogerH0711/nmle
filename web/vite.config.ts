@@ -48,7 +48,7 @@ const versionedData = {
 //   supabase-js 也不含：登入的人才需要，用到時才快取（supabase.ts）。
 // - 題庫、台詞、立繪、音檔用到時才快取（CacheFirst）。這些檔案的網址帶著內容雜湊 ?v=（bank.ts 的 dataUrl），
 //   同一個網址的內容不會變；部署新版後，沒改過的檔案網址不變，快取繼續能用（離線也是）。
-// - 只有首頁（/ 或 /nmle/）由 service worker 回應，離線才打得開。其他頁面直接連網路：SEO 靜態頁（q/）、隱私權政策，
+// - 只有首頁（/）由 service worker 回應，離線才打得開。其他頁面直接連網路：SEO 靜態頁（q/）、隱私權政策，
 //   還有打錯的網址，GitHub Pages 才能回 404 頁（以前全部接去首頁，來過的人看不到 404）。
 // - 新版部署後，打開網站時在背景下載新版，下載好就接手（skipWaiting），下次打開或重新整理就是新版。不會自己重新整理，
 //   免得打斷作答。沒有 skipWaiting 的話要等網站的分頁全部關掉，一直開著分頁的人會停在舊版（12/25 修）。
@@ -76,7 +76,9 @@ const pwa = VitePWA({
     globIgnores: ['assets/supabase-*.js'],
     skipWaiting: true,
     navigateFallback: 'index.html',
-    navigateFallbackAllowlist: [/^\/(nmle\/)?(index\.html)?(\?|$)/],
+    // 後面那條給還在用舊網址的人（12/31 搬家，瀏覽器直接從快取打開舊網站）：在那裡按 Google 登入，轉回來的 /nmle/?code=…
+    // 也要由它回應，否則會被轉到新網址，登不進去
+    navigateFallbackAllowlist: [/^\/(index\.html)?(\?|$)/, /^\/nmle\/\?/],
     cleanupOutdatedCaches: true,
     runtimeCaching: [
       {

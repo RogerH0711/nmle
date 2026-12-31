@@ -5,14 +5,15 @@
 
 export interface Move {
   date: string // 切換的日期，例 '2027-03-01'（使用者當地時間）。當天還是顯示「會搬到」，隔天起才說「已經搬到」
+  from: string // 舊網址的網域。只有從那裡打開才顯示，本機開發和測試不受影響
   url: string // 新網址，結尾要有 /
 }
 
 export type MovePhase = 'before' | 'after'
 
-/** today 是 YYYY-MM-DD，host 是現在的網域；已經在新網址就不用顯示 */
+/** today 是 YYYY-MM-DD，host 是現在的網域 */
 export function movePhase(move: Move | null, today: string, host: string): MovePhase | null {
-  if (!move || host === new URL(move.url).host) return null
+  if (!move || host !== move.from) return null
   return today > move.date ? 'after' : 'before'
 }
 

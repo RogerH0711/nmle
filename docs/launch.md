@@ -6,7 +6,7 @@
 
 1. 備份線上資料（`npm run db:backup`），再推 migration（`npm run db:push`）。12/23 做過一次；之後每週備份一次。
 2. Google 登入按「發布應用程式」。不用等網域，現在就能做。
-3. 搬到 `nmle.me`。
+3. 搬到 `nmle.me`（12/31 進行中）。
 4. Google 品牌驗證。要先有自己的網域，所以排在搬家後面。
 5. 看過 Dcard 的規定，發文。
 
@@ -32,22 +32,31 @@
 - [ ] 首頁在自己擁有、而且用 Search Console 驗證過的網域上。`github.io` 不是我們的網域，所以要等搬家（推論）
 - [x] 首頁說明網站的用途，不能只有登入畫面（12/23，`web/index.html` 的靜態介紹）
 - [x] 首頁有隱私權政策的連結，政策在同一個網域、不用登入就能看（12/23）
-- [ ] 同意畫面填的首頁和隱私權政策網址，和網站上的一致（搬家後改成 `https://nmle.me/` 和 `https://nmle.me/privacy.html`）
+- [ ] Branding 頁填：首頁 `https://nmle.me/`、隱私權政策 `https://nmle.me/privacy.html`，Authorized domains 加 `nmle.me`
 
 步驟：Branding（品牌）→ Verify Branding。自動判定通常幾分鐘，轉人工約 2–3 個工作天。通過後 7 天內要按 Publish branding。
 
 ## 搬到 `nmle.me`
 
-注意事項見 `design.md`「技術架構」的自訂網域。
+12/31 Roger 決定今天就搬，搬完再公開。原本要先掛一到兩週公告，現在只有幾位朋友在用，改成直接傳訊息（`docs/invite.md`「搬家與配音通知」）。程式已經改好，照下面的順序設定：
 
-- [ ] 決定日期。把 `web/src/site.ts` 的 `MOVE` 改成那一天並部署，網站上方就會出現公告，請大家先登入或下載備份檔
-- [ ] 公告至少掛一到兩週才切換：來過的人瀏覽器會直接從快取打開舊網站（12/23 實測），切換後不會被轉走，也更新不了。切換前打開過一次、拿到有公告的版本，日期過了才會看到「已經搬家」。`MOVE` 切換後留著
-- [ ] 改網址：`web/src/site.ts`、README、`docs/invite.md`
-- [ ] Namecheap 手動加 DNS 記錄，**不要用它的「GitHub Pages」自動設定**（11/05 讓所有網站中斷過）
-- [ ] GitHub 驗證網域，`nmle` repo 設自訂網域、開 HTTPS
-- [ ] Supabase 的 Site URL 與 Redirect URLs、Google OAuth 的授權網址、Turnstile 的網域
-- [ ] Search Console 加新網域、提交 sitemap
-- [ ] 通知朋友新網址
+1. [ ] **GitHub 驗證網域**。先做這一步：`nmle.me` 現在指到 GitHub，但還沒有人認領，別人可以拿去放自己的網站。
+   - 打開 <https://github.com/settings/pages>（是帳號的設定，不是 repo 的），按 Add a domain，填 `nmle.me`，會給一筆 TXT 記錄。
+2. [ ] **Namecheap** 的 Advanced DNS。手動改，**不要用它的「GitHub Pages」自動設定**（11/05 讓所有網站中斷過）。
+   - 新增 TXT Record：Host 填 `_github-pages-challenge-RogerH0711`，Value 貼 GitHub 給的那串。以後也不要刪。
+   - `www` 那筆 CNAME 的 Value 從 `nmle.me` 改成 `rogerh0711.github.io`。
+   - `@` 的四筆 A Record（185.199.108–111.153）11/05 就設好了，不用動。
+   - 回 GitHub 按 Verify。還沒好就等幾分鐘再按，官方說最慢 24 小時。
+3. [ ] **Supabase** 的 Authentication → URL Configuration：Site URL 改成 `https://nmle.me/`；Redirect URLs 加一筆 `https://nmle.me/`。舊的留著，還在用舊網址的人才登入得了。
+4. [ ] **Cloudflare Turnstile**：選原本的 widget → Settings → Hostname Management → Add Hostnames，加 `nmle.me`，舊的留著。沒加的話，帳號密碼登入會一直停在人機驗證。
+5. [ ] `git push`，等 [Actions](https://github.com/RogerH0711/nmle/actions) 變綠色勾勾。
+6. [ ] **`nmle` 這個 repo** 的 Settings → Pages：Custom domain 填 `nmle.me`，按 Save。等下面出現 DNS check successful，再勾 Enforce HTTPS。HTTPS 憑證官方說最多等一小時，還不能勾就晚點再來。設在這個 repo，不是 `RogerH0711.github.io`（理由見 `design.md`「技術架構」）。
+7. [ ] 跟 Claude 說一聲，從外面檢查：憑證、舊網址有沒有轉過來、Supabase 和 Turnstile 的設定。
+8. [ ] 用手機和電腦打開 `https://nmle.me/`，各登入、登出一次（Google 和帳號密碼都試）。
+9. [ ] 傳訊息給朋友。
+10. [ ] Search Console 加 `nmle.me`（選「網域」，用 TXT 記錄驗證），提交 `https://nmle.me/sitemap.xml`。不急，公開後再做也可以。
+
+搬家後 `web/src/site.ts` 的 `MOVE` 要留著：來過的人瀏覽器會直接從快取打開舊網站（12/23 實測），不會被轉走，靠它顯示「已經搬到 nmle.me」。
 
 ## Dcard
 

@@ -411,7 +411,7 @@ Supabase（登入、進度、排行榜）← GitHub Pages 做不到的部分
 
 第一階段約十幾人，用 Google 帳號登入，免費方案綽綽有餘。公開後作答紀錄會隨人數一直長，要依 Supabase 當時的免費方案上限估算可以撐多少人，接近上限前再決定升級或精簡資料。
 
-**已完成**：Supabase 專案（`supabase/migrations/`）、Google 登入（10/21 Roger 確認 OAuth 用戶端已在個人帳號下，剩「發布應用程式」，步驟見 `docs/launch.md`。測試狀態下，不在名單上的 Gmail 也能登入（10/19）：12/23 查官方說明，只用 Google 帳號登入、沒有要其他權限的應用程式不受測試名單限制；100 位使用者的上限是針對未核准的敏感權限，推論對我們不適用）、Email 註冊已關閉、GitHub Pages 自動部署（`.github/workflows/deploy.yml`）。網址：https://rogerh0711.github.io/nmle/
+**已完成**：Supabase 專案（`supabase/migrations/`）、Google 登入（10/21 Roger 確認 OAuth 用戶端已在個人帳號下，剩「發布應用程式」，步驟見 `docs/launch.md`。測試狀態下，不在名單上的 Gmail 也能登入（10/19）：12/23 查官方說明，只用 Google 帳號登入、沒有要其他權限的應用程式不受測試名單限制；100 位使用者的上限是針對未核准的敏感權限，推論對我們不適用）、Email 註冊已關閉、GitHub Pages 自動部署（`.github/workflows/deploy.yml`）。網址：https://nmle.me/（12/31 從 https://rogerh0711.github.io/nmle/ 搬過來）
 
 **前端**
 
@@ -431,8 +431,11 @@ Supabase（登入、進度、排行榜）← GitHub Pages 做不到的部分
   - 程式裡的正式網址只有 `web/src/site.ts`（11/20 集中）：分享預覽（`index.html` 的佔位字串由 `vite.config.ts` 代換）、SEO 靜態頁、sitemap 都從它讀，`site.test.ts` 擋住其他地方寫死網址。網站本身用相對路徑，換網域不用改。
   - **不要用 Namecheap 的「GitHub Pages」自動設定**：11/05 它自己建了 `RogerH0711.github.io` repo 和 `CNAME`，帳號底下的網站全部被 301 轉到還沒生效的 `nmle.me`，網站中斷約半小時。刪掉 repo 後，GitHub 的 CDN 還繼續送快取的 301（超過 20 分鐘都沒過期），重新部署該網站才清掉（`nmle` 用 Actions 的 Run workflow，從 branch 發布的 repo 推一個 commit）。DNS 記錄手動加，Namecheap 的 GitHub 授權用完就撤銷。
   - 設了自訂網域，GitHub 會把舊的 `github.io` 網址整個 301 轉走，所以「請先登入保存紀錄」的公告要在切換**之前**上線。
+  - 12/31 Roger 決定公開前先搬，不掛一到兩週的公告：只有幾位朋友在用，直接傳訊息；公開後才搬會影響更多人。步驟在 `docs/launch.md`。公告只在舊網址顯示（`MOVE` 的 `from`）。
+  - 11/05 之後 `nmle.me` 的 DNS 一直指到 GitHub Pages，卻沒有 repo 認領，也沒驗證過網域，別人可以拿去放自己的網站（12/31 發現，當時沒有人用）。所以搬家的第一步是在 GitHub 驗證網域。
   - **來過的人不會被轉走**（12/23 用本機伺服器實測）：瀏覽器裡的 service worker 會直接從快取打開舊網站，更新 service worker 又碰到轉址而失敗，會一直停在舊版。所以公告（`web/src/MoveNotice.tsx`、`move.ts`，日期在 `site.ts` 的 `MOVE`，現在是 null、不顯示）有兩段：日期之前提醒登入或下載備份，每天可以按掉一次；隔天起由舊網站自己顯示「已經搬到新網址」，按不掉，題庫載入失敗時也會出現。切換前沒打開過網站的常客拿不到公告，只能靠另外通知。
-  - 301 沒有快取標頭，瀏覽器可能一直記著：切換後在 `nmle.me/nmle/` 放一頁轉回首頁，11/05 被轉過的人和舊連結都接得住。
+  - 301 沒有快取標頭，瀏覽器可能一直記著：`nmle.me/nmle/` 放了一頁轉回首頁（`staticPages.ts` 的 `oldPathPage`），11/05 被轉過的人和舊連結都接得住。
+  - service worker 回應的網址有兩條（`vite.config.ts` 的 `navigateFallbackAllowlist`）：首頁，以及舊網址的 `/nmle/?…`。後者是給還從快取打開舊網站的人：在那裡按 Google 登入，轉回來的 `/nmle/?code=…` 要由它回應，否則會被轉到新網址，登不進去。`/nmle/` 沒有帶參數時不接，新網址上才會到轉址頁。12/31 用兩個本機伺服器模擬過搬家前後。
 - 每次作答的重算（12/23）：好感度、錯題複習、書籤都從全部紀錄推算，慢在反覆解析日期。`review.ts` 的 `timeOf`、`dayOf` 用 WeakMap 記住每筆的時間和本地日期，`byTime` 遇到已排好的紀錄不再排序；存檔編碼也用它。電腦上量到 6,200 筆從 55 ms 降到 21 ms、25,000 筆從 298 ms 降到 118 ms（手機沒量）。沒改成增量更新：每次都從紀錄重算才不會和紀錄對不上，目前的筆數夠用。
 - 多個分頁（11/16，`web/src/merge.ts`）：每個分頁各自把記憶體裡的紀錄寫回同一個 localStorage 鍵，原本後寫的分頁會蓋掉另一個分頁的作答。作答、模擬考、送禮監聽 `storage` 事件，把別的分頁寫入的紀錄依 id 併進記憶體（只更新記憶體不寫回，寫入的分頁已經存好了）；看過的劇情、訊息、回報過的題目在寫入前先和已存的合併。沒處理：登出時另一個仍開著的分頁之後作答，可能把已同步的紀錄寫回這台裝置。
 - 返回鍵（11/16，`web/src/backStack.ts`）：單頁應用原本沒有 history 紀錄，手機按返回會直接離開網站。每打開一層（對話框、劇情、排行榜／模擬考／題庫畫面、角色模式的題目畫面）就 `pushState` 一筆，按返回關掉最上面那層；用介面關掉時退掉那一筆（自己造成的 popstate 要略過）。模擬考作答中按返回不會離開（和不能中途放棄一致），第一次選稱呼也不能返回。App 裡 `useBack` 的呼叫順序就是疊放順序。
@@ -814,7 +817,7 @@ galgame 最常看的是臉，所以選 Animagine。兩位角色的 `scrubs` 常�
 - 每頁都有「在網站上看這題、刷整份考卷」連回 `#/bank/<考卷>/<題號>`；網站頁尾有「歷屆試題總覽」連到靜態頁，讓爬蟲從首頁找得到。
 - `index.html` 的 `#root` 裡有一段靜態介紹和隱私權政策、歷屆試題、常考排行的連結（12/23），React 載入後換掉。給不跑程式的爬蟲看，也是 Google 品牌驗證對首頁的要求。
 - 打錯網址有 404 頁（12/24，`staticPages.ts` 的 `notFoundPage`，產生 `dist/404.html`）：連回首頁、歷屆試題總覽和題庫搜尋。
-- 網站在 `rogerh0711.github.io/nmle/` 底下，`robots.txt` 只能放在網域根目錄（不是這個 repo 管的），所以 sitemap 要在 Google Search Console 手動提交。
+- `robots.txt`（12/31，`staticPages.ts` 的 `robots`）：搬到自己的網域後放得了，全部可以爬，並寫明 sitemap 的位置。以前在 `rogerh0711.github.io/nmle/` 底下，根目錄不是這個 repo 管的，只能在 Google Search Console 手動提交 sitemap。
 - **結構化資料（10/25，`questionJsonLd`）**：每題頁的 `<head>` 有一段 schema.org JSON-LD，考卷頁和總覽頁沒有。
   - 查過的 Google 規範（2026-10-25 查，三份文件都是 2026-09 更新）：
     - Education Q&A（`Quiz` + `Question`）：`eduQuestionType` 只接受 `Flashcard`，選擇題不符合資格；支援語言只有英文、葡萄牙文、越南文、西班牙文（墨西哥），**沒有中文**。

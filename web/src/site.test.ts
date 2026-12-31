@@ -18,8 +18,10 @@ test('正式網址只寫在 site.ts：搬網域時只改一處', () => {
     'vite.config.ts',
     ...list('../data/', /^\.\.\/data\/[^/]+\.html$/), // privacy.html、Search Console 驗證檔
   ]
-  const host = new URL(SITE).host
-  assert.deepEqual(files.filter((f) => readFileSync(new URL(f, web), 'utf-8').includes(host)), [])
+  // 後面接英文字母的不算：localStorage 的鍵 nmle.messages.v1 開頭剛好和網域一樣
+  const host = new RegExp(`${new URL(SITE).host.replaceAll('.', '\\.')}(?![a-z])`)
+  assert.match(SITE, host)
+  assert.deepEqual(files.filter((f) => host.test(readFileSync(new URL(f, web), 'utf-8'))), [])
   // 分享預覽的網址由 vite.config.ts 在 build 時代換
   assert.match(readFileSync(new URL('index.html', web), 'utf-8'), /<meta property="og:url" content="__SITE__" \/>/)
 })

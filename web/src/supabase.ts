@@ -137,7 +137,7 @@ function resume() {
 }
 
 export async function signInWithGoogle() {
-  // 登入完回到目前這一頁（本機開發是 localhost，上線是 GitHub Pages 的 /nmle/）
+  // 登入完回到目前這一頁（本機開發是 localhost，上線是 site.ts 的網址）。Supabase 的 Redirect URLs 要有這個網址，否則不會回來
   const redirectTo = window.location.origin + window.location.pathname
   const supabase = await loadSupabase()
   const { error } = await supabase.auth.signInWithOAuth({ provider: 'google', options: { redirectTo } })

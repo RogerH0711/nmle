@@ -8,7 +8,7 @@
 
 ## 目前狀態
 
-網址：https://rogerh0711.github.io/nmle/ 。10/18 起幾位朋友在用（邀請訊息 `docs/invite.md`），在「邊用邊收回饋」的階段。
+網址：**12/31 要從 https://rogerh0711.github.io/nmle/ 搬到 https://nmle.me/ ，再公開**。程式已經改好，等 Roger 照 `docs/launch.md`「搬到 `nmle.me`」設定。10/18 起幾位朋友在用（邀請訊息 `docs/invite.md`）。
 
 已上線（括號是 `docs/design.md` 的段落）：
 
@@ -36,10 +36,9 @@
 
 12/31 05:10 上線的：iPhone 從別的 App 切回來沒聲音的修正，聲音面板提醒先關掉靜音模式。等 Roger 用 iPhone 試（「美術與內容」的「iPhone 的聲音」）。
 
-已經 commit、還沒上線（等 Roger `git push`）：
+12/31 13:04 上線的：105–109 年詳解的修正（515 題、723 句，加上統一用語）、隱私權頁的備份說明、註冊時用了外洩過的密碼會說明原因（Supabase 要先開這個功能）。
 
-- 105–109 年詳解的修正：515 題、723 句，加上統一用語。
-- 隱私權頁加上備份的說明；註冊時用了外洩過的密碼會說明原因（Supabase 要先開這個功能）。
+已經 commit、還沒上線（等 Roger `git push`）：網址改成 `nmle.me`、舊網址上的搬家公告、`robots.txt`。
 
 ## 配音的檔案在哪裡
 
@@ -68,19 +67,15 @@
 - 在電腦和 iPhone 各登入、登出一次（真的 Google 和 Turnstile 沒辦法自動測）。
 - 公開前的步驟照 `docs/launch.md`，Google 登入的「發布應用程式」現在就能做。
 - 清掉測試送進線上的假統計（`dev`，查詢本來就排除，不急）：Supabase 的 SQL Editor 執行 `delete from public.usage_daily where build = 'dev';`。
-- iPhone 的聲音修正上線、確認正常後，發一次配音通知給朋友（10/25 發過一次）：草稿在 `docs/invite.md` 最後面。
+- 搬到 `nmle.me`、登入確認正常後，發一次通知給朋友（搬家和配音一起講）：草稿在 `docs/invite.md` 最後面。
 - 看五位學姊的劇本、調整語氣（10/25：之後再說）。
-
-**等 Roger 決定**
-
-- 什麼時候公開、什麼時候切換到 `nmle.me`。公告已經做好（12/23），決定日期後改 `web/src/site.ts` 的 `MOVE` 就會出現；要掛一到兩週才切換，理由見 `docs/launch.md`。
 
 ## 公開前要完成
 
 確認朋友真的會用、題庫錯誤修得差不多之後才公開（Dcard）。理由見 `docs/design.md`「公開與作品集」。暱稱、伺服器判分、回報與免責、出處標示、隱私權政策、刪除帳號、README、登入說明、CAPTCHA、security review、題庫抽檢都已完成。步驟和規定整理在 `docs/launch.md`，剩下：
 
 - [ ] Google 登入：按「發布應用程式」（不用驗證）；搬到 `nmle.me` 後再做品牌驗證，同意畫面才會顯示網站名稱
-- [ ] 搬到自訂網域 `nmle.me`（security review L3；11/05 已註冊）：舊網站公告請先登入或下載備份 → 改網址（`web/src/site.ts`，README、`docs/invite.md` 另外改）、手動設 DNS、GitHub 驗證網域、`nmle` repo 設自訂網域 → 更新 Supabase、Google OAuth、Turnstile、Search Console、朋友的連結。注意事項見「技術架構」的自訂網域
+- [ ] 搬到自訂網域 `nmle.me`（security review L3）：12/31 進行中，步驟在 `docs/launch.md`
 - [ ] 確認 Dcard 站規與醫師板板規（擋自動讀取，要 Roger 自己看）
 - [ ] Roger 看過 `data/privacy.html`（12/23 加了全站正確率那一項）
 

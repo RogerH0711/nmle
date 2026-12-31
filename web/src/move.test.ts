@@ -4,13 +4,13 @@ import assert from 'node:assert/strict'
 import { moveDate, movePhase } from './move.ts'
 import { MOVE, SITE } from './site.ts'
 
-const move = { date: '2027-03-01', url: 'https://new.example/' }
+const move = { date: '2027-03-01', from: 'old.example', url: 'https://new.example/' }
 
-test('切換當天還是搬家前，隔天起才說已經搬了；在新網址或沒有要搬就不顯示', () => {
+test('切換當天還是搬家前，隔天起才說已經搬了；只在舊網址顯示', () => {
   assert.equal(movePhase(move, '2027-02-20', 'old.example'), 'before')
   assert.equal(movePhase(move, '2027-03-01', 'old.example'), 'before')
   assert.equal(movePhase(move, '2027-03-02', 'old.example'), 'after')
-  assert.equal(movePhase(move, '2027-03-02', 'new.example'), null)
+  for (const host of ['new.example', 'localhost:5173']) assert.equal(movePhase(move, '2027-03-02', host), null)
   assert.equal(movePhase(null, '2027-03-02', 'old.example'), null)
 })
 
@@ -24,5 +24,6 @@ test('site.ts 的 MOVE 格式正確（movePhase 用字串比日期）', () => {
   if (!m) return
   assert.match(m.date, /^\d{4}-\d{2}-\d{2}$/)
   assert.ok(m.url.startsWith('https://') && m.url.endsWith('/'))
+  assert.notEqual(m.from, new URL(m.url).host)
   assert.ok(SITE.endsWith('/'))
 })

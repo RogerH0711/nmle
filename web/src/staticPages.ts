@@ -116,7 +116,8 @@ export const jsonLdScript = (data: unknown) =>
   `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`
 
 // crumb：網站名稱後面的上層頁面。root：回到網站根目錄的路徑，預設是相對路徑
-function page(opts: { title: string; description: string; path: string; crumb: string; body: string; jsonLd?: unknown; root?: string; noindex?: boolean }) {
+// refresh：打開後馬上轉到網站首頁
+function page(opts: { title: string; description: string; path: string; crumb: string; body: string; jsonLd?: unknown; root?: string; noindex?: boolean; refresh?: boolean }) {
   const root = opts.root ?? '../'.repeat(opts.path.split('/').length - 1)
   return `<!doctype html>
 <html lang="zh-Hant">
@@ -127,7 +128,7 @@ function page(opts: { title: string; description: string; path: string; crumb: s
 <title>${esc(opts.title)}</title>
 <meta name="description" content="${esc(opts.description)}">
 ${opts.noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${SITE}${opts.path}">`}
-<meta property="og:type" content="article">
+${opts.refresh ? '<meta http-equiv="refresh" content="0; url={root}">\n' : ''}<meta property="og:type" content="article">
 <meta property="og:url" content="${SITE}${opts.path}">
 <meta property="og:title" content="${esc(opts.title)}">
 <meta property="og:description" content="${esc(opts.description)}">
@@ -304,6 +305,26 @@ export function notFoundPage() {
 </ul>`,
   })
 }
+
+/**
+ * 新網域底下的 /nmle/：11/05 設定網域時，GitHub 有半小時把舊網址轉到這裡，記住轉址的瀏覽器會一直來這一頁。帶回首頁。
+ * 平常的舊網址由 GitHub 直接轉到首頁，不會經過這裡
+ */
+export function oldPathPage() {
+  return page({
+    title: `網站搬家了｜${NAME}`,
+    description: '網站已經搬到新網址，會自動帶你過去。',
+    path: 'nmle/index.html',
+    crumb: '',
+    noindex: true,
+    refresh: true,
+    body: `<h1>網站搬家了</h1>
+<p>會自動帶你到首頁。沒有動靜的話，<a href="{root}">按這裡回首頁刷題</a>。</p>`,
+  })
+}
+
+/** 網域根目錄的 robots.txt：全部可以爬，順便告訴搜尋引擎 sitemap 在哪裡 */
+export const robots = () => `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`
 
 export function sitemap(paths: string[]) {
   return `<?xml version="1.0" encoding="UTF-8"?>

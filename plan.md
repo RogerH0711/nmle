@@ -40,7 +40,7 @@
 
 12/31 15:39 上線的：網址改成 `nmle.me`、舊網址上的搬家公告、`robots.txt`；110–115 年詳解的修正（232 題）、全部年份的藥名只留英文。
 
-已經 commit、還沒上線（等 Roger `git push`）：介紹頁 `about.html`，Google 品牌驗證用（「公開與作品集」）。
+12/31 18:35 上線的：介紹頁 `about.html`（「公開與作品集」）。Google 品牌驗證靠它通過並發布，登入頁顯示「醫師一階攻略」；Roger 試過登入正常、紀錄都在。
 
 ## 配音的檔案在哪裡
 
@@ -67,7 +67,6 @@
 - **Supabase Pro**：12/31 用 75 美元的額度升級，付到 3 月底左右。續用的話之後每月從卡片扣 25 美元；不續用就在 2027/3/25 前先備份、再改回免費方案，並改掉隱私權頁的備份說明。
 - **看線上錯誤**：每次部署隔天、還有每週備份時，照 `supabase/README.md`「查線上錯誤」查一次。
 - 在電腦和 iPhone 各登入、登出一次（真的 Google 和 Turnstile 沒辦法自動測）。
-- Google 品牌驗證重送：介紹頁上線後，照 `docs/launch.md`「品牌驗證」把首頁改成 `https://nmle.me/about.html`。
 - 選標誌（三個選項 12/31 給過）。選好後 Claude 把網站圖示換成同一套。
 - 清掉測試送進線上的假統計（`dev`，查詢本來就排除，不急）：Supabase 的 SQL Editor 執行 `delete from public.usage_daily where build = 'dev';`。
 - 搬到 `nmle.me`、登入確認正常後，發一次通知給朋友（搬家和配音一起講）：草稿在 `docs/invite.md` 最後面。
@@ -77,7 +76,7 @@
 
 確認朋友真的會用、題庫錯誤修得差不多之後才公開（Dcard）。理由見 `docs/design.md`「公開與作品集」。暱稱、伺服器判分、回報與免責、出處標示、隱私權政策、刪除帳號、README、登入說明、CAPTCHA、security review、題庫抽檢都已完成。步驟和規定整理在 `docs/launch.md`，剩下：
 
-- [ ] Google 登入：確認「發布應用程式」按過了；品牌驗證重送，同意畫面才會顯示網站名稱
+- [x] Google 登入：品牌驗證通過並發布（12/31）
 - [x] 搬到自訂網域 `nmle.me`（security review L3）：12/31 完成
 - [ ] 確認 Dcard 站規與醫師板板規（擋自動讀取，要 Roger 自己看）
 - [ ] Roger 看過 `data/privacy.html`（12/23 加了全站正確率那一項）

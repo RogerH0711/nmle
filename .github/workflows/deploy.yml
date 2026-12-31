@@ -88,7 +88,7 @@ jobs:
       # 安裝和測試分開，看得出是哪一段失敗。沒過的測試會寫成註記（web/e2e/githubReporter.mjs）
       - name: 安裝瀏覽器
         working-directory: web
-        run: npx playwright install --with-deps chromium
+        run: bash ../.github/install-browser.sh chromium
 
       - name: 端對端測試
         working-directory: web
@@ -108,7 +108,7 @@ jobs:
     needs: build
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
-    timeout-minutes: 10 # 平常 3 分鐘；12/31 下載 WebKit 時卡了 24 分鐘
+    timeout-minutes: 10 # 平常 3 分鐘。下載卡住的話 install-browser.sh 會重來
     steps:
       - uses: actions/checkout@v7
 
@@ -130,7 +130,7 @@ jobs:
 
       - name: 安裝瀏覽器（WebKit）
         working-directory: web
-        run: npx playwright install --with-deps webkit
+        run: bash ../.github/install-browser.sh webkit
 
       - name: 端對端測試（WebKit）
         working-directory: web

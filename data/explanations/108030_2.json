@@ -34,7 +34,7 @@
       "level": "unchecked"
     },
     "9": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n細菌核糖體（ribosome）的 23S rRNA（23S ribosomal RNA）甲基化會改變藥物結合位點。這種機轉主要影響結合於 50S 次單元（50S subunit）的大環內酯類（macrolide）、林可醯胺類（lincosamide）與streptogramin B 類。此抗性稱為 MLS_B 型抗藥性，由 erm 基因編碼的甲基化酵素（methylase）造成。\n\n**選項解析**\n- (A) 慶大黴素（Gentamicin）屬於胺基糖苷類（aminoglycoside），其抗性多因修飾酵素（modifying enzyme）改變藥物結構，非 rRNA 甲基化。\n- (B) 磺胺甲基異唑（Sulfamethoxazole）為磺胺類（sulfonamide），作用於葉酸合成途徑，與核糖體結合無關。\n- (C) 四環黴素（Tetracycline）主要透過外排泵（efflux pump）或核糖體保護蛋白（ribosomal protection protein）產生抗性，不依賴 23S rRNA 甲基化。\n- (D) 克林黴素（Clindamycin）屬於林可醯胺類，與大環內酯類共用結合位點。23S rRNA 甲基化會阻斷藥物結合，導致抗性產生。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n細菌核糖體（ribosome）的 23S rRNA（23S ribosomal RNA）甲基化會改變藥物結合位點。這種機轉主要影響結合於 50S 次單元（50S subunit）的大環內酯類（macrolide）、lincosamide 類與streptogramin B 類。此抗性稱為 MLS_B 型抗藥性，由 erm 基因編碼的甲基化酵素（methylase）造成。\n\n**選項解析**\n- (A) 慶大黴素（Gentamicin）屬於胺基糖苷類（aminoglycoside），其抗性多因修飾酵素（modifying enzyme）改變藥物結構，非 rRNA 甲基化。\n- (B) 磺胺甲基異唑（Sulfamethoxazole）為磺胺類（sulfonamide），作用於葉酸合成途徑，與核糖體結合無關。\n- (C) 四環黴素（Tetracycline）主要透過外排泵（efflux pump）或核糖體保護蛋白（ribosomal protection protein）產生抗性，不依賴 23S rRNA 甲基化。\n- (D) 克林黴素（Clindamycin）屬於 lincosamide 類，與大環內酯類共用結合位點。23S rRNA 甲基化會阻斷藥物結合，導致抗性產生。",
       "level": "unchecked"
     },
     "10": {
@@ -66,7 +66,7 @@
       "level": "unchecked"
     },
     "17": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n培養組織胞漿菌（Histoplasma capsulatum）時，常使用選擇性培養基。放線菌酮（Cycloheximide）是一種抑制真核生物蛋白質合成的藥物（Drug）。它能抑制大多數腐生真菌的生長，從而減少汙染。此機制有助於分離生長較慢的病原真菌。在微生物學檢驗中，這屬於選擇性培養基的重要應用。\n\n**選項解析**\n- (A) 環絲胺酸（Cycloserine）主要用於抑制細菌生長，特別是結核桿菌（Mycobacterium tuberculosis）。它不是用來選擇性培養真菌的藥物。此藥會干擾細菌細胞（Cell）壁合成。\n- (B) 放線菌酮能抑制大多數環境中的腐生真菌。組織胞漿菌對其具有相對抗性，因此可用於選擇性分離。這能讓目標菌落更容易被辨識。\n- (C) 氯法齊明（Clofazimine）主要用於治療麻風病（Leprosy），不具抗真菌的選擇性培養功能。此藥屬於抗分枝桿菌藥物之一。\n- (D) 奎奴普丁（Quinupristin）是一種抗生素，針對革蘭氏陽性細菌有效，無法抑制真菌汙染。它通常與達福普汀（Dalfopristin）聯合使用治療耐藥菌感染。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n培養組織胞漿菌（Histoplasma capsulatum）時，常使用選擇性培養基。放線菌酮（Cycloheximide）是一種抑制真核生物蛋白質合成的藥物（Drug）。它能抑制大多數腐生真菌的生長，從而減少汙染。此機制有助於分離生長較慢的病原真菌。在微生物學檢驗中，這屬於選擇性培養基的重要應用。\n\n**選項解析**\n- (A) 環絲胺酸（Cycloserine）主要用於抑制細菌生長，特別是結核桿菌（Mycobacterium tuberculosis）。它不是用來選擇性培養真菌的藥物。此藥會干擾細菌細胞（Cell）壁合成。\n- (B) 放線菌酮能抑制大多數環境中的腐生真菌。組織胞漿菌對其具有相對抗性，因此可用於選擇性分離。這能讓目標菌落更容易被辨識。\n- (C) 氯法齊明（Clofazimine）主要用於治療痲瘋病（Leprosy），不具抗真菌的選擇性培養功能。此藥屬於抗分枝桿菌藥物之一。\n- (D) 奎奴普丁（Quinupristin）是一種抗生素，針對革蘭氏陽性細菌有效，無法抑制真菌汙染。它通常與 dalfopristin 聯合使用治療耐藥菌感染。",
       "level": "unchecked"
     },
     "18": {
@@ -78,7 +78,7 @@
       "level": "unchecked"
     },
     "20": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n免疫系統透過中央耐受與外周耐受機制，防止對自身抗原產生異常反應。胸腺內的負向選擇（negative selection）會清除高親和力之自我反應性淋巴球（lymphocyte）。AIRE 基因（AIRE gene）在胸腺上皮細胞表達，促進組織特異性抗原呈現以誘導耐受。\n\n**選項解析**\n- (A) 包含④正向選擇（positive selection），此機制主要確保 T 細胞（T cell）能辨識自身 MHC（Major Histocompatibility Complex）分子，而非建立對自身抗原的耐受性，故排除。\n- (B) 正確。①AIRE 基因與⑤負向選擇共同促成中央耐受。②CTLA-4 基因（CTLA-4 gene）與③Fas 基因（Fas gene）則參與外周耐受機制。\n- (C) 漏列①AIRE 基因，該基因對於胸腺內自我耐受性至關重要，不可遺漏。\n- (D) 漏列⑥regulatory T 細胞（regulatory T cells）形成，此類細胞負責抑制過度免疫反應，維持外周耐受狀態。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n免疫系統透過中央耐受與周邊耐受機制，防止對自身抗原產生異常反應。胸腺內的負向選擇（negative selection）會清除高親和力之自我反應性淋巴球（lymphocyte）。AIRE 基因（AIRE gene）在胸腺上皮細胞表達，促進組織特異性抗原呈現以誘導耐受。\n\n**選項解析**\n- (A) 包含④正向選擇（positive selection），此機制主要確保 T 細胞（T cell）能辨識自身 MHC（Major Histocompatibility Complex）分子，而非建立對自身抗原的耐受性，故排除。\n- (B) 正確。①AIRE 基因與⑤負向選擇共同促成中央耐受。②CTLA-4 基因（CTLA-4 gene）與③Fas 基因（Fas gene）則參與周邊耐受機制。\n- (C) 漏列①AIRE 基因，該基因對於胸腺內自我耐受性至關重要，不可遺漏。\n- (D) 漏列⑥regulatory T 細胞（regulatory T cells）形成，此類細胞負責抑制過度免疫反應，維持周邊耐受狀態。",
       "level": "unchecked"
     },
     "21": {
@@ -98,7 +98,7 @@
       "level": "unchecked"
     },
     "25": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n引起氣喘的第一型過敏反應（Type I hypersensitivity），其致敏階段需要抗原呈獻細胞（Antigen-Presenting Cell）處理過敏原（Allergen）。T 細胞（T cell）必須被活化後，才能輔助 B 細胞（B cell）產生特異性免疫球蛋白 E（IgE）。因此過敏原與一般抗原相似，都需經此途徑啟動免疫反應。\n\n**選項解析**\n- (A) 正確。過敏原多為蛋白質，需經抗原呈獻細胞處理並呈現給 T 細胞。活化後的輔助性 T 細胞（Th2 cell）會促使 B 細胞進行抗體類別轉換。\n- (B) 錯誤。同卵雙胞胎（Monozygotic twins）雖基因相同，但過敏反應受環境因素影響極大。暴露於特定過敏原的經歷不同，導致免疫系統產生差異性反應。\n- (C) 錯誤。並非所有過敏原都具有蛋白水解酶（protease）功能。許多常見過敏原如塵蟎、花粉主要為蛋白質結構，酵素活性非其致敏的必要條件。\n- (D) 錯誤。雖然第一型過敏通常伴隨特異性 IgE，但部分患者可能因檢測靈敏度或臨床表現差異，無法在血清中穩定檢測出高濃度抗體（Antibody）。且此敘述未涵蓋致敏機轉的核心原則。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n引起氣喘的第一型過敏反應（Type I hypersensitivity），其致敏階段需要抗原呈獻細胞（Antigen-Presenting Cell）處理過敏原（Allergen）。T 細胞（T cell）必須被活化後，才能輔助 B 細胞（B cell）產生特異性免疫球蛋白 E（IgE）。因此過敏原與一般抗原相似，都需經此途徑啟動免疫反應。\n\n**選項解析**\n- (A) 正確。過敏原多為蛋白質，需經抗原呈獻細胞處理並呈現給 T 細胞。活化後的輔助性 T 細胞（Th2 cell）會促使 B 細胞進行抗體類別轉換。\n- (B) 錯誤。同卵雙胞胎（Monozygotic twins）雖基因相同，但過敏反應受環境因素影響極大。暴露於特定過敏原的經歷不同，導致免疫系統產生差異性反應。\n- (C) 錯誤。並非所有過敏原都具有蛋白水解酶（protease）功能。許多常見過敏原如塵蟎、花粉主要為蛋白質結構，酵素活性非其致敏的必要條件。\n- (D) 錯誤。雖然第一型過敏通常伴隨特異性 IgE，但部分患者可能因檢測敏感度或臨床表現差異，無法在血清中穩定檢測出高濃度抗體（Antibody）。且此敘述未涵蓋致敏機轉的核心原則。",
       "level": "unchecked"
     },
     "26": {
@@ -106,11 +106,11 @@
       "level": "unchecked"
     },
     "27": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n檢查點（checkpoint）阻斷療法是用來恢復免疫系統（immune system）對腫瘤（tumor）的攻擊能力。\n這類藥物主要針對 T 細胞（T cell）上的抑制性受體，例如 PD-1 受體（PD-1 receptor）。\n當抗體（antibody）結合這些受體時，可解除腫瘤細胞對免疫系統的抑制作用。\n\n**選項解析**\n- (A) 阿瓦斯丁（Avastin）是抗血管內皮生長因子（VEGF）的單株抗體（monoclonal antibody）。\n  它主要抑制血管新生（angiogenesis），並非檢查點阻斷療法。\n- (B) 派姆利珠單抗（Pembrolizumab）是抗 PD-1 受體的單株抗體。\n  它屬於檢查點阻斷療法，能增強 T 細胞殺傷腫瘤的能力。\n- (C) 利妥昔單抗（Rituximab）是抗 CD20 抗原（CD20 antigen）的單株抗體。\n  它用於治療 B 細胞（B cell）淋巴瘤，不屬於檢查點阻斷療法。\n- (D) 曲妥珠單抗（Trastuzumab）是抗 HER2/neu 受體（HER2/neu receptor）的單株抗體。\n  它用於乳癌（breast cancer）治療，作用機制為標靶治療（targeted therapy），非檢查點阻斷療法。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n檢查點（checkpoint）阻斷療法是用來恢復免疫系統（immune system）對腫瘤（tumor）的攻擊能力。\n這類藥物主要針對 T 細胞（T cell）上的抑制性受體，例如 PD-1 受體（PD-1 receptor）。\n當抗體（antibody）結合這些受體時，可解除腫瘤細胞對免疫系統的抑制作用。\n\n**選項解析**\n- (A) Avastin 是抗血管內皮生長因子（VEGF）的單株抗體（monoclonal antibody）。\n  它主要抑制血管新生（angiogenesis），並非檢查點阻斷療法。\n- (B) pembrolizumab 是抗 PD-1 受體的單株抗體。\n  它屬於檢查點阻斷療法，能增強 T 細胞殺傷腫瘤的能力。\n- (C) rituximab 是抗 CD20 抗原（CD20 antigen）的單株抗體。\n  它用於治療 B 細胞（B cell）淋巴瘤，不屬於檢查點阻斷療法。\n- (D) trastuzumab 是抗 HER2/neu 受體（HER2/neu receptor）的單株抗體。\n  它用於乳癌（breast cancer）治療，作用機制為標靶治療（targeted therapy），非檢查點阻斷療法。",
       "level": "unchecked"
     },
     "28": {
-      "text": "**答案：（B）**\n\n**關鍵觀念**\n骨質流失主要與破骨細胞（osteoclast cell）過度活化有關。\nRANK 配體（RANK-L）分子是促進破骨細胞分化與活化的重要因子。\n地舒單抗（Denosumab）可結合 RANK 配體，抑制其作用以保護骨骼。\n此藥物屬於單株抗體，用於治療骨質疏鬆症（osteoporosis）。\n\n**選項解析**\n- (A) 英夫利昔單抗（Infliximab）用於類風濕性關節炎（rheumatoid arthritis），非骨質疏鬆症藥物。\n- (B) 地舒單抗阻斷 RANK 配體與受體結合，減少破骨細胞活性，改善骨質疏鬆症。\n- (C) 達克珠單抗（Daclizumab）用於器官移植排斥反應，影響 T 細胞（T cell）活化。\n- (D) 貝利尤單抗（Belimumab）用於全身性紅斑性狼瘡（systemic lupus erythematosus），抑制 B 細胞（B cell）存活。",
+      "text": "**答案：（B）**\n\n**關鍵觀念**\n骨質流失主要與破骨細胞（osteoclast cell）過度活化有關。\nRANK 配體（RANK-L）分子是促進破骨細胞分化與活化的重要因子。\ndenosumab 可結合 RANK 配體，抑制其作用以保護骨骼。\n此藥物屬於單株抗體，用於治療骨質疏鬆症（osteoporosis）。\n\n**選項解析**\n- (A) infliximab 用於類風濕性關節炎（rheumatoid arthritis），非骨質疏鬆症藥物。\n- (B) denosumab 阻斷 RANK 配體與受體結合，減少破骨細胞活性，改善骨質疏鬆症。\n- (C) daclizumab 用於器官移植排斥反應，影響 T 細胞（T cell）活化。\n- (D) belimumab 用於全身性紅斑性狼瘡（systemic lupus erythematosus），抑制 B 細胞（B cell）存活。",
       "level": "unchecked"
     },
     "29": {
@@ -158,7 +158,7 @@
       "level": "unchecked"
     },
     "40": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n本研究設計為比較五組不同吸菸狀況下的肺功能 (lung function) 數值。\n因變項為連續性資料，且自變項分為五個獨立群組。\n當需要比較三組以上平均值差異時，統計學上最適當的方法為單因子變異數分析 (one-way ANOVA)。\n若多次使用 t 檢定，會增加第一型錯誤 (Type I error) 的發生機率，故需使用此方法控制整體誤差率。\n\n**選項解析**\n- (A) 獨立 t 檢定 (independent t-test) 僅適用於比較兩組獨立樣本的平均值差異。\n- (B) 配對 t 檢定 (paired t-test) 主要用於同一受試者前後測或配對資料的數值比較。\n- (C) 皮爾森氏卡方檢定 (Pearson's Chi-square test) 常用於分析兩個分類變項之間的關聯性，無法處理連續數值平均值。\n- (D) 單因子變異數分析 透過 F 統計量比較組間與組內變異，用於檢定三個或以上群組的平均值是否存在顯著差異，符合本題五組比較的需求。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n本研究設計為比較五組不同吸菸狀況下的肺功能 (lung function) 數值。\n因變項為連續性資料，且自變項分為五個獨立群組。\n當需要比較三組以上平均值差異時，統計學上最適當的方法為單因子變異數分析 (one-way ANOVA)。\n若多次使用 t 檢定，會增加第一型錯誤 (Type I error) 的發生機率，故需使用此方法控制整體誤差率。\n\n**選項解析**\n- (A) 獨立 t 檢定 (independent t-test) 僅適用於比較兩組獨立樣本的平均值差異。\n- (B) 配對 t 檢定 (paired t-test) 主要用於同一受試者前後測或配對資料的數值比較。\n- (C) 皮爾森氏卡方檢定 (Pearson's Chi-square test) 常用於分析兩個分類變項之間的關聯性，無法處理連續數值平均值。\n- (D) 單因子變異數分析透過 F 統計量比較組間與組內變異，用於檢定三個或以上群組的平均值是否存在顯著差異，符合本題五組比較的需求。",
       "level": "unchecked"
     },
     "41": {
@@ -182,7 +182,7 @@
       "level": "unchecked"
     },
     "46": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n長期暴露於有機溶劑 (organic solvents) 中的苯 (benzene)，是已知的人類致癌物。\n其代謝產物會損傷骨髓 (bone marrow)。\n造血細胞 (hematopoietic cells) 受損導致惡性腫瘤發生。\n此職業醫學重點在於辨識特定化學物質與特定癌症的關聯性。\n暴露途徑多為呼吸道吸入。\n需嚴格監測工作環境濃度。\n\n**選項解析**\n- (A) 正確。長期吸入苯會增加血癌 (leukemia) 風險，這是公共衛生教科書確認的因果關係。骨髓造血功能受損是主要機轉。\n- (B) 錯誤。肝癌 (liver cancer) 較常與乙型或丙型肝炎病毒、黃麴毒素有關，而非苯典型危害。\n- (C) 錯誤。腎癌 (renal cancer) 主要風險因子包括吸菸、肥胖及某些化學物質，非苯典型危害。\n- (D) 錯誤。皮膚癌 (skin cancer) 多與紫外線暴露或特定職業接觸有關，非苯主要致癌表現。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n長期暴露於有機溶劑 (organic solvents) 中的苯 (benzene)，是已知的人類致癌物。\n其代謝產物會損傷骨髓 (bone marrow)。\n造血細胞 (hematopoietic cells) 受損導致惡性腫瘤發生。\n此職業醫學重點在於辨識特定化學物質與特定癌症的關聯性。\n暴露途徑多為呼吸道吸入。\n需嚴格監測工作環境濃度。\n\n**選項解析**\n- (A) 正確。長期吸入苯會增加血癌 (leukemia) 風險，這是公共衛生教科書確認的因果關係。骨髓造血功能受損是主要機轉。\n- (B) 錯誤。肝癌 (liver cancer) 較常與B型或C型肝炎病毒、黃麴毒素有關，而非苯典型危害。\n- (C) 錯誤。腎癌 (renal cancer) 主要風險因子包括吸菸、肥胖及某些化學物質，非苯典型危害。\n- (D) 錯誤。皮膚癌 (skin cancer) 多與紫外線暴露或特定職業接觸有關，非苯主要致癌表現。",
       "level": "unchecked"
     },
     "47": {
@@ -202,19 +202,19 @@
       "level": "unchecked"
     },
     "51": {
-      "text": "**答案：（C）**\n\n**關鍵觀念**\n甲硝唑（Metronidazole）屬於硝基咪唑類（Nitroimidazoles）藥物。\n主要用於治療厭氧菌（Anaerobic bacteria）與原蟲（Protozoa）感染。\n其作用機轉是進入微生物細胞後還原產生毒性自由基。\n此自由基破壞去氧核醣核酸（DNA）結構導致死亡。\n此藥物對需氧菌（Aerobic bacteria）如淋病球菌（N. gonorrhoeae）無效。\n因此不適用於相關治療。\n\n**選項解析**\n- (A) 腹腔內厭氧菌感染屬於甲硝唑適應症，包括偽膜性結腸炎由艱難梭菌（C. difficile）引起者，可選此藥治療。\n- (B) 陰道滴蟲（T. vaginalis）為原蟲感染，是甲硝唑經典的治療用途之一，臨床常作為首選藥物。\n- (C) 淋病球菌為需氧革蘭氏陰性雙球菌，對甲硝唑不敏感，故非臨床用途，應選此項。\n- (D) 阿米巴原蟲（E. histolytica）引起之腸道感染，可使用甲硝唑進行治療，亦可用於肝膿瘍之併發症。",
+      "text": "**答案：（C）**\n\n**關鍵觀念**\nmetronidazole 屬於硝基咪唑類（Nitroimidazoles）藥物。\n主要用於治療厭氧菌（Anaerobic bacteria）與原蟲（Protozoa）感染。\n其作用機轉是進入微生物細胞後還原產生毒性自由基。\n此自由基破壞去氧核醣核酸（DNA）結構導致死亡。\n此藥物對需氧菌（Aerobic bacteria）如淋病球菌（N. gonorrhoeae）無效。\n因此不適用於相關治療。\n\n**選項解析**\n- (A) 腹腔內厭氧菌感染屬於 metronidazole 適應症，包括偽膜性結腸炎由艱難梭菌（C. difficile）引起者，可選此藥治療。\n- (B) 陰道滴蟲（T. vaginalis）為原蟲感染，是 metronidazole 經典的治療用途之一，臨床常作為首選藥物。\n- (C) 淋病球菌為需氧革蘭氏陰性雙球菌，對 metronidazole 不敏感，故非臨床用途，應選此項。\n- (D) 阿米巴原蟲（E. histolytica）引起之腸道感染，可使用 metronidazole 進行治療，亦可用於肝膿瘍之併發症。",
       "level": "unchecked"
     },
     "52": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n本題核心在於區分抗癌藥物的分類與作用機轉。甲氨蝶呤（methotrexate）與氟尿嘧啶（5-fluorouracil）皆歸類為抗代謝藥物（anti-metabolites）。環磷醯胺（cyclophosphamide）則屬於 DNA 烷基化劑（DNA alkylating agents）。\n\n**選項解析**\n- (A) 環磷醯胺是烷化劑，作用機轉非抑制拓撲異構酶 II（topoisomerase II）。甲氨蝶呤主要抑制二氫葉酸還原酵素（dihydrofolate reductase）。\n- (B) 這兩種藥物主要干擾 DNA 合成過程，並非直接抑制有絲分裂（mitosis）。能抑制有絲分裂的藥物通常為微管蛋白抑制劑（microtubule inhibitors）。\n- (C) 甲氨蝶呤拮抗葉酸代謝。氟尿嘧啶（5-fluorouracil）干擾胸腺嘧啶合成。兩者均為抗代謝藥物。此配對正確。\n- (D) 環磷醯胺是 DNA 烷基化劑，但氟尿嘧啶（5-fluorouracil）不屬於此類藥物。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n本題核心在於區分抗癌藥物的分類與作用機轉。methotrexate 與 5-fluorouracil 皆歸類為抗代謝藥物（anti-metabolites）。cyclophosphamide 則屬於 DNA 烷基化劑（DNA alkylating agents）。\n\n**選項解析**\n- (A) cyclophosphamide 是烷化劑，作用機轉非抑制拓撲異構酶 II（topoisomerase II）。methotrexate 主要抑制二氫葉酸還原酵素（dihydrofolate reductase）。\n- (B) 這兩種藥物主要干擾 DNA 合成過程，並非直接抑制有絲分裂（mitosis）。能抑制有絲分裂的藥物通常為微管蛋白抑制劑（microtubule inhibitors）。\n- (C) methotrexate 拮抗葉酸代謝。5-fluorouracil 干擾胸腺嘧啶合成。兩者均為抗代謝藥物。此配對正確。\n- (D) cyclophosphamide 是 DNA 烷基化劑，但 5-fluorouracil 不屬於此類藥物。",
       "level": "unchecked"
     },
     "53": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n藥理學（Pharmacology）區分抗血小板藥物與抗凝血劑。抗血小板藥物抑制血小板凝集（platelet aggregation）。肝素（heparin）主要作用於凝血級聯反應（coagulation cascade）。它非血小板拮抗劑。抗凝血劑作用於凝血因子。\n\n**選項解析**\n- (A) 雙嘧達莫（dipyridamole）可提升細胞內環磷酸腺苷（cAMP）。它抑制血小板凝集。\n- (B) 阿斯匹靈（aspirin）不可逆抑制環氧合酶（COX-1）。它減少血栓素 A2（thromboxane A2）合成。\n- (C) 肝素增強抗凝血酶 III（antithrombin III）。它抑制凝血酶與凝血因子 Xa（Factor Xa）。不直接影響血小板。\n- (D) 噻氯匹定（ticlopidine）阻斷腺苷二磷酸（ADP）受體。它抑制血小板凝集反應。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n藥理學（Pharmacology）區分抗血小板藥物與抗凝血劑。抗血小板藥物抑制血小板凝集（platelet aggregation）。肝素（heparin）主要作用於凝血級聯反應（coagulation cascade）。它非血小板拮抗劑。抗凝血劑作用於凝血因子。\n\n**選項解析**\n- (A) dipyridamole 可提升細胞內環磷酸腺苷（cAMP）。它抑制血小板凝集。\n- (B) 阿斯匹靈（aspirin）不可逆抑制環氧合酶（COX-1）。它減少血栓素 A2（thromboxane A2）合成。\n- (C) 肝素增強抗凝血酶 III（antithrombin III）。它抑制凝血酶與凝血因子 Xa（Factor Xa）。不直接影響血小板。\n- (D) ticlopidine 阻斷腺苷二磷酸（ADP）受體。它抑制血小板凝集反應。",
       "level": "unchecked"
     },
     "54": {
-      "text": "**答案：C**\n\n**關鍵觀念**\nBromocriptine是一種多巴胺受體（dopamine receptor）作用劑。它主要結合於腦下垂體（pituitary gland）的 D2 受體（dopamine D2 receptor），抑制激素分泌。此藥物可用於治療高泌乳素血症（hyperprolactinemia）或巴金森氏症（Parkinson's disease）。\n\n**選項解析**\n- (A) 正確。Bromocriptine 抑制腺垂體的泌乳素（prolactin）細胞分泌，降低血中濃度。\n- (B) 正確。藥物可刺激黑質紋狀體路徑（nigrostriatal pathway），改善巴金森氏症運動障礙。\n- (C) 錯誤。Bromocriptine 直接抑制生長激素（growth hormone）分泌，並非透過增加體制素（somatostatin）。此藥不透過增加體制素分泌，而是直接抑制生長激素細胞。肢端肥大症（acromegaly）治療機制為直接作用於受體。\n- (D) 正確。藥物能降低泌乳素，有效改善產後乳房腫脹及泌乳過量情形。",
+      "text": "**答案：C**\n\n**關鍵觀念**\nBromocriptine 是一種多巴胺受體（dopamine receptor）作用劑。它主要結合於腦下垂體（pituitary gland）的 D2 受體（dopamine D2 receptor），抑制激素分泌。此藥物可用於治療高泌乳素血症（hyperprolactinemia）或巴金森氏症（Parkinson's disease）。\n\n**選項解析**\n- (A) 正確。Bromocriptine 抑制腺垂體的泌乳素（prolactin）細胞分泌，降低血中濃度。\n- (B) 正確。藥物可刺激黑質紋狀體路徑（nigrostriatal pathway），改善巴金森氏症運動障礙。\n- (C) 錯誤。Bromocriptine 直接抑制生長激素（growth hormone）分泌，並非透過增加體制素（somatostatin）。此藥不透過增加體制素分泌，而是直接抑制生長激素細胞。肢端肥大症（acromegaly）治療機制為直接作用於受體。\n- (D) 正確。藥物能降低泌乳素，有效改善產後乳房腫脹及泌乳過量情形。",
       "level": "unchecked"
     },
     "55": {
@@ -222,11 +222,11 @@
       "level": "unchecked"
     },
     "56": {
-      "text": "**答案：（A）**\n\n**關鍵觀念**\n治療血鈣過高（hypercalcemia）需先補充生理食鹽水（normal saline）擴張血容。\n接著使用亨利氏環利尿劑（loop diuretic）促進鈣離子（calcium ion）從尿液排出。\n呋塞米（furosemide）作用於腎臟（kidney）亨利氏環上升支粗段（thick ascending limb）。\n它抑制鈉鉀氯共轉運蛋白（Na-K-2Cl cotransporter）功能。\n此機轉減少管腔內正電位，降低旁細胞（paracellular）再吸收。\n\n**選項解析**\n- (A) 呋塞米為亨利氏環利尿劑，可顯著增加尿鈣排泄。合併生理食鹽水注射效果最佳，故選此項。\n- (B) 噻嗪類利尿劑（thiazide diuretic）如氫氯噻嗪（hydrochlorothiazide），會減少尿鈣排泄。使用後可能加重血鈣過高症狀，故不選。\n- (C) 阿米洛利（amiloride）為保鉀利尿劑（potassium-sparing diuretic）。其對鈣離子影響較小，非治療嚴重血鈣過高首選藥物。\n- (D) 康尼伐坦（conivaptan）為 V2 受體拮抗劑（V2 receptor antagonist）。主要用於治療低血鈉症（hyponatremia），與鈣離子代謝無直接關聯，故不選。",
+      "text": "**答案：（A）**\n\n**關鍵觀念**\n治療血鈣過高（hypercalcemia）需先補充生理食鹽水（normal saline）擴張血容。\n接著使用亨利氏環利尿劑（loop diuretic）促進鈣離子（calcium ion）從尿液排出。\nfurosemide 作用於腎臟（kidney）亨利氏環上升支粗段（thick ascending limb）。\n它抑制鈉鉀氯共轉運蛋白（Na-K-2Cl cotransporter）功能。\n此機轉減少管腔內正電位，降低旁細胞（paracellular）再吸收。\n\n**選項解析**\n- (A) furosemide 為亨利氏環利尿劑，可顯著增加尿鈣排泄。合併生理食鹽水注射效果最佳，故選此項。\n- (B) thiazide 類利尿劑如 hydrochlorothiazide，會減少尿鈣排泄。使用後可能加重血鈣過高症狀，故不選。\n- (C) amiloride 為保鉀利尿劑（potassium-sparing diuretic）。其對鈣離子影響較小，非治療嚴重血鈣過高首選藥物。\n- (D) conivaptan 為 V2 受體拮抗劑（V2 receptor antagonist）。主要用於治療低血鈉症（hyponatremia），與鈣離子代謝無直接關聯，故不選。",
       "level": "unchecked"
     },
     "57": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n某些抗心律不整藥物會引發藥物誘發性類紅斑性狼瘡（drug-induced lupus erythematosus）。普魯卡因胺（procainamide）是發生此副作用風險最高的藥物之一。其機轉與慢乙醯化代謝型（slow acetylator）族群有關，導致代謝產物累積引發免疫反應。N-乙醯轉移酵素 (N-acetyltransferase) 活性低者風險更高。\n\n**選項解析**\n- (A) 索他洛爾（sotalol）為兼具β-阻斷劑 (beta-blocker) 作用的第三類 (Class III) 抗心律不整藥。其主要副作用為心跳過緩或 QT 間期延長 (QT interval)，而非類紅斑性狼瘡症狀。\n- (B) 雙異丙吡胺（disopyramide）屬於 IA 類 (Class IA) 抗心律不整藥。其常見副作用為抗膽鹼能作用，如口乾、尿滯留，引發類紅斑性狼瘡機率極低。\n- (C) 胺碘酮（amiodarone）是第三類 抗心律不整藥。其主要臨床副作用包含甲狀腺功能異常或肺纖維化 (pulmonary fibrosis)，很少引起類紅斑性狼瘡症狀。\n- (D) 普魯卡因胺為 IA 類 抗心律不整藥。長期使用易引發藥物誘發性類紅斑性狼瘡，是此題正確選項。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n某些抗心律不整藥物會引發藥物誘發性類紅斑性狼瘡（drug-induced lupus erythematosus）。procainamide 是發生此副作用風險最高的藥物之一。其機轉與慢乙醯化代謝型（slow acetylator）族群有關，導致代謝產物累積引發免疫反應。N-乙醯轉移酵素 (N-acetyltransferase) 活性低者風險更高。\n\n**選項解析**\n- (A) sotalol 為兼具β-阻斷劑 (beta-blocker) 作用的第三類 (Class III) 抗心律不整藥。其主要副作用為心跳過緩或 QT 間期延長 (QT interval)，而非類紅斑性狼瘡症狀。\n- (B) disopyramide 屬於 IA 類 (Class IA) 抗心律不整藥。其常見副作用為抗膽鹼能作用，如口乾、尿滯留，引發類紅斑性狼瘡機率極低。\n- (C) amiodarone 是第三類抗心律不整藥。其主要臨床副作用包含甲狀腺功能異常或肺纖維化 (pulmonary fibrosis)，很少引起類紅斑性狼瘡症狀。\n- (D) procainamide 為 IA 類抗心律不整藥。長期使用易引發藥物誘發性類紅斑性狼瘡，是此題正確選項。",
       "level": "unchecked"
     },
     "58": {
@@ -234,71 +234,71 @@
       "level": "unchecked"
     },
     "59": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n肺高壓（pulmonary hypertension）治療中，前列腺素 I₂（prostacyclin, PGI₂）致效劑是重要藥物。Treprostinil 為穩定型 PGI₂ 類似物，可擴張血管並抑制血小板聚集。此類藥物主要用於改善肺動脈高壓症（pulmonary arterial hypertension）。\n\n**選項解析**\n- (A) Treprostinil 是 PGI₂ 致效劑，結構穩定且可用於治療肺高壓。它活化腺苷酸環化酶（adenylate cyclase）。此作用提升細胞內環磷酸腺苷（cyclic AMP）濃度。因此本題正確答案為 A。\n- (B) Alprostadil 就是前列腺素 E₁（PGE₁），用於維持新生兒動脈導管（ductus arteriosus）暢通。它也可用於勃起功能障礙，而非肺高壓首選。\n- (C) 米索前列醇（misoprostol）為 PGE₁ 合成類似物，用於預防非類固醇消炎藥引起的胃潰瘍（gastric ulcer）。它具有保護胃黏膜作用，不具肺血管擴張適應症。\n- (D) 拉坦前列腺素（latanoprost）是前列腺素 F₂α（PGF₂α）類似物，用於降低青光眼（glaucoma）眼壓。它透過增加葡萄膜鞏膜通道流出量來發揮作用。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n肺高壓（pulmonary hypertension）治療中，前列腺素 I₂（prostacyclin, PGI₂）致效劑是重要藥物。Treprostinil 為穩定型 PGI₂ 類似物，可擴張血管並抑制血小板聚集。此類藥物主要用於改善肺動脈高壓症（pulmonary arterial hypertension）。\n\n**選項解析**\n- (A) Treprostinil 是 PGI₂ 致效劑，結構穩定且可用於治療肺高壓。它活化腺苷酸環化酶（adenylate cyclase）。此作用提升細胞內環磷酸腺苷（cyclic AMP）濃度。因此本題正確答案為 A。\n- (B) Alprostadil 就是前列腺素 E₁（PGE₁），用於維持新生兒動脈導管（ductus arteriosus）暢通。它也可用於勃起功能障礙，而非肺高壓首選。\n- (C) misoprostol 為 PGE₁ 合成類似物，用於預防非類固醇消炎藥引起的胃潰瘍（gastric ulcer）。它具有保護胃黏膜作用，不具肺血管擴張適應症。\n- (D) latanoprost 是前列腺素 F₂α（PGF₂α）類似物，用於降低青光眼（glaucoma）眼壓。它透過增加葡萄膜鞏膜通道流出量來發揮作用。",
       "level": "unchecked"
     },
     "60": {
-      "text": "**答案：（B）**\n\n**關鍵觀念**\n溴隱亭 (Bromocriptine) 是麥角衍生物，屬於多巴胺受體促效劑 (dopamine receptor agonist)。它主要作用於中樞神經系統 (central nervous system) 的多巴胺能 D₂受體 (dopaminergic D₂ receptor)，用於治療帕金森氏症 (Parkinsonism)。此藥物能模擬多巴胺 (dopamine) 作用，補充基底核 (basal ganglia) 缺乏的神經傳導物質。其結構與麥角生物鹼 (ergot alkaloids) 相似，具有較高的 D₂受體親和力。\n\n**選項解析**\n- (A) 普拉克索 (Pramipexole) 也是多巴胺受體促效劑，但主要結合 D₂與 D₃受體 (D3 receptor)，非本題最佳選項。\n- (B) 溴隱亭 為經典的麥角類多巴胺能 D₂受體促效劑，符合題目描述之機轉。\n- (C) 氟拉西泮 (Flurazepam) 屬於苯二氮平類 (benzodiazepines)，主要用於安眠或抗焦慮，不直接作用於多巴胺受體。\n- (D) 司來吉蘭 (Selegiline) 為單胺氧化酶 B 抑制劑 (monoamine oxidase B inhibitor)，透過減少多巴胺分解來提升濃度，非直接受體促效劑。",
+      "text": "**答案：（B）**\n\n**關鍵觀念**\nbromocriptine 是麥角衍生物，屬於多巴胺受體促效劑 (dopamine receptor agonist)。它主要作用於中樞神經系統 (central nervous system) 的多巴胺能 D₂受體 (dopaminergic D₂ receptor)，用於治療帕金森氏症 (Parkinsonism)。此藥物能模擬多巴胺 (dopamine) 作用，補充基底核 (basal ganglia) 缺乏的神經傳導物質。其結構與麥角生物鹼 (ergot alkaloids) 相似，具有較高的 D₂受體親和力。\n\n**選項解析**\n- (A) pramipexole 也是多巴胺受體促效劑，但主要結合 D₂與 D₃受體 (D3 receptor)，非本題最佳選項。\n- (B) bromocriptine 為經典的麥角類多巴胺能 D₂受體促效劑，符合題目描述之機轉。\n- (C) flurazepam 屬於 benzodiazepine 類，主要用於安眠或抗焦慮，不直接作用於多巴胺受體。\n- (D) selegiline 為單胺氧化酶 B 抑制劑 (monoamine oxidase B inhibitor)，透過減少多巴胺分解來提升濃度，非直接受體促效劑。",
       "level": "unchecked"
     },
     "61": {
-      "text": "**答案：（D）**\n\n**關鍵觀念**\n青黴素類藥物（Penicillins）依抗菌範圍可分為不同類別。\n抗綠膿桿菌青黴素類（Antipseudomonal penicillins）包含羧基青黴素（Carboxypenicillins）與脲基青黴素（Ureidopenicillins）。\n此類藥物對綠膿桿菌（Pseudomonas aeruginosa）具活性，常與胺基糖苷類抗生素（Aminoglycosides）併用產生協同作用。\n此組合可增強殺滅細菌效果，用於嚴重綠膿桿菌感染之治療。\n\n**選項解析**\n- (A) 阿莫西林（Amoxicillin）屬於胺基青黴素類（Aminopenicillins），主要針對腸桿菌科（Enterobacteriaceae），無抗綠膿桿菌活性。\n- (B) 雙氯西林（Dicloxacillin）為耐青黴素酶青黴素（Penicillinase-resistant penicillins），主要用於抗金黃色葡萄球菌（Staphylococcus aureus）。\n- (C) 萘夫西林（Nafcillin）亦屬耐青黴素酶青黴素，對綠膿桿菌無效，不作為此類感染用藥。\n- (D) Ticarcillin 屬於羧基青黴素，具抗綠膿桿菌活性，符合題目描述之藥物分類。",
+      "text": "**答案：（D）**\n\n**關鍵觀念**\n青黴素類藥物（Penicillins）依抗菌範圍可分為不同類別。\n抗綠膿桿菌青黴素類（Antipseudomonal penicillins）包含羧基青黴素（Carboxypenicillins）與脲基青黴素（Ureidopenicillins）。\n此類藥物對綠膿桿菌（Pseudomonas aeruginosa）具活性，常與胺基糖苷類抗生素（Aminoglycosides）併用產生協同作用。\n此組合可增強殺滅細菌效果，用於嚴重綠膿桿菌感染之治療。\n\n**選項解析**\n- (A) amoxicillin 屬於胺基青黴素類（Aminopenicillins），主要針對腸桿菌科（Enterobacteriaceae），無抗綠膿桿菌活性。\n- (B) dicloxacillin 為耐青黴素酶青黴素（Penicillinase-resistant penicillins），主要用於抗金黃色葡萄球菌（Staphylococcus aureus）。\n- (C) nafcillin 亦屬耐青黴素酶青黴素，對綠膿桿菌無效，不作為此類感染用藥。\n- (D) Ticarcillin 屬於羧基青黴素，具抗綠膿桿菌活性，符合題目描述之藥物分類。",
       "level": "unchecked"
     },
     "62": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n頭孢曲松（ceftriaxone）屬於第三代頭孢菌素（cephalosporins）。此藥對淋病球菌（Neisseria gonorrhoeae）具有高度抗菌活性。其排泄途徑主要為膽汁（bile）。因此腎衰竭（renal failure）時通常不需調整劑量（dose）。\n\n**選項解析**\n- (A) 正確。美國疾病管制中心建議頭孢曲松為淋病感染的首選用藥。\n- (B) 錯誤。頭孢曲松屬於第三代頭孢菌素，而非第四代頭孢菌素。\n- (C) 錯誤。克拉維酸（clavulanate）常與阿莫西林（amoxicillin）併用以抑制β-內醯胺酶（beta-lactamase）。頭孢曲松本身對酵素（enzyme）穩定。不需此組合。\n- (D) 錯誤。此藥經膽道（biliary tract）及腎臟（kidney）雙重排泄。因此單純腎衰竭病人通常無需降低劑量。",
+      "text": "**答案：A**\n\n**關鍵觀念**\nceftriaxone 屬於第三代頭孢菌素（cephalosporins）。此藥對淋病球菌（Neisseria gonorrhoeae）具有高度抗菌活性。其排泄途徑主要為膽汁（bile）。因此腎衰竭（renal failure）時通常不需調整劑量（dose）。\n\n**選項解析**\n- (A) 正確。美國疾病管制中心建議 ceftriaxone 為淋病感染的首選用藥。\n- (B) 錯誤。ceftriaxone 屬於第三代頭孢菌素，而非第四代頭孢菌素。\n- (C) 錯誤。克拉維酸（clavulanate）常與 amoxicillin 併用以抑制β-內醯胺酶（beta-lactamase）。ceftriaxone 本身對酵素（enzyme）穩定。不需此組合。\n- (D) 錯誤。此藥經膽道（biliary tract）及腎臟（kidney）雙重排泄。因此單純腎衰竭病人通常無需降低劑量。",
       "level": "unchecked"
     },
     "63": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n改善貧血 (anemia) 需針對病因補充造血原料或藥物。鐵劑 (iron agents) 與維生素類可用於治療特定類型之貧血。缺鐵性貧血 (iron deficiency anemia) 需補充鐵質。巨幼細胞性貧血 (megaloblastic anemia) 需補充維生素。去鐵胺 (deferoxamine) 為鐵螯合劑，主要用於排除體內過量鐵質。\n\n**選項解析**\n- (A) 口服富馬酸亞鐵 (ferrous fumarate) 是常用鐵補充劑，能增加血中鐵含量以改善缺鐵性貧血症狀。\n- (B) 注射右旋糖酐鐵 (iron dextran) 屬於腸外給藥鐵劑，適用於吸收不良或無法耐受口服鐵劑之患者。\n- (C) 注射去鐵胺 會與體內游離鐵結合形成複合物並經尿液排出，用於治療急性鐵中毒或慢性鐵過量症。此藥物會降低血中鐵濃度，故無助於改善貧血。\n- (D) 補充維生素 B₁₂ (Vitamin B12) 及葉酸 (folic acid) 可促進紅血球前驅細胞之去氧核糖核酸 (DNA) 合成，改善因缺乏這些營養素導致的巨幼細胞性貧血。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n改善貧血 (anemia) 需針對病因補充造血原料或藥物。鐵劑 (iron agents) 與維生素類可用於治療特定類型之貧血。缺鐵性貧血 (iron deficiency anemia) 需補充鐵質。巨幼細胞性貧血 (megaloblastic anemia) 需補充維生素。deferoxamine 為鐵螯合劑，主要用於排除體內過量鐵質。\n\n**選項解析**\n- (A) 口服 ferrous fumarate 是常用鐵補充劑，能增加血中鐵含量以改善缺鐵性貧血症狀。\n- (B) 注射 iron dextran 屬於腸外給藥鐵劑，適用於吸收不良或無法耐受口服鐵劑之患者。\n- (C) 注射 deferoxamine 會與體內游離鐵結合形成複合物並經尿液排出，用於治療急性鐵中毒或慢性鐵過量症。此藥物會降低血中鐵濃度，故無助於改善貧血。\n- (D) 補充維生素 B₁₂ (Vitamin B12) 及葉酸 (folic acid) 可促進紅血球前驅細胞之去氧核糖核酸 (DNA) 合成，改善因缺乏這些營養素導致的巨幼細胞性貧血。",
       "level": "unchecked"
     },
     "64": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n子宮內膜異位（endometriosis）的治療目標是抑制月經週期。\n黃體素製劑（progestin）可造成假性懷孕狀態，減少病灶出血與疼痛。\n此類藥物能抑制排卵並使子宮內膜萎縮，緩解腹部疼痛症狀。\n長期使用需監測骨質密度變化與代謝副作用。\n肌肉注射劑型可提供穩定血中濃度，適合年輕患者長期管理。\n\n**選項解析**\n- (A) 口服氟他胺（flutamide）是抗雄激素（anti-androgen）藥物，主要用於攝護腺癌（prostate cancer）治療。\n- (B) 肌肉注射醋酸甲羥孕酮（medroxyprogesterone）為黃體素製劑，適合抑制病灶活性。\n- (C) 靜脈注射氧甲氫龍（oxandrolone）屬於合成類固醇（steroid），具有雄激素（androgen）作用不適用此症。\n- (D) 口服雷洛昔芬（raloxifene）為選擇性雌激素受體調節劑（SERM），用於骨質疏鬆症（osteoporosis）預防。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n子宮內膜異位（endometriosis）的治療目標是抑制月經週期。\n黃體素製劑（progestin）可造成假性懷孕狀態，減少病灶出血與疼痛。\n此類藥物能抑制排卵並使子宮內膜萎縮，緩解腹部疼痛症狀。\n長期使用需監測骨質密度變化與代謝副作用。\n肌肉注射劑型可提供穩定血中濃度，適合年輕患者長期管理。\n\n**選項解析**\n- (A) 口服 flutamide 是抗雄激素（anti-androgen）藥物，主要用於攝護腺癌（prostate cancer）治療。\n- (B) 肌肉注射 medroxyprogesterone 為黃體素製劑，適合抑制病灶活性。\n- (C) 靜脈注射 oxandrolone 屬於合成類固醇（steroid），具有雄激素（androgen）作用不適用此症。\n- (D) 口服 raloxifene 為選擇性雌激素受體調節劑（SERM），用於骨質疏鬆症（osteoporosis）預防。",
       "level": "unchecked"
     },
     "65": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n肢端肥大症（Acromegaly）主要是由腦下垂體（Pituitary gland）腺瘤過度分泌生長激素（Growth Hormone, GH）所致。奧曲肽（Octreotide）是一種體抑素（Somatostatin）類似物，能抑制生長激素的釋放。因此可用於無法手術或術後仍有症狀的患者。\n\n**選項解析**\n- (A) 去氨加壓素（Desmopressin）是抗利尿激素（ADH）類似物，主要用於治療尿崩症（Diabetes Insipidus），與此疾病之治療無直接關聯。\n- (B) 奧曲肽能結合體抑素受體（Somatostatin Receptor），直接抑制腦下垂體分泌過多的生長激素，為臨床常用之治療藥物。\n- (C) 亮丙瑞林（Leuprolide）是促性腺激素釋放激素（GnRH）激動劑，常用於攝護腺癌（Prostate Cancer）或子宮內膜異位症（Endometriosis）之治療。\n- (D) 生長激素製劑（Somatropin）為重組生長激素，用於生長激素缺乏症（Growth Hormone Deficiency），若使用會加重肢端肥大症病情。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n肢端肥大症（Acromegaly）主要是由腦下垂體（Pituitary gland）腺瘤過度分泌生長激素（Growth Hormone, GH）所致。octreotide 是一種體抑素（Somatostatin）類似物，能抑制生長激素的釋放。因此可用於無法手術或術後仍有症狀的患者。\n\n**選項解析**\n- (A) desmopressin 是抗利尿激素（ADH）類似物，主要用於治療尿崩症（Diabetes Insipidus），與此疾病之治療無直接關聯。\n- (B) octreotide 能結合體抑素受體（Somatostatin Receptor），直接抑制腦下垂體分泌過多的生長激素，為臨床常用之治療藥物。\n- (C) leuprolide 是促性腺激素釋放激素（GnRH）致效劑，常用於攝護腺癌（Prostate Cancer）或子宮內膜異位症（Endometriosis）之治療。\n- (D) 生長激素製劑（Somatropin）為重組生長激素，用於生長激素缺乏症（Growth Hormone Deficiency），若使用會加重肢端肥大症病情。",
       "level": "unchecked"
     },
     "66": {
-      "text": "**答案：(A)**\n\n**關鍵觀念**\n可樂定（Clonidine）是 α2 腎上腺素受體促效劑（alpha-2 adrenergic receptor agonist）。它作用於中樞神經系統（central nervous system）。此作用抑制交感神經輸出（sympathetic outflow）。長期使用會導致突觸後受體上調（postsynaptic receptor upregulation）。立即停藥會引發反彈性高血壓（rebound hypertension）。這是因為交感神經活性（sympathetic activity）突然增加所致。此現象可能導致致命性後果。\n\n**選項解析**\n- (A) 可樂定中樞作用強。它阻斷正腎上腺素（norepinephrine）釋放。停藥後交感張力反彈。可能引發致命性高血壓。此為正確機制。\n- (B) 硝苯地平（Nifedipine）是鈣離子通道阻斷劑（calcium channel blocker）。停藥不會導致強烈交感活性增加。也不會引發反彈性高血壓。\n- (C) 肼屈嗪（Hydralazine）為直接血管擴張劑（direct vasodilator）。主要副作用為反射性心跳過速。它不會引發停藥後高血壓。\n- (D) 卡托普利（Captopril）屬於 ACE 抑制劑（angiotensin-converting enzyme inhibitor）。停藥不會引發交感神經反彈現象。",
+      "text": "**答案：(A)**\n\n**關鍵觀念**\nclonidine 是 α2 腎上腺素受體促效劑（alpha-2 adrenergic receptor agonist）。它作用於中樞神經系統（central nervous system）。此作用抑制交感神經輸出（sympathetic outflow）。長期使用會導致突觸後受體上調（postsynaptic receptor upregulation）。立即停藥會引發反彈性高血壓（rebound hypertension）。這是因為交感神經活性（sympathetic activity）突然增加所致。此現象可能導致致命性後果。\n\n**選項解析**\n- (A) clonidine 中樞作用強。它阻斷正腎上腺素（norepinephrine）釋放。停藥後交感張力反彈。可能引發致命性高血壓。此為正確機制。\n- (B) nifedipine 是鈣離子通道阻斷劑（calcium channel blocker）。停藥不會導致強烈交感活性增加。也不會引發反彈性高血壓。\n- (C) hydralazine 為直接血管擴張劑（direct vasodilator）。主要副作用為反射性心跳過速。它不會引發停藥後高血壓。\n- (D) captopril 屬於 ACE 抑制劑（angiotensin-converting enzyme inhibitor）。停藥不會引發交感神經反彈現象。",
       "level": "unchecked"
     },
     "67": {
-      "text": "**答案：（B）**\n\n**關鍵觀念**\n直接作用型蕈毒鹼致效劑（direct-acting muscarinic agonist）能直接結合並刺激蕈毒鹼受體（muscarinic receptor）。\n此類藥物可用於治療薛格連氏症候群（Sjögren's syndrome）或放射線治療引起的口乾症（xerostomia）。\n西維美林（cevimeline）是選擇性較高的 M3 受體（muscarinic receptor subtype）致效劑，可促進唾液腺（salivary gland）分泌。\n\n**選項解析**\n- (A) 阿托品（atropine）屬於抗膽鹼藥（anticholinergic drug），會抑制副交感神經（parasympathetic nerve）活性，導致唾液分泌減少。\n- (B) 西維美林為直接作用型蕈毒鹼致效劑，能刺激唾液腺增加分泌，是正確治療用藥。\n- (C) 新斯的明（neostigmine）屬於乙醯膽鹼酯酶抑制劑（acetylcholinesterase inhibitor），主要用於重症肌無力（myasthenia gravis）或腸阻塞（intestinal obstruction）。\n- (D) 琥珀膽鹼（succinylcholine）為去極化型神經肌肉阻斷劑（depolarizing neuromuscular blocker），用於全身麻醉（general anesthesia）時的肌肉鬆弛，無促進唾液分泌作用。",
+      "text": "**答案：（B）**\n\n**關鍵觀念**\n直接作用型蕈毒鹼致效劑（direct-acting muscarinic agonist）能直接結合並刺激蕈毒鹼受體（muscarinic receptor）。\n此類藥物可用於治療薛格連氏症候群（Sjögren's syndrome）或放射線治療引起的口乾症（xerostomia）。\ncevimeline 是選擇性較高的 M3 受體（muscarinic receptor subtype）致效劑，可促進唾液腺（salivary gland）分泌。\n\n**選項解析**\n- (A) atropine 屬於抗膽鹼藥（anticholinergic drug），會抑制副交感神經（parasympathetic nerve）活性，導致唾液分泌減少。\n- (B) cevimeline 為直接作用型蕈毒鹼致效劑，能刺激唾液腺增加分泌，是正確治療用藥。\n- (C) neostigmine 屬於乙醯膽鹼酯酶抑制劑（acetylcholinesterase inhibitor），主要用於重症肌無力（myasthenia gravis）或腸阻塞（intestinal obstruction）。\n- (D) succinylcholine 為去極化型神經肌肉阻斷劑（depolarizing neuromuscular blocker），用於全身麻醉（general anesthesia）時的肌肉鬆弛，無促進唾液分泌作用。",
       "level": "unchecked"
     },
     "68": {
-      "text": "**答案：(C)**\n\n**關鍵觀念**\n偏頭痛（migraine）發作時常伴隨噁心、嘔吐。\n此症狀反映胃排空延遲，影響口服藥吸收。\n舒馬普坦（Sumatriptan）是治療急性發作的首選藥物之一。\n它作用於血清素（Serotonin）受體。\n此舉緩解血管擴張與發炎反應。\n\n**選項解析**\n- (A) 乙醯胺酚（Acetaminophen）主要用於輕度疼痛或發燒。\n  對嚴重偏頭痛伴隨自主神經（Autonomic nervous system）症狀效果較差。\n  無法有效收縮擴張的顱內血管。\n- (B) 別嘌醇（Allopurinol）是痛風治療藥物。\n  它抑制黃嘌呤氧化酶（Xanthine oxidase），與偏頭痛機轉無關。\n  不適用於急性疼痛緩解。\n- (C) 舒馬普坦為血清素受體促效劑。\n  它能收縮顱內血管。\n  此舉抑制神經肽（Neuropeptide）釋放。\n  可改善發作症狀，包含噁心與嘔吐的根源。\n  屬於曲坦類（Triptan），針對偏頭痛病理機轉。\n- (D) 蘇林達克（Sulindac）屬於非類固醇消炎藥（NSAIDs）。\n  雖有止痛效果，但不如舒馬普坦針對偏頭痛機轉。\n  在嚴重發作時吸收可能受影響。",
+      "text": "**答案：(C)**\n\n**關鍵觀念**\n偏頭痛（migraine）發作時常伴隨噁心、嘔吐。\n此症狀反映胃排空延遲，影響口服藥吸收。\nsumatriptan 是治療急性發作的首選藥物之一。\n它作用於血清素（Serotonin）受體。\n此舉緩解血管擴張與發炎反應。\n\n**選項解析**\n- (A) acetaminophen 主要用於輕度疼痛或發燒。\n  對嚴重偏頭痛伴隨自主神經（Autonomic nervous system）症狀效果較差。\n  無法有效收縮擴張的顱內血管。\n- (B) allopurinol 是痛風治療藥物。\n  它抑制黃嘌呤氧化酶（Xanthine oxidase），與偏頭痛機轉無關。\n  不適用於急性疼痛緩解。\n- (C) sumatriptan 為血清素受體促效劑。\n  它能收縮顱內血管。\n  此舉抑制神經肽（Neuropeptide）釋放。\n  可改善發作症狀，包含噁心與嘔吐的根源。\n  屬於 triptan 類，針對偏頭痛病理機轉。\n- (D) sulindac 屬於非類固醇消炎藥（NSAIDs）。\n  雖有止痛效果，但不如 sumatriptan 針對偏頭痛機轉。\n  在嚴重發作時吸收可能受影響。",
       "level": "unchecked"
     },
     "69": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n化療（chemotherapy）或手術後引起的噁心（nausea）、嘔吐（vomiting），常使用抗神經激肽（neurokinin）受體（receptor）拮抗劑來預防。此類藥物作用機轉是阻斷 NK₁受體，抑制嘔吐反射。P 物質（substance P）在延髓（medulla oblongata）嘔吐中心（vomiting center）發揮重要作用，被阻斷後可減輕症狀。\n\n**選項解析**\n- (A) 利奧西呱（riociguat）是可溶性鳥苷酸環化酶刺激劑，用於治療肺高血壓，與嘔吐無關。\n- (B) 法舒地爾（fasudil）為 Rho 激酶抑制劑，主要用於腦血管痙攣，非止吐藥物。\n- (C) 波生坦（bosentan）是內皮素受體拮抗劑，用於肺動脈高血壓，無止吐作用。\n- (D) 阿瑞匹坦（aprepitant）為 NK₁受體拮抗劑，能阻斷 P 物質作用，有效緩解化療或手術後嘔吐。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n化療（chemotherapy）或手術後引起的噁心（nausea）、嘔吐（vomiting），常使用抗神經激肽（neurokinin）受體（receptor）拮抗劑來預防。此類藥物作用機轉是阻斷 NK₁受體，抑制嘔吐反射。P 物質（substance P）在延髓（medulla oblongata）嘔吐中心（vomiting center）發揮重要作用，被阻斷後可減輕症狀。\n\n**選項解析**\n- (A) riociguat 是可溶性鳥苷酸環化酶刺激劑，用於治療肺高血壓，與嘔吐無關。\n- (B) fasudil 為 Rho 激酶抑制劑，主要用於腦血管痙攣，非止吐藥物。\n- (C) bosentan 是內皮素受體拮抗劑，用於肺動脈高血壓，無止吐作用。\n- (D) aprepitant 為 NK₁受體拮抗劑，能阻斷 P 物質作用，有效緩解化療或手術後嘔吐。",
       "level": "unchecked"
     },
     "70": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n此題考的是減肥藥（Weight loss drugs）的作用機轉與作用部位。\n奧利司他（Orlistat）是一種腸胃道（Gastrointestinal tract）局部作用的藥物。\n它主要抑制胰脂酶（Pancreatic lipase），阻止脂肪（Fat）水解。\n因此未消化的脂肪無法被吸收，直接隨糞便排出。\n\n**選項解析**\n- (A) 芬特明（Phentermine）是擬交感神經藥，作用於中樞神經系統（Central nervous system）。\n  它透過釋放正腎上腺素（Norepinephrine）來抑制食慾，並非減少脂肪吸收。\n- (B) 托吡酯（Topiramate）原本是抗癲癇藥，用於減肥時也是影響中樞食慾調節。\n  它不直接作用於腸胃道消化酵素，主要機制與鈉離子通道有關。\n- (C) 奧利司他正確選項，抑制胰脂酶活性，減少膳食脂肪吸收。\n  此作用發生在腸腔內，常見副作用為油性糞便。\n- (D) 洛卡塞林（Lorcaserin）是血清素受體（Serotonin receptor）促效劑。\n  它作用於下視丘（Hypothalamus）調節食慾，屬於中樞神經系統作用機制。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n此題考的是減肥藥（Weight loss drugs）的作用機轉與作用部位。\norlistat 是一種腸胃道（Gastrointestinal tract）局部作用的藥物。\n它主要抑制胰脂酶（Pancreatic lipase），阻止脂肪（Fat）水解。\n因此未消化的脂肪無法被吸收，直接隨糞便排出。\n\n**選項解析**\n- (A) phentermine 是擬交感神經藥，作用於中樞神經系統（Central nervous system）。\n  它透過釋放正腎上腺素（Norepinephrine）來抑制食慾，並非減少脂肪吸收。\n- (B) topiramate 原本是抗癲癇藥，用於減肥時也是影響中樞食慾調節。\n  它不直接作用於腸胃道消化酵素，主要機制與鈉離子通道有關。\n- (C) orlistat 正確選項，抑制胰脂酶活性，減少膳食脂肪吸收。\n  此作用發生在腸腔內，常見副作用為油性糞便。\n- (D) lorcaserin 是血清素受體（Serotonin receptor）促效劑。\n  它作用於下視丘（Hypothalamus）調節食慾，屬於中樞神經系統作用機制。",
       "level": "unchecked"
     },
     "71": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n凱他明（Ketamine）屬於解離性麻醉劑（dissociative anesthetic）。其主要作用機轉為拮抗 NMDA 受體（N-methyl-D-aspartate receptor）。此機制可產生鎮痛與麻醉效果，且對呼吸抑制較輕微。\n\n**選項解析**\n- (A) 活化 GABA_A 受體（GABA_A receptor）是丙泊酚（propofol）或苯二氮平類（benzodiazepines）的作用方式。凱他明不透過此途徑發揮作用。\n- (B) 抑制 GABA_A 受體會導致興奮性增加，並非麻醉劑常見機轉。此選項與凱他明特性不符。\n- (C) 活化 NMDA 受體會增強神經傳導，可能引發疼痛或驚厥。凱他明不會產生此類活化作用。\n- (D) 凱他明能阻斷 NMDA 受體通道（channel），抑制鈣離子（calcium ion）內流。這正是其作為靜脈注射型麻醉劑的主要藥理特性。它結合於通道內的特定位點，阻止興奮性神經傳導，產生解離狀態。",
+      "text": "**答案：D**\n\n**關鍵觀念**\nketamine 屬於解離性麻醉劑（dissociative anesthetic）。其主要作用機轉為拮抗 NMDA 受體（N-methyl-D-aspartate receptor）。此機制可產生鎮痛與麻醉效果，且對呼吸抑制較輕微。\n\n**選項解析**\n- (A) 活化 GABA_A 受體（GABA_A receptor）是 propofol 或 benzodiazepine 類的作用方式。ketamine 不透過此途徑發揮作用。\n- (B) 抑制 GABA_A 受體會導致興奮性增加，並非麻醉劑常見機轉。此選項與 ketamine 特性不符。\n- (C) 活化 NMDA 受體會增強神經傳導，可能引發疼痛或抽搐。ketamine 不會產生此類活化作用。\n- (D) ketamine 能阻斷 NMDA 受體通道（channel），抑制鈣離子（calcium ion）內流。這正是其作為靜脈注射型麻醉劑的主要藥理特性。它結合於通道內的特定位點，阻止興奮性神經傳導，產生解離狀態。",
       "level": "unchecked"
     },
     "72": {
-      "text": "**答案：（D）**\n\n**關鍵觀念**\n左乙拉西坦（Levetiracetam）為新型抗癲癇藥物，用於治療部分癲癇發作（Partial seizure）。其作用機轉涉及突觸小泡蛋白 SV₂A（Synaptic Vesicle Protein 2A），調節神經傳遞物質釋放與抑制。藥動學上，此藥主要經腎臟（Kidney）以原形排泄，少部分在血液中水解，幾乎不經肝臟（Liver）代謝。\n\n**選項解析**\n- (A) 左乙拉西坦口服吸收迅速且完全，生物利用度高達百分之百，可經口服給藥使用。\n- (B) 藥物分子選擇性地結合突觸小泡蛋白 SV₂A，此為其獨特作用標的。\n- (C) 透過與 SV₂A 結合，調節神經傳遞物質如 glutamate（麩胺酸）和 GABA（γ-胺基丁酸）的釋放。\n- (D) 左乙拉西坦主要經腎臟以原形排泄，幾乎不經肝臟代謝，故此敘述錯誤。",
+      "text": "**答案：（D）**\n\n**關鍵觀念**\nlevetiracetam 為新型抗癲癇藥物，用於治療部分癲癇發作（Partial seizure）。其作用機轉涉及突觸小泡蛋白 SV₂A（Synaptic Vesicle Protein 2A），調節神經傳遞物質釋放與抑制。藥動學上，此藥主要經腎臟（Kidney）以原形排泄，少部分在血液中水解，幾乎不經肝臟（Liver）代謝。\n\n**選項解析**\n- (A) levetiracetam 口服吸收迅速且完全，生物利用度高達百分之百，可經口服給藥使用。\n- (B) 藥物分子選擇性地結合突觸小泡蛋白 SV₂A，此為其獨特作用標的。\n- (C) 透過與 SV₂A 結合，調節神經傳遞物質如 glutamate（麩胺酸）和 GABA（γ-胺基丁酸）的釋放。\n- (D) levetiracetam 主要經腎臟以原形排泄，幾乎不經肝臟代謝，故此敘述錯誤。",
       "level": "unchecked"
     },
     "73": {
-      "text": "**答案：（C）**\n\n**關鍵觀念**\n氟馬西尼（Flumazenil）是苯二氮平受體（benzodiazepine receptor）的特異性競爭性拮抗劑。它作用於 GABA-A 受體（GABA-A receptor）複合體上的苯二氮平結合位點。此藥物能逆轉苯二氮平類藥物（benzodiazepine drugs）的中樞神經抑制效果。酒精雖增強 GABA 功能，但結合位置不同，故無法被氟馬西尼拮抗。\n\n**選項解析**\n- (A) 唑吡坦（Zolpidem）是非典型苯二氮平受體調節劑。它主要作用於 GABA-A 受體的 BZ1 亞型（BZ1 subtype）。其鎮靜效果可被氟馬西尼逆轉。\n- (B) 勞拉西泮（Lorazepam）屬於傳統苯二氮平類藥物。它與 GABA-A 受體結合後增強氯離子通道（chloride ion channel）開放頻率。此作用可被氟馬西尼競爭性阻斷。\n- (C) 酒精（Alcohol）即乙醇（Ethanol），具中樞神經抑制作用。它結合於 GABA-A 受體的非苯二氮平位點。因此氟馬西尼無法拮抗酒精引起的鎮靜作用。\n- (D) 阿普唑侖（Alprazolam）屬於苯二氮平類藥物。其藥理特性與勞拉西泮相似。氟馬西尼可逆轉其產生的中樞鎮靜效果。",
+      "text": "**答案：（C）**\n\n**關鍵觀念**\nflumazenil 是 benzodiazepine 受體（benzodiazepine receptor）的特異性競爭性拮抗劑。它作用於 GABA-A 受體（GABA-A receptor）複合體上的 benzodiazepine 結合位點。此藥物能逆轉 benzodiazepine 類藥物（benzodiazepine drugs）的中樞神經抑制效果。酒精雖增強 GABA 功能，但結合位置不同，故無法被 flumazenil 拮抗。\n\n**選項解析**\n- (A) zolpidem 是非典型 benzodiazepine 受體調節劑。它主要作用於 GABA-A 受體的 BZ1 亞型（BZ1 subtype）。其鎮靜效果可被 flumazenil 逆轉。\n- (B) lorazepam 屬於傳統 benzodiazepine 類藥物。它與 GABA-A 受體結合後增強氯離子通道（chloride ion channel）開放頻率。此作用可被 flumazenil 競爭性阻斷。\n- (C) 酒精（Alcohol）即乙醇（Ethanol），具中樞神經抑制作用。它結合於 GABA-A 受體的非 benzodiazepine 位點。因此 flumazenil 無法拮抗酒精引起的鎮靜作用。\n- (D) alprazolam 屬於 benzodiazepine 類藥物。其藥理特性與 lorazepam 相似。flumazenil 可逆轉其產生的中樞鎮靜效果。",
       "level": "unchecked"
     },
     "74": {
-      "text": "**答案：A、B**\n\n**關鍵觀念**\n此題考第二世代抗精神病藥物（second-generation antipsychotics）的受體結合特性。\n這類藥物對血清素（serotonin）(5-HT₂) 受體（receptor）有高親和力。\n且對多巴胺 D₂ 受體（dopamine D₂ receptor）作用較弱。\n高 5-HT₂/D₂比例可降低錐體外症候群（extrapyramidal symptoms）風險。\n部分藥物如齊拉西酮（ziprasidone）具有 QT 延長（QT prolongation）的潛在副作用。\n\n**選項解析**\n- (A) 齊拉西酮：屬於第二世代抗精神病藥物，對血清素(5-HT₂) 受體親和力高。\n其錐體外症候群發生率低。\n但已知有 QT 延長風險。\n- (B) 氯氮平（clozapine）：亦為第二世代抗精神病藥物，對血清素(5-HT₂) 受體親和力高。\n其錐體外症候群極低，符合題目描述之受體特性與安全性特徵。\n- (C) 氯丙嗪（chlorpromazine）：屬第一世代抗精神病藥物，D₂ 受體（D₂ receptor）阻斷作用強。\n易引起錐體外症候群。\n不符合題目低 EPS 之條件。\n- (D) 氟哌啶醇（haloperidol）：屬高強度第一世代抗精神病藥物，主要阻斷 D₂ 受體（D₂ receptor）。\n錐體外症候群風險高。\n不滿足題目對副作用的要求。",
+      "text": "**答案：A、B**\n\n**關鍵觀念**\n此題考第二世代抗精神病藥物（second-generation antipsychotics）的受體結合特性。\n這類藥物對血清素（serotonin）(5-HT₂) 受體（receptor）有高親和力。\n且對多巴胺 D₂ 受體（dopamine D₂ receptor）作用較弱。\n高 5-HT₂/D₂比例可降低錐體外症候群（extrapyramidal symptoms）風險。\n部分藥物如 ziprasidone 具有 QT 延長（QT prolongation）的潛在副作用。\n\n**選項解析**\n- (A) ziprasidone：屬於第二世代抗精神病藥物，對血清素(5-HT₂) 受體親和力高。\n其錐體外症候群發生率低。\n但已知有 QT 延長風險。\n- (B) clozapine：亦為第二世代抗精神病藥物，對血清素(5-HT₂) 受體親和力高。\n其錐體外症候群極低，符合題目描述之受體特性與安全性特徵。\n- (C) chlorpromazine：屬第一世代抗精神病藥物，D₂ 受體（D₂ receptor）阻斷作用強。\n易引起錐體外症候群。\n不符合題目低 EPS 之條件。\n- (D) haloperidol：屬高強度第一世代抗精神病藥物，主要阻斷 D₂ 受體（D₂ receptor）。\n錐體外症候群風險高。\n不滿足題目對副作用的要求。",
       "level": "unchecked"
     },
     "75": {
-      "text": "**答案：（D）**\n\n**關鍵觀念**\n本題考的是重金屬與放射性離子 (radioactive ion) 的解毒劑選擇。普魯士藍 (prussian blue) 是一種離子交換劑（ion exchanger）。它能在腸道內結合銫離子 (cesium ion) 或鉈離子 (thallium ion)。此機制可阻斷腸肝循環 (enterohepatic circulation)，促進排泄。\n\n**選項解析**\n- (A) EDTA：乙二胺四乙酸鈣 (calcium disodium edetate) 主要用於鉛中毒 (lead poisoning)。它不適用於銫或鉈的治療。結合特性不同。\n- (B) unithiol：即 DMPS（2,3-dimercaptopropane-1-sulfonate），可用於砷 (arsenic) 或汞 (mercury) 中毒。對放射性銫無效。非首選解毒劑。\n- (C) deferasirox：是一種口服鐵螯合劑 (iron chelator)。用於治療鐵過載症候群，非重金屬解毒藥物。\n- (D) prussian blue：普魯士藍 口服後不吸收。它選擇性結合腸道內的銫與鉈離子。因此是放射性銫 (radioactive cesium) 污染或鉈鹽 (thallium salts) 中毒的特效解毒劑。",
+      "text": "**答案：（D）**\n\n**關鍵觀念**\n本題考的是重金屬與放射性離子 (radioactive ion) 的解毒劑選擇。普魯士藍 (prussian blue) 是一種離子交換劑（ion exchanger）。它能在腸道內結合銫離子 (cesium ion) 或鉈離子 (thallium ion)。此機制可阻斷腸肝循環 (enterohepatic circulation)，促進排泄。\n\n**選項解析**\n- (A) EDTA：calcium disodium edetate 主要用於鉛中毒 (lead poisoning)。它不適用於銫或鉈的治療。結合特性不同。\n- (B) unithiol：即 DMPS（2,3-dimercaptopropane-1-sulfonate），可用於砷 (arsenic) 或汞 (mercury) 中毒。對放射性銫無效。非首選解毒劑。\n- (C) deferasirox：是一種口服鐵螯合劑 (iron chelator)。用於治療鐵過載症候群，非重金屬解毒藥物。\n- (D) prussian blue：普魯士藍口服後不吸收。它選擇性結合腸道內的銫與鉈離子。因此是放射性銫 (radioactive cesium) 污染或鉈鹽 (thallium salts) 中毒的特效解毒劑。",
       "level": "unchecked"
     },
     "76": {

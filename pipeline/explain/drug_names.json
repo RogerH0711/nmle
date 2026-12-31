@@ -1,0 +1,2262 @@
+{
+ "keep": [
+  "青黴素",
+  "盤尼西林",
+  "萬古黴素",
+  "克林黴素",
+  "克林達黴素",
+  "紅黴素",
+  "四環素",
+  "四環黴素",
+  "安比西林",
+  "金剛烷胺",
+  "阿奇黴素",
+  "乙胺丁醇",
+  "兩性黴素B",
+  "兩性黴素 B",
+  "卡納黴素",
+  "氟胞嘧啶",
+  "阿米卡星",
+  "阿斯匹靈",
+  "鏈黴素",
+  "華光黴素",
+  "美沙冬",
+  "糞殼菌素",
+  "立汎黴素",
+  "硝基甲嘧唑乙醇",
+  "異菸鹼醯",
+  "氯黴素",
+  "拉米夫定",
+  "奧斯他偉",
+  "卡泊芬淨",
+  "制黴菌素",
+  "克拉維酸",
+  "海洛因",
+  "嗎啡",
+  "古柯鹼",
+  "安非他命",
+  "K他命",
+  "肝素",
+  "K 他命"
+ ],
+ "paired_only": [
+  "乙醯脲",
+  "乙醯脒",
+  "氯胍",
+  "三唑膦",
+  "毛地黃",
+  "巴氏黴素",
+  "傳尼酸",
+  "膽酸樹脂",
+  "膽固醇結腸脂",
+  "膽結酸螯合劑",
+  "促巨核細胞生成素",
+  "聚乙二醇化尿酸氧化酶",
+  "雙丙酸前列腺素E2",
+  "二氮嗪",
+  "三碘甲狀腺原胺酸",
+  "亞硝基普魯士藍",
+  "亞硝基鐵氰化鈉",
+  "硫酸鋁鉍",
+  "靈丹",
+  "夾竹桃鹼",
+  "人類黴素",
+  "鏈陽黴素",
+  "消炎痛",
+  "氟哌啶",
+  "酮醯",
+  "黴菌素"
+ ],
+ "classes": {
+  "statin": [
+   "他汀"
+  ],
+  "triptan": [
+   "曲坦",
+   "曲普坦"
+  ],
+  "glinide": [
+   "格列奈"
+  ],
+  "meglitinide": [
+   "格列奈"
+  ],
+  "thiazolidinedione": [
+   "噻唑烷二酮",
+   "硫氮雜環二酮"
+  ],
+  "oxazolidinone": [
+   "噁唑烷酮"
+  ],
+  "thienopyridine": [
+   "噻吩並吡啶",
+   "噻吩吡啶"
+  ],
+  "lincosamide": [
+   "林可醯胺",
+   "林可胺",
+   "鏈陽黴素"
+  ],
+  "anthracycline": [
+   "蒽環",
+   "人類黴素"
+  ],
+  "taxane": [
+   "紫杉烷"
+  ],
+  "rifamycin": [
+   "利福黴素"
+  ],
+  "phenothiazine": [
+   "吩噻嗪"
+  ],
+  "ketolide": [
+   "酮醯"
+  ],
+  "barbiturate": [
+   "巴比妥"
+  ],
+  "sulfonylurea": [
+   "磺醯脲",
+   "磺脲"
+  ],
+  "benzodiazepine": [
+   "苯二氮平",
+   "苯二氮卓"
+  ],
+  "thiazide-like": [
+   "類噻嗪"
+  ],
+  "thiazide": [
+   "噻嗪"
+  ],
+  "vinca alkaloid": [
+   "長春花生物鹼",
+   "夾竹桃鹼",
+   "長春花鹼"
+  ]
+ },
+ "drugs": {
+  "5-fluorouracil": [
+   "5-氟尿嘧啶",
+   "5氟尿嘧啶",
+   "五氟尿嘧啶"
+  ],
+  "abacavir": [
+   "阿巴卡韋"
+  ],
+  "abatacept": [
+   "阿巴西普"
+  ],
+  "abciximab": [
+   "阿昔單抗"
+  ],
+  "acamprosate": [
+   "阿坎酸",
+   "阿卡莫司"
+  ],
+  "acarbose": [
+   "阿卡波糖"
+  ],
+  "acetaminophen": [
+   "乙醯胺酚"
+  ],
+  "acetazolamide": [
+   "乙醯唑胺"
+  ],
+  "acetylcysteine": [
+   "乙醯半胱胺酸"
+  ],
+  "acyclovir": [
+   "阿昔洛韋"
+  ],
+  "adalimumab": [
+   "阿達木單抗",
+   "阿達木單株抗體"
+  ],
+  "adefovir": [
+   "阿德福韋"
+  ],
+  "adefovir dipivoxil": [
+   "阿德福韋酯"
+  ],
+  "afatinib": [
+   "阿法替尼"
+  ],
+  "albendazole": [
+   "阿苯達唑"
+  ],
+  "albuterol": [
+   "沙丁胺醇"
+  ],
+  "alemtuzumab": [
+   "阿雷珠單抗"
+  ],
+  "alendronate": [
+   "阿倫膦酸",
+   "阿倫磷酸鹽"
+  ],
+  "aliskiren": [
+   "阿利吉倫"
+  ],
+  "allopurinol": [
+   "別嘌醇"
+  ],
+  "alosetron": [
+   "阿洛司瓊"
+  ],
+  "alprazolam": [
+   "阿普唑侖"
+  ],
+  "alprostadil": [
+   "前列地爾",
+   "阿爾普斯他定"
+  ],
+  "alteplase": [
+   "阿替普酶"
+  ],
+  "amantadine": [
+   "阿曼他丁",
+   "阿曼達林",
+   "安曼坦",
+   "金剛烷胺"
+  ],
+  "ambenonium": [
+   "安貝鎓"
+  ],
+  "amikacin": [
+   "阿米卡星"
+  ],
+  "amiloride": [
+   "阿米洛利"
+  ],
+  "aminoglutethimide": [
+   "氨苯丁達"
+  ],
+  "amiodarone": [
+   "胺碘酮",
+   "胺碘達隆"
+  ],
+  "amitriptyline": [
+   "阿米替林"
+  ],
+  "amlodipine": [
+   "氨氯地平"
+  ],
+  "amoxicillin": [
+   "阿莫西林",
+   "安莫西林"
+  ],
+  "amphetamine": [
+   "安非他命"
+  ],
+  "amphotericin B": [
+   "兩性黴素B",
+   "兩性黴素",
+   "安黴黴素B"
+  ],
+  "ampicillin": [
+   "安黴素",
+   "安比西林",
+   "氨苄西林",
+   "氨苄青黴素"
+  ],
+  "anakinra": [
+   "阿那白滂"
+  ],
+  "anastrozole": [
+   "阿那曲唑"
+  ],
+  "andexanet alfa": [
+   "安德沙奈特",
+   "安地沙班特阿法"
+  ],
+  "apixaban": [
+   "阿哌沙班"
+  ],
+  "apraclonidine": [
+   "阿普拉克隆寧"
+  ],
+  "aprepitant": [
+   "阿瑞匹坦"
+  ],
+  "aprotinin": [
+   "抑肽酶"
+  ],
+  "argatroban": [
+   "阿加曲班"
+  ],
+  "aripiprazole": [
+   "阿立哌唑"
+  ],
+  "aspirin": [
+   "阿斯匹靈",
+   "阿司匹靈",
+   "阿司匹林"
+  ],
+  "atenolol": [
+   "阿替洛爾"
+  ],
+  "atezolizumab": [
+   "阿替利珠單抗"
+  ],
+  "atorvastatin": [
+   "阿托伐他汀"
+  ],
+  "atosiban": [
+   "阿托西班"
+  ],
+  "atropine": [
+   "阿托品"
+  ],
+  "Avastin": [
+   "阿瓦斯丁"
+  ],
+  "avelumab": [
+   "阿伏魯瑪布"
+  ],
+  "azathioprine": [
+   "硫唑嘌呤"
+  ],
+  "azidothymidine": [
+   "疊氮胸苷"
+  ],
+  "azithromycin": [
+   "阿奇黴素"
+  ],
+  "azlocillin": [
+   "阿茲洛西林"
+  ],
+  "aztreonam": [
+   "氨曲南"
+  ],
+  "bacitracin": [
+   "桿菌肽"
+  ],
+  "baclofen": [
+   "巴氯芬"
+  ],
+  "basiliximab": [
+   "巴利昔單抗",
+   "巴西利珠單抗"
+  ],
+  "bazedoxifene": [
+   "巴澤多昔芬"
+  ],
+  "beclomethasone": [
+   "倍氯米松"
+  ],
+  "bedaquiline": [
+   "貝達喹啉"
+  ],
+  "belimumab": [
+   "貝利尤單抗"
+  ],
+  "benzocaine": [
+   "苯佐卡因"
+  ],
+  "benztropine": [
+   "苯托品",
+   "苯甲托品",
+   "苯扎托品"
+  ],
+  "betamethasone": [
+   "倍他米松"
+  ],
+  "betaxolol": [
+   "倍他洛爾"
+  ],
+  "bethanechol": [
+   "貝膽鹼",
+   "貝坦膽鹼"
+  ],
+  "bevacizumab": [
+   "貝伐昔單抗",
+   "貝伐珠單抗",
+   "貝伐單株抗體"
+  ],
+  "bimatoprost": [
+   "比馬前列素"
+  ],
+  "bisacodyl": [
+   "比沙可啶"
+  ],
+  "bivalirudin": [
+   "比伐盧定"
+  ],
+  "bleomycin": [
+   "博來黴素",
+   "博萊黴素",
+   "博黴素"
+  ],
+  "boceprevir": [
+   "波普瑞韋"
+  ],
+  "bosentan": [
+   "波生坦"
+  ],
+  "bromocriptine": [
+   "溴隱亭"
+  ],
+  "budesonide": [
+   "布地奈德"
+  ],
+  "bumetanide": [
+   "布美他尼"
+  ],
+  "bupivacaine": [
+   "布比卡因"
+  ],
+  "bupropion": [
+   "布普羅酮",
+   "安非他酮"
+  ],
+  "buspirone": [
+   "巴斯匹隆",
+   "布斯吡隆"
+  ],
+  "busulfan": [
+   "白消安",
+   "巴舒凡",
+   "巴氏黴素"
+  ],
+  "cabazitaxel": [
+   "卡巴他賽"
+  ],
+  "calcitriol": [
+   "骨化三醇",
+   "鈣三醇"
+  ],
+  "calcium disodium edetate": [
+   "乙二胺四乙酸鈣"
+  ],
+  "camptothecin": [
+   "喜樹鹼"
+  ],
+  "canagliflozin": [
+   "卡格列淨"
+  ],
+  "canakinumab": [
+   "卡納奴單抗",
+   "卡納奇單抗"
+  ],
+  "candesartan": [
+   "坎地沙坦"
+  ],
+  "capecitabine": [
+   "卡培他濱"
+  ],
+  "capreomycin": [
+   "捲曲黴素"
+  ],
+  "captopril": [
+   "卡托普利",
+   "卡托普立"
+  ],
+  "carbamazepine": [
+   "卡馬西平"
+  ],
+  "carbidopa": [
+   "卡比多巴"
+  ],
+  "carboplatin": [
+   "卡鉑",
+   "卡波鉑"
+  ],
+  "carboprost": [
+   "卡波前列醇"
+  ],
+  "carfilzomib": [
+   "卡非佐米"
+  ],
+  "carvedilol": [
+   "卡維地洛"
+  ],
+  "caspofungin": [
+   "卡泊芬淨"
+  ],
+  "cefazolin": [
+   "頭孢唑林"
+  ],
+  "cefepime": [
+   "頭孢吡肟",
+   "賽夫匹美"
+  ],
+  "cefoperazone": [
+   "頭孢哌酮"
+  ],
+  "cefotaxime": [
+   "賽夫他肟",
+   "頭孢噻肟"
+  ],
+  "ceftazidime": [
+   "賽夫他啶",
+   "頭孢他啶"
+  ],
+  "ceftazidime-avibactam": [
+   "賽夫他啶-阿維巴坦"
+  ],
+  "ceftolozane-tazobactam": [
+   "賽夫托洛烷-他唑巴坦"
+  ],
+  "ceftriaxone": [
+   "頭孢曲松",
+   "頭孢三嗪"
+  ],
+  "cefuroxime": [
+   "頭孢呋辛"
+  ],
+  "celecoxib": [
+   "塞來昔布"
+  ],
+  "cephalexin": [
+   "頭孢氨苄"
+  ],
+  "cetirizine": [
+   "西替利嗪"
+  ],
+  "cetuximab": [
+   "西妥昔單抗",
+   "西妥昔單株抗體",
+   "西妥昔單株"
+  ],
+  "cevimeline": [
+   "西維美林"
+  ],
+  "chlorambucil": [
+   "氯苯丁醯氮芥"
+  ],
+  "chloramphenicol": [
+   "氯黴素"
+  ],
+  "chlordiazepoxide": [
+   "氯氮卓"
+  ],
+  "chloroquine": [
+   "氯喹"
+  ],
+  "chlorothiazide": [
+   "氯噻嗪"
+  ],
+  "chlorpromazine": [
+   "氯丙嗪"
+  ],
+  "chlorthalidone": [
+   "氯噻酮"
+  ],
+  "cholestyramine": [
+   "膽酸樹脂",
+   "膽固醇結腸脂",
+   "膽結酸螯合劑"
+  ],
+  "ciclesonide": [
+   "西可奈德"
+  ],
+  "cidofovir": [
+   "西多福韋"
+  ],
+  "cilastatin": [
+   "西拉司汀"
+  ],
+  "cilostazol": [
+   "西洛他唑"
+  ],
+  "cimetidine": [
+   "西咪替丁"
+  ],
+  "ciprofloxacin": [
+   "環丙沙星"
+  ],
+  "cisatracurium": [
+   "西薩庫溴銨"
+  ],
+  "cisplatin": [
+   "順鉑"
+  ],
+  "citalopram": [
+   "西塔普蘭"
+  ],
+  "cladribine": [
+   "克拉屈濱"
+  ],
+  "clavulanate": [
+   "克拉維酸"
+  ],
+  "clavulanic acid": [
+   "克拉維酸"
+  ],
+  "clevidipine": [
+   "克立地平"
+  ],
+  "clindamycin": [
+   "克林黴素",
+   "克林達黴素"
+  ],
+  "clofazimine": [
+   "氯法齊明"
+  ],
+  "clomiphene": [
+   "氯米芬",
+   "克洛米芬"
+  ],
+  "clonazepam": [
+   "氯硝西泮"
+  ],
+  "clonidine": [
+   "氯胍",
+   "可樂定",
+   "氯壓定",
+   "氯尼定",
+   "克倫尼丁"
+  ],
+  "clopidogrel": [
+   "氯吡格雷"
+  ],
+  "clotrimazole": [
+   "克黴唑"
+  ],
+  "clozapine": [
+   "氯氮平"
+  ],
+  "cocaine": [
+   "古柯鹼"
+  ],
+  "codeine": [
+   "可待因"
+  ],
+  "colchicine": [
+   "秋水仙素",
+   "秋水仙鹼"
+  ],
+  "colestipol": [
+   "考來替泊"
+  ],
+  "conivaptan": [
+   "康尼伐坦"
+  ],
+  "crofelemer": [
+   "克羅費美"
+  ],
+  "cromolyn": [
+   "色甘酸鈉"
+  ],
+  "cromolyn sodium": [
+   "色甘酸鈉"
+  ],
+  "cycloheximide": [
+   "放線菌酮",
+   "戊二醯亞胺環己酮"
+  ],
+  "cyclophosphamide": [
+   "環磷醯胺"
+  ],
+  "cycloserine": [
+   "環絲胺酸"
+  ],
+  "cyclosporine": [
+   "環孢靈",
+   "環孢素",
+   "環孢菌素"
+  ],
+  "cyproheptadine": [
+   "賽普他定",
+   "賽普他啶"
+  ],
+  "cyproterone": [
+   "環丙孕酮"
+  ],
+  "cytarabine": [
+   "賽塔拉濱",
+   "阿糖胞苷",
+   "胞嘧啶阿糖胞苷"
+  ],
+  "dabigatran": [
+   "達比加群"
+  ],
+  "dacarbazine": [
+   "達卡巴嗪"
+  ],
+  "daclizumab": [
+   "達克珠單抗",
+   "達利珠單抗"
+  ],
+  "dalbavancin": [
+   "達爾巴凡黴素"
+  ],
+  "dalfopristin": [
+   "達福普汀"
+  ],
+  "danazol": [
+   "達那唑",
+   "丹那唑"
+  ],
+  "dantrolene": [
+   "丹曲林"
+  ],
+  "dapagliflozin": [
+   "達格列淨"
+  ],
+  "daptomycin": [
+   "達托黴素",
+   "達普黴素"
+  ],
+  "darbepoetin alfa": [
+   "達比泊汀"
+  ],
+  "darifenacin": [
+   "達非那新"
+  ],
+  "darunavir": [
+   "達盧納韋"
+  ],
+  "dasatinib": [
+   "達沙替尼"
+  ],
+  "deferasirox": [
+   "去鐵酮",
+   "地拉羅司"
+  ],
+  "deferoxamine": [
+   "去鐵胺"
+  ],
+  "denosumab": [
+   "地舒單抗",
+   "地諾蘇單株抗體"
+  ],
+  "desflurane": [
+   "地氟烷"
+  ],
+  "desglymidodrine": [
+   "去甘胺酸米多君"
+  ],
+  "desmethylchlordiazepoxide": [
+   "去甲基氯氮卓"
+  ],
+  "desmopressin": [
+   "去氨加壓素",
+   "去氨升壓素"
+  ],
+  "desogestrel": [
+   "去氧孕烯"
+  ],
+  "dexamethasone": [
+   "地塞米松"
+  ],
+  "dextran": [
+   "右旋糖酐"
+  ],
+  "dextromethorphan": [
+   "右美沙芬",
+   "右嗎啡喃"
+  ],
+  "diacetylmonoxime": [
+   "二乙醯單肟"
+  ],
+  "diazepam": [
+   "地西泮"
+  ],
+  "diazoxide": [
+   "二氮嗪"
+  ],
+  "Diclegis": [
+   "迪克雷吉斯"
+  ],
+  "diclofenac": [
+   "雙氯芬酸"
+  ],
+  "dicloxacillin": [
+   "雙氯西林",
+   "狄克洛西林",
+   "雙氯青黴素"
+  ],
+  "diethylcarbamazine": [
+   "乙胺嗪"
+  ],
+  "digoxin": [
+   "地高辛",
+   "毛地黃"
+  ],
+  "dihydroergotamine": [
+   "二氫麥角胺"
+  ],
+  "diltiazem": [
+   "地爾硫卓"
+  ],
+  "dimercaprol": [
+   "二巰基丙醇"
+  ],
+  "dinoprostone": [
+   "地諾前列酮",
+   "狄諾前列酮",
+   "迪諾前列酮",
+   "雙丙酸前列腺素E2"
+  ],
+  "diphenhydramine": [
+   "苯海拉明"
+  ],
+  "diphenoxylate": [
+   "地芬諾酯"
+  ],
+  "dipyridamole": [
+   "雙嘧達莫"
+  ],
+  "disopyramide": [
+   "二索吡胺",
+   "雙異丙吡胺"
+  ],
+  "disulfiram": [
+   "雙硫侖",
+   "戒酒發泡錠"
+  ],
+  "dobutamine": [
+   "多巴酚丁胺"
+  ],
+  "docetaxel": [
+   "多西他賽"
+  ],
+  "docusate": [
+   "多庫酯"
+  ],
+  "dofetilide": [
+   "多非利特"
+  ],
+  "donepezil": [
+   "多奈哌齊"
+  ],
+  "doxazosin": [
+   "多沙唑嗪",
+   "多沙唑啉"
+  ],
+  "doxorubicin": [
+   "阿黴素",
+   "多柔比星",
+   "道諾黴素"
+  ],
+  "doxycycline": [
+   "多西環素",
+   "多西黴素"
+  ],
+  "doxylamine": [
+   "多西拉敏"
+  ],
+  "dronedarone": [
+   "多尼達龍",
+   "多尼達隆"
+  ],
+  "duloxetine": [
+   "度洛西汀"
+  ],
+  "dupilumab": [
+   "度普利尤單抗",
+   "度普利尤單株抗體",
+   "度普利尤單株"
+  ],
+  "efalizumab": [
+   "依法珠單株抗體"
+  ],
+  "empagliflozin": [
+   "恩格列淨"
+  ],
+  "enalapril": [
+   "依那普利"
+  ],
+  "enflurane": [
+   "恩氟烷",
+   "安氟烷"
+  ],
+  "enfuvirtide": [
+   "恩夫韋",
+   "恩夫韋肽"
+  ],
+  "enoxaparin": [
+   "依諾肝素"
+  ],
+  "entacapone": [
+   "恩他卡朋"
+  ],
+  "entecavir": [
+   "恩替卡韋"
+  ],
+  "ephedrine": [
+   "麻黃鹼"
+  ],
+  "eplerenone": [
+   "依普利酮"
+  ],
+  "epoprostenol": [
+   "依前列醇"
+  ],
+  "ergonovine": [
+   "麥角新鹼"
+  ],
+  "erlotinib": [
+   "厄洛替尼"
+  ],
+  "erythromycin": [
+   "紅黴素"
+  ],
+  "erythromycin estolate": [
+   "酯化紅黴素"
+  ],
+  "esmolol": [
+   "艾司洛爾"
+  ],
+  "esomeprazole": [
+   "埃索美拉唑"
+  ],
+  "etanercept": [
+   "依那西普"
+  ],
+  "ethacrynic acid": [
+   "依他尼酸"
+  ],
+  "ethambutol": [
+   "乙胺丁醇"
+  ],
+  "ethosuximide": [
+   "乙琥胺",
+   "乙醯脲",
+   "乙醯脒"
+  ],
+  "ethynylestradiol": [
+   "乙炔雌二醇"
+  ],
+  "etodolac": [
+   "依托多康"
+  ],
+  "etomidate": [
+   "依託咪酯"
+  ],
+  "etoposide": [
+   "依托泊苷"
+  ],
+  "evolocumab": [
+   "依洛尤單抗"
+  ],
+  "exenatide": [
+   "艾塞那肽"
+  ],
+  "ezetimibe": [
+   "依折麥布"
+  ],
+  "famotidine": [
+   "法莫替丁"
+  ],
+  "fasudil": [
+   "法舒地爾"
+  ],
+  "febuxostat": [
+   "非布司他"
+  ],
+  "felodipine": [
+   "非洛地平"
+  ],
+  "fenofibrate": [
+   "芬諾貝特",
+   "非諾貝特"
+  ],
+  "fenoldopam": [
+   "芬多帕姆",
+   "芬樂多帕",
+   "芬洛多帕"
+  ],
+  "fentanyl": [
+   "芬太尼"
+  ],
+  "ferrous fumarate": [
+   "富馬酸亞鐵"
+  ],
+  "ferumoxytol": [
+   "羥基蔗糖鐵"
+  ],
+  "finasteride": [
+   "非那雄胺"
+  ],
+  "fingolimod": [
+   "芬戈莫德"
+  ],
+  "fingolimod hydrochloride": [
+   "鹽酸芬戈莫德",
+   "芬戈利莫鹽酸鹽"
+  ],
+  "flecainide": [
+   "氟卡尼"
+  ],
+  "fluconazole": [
+   "氟康唑"
+  ],
+  "flucytosine": [
+   "氟胞嘧啶"
+  ],
+  "fludrocortisone": [
+   "氟氫可的松"
+  ],
+  "flumazenil": [
+   "氟馬西尼",
+   "氟馬澤尼"
+  ],
+  "flunarizine": [
+   "氟尼嗪"
+  ],
+  "flunisolide": [
+   "氟尼索龍"
+  ],
+  "fluorouracil": [
+   "氟尿嘧啶"
+  ],
+  "fluoxetine": [
+   "氟西汀"
+  ],
+  "fluphenazine": [
+   "氟哌啶"
+  ],
+  "flurazepam": [
+   "氟拉西泮",
+   "氟硝西泮"
+  ],
+  "flutamide": [
+   "氟他胺"
+  ],
+  "FOLFOX": [
+   "福洛福"
+  ],
+  "fomepizole": [
+   "福美匹唑"
+  ],
+  "fondaparinux": [
+   "磺達肝癸醣"
+  ],
+  "formoterol": [
+   "福莫特羅"
+  ],
+  "foscarnet": [
+   "膦甲酸"
+  ],
+  "fosphenytoin": [
+   "富司苯妥英"
+  ],
+  "fulvestrant": [
+   "富維司群"
+  ],
+  "furosemide": [
+   "呋塞米"
+  ],
+  "gabapentin": [
+   "加巴噴丁"
+  ],
+  "galantamine": [
+   "加蘭他敏"
+  ],
+  "gallium nitrate": [
+   "硝酸鎵"
+  ],
+  "ganciclovir": [
+   "丙氧鳥苷",
+   "更昔洛韋",
+   "甘昔洛韋"
+  ],
+  "gefitinib": [
+   "吉非替尼"
+  ],
+  "gemcitabine": [
+   "吉西他濱"
+  ],
+  "gemfibrozil": [
+   "吉非羅齊"
+  ],
+  "gentamicin": [
+   "慶大黴素"
+  ],
+  "glatiramer acetate": [
+   "醋酸格拉替默"
+  ],
+  "glimepiride": [
+   "格列美脲"
+  ],
+  "glipizide": [
+   "格列吡嗪"
+  ],
+  "glyburide": [
+   "格列本脲"
+  ],
+  "goserelin": [
+   "戈舍瑞林"
+  ],
+  "granisetron": [
+   "格蘭司瓊"
+  ],
+  "griseofulvin": [
+   "灰黃黴素"
+  ],
+  "haloperidol": [
+   "氟哌啶醇",
+   "哈利伯醇"
+  ],
+  "halothane": [
+   "氟烷"
+  ],
+  "heparin": [
+   "肝素"
+  ],
+  "heroin": [
+   "海洛因"
+  ],
+  "hirudin": [
+   "水蛭素"
+  ],
+  "hydralazine": [
+   "肼屈嗪"
+  ],
+  "hydrochlorothiazide": [
+   "氫氯噻嗪"
+  ],
+  "hydrocortisone": [
+   "氫化可的松"
+  ],
+  "hydromorphone": [
+   "氫嗎啡酮"
+  ],
+  "hydroxyurea": [
+   "羥基脲"
+  ],
+  "ibuprofen": [
+   "布洛芬",
+   "依布洛芬"
+  ],
+  "icatibant": [
+   "艾卡替班"
+  ],
+  "idarubicin": [
+   "伊達黴素"
+  ],
+  "idarucizumab": [
+   "伊達魯西珠單抗"
+  ],
+  "iloprost": [
+   "伊洛前列素",
+   "依洛前列素"
+  ],
+  "imatinib": [
+   "伊馬替尼"
+  ],
+  "imipenem": [
+   "依米配能"
+  ],
+  "imipramine": [
+   "咪帕明",
+   "去甲丙咪嗪",
+   "丙咪嗪"
+  ],
+  "indapamide": [
+   "吲達帕胺"
+  ],
+  "indinavir": [
+   "茚地那韋"
+  ],
+  "indomethacin": [
+   "消炎痛",
+   "吲哚美辛"
+  ],
+  "infliximab": [
+   "英夫利昔單抗",
+   "英夫利昔單株抗體"
+  ],
+  "insulin glargine": [
+   "甘精胰島素"
+  ],
+  "ipilimumab": [
+   "伊匹木單抗"
+  ],
+  "ipratropium": [
+   "異丙托品",
+   "異丙托溴銨",
+   "愛普拉托品"
+  ],
+  "irinotecan": [
+   "伊立替康"
+  ],
+  "iron dextran": [
+   "右旋糖酐鐵"
+  ],
+  "isoflurane": [
+   "異氟烷"
+  ],
+  "isoniazid": [
+   "異煙肼",
+   "異菸鹼醯"
+  ],
+  "isoproterenol": [
+   "異丙腎上腺素"
+  ],
+  "itraconazole": [
+   "伊曲康唑"
+  ],
+  "ivabradine": [
+   "伊伐布雷定"
+  ],
+  "ixabepilone": [
+   "依沙培隆"
+  ],
+  "kanamycin": [
+   "康黴素",
+   "卡納黴素"
+  ],
+  "ketamine": [
+   "凱他明",
+   "氯胺酮",
+   "K他命",
+   "K 他命"
+  ],
+  "ketanserin": [
+   "酮色林",
+   "凱坦色林"
+  ],
+  "ketoconazole": [
+   "酮康唑"
+  ],
+  "ketoprofen": [
+   "酮洛芬"
+  ],
+  "ketorolac": [
+   "酮咯酸",
+   "酮洛酸"
+  ],
+  "labetalol": [
+   "拉貝洛爾"
+  ],
+  "lactulose": [
+   "乳果糖"
+  ],
+  "lamivudine": [
+   "拉米夫定"
+  ],
+  "lamotrigine": [
+   "拉莫三嗪"
+  ],
+  "lapatinib": [
+   "拉帕替尼"
+  ],
+  "latanoprost": [
+   "拉坦前列素",
+   "拉坦前列腺素"
+  ],
+  "leflunomide": [
+   "來氟米特"
+  ],
+  "lepirudin": [
+   "雷匹魯定"
+  ],
+  "letrozole": [
+   "來曲唑"
+  ],
+  "leuprolide": [
+   "亮丙瑞林"
+  ],
+  "levetiracetam": [
+   "左乙拉西坦"
+  ],
+  "levodopa": [
+   "左旋多巴"
+  ],
+  "levofloxacin": [
+   "左氧氟沙星",
+   "左旋氧氟沙星"
+  ],
+  "levothyroxine": [
+   "左旋甲狀腺素",
+   "左甲狀腺素"
+  ],
+  "lidocaine": [
+   "利多卡因"
+  ],
+  "linaclotide": [
+   "林卡西肽",
+   "林納考特",
+   "林納洛肽"
+  ],
+  "lindane": [
+   "靈丹"
+  ],
+  "linezolid": [
+   "利奈唑胺"
+  ],
+  "liothyronine": [
+   "三碘甲狀腺原胺酸"
+  ],
+  "liraglutide": [
+   "利拉魯肽"
+  ],
+  "lomitapide": [
+   "洛米他匹"
+  ],
+  "loperamide": [
+   "洛哌丁胺"
+  ],
+  "lopinavir": [
+   "洛匹那韋"
+  ],
+  "lorazepam": [
+   "勞拉西泮"
+  ],
+  "lorcaserin": [
+   "洛卡塞林",
+   "洛卡色林"
+  ],
+  "losartan": [
+   "洛沙坦"
+  ],
+  "lovastatin": [
+   "洛伐他汀"
+  ],
+  "lubiprostone": [
+   "盧比普司通",
+   "盧比前列酮"
+  ],
+  "mebendazole": [
+   "美苯達唑"
+  ],
+  "mechlorethamine": [
+   "機氯乙胺"
+  ],
+  "meclizine": [
+   "美克氯嗪"
+  ],
+  "meclofenamate": [
+   "甲氯芬胺酸"
+  ],
+  "medroxyprogesterone": [
+   "醋酸甲羥孕酮",
+   "甲羥孕酮"
+  ],
+  "mefloquine": [
+   "美佛奎寧"
+  ],
+  "melagatran": [
+   "美拉加群"
+  ],
+  "melarsoprol": [
+   "美拉胂醇",
+   "美拉索普羅",
+   "硫胂密胺"
+  ],
+  "meloxicam": [
+   "美洛昔康"
+  ],
+  "memantine": [
+   "美金剛",
+   "美曼汀"
+  ],
+  "meperidine": [
+   "哌替啶"
+  ],
+  "mepolizumab": [
+   "美泊珠單株抗體"
+  ],
+  "meropenem": [
+   "美羅培南"
+  ],
+  "mesna": [
+   "美司納"
+  ],
+  "mestranol": [
+   "美司醇",
+   "炔雌醇甲醚"
+  ],
+  "metaproterenol": [
+   "美普特羅"
+  ],
+  "metformin": [
+   "二甲雙胍"
+  ],
+  "methadone": [
+   "美沙酮",
+   "美沙冬"
+  ],
+  "methimazole": [
+   "甲硫咪唑",
+   "甲巰咪唑"
+  ],
+  "methotrexate": [
+   "甲氨蝶呤"
+  ],
+  "methoxyflurane": [
+   "甲氧氟烷"
+  ],
+  "methyldopa": [
+   "甲基多巴"
+  ],
+  "methylprednisolone": [
+   "甲潑尼龍"
+  ],
+  "metoclopramide": [
+   "甲氧氯普胺"
+  ],
+  "metolazone": [
+   "美托拉宗"
+  ],
+  "metronidazole": [
+   "甲硝唑",
+   "甲硝達唑",
+   "硝基甲嘧唑乙醇"
+  ],
+  "metyrapone": [
+   "甲吡酮"
+  ],
+  "mexiletine": [
+   "美西律"
+  ],
+  "miconazole": [
+   "咪康唑"
+  ],
+  "midazolam": [
+   "咪達唑侖"
+  ],
+  "midodrine": [
+   "米多君"
+  ],
+  "mifepristone": [
+   "米非司酮"
+  ],
+  "milnacipran": [
+   "米那普侖"
+  ],
+  "milrinone": [
+   "米力農"
+  ],
+  "miltefosine": [
+   "米替福新"
+  ],
+  "minocycline": [
+   "美諾環素",
+   "米諾四環素",
+   "米諾環素"
+  ],
+  "minoxidil": [
+   "敏絡地爾",
+   "米諾地爾",
+   "敏氧地爾"
+  ],
+  "mipomersen": [
+   "米泊美生",
+   "米泊莫森"
+  ],
+  "mirabegron": [
+   "米拉貝隆"
+  ],
+  "mirtazapine": [
+   "米氮平"
+  ],
+  "misoprostol": [
+   "米索前列醇"
+  ],
+  "modafinil": [
+   "莫達非尼"
+  ],
+  "molsidomine": [
+   "莫西多明"
+  ],
+  "mometasone": [
+   "莫米他松"
+  ],
+  "montelukast": [
+   "孟魯司特"
+  ],
+  "morphine": [
+   "嗎啡"
+  ],
+  "mycophenolate mofetil": [
+   "麥莫酚鈉",
+   "莫菲酸莫酯"
+  ],
+  "mycophenolic acid": [
+   "麥考酚酸",
+   "莫菲酸"
+  ],
+  "nafcillin": [
+   "萘夫西林",
+   "納夫西林"
+  ],
+  "nalbuphine": [
+   "納布啡"
+  ],
+  "naloxone": [
+   "納洛酮"
+  ],
+  "naltrexone": [
+   "納曲酮"
+  ],
+  "naproxen": [
+   "納普生",
+   "萘普生"
+  ],
+  "natalizumab": [
+   "納他珠單抗",
+   "那他珠單株抗體",
+   "那他珠單株"
+  ],
+  "nateglinide": [
+   "奈格列奈"
+  ],
+  "necitumumab": [
+   "尼西妥單株抗體"
+  ],
+  "neostigmine": [
+   "新斯的明"
+  ],
+  "nesiritide": [
+   "奈西立肽",
+   "奈西利肽"
+  ],
+  "nicardipine": [
+   "尼卡地平"
+  ],
+  "nifedipine": [
+   "硝苯地平"
+  ],
+  "nikkomycin": [
+   "華光黴素"
+  ],
+  "nitroglycerin": [
+   "硝酸甘油",
+   "硝化甘油"
+  ],
+  "nitroprusside": [
+   "硝普鈉",
+   "亞硝基普魯士藍",
+   "亞硝基鐵氰化鈉"
+  ],
+  "nivolumab": [
+   "尼伏莫布"
+  ],
+  "nizatidine": [
+   "尼扎替丁"
+  ],
+  "nordiazepam": [
+   "去甲地西泮"
+  ],
+  "nystatin": [
+   "制黴菌素",
+   "制黴素",
+   "黴菌素"
+  ],
+  "octreotide": [
+   "奧曲肽"
+  ],
+  "olanzapine": [
+   "奧氮平",
+   "奧蘭扎平"
+  ],
+  "omadacycline": [
+   "歐瑪黴素"
+  ],
+  "omalizumab": [
+   "奧馬珠單抗",
+   "奧馬珠單株抗體",
+   "奧馬珠單株"
+  ],
+  "omeprazole": [
+   "奧美拉唑"
+  ],
+  "ondansetron": [
+   "昂丹司瓊"
+  ],
+  "oprelvekin": [
+   "奧普瑞維金",
+   "促巨核細胞生成素"
+  ],
+  "optochin": [
+   "奧普托辛",
+   "奧托琴"
+  ],
+  "orlistat": [
+   "奧利司他",
+   "奧立司他"
+  ],
+  "oseltamivir": [
+   "奧斯他偉",
+   "奧司他韋"
+  ],
+  "osimertinib": [
+   "奧希替尼"
+  ],
+  "ouabain": [
+   "烏巴苷"
+  ],
+  "oxaliplatin": [
+   "奧沙利鉑"
+  ],
+  "oxandrolone": [
+   "氧雄龍",
+   "氧甲龍",
+   "氧甲氫龍"
+  ],
+  "oxazepam": [
+   "奧沙西泮"
+  ],
+  "oxcarbazepine": [
+   "奧卡西平"
+  ],
+  "oxybutynin": [
+   "奧昔布寧"
+  ],
+  "paclitaxel": [
+   "紫杉醇"
+  ],
+  "palonosetron": [
+   "帕洛諾司瓊"
+  ],
+  "pamidronate": [
+   "帕米膦酸"
+  ],
+  "pancuronium": [
+   "潘庫溴銨"
+  ],
+  "panitumumab": [
+   "帕尼單抗",
+   "帕尼姆莫",
+   "帕尼妥單株抗體"
+  ],
+  "pantoprazole": [
+   "潘妥拉唑"
+  ],
+  "paramethasone": [
+   "參甲松"
+  ],
+  "paricalcitol": [
+   "帕立卡鈣醇"
+  ],
+  "paroxetine": [
+   "帕羅西汀"
+  ],
+  "pegloticase": [
+   "培格洛替酶",
+   "聚乙二醇化尿酸氧化酶"
+  ],
+  "pegvisomant": [
+   "培格維索曼特"
+  ],
+  "pembrolizumab": [
+   "派姆利珠單抗",
+   "培博利珠單抗",
+   "培姆羅利珠單抗"
+  ],
+  "pemetrexed": [
+   "培美曲塞"
+  ],
+  "penicillamine": [
+   "青黴胺"
+  ],
+  "pertuzumab": [
+   "帕妥單株抗體",
+   "帕妥珠單株抗體"
+  ],
+  "phenobarbital": [
+   "苯巴比妥"
+  ],
+  "phentermine": [
+   "芬特明"
+  ],
+  "phentolamine": [
+   "酚妥拉明"
+  ],
+  "phenytoin": [
+   "苯妥英鈉",
+   "苯妥英",
+   "苯妥因"
+  ],
+  "physostigmine": [
+   "毒扁豆鹼",
+   "菲斯提明"
+  ],
+  "pilocarpine": [
+   "匹羅卡品",
+   "毛果芸香鹼"
+  ],
+  "pindolol": [
+   "吲哚洛爾"
+  ],
+  "pioglitazone": [
+   "吡格列酮"
+  ],
+  "piperacillin": [
+   "哌拉西林"
+  ],
+  "piroxicam": [
+   "吡羅昔康"
+  ],
+  "plerixafor": [
+   "普立西福"
+  ],
+  "pralidoxime": [
+   "解磷定",
+   "派拉碘胺",
+   "普拉利多辛"
+  ],
+  "pramipexole": [
+   "普拉克索"
+  ],
+  "prasugrel": [
+   "普拉格雷"
+  ],
+  "praziquantel": [
+   "吡喹酮"
+  ],
+  "prazosin": [
+   "普樂沙"
+  ],
+  "prednisolone": [
+   "潑尼松龍"
+  ],
+  "prednisone": [
+   "潑尼松",
+   "強的松",
+   "普尼松"
+  ],
+  "probenecid": [
+   "丙磺舒",
+   "普羅貝尼德"
+  ],
+  "procainamide": [
+   "普魯卡因胺"
+  ],
+  "procaine": [
+   "普魯卡因"
+  ],
+  "propafenone": [
+   "普羅帕酮"
+  ],
+  "propofol": [
+   "丙泊酚"
+  ],
+  "propranolol": [
+   "普萘洛爾"
+  ],
+  "propylthiouracil": [
+   "丙硫氧嘧啶",
+   "丙基硫氧嘧啶"
+  ],
+  "protamine sulfate": [
+   "魚精蛋白硫酸鹽"
+  ],
+  "prucalopride": [
+   "普卡洛普"
+  ],
+  "pseudoephedrine": [
+   "偽麻黃素"
+  ],
+  "psilocybin": [
+   "裸蓋菇素"
+  ],
+  "puromycin": [
+   "嘌呤黴素"
+  ],
+  "pyrazinamide": [
+   "吡嗪醯胺"
+  ],
+  "pyridostigmine": [
+   "吡啶斯的明"
+  ],
+  "pyrimethamine": [
+   "乙胺嘧啶"
+  ],
+  "quazepam": [
+   "誇西泮"
+  ],
+  "quinidine": [
+   "奎尼丁"
+  ],
+  "quinine": [
+   "奎寧"
+  ],
+  "quinupristin": [
+   "奎奴普丁"
+  ],
+  "quinupristin-dalfopristin": [
+   "奎奴普丁達福普汀"
+  ],
+  "raloxifene": [
+   "雷洛昔芬"
+  ],
+  "raltegravir": [
+   "拉特雷格韋"
+  ],
+  "ramelteon": [
+   "瑞美替翁",
+   "雷美替翁"
+  ],
+  "ramipril": [
+   "雷米普利"
+  ],
+  "ranitidine": [
+   "雷尼替丁",
+   "蘭尼替丁"
+  ],
+  "ranolazine": [
+   "拉諾拉嗪",
+   "蘭諾拉辛"
+  ],
+  "rapamycin": [
+   "雷帕黴素"
+  ],
+  "rasagiline": [
+   "拉沙吉林"
+  ],
+  "rasburicase": [
+   "瑞舒瑞卡"
+  ],
+  "repaglinide": [
+   "瑞格列奈"
+  ],
+  "repinotan": [
+   "瑞匹諾坦",
+   "雷匹諾坦"
+  ],
+  "reslizumab": [
+   "瑞利珠單抗"
+  ],
+  "ribavirin": [
+   "利巴韋林",
+   "雷巴威林"
+  ],
+  "rifabutin": [
+   "利福布丁"
+  ],
+  "rifampicin": [
+   "利福平",
+   "立汎黴素"
+  ],
+  "rifampin": [
+   "利福平",
+   "立汎黴素"
+  ],
+  "rilonacept": [
+   "瑞洛奈普",
+   "瑞洛賽普"
+  ],
+  "riociguat": [
+   "利奧西呱"
+  ],
+  "ritanserin": [
+   "利坦色林"
+  ],
+  "ritodrine": [
+   "利托君"
+  ],
+  "ritonavir": [
+   "利托那韋"
+  ],
+  "rituximab": [
+   "利妥昔單抗",
+   "利妥昔單株抗體"
+  ],
+  "rivaroxaban": [
+   "利伐沙班"
+  ],
+  "rivastigmine": [
+   "利斯的明",
+   "利瓦斯替明"
+  ],
+  "rocuronium": [
+   "羅庫溴銨"
+  ],
+  "rofecoxib": [
+   "羅非昔布"
+  ],
+  "roflumilast": [
+   "羅氟司特",
+   "羅氟米司特"
+  ],
+  "romiplostim": [
+   "羅米普司"
+  ],
+  "romosozumab": [
+   "羅莫蘇單株抗體"
+  ],
+  "ropinirole": [
+   "羅匹尼羅"
+  ],
+  "rosiglitazone": [
+   "羅格列酮"
+  ],
+  "sacubitril": [
+   "沙庫巴曲"
+  ],
+  "sacubitrilat": [
+   "沙庫巴曲拉"
+  ],
+  "salbutamol": [
+   "沙丁胺醇"
+  ],
+  "salmeterol": [
+   "沙美特羅"
+  ],
+  "saxagliptin": [
+   "沙格列汀"
+  ],
+  "scopolamine": [
+   "東莨菪鹼"
+  ],
+  "secukinumab": [
+   "舒庫侖單"
+  ],
+  "selegiline": [
+   "司來吉蘭",
+   "塞利吉林",
+   "西吉林",
+   "司吉比利"
+  ],
+  "selepressin": [
+   "賽立普辛"
+  ],
+  "sevelamer": [
+   "賽維拉米爾"
+  ],
+  "sevoflurane": [
+   "七氟烷"
+  ],
+  "sibutramine": [
+   "西布曲明"
+  ],
+  "sildenafil": [
+   "西地那非"
+  ],
+  "simvastatin": [
+   "辛伐他汀"
+  ],
+  "siponimod": [
+   "西波尼莫德"
+  ],
+  "sirolimus": [
+   "西羅莫司"
+  ],
+  "sitagliptin": [
+   "西他列汀"
+  ],
+  "sodium nitroprusside": [
+   "硝普鈉"
+  ],
+  "sofosbuvir": [
+   "索華迪",
+   "索非布韋"
+  ],
+  "sorafenib": [
+   "索拉非尼"
+  ],
+  "sordarin": [
+   "糞殼菌素"
+  ],
+  "sotalol": [
+   "索他洛爾"
+  ],
+  "spironolactone": [
+   "螺內酯"
+  ],
+  "streptomycin": [
+   "鏈黴素"
+  ],
+  "strontium ranelate": [
+   "雷奈酸鍶"
+  ],
+  "strychnine": [
+   "番木鼈鹼"
+  ],
+  "succimer": [
+   "二巰基丁二酸",
+   "琥珀酸二巰基丁二酸"
+  ],
+  "succinylcholine": [
+   "琥珀膽鹼",
+   "琥珀醯膽鹼"
+  ],
+  "sucralfate": [
+   "硫糖鋁",
+   "硫酸鋁鉍"
+  ],
+  "sulbactam": [
+   "舒巴坦"
+  ],
+  "sulfacetamide": [
+   "磺胺醋醯鈉"
+  ],
+  "sulfamethoxazole": [
+   "磺胺甲噁唑",
+   "磺胺甲基異噁唑",
+   "磺胺甲基異唑"
+  ],
+  "sulfinpyrazone": [
+   "磺吡酮",
+   "沙芬吡唑"
+  ],
+  "sulindac": [
+   "舒林酸",
+   "蘇林達克"
+  ],
+  "sulpiride": [
+   "舒必利"
+  ],
+  "sumatriptan": [
+   "舒馬曲坦",
+   "舒馬普坦",
+   "三唑膦"
+  ],
+  "sunitinib": [
+   "蘇尼替尼",
+   "舒尼替尼"
+  ],
+  "tacrolimus": [
+   "他克莫司"
+  ],
+  "tadalafil": [
+   "他達拉非"
+  ],
+  "tamoxifen": [
+   "他莫昔芬"
+  ],
+  "tamsulosin": [
+   "坦索羅辛"
+  ],
+  "tasimelteon": [
+   "塔西美隆"
+  ],
+  "tazobactam": [
+   "塔佐巴坦",
+   "他唑巴坦"
+  ],
+  "tedizolid": [
+   "替達唑利"
+  ],
+  "tegaserod": [
+   "替加色羅"
+  ],
+  "teicoplanin": [
+   "替考拉寧"
+  ],
+  "telavancin": [
+   "泰拉凡黴素"
+  ],
+  "telithromycin": [
+   "泰利黴素"
+  ],
+  "temozolomide": [
+   "替莫唑胺"
+  ],
+  "tenecteplase": [
+   "替奈普酶"
+  ],
+  "tenofovir": [
+   "替諾福韋"
+  ],
+  "terbinafine": [
+   "特比萘芬"
+  ],
+  "terbutaline": [
+   "特布他林"
+  ],
+  "teriflunomide": [
+   "替氟隆米德"
+  ],
+  "terlipressin": [
+   "泰立普辛"
+  ],
+  "testosterone cypionate": [
+   "睪酮環戊丙酸酯"
+  ],
+  "tetrabenazine": [
+   "四苯嗪"
+  ],
+  "tetracycline": [
+   "四環黴素",
+   "四環素"
+  ],
+  "theophylline": [
+   "茶鹼"
+  ],
+  "thiopental": [
+   "硫噴妥鈉"
+  ],
+  "tiagabine": [
+   "替加賓"
+  ],
+  "ticagrelor": [
+   "替格瑞洛"
+  ],
+  "ticlopidine": [
+   "噻氯匹定"
+  ],
+  "timolol": [
+   "替莫洛爾"
+  ],
+  "tiotropium": [
+   "噻托溴銨",
+   "替阿托品"
+  ],
+  "tiprolisant": [
+   "替普羅利桑"
+  ],
+  "tirofiban": [
+   "替羅非班"
+  ],
+  "tisagenlecleucel": [
+   "替沙格倫賽"
+  ],
+  "tizanidine": [
+   "替扎尼定"
+  ],
+  "tobramycin": [
+   "妥布黴素"
+  ],
+  "tocilizumab": [
+   "妥珠單抗",
+   "妥昔珠單株抗體"
+  ],
+  "tolbutamide": [
+   "丁磺醯脲"
+  ],
+  "tolterodine": [
+   "托特羅定"
+  ],
+  "tolvaptan": [
+   "托伐普坦"
+  ],
+  "topiramate": [
+   "托吡酯"
+  ],
+  "toremifene": [
+   "托瑞米芬"
+  ],
+  "tramadol": [
+   "曲馬多"
+  ],
+  "tranexamic acid": [
+   "傳明酸",
+   "傳尼酸"
+  ],
+  "trastuzumab": [
+   "曲妥珠單抗",
+   "曲妥珠單株抗體",
+   "曲妥珠單株"
+  ],
+  "trazodone": [
+   "曲唑酮"
+  ],
+  "treprostinil": [
+   "曲前列寧",
+   "曲前列環素"
+  ],
+  "triamcinolone": [
+   "曲安西龍"
+  ],
+  "triamterene": [
+   "三氨蝶呤"
+  ],
+  "triazolam": [
+   "三唑侖"
+  ],
+  "trifluridine": [
+   "三氟尿苷"
+  ],
+  "trilostane": [
+   "曲洛司坦"
+  ],
+  "trimethoprim": [
+   "甲氧苄啶",
+   "甲氧葉酸嘧啶"
+  ],
+  "trimethoprim-sulfamethoxazole": [
+   "複方新諾明"
+  ],
+  "tropicamide": [
+   "托吡卡胺",
+   "妥吡卡胺"
+  ],
+  "trospium": [
+   "特羅匹銨"
+  ],
+  "unithiol": [
+   "二巰基丙磺酸鈉"
+  ],
+  "ustekinumab": [
+   "優特克單抗"
+  ],
+  "valacyclovir": [
+   "伐昔洛韋"
+  ],
+  "valinomycin": [
+   "纈氨黴素"
+  ],
+  "valproate": [
+   "丙戊酸"
+  ],
+  "valproic acid": [
+   "丙戊酸"
+  ],
+  "valsartan": [
+   "伐沙坦"
+  ],
+  "vancomycin": [
+   "萬古黴素",
+   "凡科黴素"
+  ],
+  "varenicline": [
+   "瓦倫尼克林"
+  ],
+  "vecuronium": [
+   "維庫溴銨"
+  ],
+  "venlafaxine": [
+   "文拉法辛"
+  ],
+  "verapamil": [
+   "維拉帕米"
+  ],
+  "vinblastine": [
+   "文布拉斯汀",
+   "長春鹼",
+   "長春花鹼"
+  ],
+  "vincristine": [
+   "長春新鹼",
+   "文克里斯汀",
+   "文氏鹼"
+  ],
+  "vinorelbine": [
+   "長春瑞濱",
+   "文瑞比林"
+  ],
+  "volanesorsen": [
+   "沃拉內索生"
+  ],
+  "vorapaxar": [
+   "伏拉帕沙"
+  ],
+  "voriconazole": [
+   "伏立康唑"
+  ],
+  "warfarin": [
+   "華法林"
+  ],
+  "zafirlukast": [
+   "扎非盧斯特",
+   "扎非盧卡斯",
+   "扎非盧卡斯特"
+  ],
+  "zaleplon": [
+   "扎來普隆"
+  ],
+  "zidovudine": [
+   "唑凡丁",
+   "齊多夫定"
+  ],
+  "zileuton": [
+   "齊留通",
+   "西列通",
+   "西雷諾通"
+  ],
+  "ziprasidone": [
+   "齊拉西酮"
+  ],
+  "zolpidem": [
+   "唑吡坦"
+  ]
+ }
+}

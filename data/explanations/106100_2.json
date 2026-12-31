@@ -2,7 +2,7 @@
   "model": "Qwen3.5-35B-A3B",
   "questions": {
     "1": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n黃熱病毒（yellow fever virus）與丙型肝炎病毒（Hepatitis C virus）同屬黃病毒科（Flaviviridae）。\n此類病毒均為單股正鏈 RNA 分子（molecule），結構穩定。\n兩者皆具有包膜（envelope），且基因組結構相似，故歸於同一分類。\n臨床診斷需依賴血清學檢查或核酸檢測來確認感染狀態。\n\n**選項解析**\n- (A) 甲型肝炎病毒（Hepatitis A virus）屬於小 RNA 病毒科（Picornaviridae）。\n- (B) 乙型肝炎病毒（Hepatitis B virus）屬於嗜肝 DNA 病毒科（Hepadnaviridae）。\n- (C) 丙型肝炎病毒與黃熱病毒同屬黃病毒科，故為正確選項。\n- (D) 丁型肝炎病毒（Hepatitis D virus）屬於衛星病毒（satellite virus），需依賴乙型肝炎病毒複製。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n黃熱病毒（yellow fever virus）與C型肝炎病毒（Hepatitis C virus）同屬黃病毒科（Flaviviridae）。\n此類病毒均為單股正鏈 RNA 分子（molecule），結構穩定。\n兩者皆具有包膜（envelope），且基因組結構相似，故歸於同一分類。\n臨床診斷需依賴血清學檢查或核酸檢測來確認感染狀態。\n\n**選項解析**\n- (A) A型肝炎病毒（Hepatitis A virus）屬於小 RNA 病毒科（Picornaviridae）。\n- (B) B型肝炎病毒（Hepatitis B virus）屬於嗜肝 DNA 病毒科（Hepadnaviridae）。\n- (C) C型肝炎病毒與黃熱病毒同屬黃病毒科，故為正確選項。\n- (D) D型肝炎病毒（Hepatitis D virus）屬於衛星病毒（satellite virus），需依賴B型肝炎病毒複製。",
       "level": "unchecked"
     },
     "2": {
@@ -22,7 +22,7 @@
       "level": "unchecked"
     },
     "6": {
-      "text": "**答案：A、B**\n\n**關鍵觀念**\n嗜肺性退伍軍人菌（Legionella pneumophila）為胞內寄生細菌，治療需選擇能進入細胞內的抗生素（antibiotic）。大環內酯類（macrolide）藥物如阿奇黴素（azithromycin）是臨床首選，克林達黴素（clindamycin）因作用機轉相似亦被納入正確選項。\n\n**選項解析**\n- (A) 克林達黴素屬於林可醯胺類抗生素（lincosamide），結合細菌核糖體（ribosome）50S 次單元抑制蛋白質合成，本題視同有效藥物給分。\n- (B) 阿奇黴素屬大環內酯類抗生素，能穿透細胞膜（cell membrane）並累積於胞內，對嗜肺性退伍軍人菌具良好活性。\n- (C) 安比西林（ampicillin）為青黴素類抗生素（penicillin），主要抑制細菌細胞壁合成，無法有效殺滅胞內寄生菌，故不適合使用。\n- (D) 兩性黴素 B（amphotericin B）是抗黴菌藥物（antifungal），針對真菌細胞膜作用，對細菌無效，因此排除此選項。",
+      "text": "**答案：A、B**\n\n**關鍵觀念**\n嗜肺性退伍軍人菌（Legionella pneumophila）為胞內寄生細菌，治療需選擇能進入細胞內的抗生素（antibiotic）。大環內酯類（macrolide）藥物如阿奇黴素（azithromycin）是臨床首選，克林達黴素（clindamycin）因作用機轉相似亦被納入正確選項。\n\n**選項解析**\n- (A) 克林達黴素屬於 lincosamide 類抗生素，結合細菌核糖體（ribosome）50S 次單元抑制蛋白質合成，本題視同有效藥物給分。\n- (B) 阿奇黴素屬大環內酯類抗生素，能穿透細胞膜（cell membrane）並累積於胞內，對嗜肺性退伍軍人菌具良好活性。\n- (C) 安比西林（ampicillin）為青黴素類抗生素（penicillin），主要抑制細菌細胞壁合成，無法有效殺滅胞內寄生菌，故不適合使用。\n- (D) 兩性黴素 B（amphotericin B）是抗黴菌藥物（antifungal），針對真菌細胞膜作用，對細菌無效，因此排除此選項。",
       "level": "unchecked"
     },
     "7": {
@@ -98,7 +98,7 @@
       "level": "unchecked"
     },
     "25": {
-      "text": "**答案：(C)**\n\n**關鍵觀念**\n本題考的是免疫球蛋白 (Immunoglobulin) 在過敏反應中的角色。\n過敏性氣喘 (Allergic asthma) 屬於第一型超敏反應 (Type I hypersensitivity)。\n此類反應主要由免疫球蛋白 E (IgE) 介導產生。\n特異性 IgE (Specific IgE) 會結合在肥大細胞 (Mast cell) 表面受體。\n醫師抽血檢測即為測量血清中對過敏原 (Allergen) 具特異性之抗體。\n此抗體濃度升高與氣喘發作有高度相關性。\n當再次接觸過敏原 時，會導致發炎介質 (Inflammatory mediators) 釋放。\n\n**選項解析**\n- (A) 免疫球蛋白 M (IgM) 主要參與初次免疫反應，分子量 (Molecular weight) 大，不是過敏抗體。\n- (B) 免疫球蛋白 G (IgG) 是血清中含量最多的免疫球蛋白，負責二次免疫。\n- (C) IgE 與過敏原結合後會引發肥大細胞去顆粒作用 (Degranulation)。\n- (D) 免疫球蛋白 A (IgA) 主要存在於黏膜表面，提供局部免疫保護。",
+      "text": "**答案：(C)**\n\n**關鍵觀念**\n本題考的是免疫球蛋白 (Immunoglobulin) 在過敏反應中的角色。\n過敏性氣喘 (Allergic asthma) 屬於第一型超敏反應 (Type I hypersensitivity)。\n此類反應主要由免疫球蛋白 E (IgE) 介導產生。\n特異性 IgE (Specific IgE) 會結合在肥大細胞 (Mast cell) 表面受體。\n醫師抽血檢測即為測量血清中對過敏原 (Allergen) 具特異性之抗體。\n此抗體濃度升高與氣喘發作有高度相關性。\n當再次接觸過敏原時，會導致發炎介質 (Inflammatory mediators) 釋放。\n\n**選項解析**\n- (A) 免疫球蛋白 M (IgM) 主要參與初次免疫反應，分子量 (Molecular weight) 大，不是過敏抗體。\n- (B) 免疫球蛋白 G (IgG) 是血清中含量最多的免疫球蛋白，負責二次免疫。\n- (C) IgE 與過敏原結合後會引發肥大細胞去顆粒作用 (Degranulation)。\n- (D) 免疫球蛋白 A (IgA) 主要存在於黏膜表面，提供局部免疫保護。",
       "level": "unchecked"
     },
     "26": {
@@ -114,7 +114,7 @@
       "level": "unchecked"
     },
     "29": {
-      "text": "**答案：（B）**\n\n**關鍵觀念**\n班氏絲蟲（Wuchereria bancrofti）的微絲蟲（microfilaria）具有夜間週期性（nocturnal periodicity）。\n白天時微絲蟲多藏匿於肺血管（pulmonary vessels）內。\n周邊血液（peripheral blood）檢查常呈陰性。\n乙胺嗪（diethylcarbamazine）可改變微絲蟲的週期性，使其移至周邊血液。\n此藥亦能殺滅成蟲與微絲蟲，是治療淋巴絲蟲病（lymphatic filariasis）的首選藥物。\n\n**選項解析**\n- (A) 阿苯達唑（albendazole）為廣效型驅蟲藥，雖可用於絲蟲病，但無法顯著改變微絲蟲的夜間週期性以利白天採檢。\n- (B) 乙胺嗪能促使藏匿的微絲蟲移入周邊血液，使白天採血檢查陽性率提高，故為正確答案。\n- (C) 吡喹酮（praziquantel）主要用於吸蟲（trematodes）與絛蟲（cestodes）感染，對線蟲類（nematodes）如絲蟲無效。\n- (D) 甲硝唑（metronidazole）用於原蟲（protozoa）感染或厭氧菌（anaerobic bacteria）感染，不適用於寄生線蟲病治療。",
+      "text": "**答案：（B）**\n\n**關鍵觀念**\n班氏絲蟲（Wuchereria bancrofti）的微絲蟲（microfilaria）具有夜間週期性（nocturnal periodicity）。\n白天時微絲蟲多藏匿於肺血管（pulmonary vessels）內。\n周邊血液（peripheral blood）檢查常呈陰性。\ndiethylcarbamazine 可改變微絲蟲的週期性，使其移至周邊血液。\n此藥亦能殺滅成蟲與微絲蟲，是治療淋巴絲蟲病（lymphatic filariasis）的首選藥物。\n\n**選項解析**\n- (A) albendazole 為廣效型驅蟲藥，雖可用於絲蟲病，但無法顯著改變微絲蟲的夜間週期性以利白天採檢。\n- (B) diethylcarbamazine 能促使藏匿的微絲蟲移入周邊血液，使白天採血檢查陽性率提高，故為正確答案。\n- (C) praziquantel 主要用於吸蟲（trematodes）與絛蟲（cestodes）感染，對線蟲類（nematodes）如絲蟲無效。\n- (D) metronidazole 用於原蟲（protozoa）感染或厭氧菌（anaerobic bacteria）感染，不適用於寄生線蟲病治療。",
       "level": "unchecked"
     },
     "30": {
@@ -122,7 +122,7 @@
       "level": "unchecked"
     },
     "31": {
-      "text": "**答案：（C）**\n\n**關鍵觀念**\n衛氏肺吸蟲 (Paragonimus westermani) 為寄生於人體肺部 (lungs)。其分類為扁形動物門吸蟲綱。其生活史需第一中間宿主淡水蝸牛 (snail) 參與。第二中間宿主為甲殼類，如淡水螃蟹 (freshwater crab) 或螯蝦 (crayfish)。人類因生食含囊狀幼蟲 (metacercaria) 之宿主而感染。\n\n**選項解析**\n- (A) 生食淡水魚主要導致華枝睪吸蟲 (Clonorchis sinensis) 感染，非肺吸蟲。\n- (B) 水生植物可能傳播布氏姜片蟲 (Fasciolopsis buski)，與本題無關。\n- (C) 正確，囊狀幼蟲 包圍於淡水螃蟹肌肉組織 (muscle tissue) 內，生食即為感染源。\n- (D) 尾動幼蟲 (cercaria) 鑽入皮膚是血吸蟲 (Schistosoma) 的感染方式。",
+      "text": "**答案：（C）**\n\n**關鍵觀念**\n衛氏肺吸蟲 (Paragonimus westermani) 為寄生於人體肺部 (lungs)。其分類為扁形動物門吸蟲綱。其生活史需第一中間宿主淡水蝸牛 (snail) 參與。第二中間宿主為甲殼類，如淡水螃蟹 (freshwater crab) 或螯蝦 (crayfish)。人類因生食含囊狀幼蟲 (metacercaria) 之宿主而感染。\n\n**選項解析**\n- (A) 生食淡水魚主要導致華枝睪吸蟲 (Clonorchis sinensis) 感染，非肺吸蟲。\n- (B) 水生植物可能傳播布氏姜片蟲 (Fasciolopsis buski)，與本題無關。\n- (C) 正確，囊狀幼蟲包圍於淡水螃蟹肌肉組織 (muscle tissue) 內，生食即為感染源。\n- (D) 尾動幼蟲 (cercaria) 鑽入皮膚是血吸蟲 (Schistosoma) 的感染方式。",
       "level": "unchecked"
     },
     "32": {
@@ -130,11 +130,11 @@
       "level": "unchecked"
     },
     "33": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n此題考的是利什曼原蟲（Leishmania）引起的內臟利什曼病。\n病原體在巨噬細胞（macrophage）內以無鞭毛體（amastigote）形式存在。\n典型症狀包含長期發燒、貧血及肝脾腫大（hepatosplenomegaly）。\n印度是該疾病流行區，俗稱黑熱病（black fever）。\n\n**選項解析**\n- (A) 黑水熱（blackwater fever）是瘧疾嚴重併發症。\n  特徵為血紅素尿。\n  骨髓檢查不會發現無鞭毛體。\n  故排除此選項。\n- (B) 黑熱病即內臟利什曼病。\n  符合印度旅行史與臨床表現。\n  骨髓巨噬細胞內可找到無鞭毛體。\n  為正確診斷依據。\n- (C) 絲蟲症（filariasis）主要侵犯淋巴系統。\n  血液檢查可見微絲蚴（microfilaria）。\n  不會導致肝脾腫大。\n  亦不會在骨髓出現無鞭毛體。\n- (D) 卡格氏症（Chagas'disease）由克氏錐蟲（Trypanosoma cruzi）引起。\n  流行於美洲。\n  患者有印度旅行史，且病理表現不同。\n  故不選此項。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n此題考的是利什曼原蟲（Leishmania）引起的內臟利什曼病。\n病原體在巨噬細胞（macrophage）內以無鞭毛體（amastigote）形式存在。\n典型症狀包含長期發燒、貧血及肝脾腫大（hepatosplenomegaly）。\n印度是該疾病流行區，俗稱黑熱病（black fever）。\n\n**選項解析**\n- (A) 黑水熱（blackwater fever）是瘧疾嚴重併發症。\n  特徵為血紅素尿。\n  骨髓檢查不會發現無鞭毛體。\n  故排除此選項。\n- (B) 黑熱病即內臟利什曼病。\n  符合印度旅行史與臨床表現。\n  骨髓巨噬細胞內可找到無鞭毛體。\n  為正確診斷依據。\n- (C) 絲蟲症（filariasis）主要侵犯淋巴系統。\n  血液檢查可見微絲蟲（microfilaria）。\n  不會導致肝脾腫大。\n  亦不會在骨髓出現無鞭毛體。\n- (D) 卡格氏症（Chagas'disease）由克氏錐蟲（Trypanosoma cruzi）引起。\n  流行於美洲。\n  患者有印度旅行史，且病理表現不同。\n  故不選此項。",
       "level": "unchecked"
     },
     "34": {
-      "text": "**答案：（D）**\n\n**關鍵觀念**\n痢疾阿米巴（Entamoeba histolytica）是引起腸外阿米巴病（extra-intestinal amebiasis）的主要病原體。\n阿米巴肝膿瘍（amebic liver abscess）好發於右葉肝臟（right lobe of liver）。\n此因門靜脈（portal vein）引流方向所致。\n滋養體（trophozoites）主要存活於膿瘍壁邊緣，中央為無菌壞死區。\n治療首選藥物為甲硝唑（metronidazole），美苯達唑（mebendazole）對肝膿瘍無效。\n\n**選項解析**\n- (A) 阿米巴肝膿瘍因解剖位置關係，常發生在右葉肝臟，非左葉肝臟（left lobe of liver）。\n- (B) 在膿瘍的中央採檢體，檢出其滋養體的機會較小，因該處為液化壞死組織。\n- (C) 阿米巴肝膿瘍的第一線用藥為甲硝唑，美苯達唑主要用於腸道線蟲感染（intestinal nematode infection）。\n- (D) 阿米巴腫（ameboma）為慢性肉芽腫性病變，常易被誤診為惡性腫瘤（malignant tumor）。",
+      "text": "**答案：（D）**\n\n**關鍵觀念**\n痢疾阿米巴（Entamoeba histolytica）是引起腸外阿米巴病（extra-intestinal amebiasis）的主要病原體。\n阿米巴肝膿瘍（amebic liver abscess）好發於右葉肝臟（right lobe of liver）。\n此因門靜脈（portal vein）引流方向所致。\n滋養體（trophozoites）主要存活於膿瘍壁邊緣，中央為無菌壞死區。\n治療首選藥物為 metronidazole，mebendazole 對肝膿瘍無效。\n\n**選項解析**\n- (A) 阿米巴肝膿瘍因解剖位置關係，常發生在右葉肝臟，非左葉肝臟（left lobe of liver）。\n- (B) 在膿瘍的中央採檢體，檢出其滋養體的機會較小，因該處為液化壞死組織。\n- (C) 阿米巴肝膿瘍的第一線用藥為 metronidazole，mebendazole 主要用於腸道線蟲感染（intestinal nematode infection）。\n- (D) 阿米巴腫（ameboma）為慢性肉芽腫性病變，常易被誤診為惡性腫瘤（malignant tumor）。",
       "level": "unchecked"
     },
     "35": {
@@ -206,23 +206,23 @@
       "level": "unchecked"
     },
     "53": {
-      "text": "**答案：（A）**\n\n**關鍵觀念**\n抗甲狀腺機能亢進藥物（Antithyroid drugs）中，過氯酸鹽（Perchlorate）主要作用於碘離子（iodide）的轉運過程。它競爭性地阻斷鈉/碘同向運輸體（sodium-iodide symporter, NIS）。這與抑制甲狀腺過氧化物酶（thyroid peroxidase）的藥物機轉完全不同。\n\n**選項解析**\n- (A) 正確。過氯酸鹽能阻斷甲狀腺攝取碘離子（thyroidal uptake of iodide）的作用。它競爭性地抑制鈉/碘同向運輸體。因此可減少原料進入甲狀腺細胞。\n- (B) 錯誤。抑制甲狀腺過氧化物酶催化反應（thyroid peroxidase-catalytic reaction）是硫脲類藥物（thioamides）的機轉。例如丙基硫氧嘧啶（propylthiouracil, PTU）。\n- (C) 錯誤。過氯酸鹽並不促進周邊將 triiodothyronine（T₃）及 tetraiodothyronine（T₄）進行脫碘化作用（deiodination）。此非其主要藥理特性。\n- (D) 錯誤。抑制碘有機化（iodine organification）又減少甲狀腺素釋放，是高劑量碘化物（iodides）的作用。過氯酸鹽不直接影響這些步驟。",
+      "text": "**答案：（A）**\n\n**關鍵觀念**\n抗甲狀腺機能亢進藥物（Antithyroid drugs）中，過氯酸鹽（Perchlorate）主要作用於碘離子（iodide）的轉運過程。它競爭性地阻斷鈉/碘同向運輸體（sodium-iodide symporter, NIS）。這與抑制甲狀腺過氧化物酶（thyroid peroxidase）的藥物機轉完全不同。\n\n**選項解析**\n- (A) 正確。過氯酸鹽能阻斷甲狀腺攝取碘離子（thyroidal uptake of iodide）的作用。它競爭性地抑制鈉/碘同向運輸體。因此可減少原料進入甲狀腺細胞。\n- (B) 錯誤。抑制甲狀腺過氧化物酶催化反應（thyroid peroxidase-catalytic reaction）是硫脲類藥物（thioamides）的機轉。例如 propylthiouracil（PTU）。\n- (C) 錯誤。過氯酸鹽並不促進周邊將 triiodothyronine（T₃）及 tetraiodothyronine（T₄）進行脫碘化作用（deiodination）。此非其主要藥理特性。\n- (D) 錯誤。抑制碘有機化（iodine organification）又減少甲狀腺素釋放，是高劑量碘化物（iodides）的作用。過氯酸鹽不直接影響這些步驟。",
       "level": "unchecked"
     },
     "54": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n肝硬化（Liver cirrhosis）會導致續發性醛固酮（Aldosterone）增多症，使鈉離子（Sodium ion）滯留。\n醛固酮受體阻斷劑（Aldosterone receptor antagonists）能拮抗此機轉，故為首選藥物。\n作用部位主要在腎臟（Kidney）集合管（Collecting duct），減少鈉重吸收。\n\n**選項解析**\n- (A) 甘露醇（Mannitol）是滲透性利尿藥（Osmotic diuretic），肝硬化患者使用易致肺水腫（Pulmonary edema），不建議作為首選。\n- (B) 依普利酮（Eplerenone）屬於醛固酮受體阻斷劑，能拮抗肝硬化的醛固酮作用，反應最佳。\n- (C) 布美他尼（Bumetanide）是亨利氏環利尿劑（Loop diuretic），雖可排水但無法對抗高醛固酮狀態，通常與 B 併用而非單用最佳。\n- (D) 噻嗪類（Thiazides）利尿效果較弱，不適用於嚴重肝硬化水腫之治療。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n肝硬化（Liver cirrhosis）會導致續發性醛固酮（Aldosterone）增多症，使鈉離子（Sodium ion）滯留。\n醛固酮受體阻斷劑（Aldosterone receptor antagonists）能拮抗此機轉，故為首選藥物。\n作用部位主要在腎臟（Kidney）集合管（Collecting duct），減少鈉重吸收。\n\n**選項解析**\n- (A) 甘露醇（Mannitol）是滲透性利尿藥（Osmotic diuretic），肝硬化患者使用易致肺水腫（Pulmonary edema），不建議作為首選。\n- (B) eplerenone 屬於醛固酮受體阻斷劑，能拮抗肝硬化的醛固酮作用，反應最佳。\n- (C) bumetanide 是亨利氏環利尿劑（Loop diuretic），雖可排水但無法對抗高醛固酮狀態，通常與 B 併用而非單用最佳。\n- (D) thiazide 類利尿效果較弱，不適用於嚴重肝硬化水腫之治療。",
       "level": "unchecked"
     },
     "55": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n急性肺水腫（Acute pulmonary edema）需要快速且強效的利尿作用來減輕心臟（Heart）負荷。\n亨利氏環利尿劑（Loop diuretics）作用於亨利氏環昇支厚段（Thick ascending limb of Loop of Henle）。\n抑制鈉鉀氯共輸送體（Na-K-2Cl cotransporter），能迅速排出體內多餘水分，改善呼吸困難。\n\n**選項解析**\n- (A) 噻嗪類利尿劑（Thiazide diuretics）屬於中效利尿劑，作用較弱且緩慢，不適合緊急狀況使用。\n- (B) 依他尼酸（Ethacrynic acid）屬於亨利氏環利尿劑，利尿效力強且起效迅速，可用於急性肺水腫病人。\n- (C) 乙醯唑胺（Acetazolamide）為碳酸酐酶抑制劑（Carbonic anhydrase inhibitors），主要用於代謝性鹼中毒（Metabolic alkalosis）或高山症（High altitude sickness），利尿效果有限。\n- (D) 螺內酯（Spironolactone）為保鉀利尿劑（Potassium-sparing diuretics），作用緩慢且弱，通常用於慢性心衰竭（Chronic heart failure）的長期治療。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n急性肺水腫（Acute pulmonary edema）需要快速且強效的利尿作用來減輕心臟（Heart）負荷。\n亨利氏環利尿劑（Loop diuretics）作用於亨利氏環昇支厚段（Thick ascending limb of Loop of Henle）。\n抑制鈉鉀氯共輸送體（Na-K-2Cl cotransporter），能迅速排出體內多餘水分，改善呼吸困難。\n\n**選項解析**\n- (A) thiazide 類利尿劑屬於中效利尿劑，作用較弱且緩慢，不適合緊急狀況使用。\n- (B) ethacrynic acid 屬於亨利氏環利尿劑，利尿效力強且起效迅速，可用於急性肺水腫病人。\n- (C) acetazolamide 為碳酸酐酶抑制劑（Carbonic anhydrase inhibitors），主要用於代謝性鹼中毒（Metabolic alkalosis）或高山症（High altitude sickness），利尿效果有限。\n- (D) spironolactone 為保鉀利尿劑（Potassium-sparing diuretics），作用緩慢且弱，通常用於慢性心衰竭（Chronic heart failure）的長期治療。",
       "level": "unchecked"
     },
     "56": {
-      "text": "**答案：C**\n\n**關鍵觀念**\nNeostigmine（新斯的明）屬於可逆性乙醯膽鹼酯酶抑制劑（acetylcholinesterase inhibitor）。\n此藥物會阻斷酵素（enzyme）活性，導致突觸間乙醯膽鹼（acetylcholine）濃度上升。\n過量中毒時，全身毒蕈鹼型（muscarinic）受體（receptor）會過度活化。\n臨床表現包含腺體分泌增加與平滑肌（smooth muscle）收縮等副交感神經（parasympathetic nerve）興奮症狀。\n眼部作用主要涉及該系統，導致瞳孔括約肌（sphincter pupillae）收縮。\n\n**選項解析**\n- (A) 腹瀉：腸道平滑肌張力增加，蠕動加快，引發腹瀉症狀。\n- (B) 流汗：汗腺（sweat gland）受交感神經（sympathetic nerve）膽鹼纖維支配，乙醯膽鹼作用會導致流汗。\n- (C) 散瞳：乙醯膽鹼活化瞳孔括約肌，造成縮瞳（miosis），不會引起散瞳。\n- (D) 排尿：膀胱逼尿肌（detrusor muscle）收縮且尿道內括約肌放鬆，促進尿液排出。",
+      "text": "**答案：C**\n\n**關鍵觀念**\nneostigmine 屬於可逆性乙醯膽鹼酯酶抑制劑（acetylcholinesterase inhibitor）。\n此藥物會阻斷酵素（enzyme）活性，導致突觸間乙醯膽鹼（acetylcholine）濃度上升。\n過量中毒時，全身毒蕈鹼型（muscarinic）受體（receptor）會過度活化。\n臨床表現包含腺體分泌增加與平滑肌（smooth muscle）收縮等副交感神經（parasympathetic nerve）興奮症狀。\n眼部作用主要涉及該系統，導致瞳孔括約肌（sphincter pupillae）收縮。\n\n**選項解析**\n- (A) 腹瀉：腸道平滑肌張力增加，蠕動加快，引發腹瀉症狀。\n- (B) 流汗：汗腺（sweat gland）受交感神經（sympathetic nerve）膽鹼纖維支配，乙醯膽鹼作用會導致流汗。\n- (C) 散瞳：乙醯膽鹼活化瞳孔括約肌，造成縮瞳（miosis），不會引起散瞳。\n- (D) 排尿：膀胱逼尿肌（detrusor muscle）收縮且尿道內括約肌放鬆，促進尿液排出。",
       "level": "unchecked"
     },
     "57": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n氣喘（Asthma）治療藥物（Drugs）主要用於擴張支氣管（Bronchus）或抑制發炎反應。β-受體阻斷劑（Beta-blockers）可能誘發支氣管收縮，因此氣喘患者應避免使用非選擇性藥物。本題考藥理學中不同類型的氣喘用藥及其禁忌症。\n\n**選項解析**\n- (A) cromolyn（色甘酸鈉）是肥大細胞（Mast cell）穩定劑。它能抑制發炎介質（Inflammatory mediators）釋放，用於預防氣喘發作。\n- (B) propranolol（普萘洛爾）是非選擇性β-受體阻斷劑（Non-selective beta-blocker）。它會阻斷支氣管平滑肌（Smooth muscle）上的β2 受體（Receptor），導致支氣管收縮，因此禁用於氣喘患者。\n- (C) zileuton（齊留通）是 5-脂氧合酶抑制劑（5-lipoxygenase inhibitor）。它能減少白三烯素（Leukotrienes）合成，用於控制氣喘症狀。\n- (D) beclomethasone（倍氯米松）是吸入型皮質類固醇（Corticosteroids）。它具有強效抗發炎作用，是長期控制氣喘的首選藥物。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n氣喘（Asthma）治療藥物（Drugs）主要用於擴張支氣管（Bronchus）或抑制發炎反應。β-受體阻斷劑（Beta-blockers）可能誘發支氣管收縮，因此氣喘患者應避免使用非選擇性藥物。本題考藥理學中不同類型的氣喘用藥及其禁忌症。\n\n**選項解析**\n- (A) cromolyn 是肥大細胞（Mast cell）穩定劑。它能抑制發炎介質（Inflammatory mediators）釋放，用於預防氣喘發作。\n- (B) propranolol 是非選擇性β-受體阻斷劑（Non-selective beta-blocker）。它會阻斷支氣管平滑肌（Smooth muscle）上的β2 受體（Receptor），導致支氣管收縮，因此禁用於氣喘患者。\n- (C) zileuton 是 5-脂氧合酶抑制劑（5-lipoxygenase inhibitor）。它能減少白三烯素（Leukotrienes）合成，用於控制氣喘症狀。\n- (D) beclomethasone 是吸入型皮質類固醇（Corticosteroids）。它具有強效抗發炎作用，是長期控制氣喘的首選藥物。",
       "level": "unchecked"
     },
     "58": {
@@ -230,15 +230,15 @@
       "level": "unchecked"
     },
     "59": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n苯二氮平類藥物（benzodiazepines）的代謝途徑差異，決定其臨床應用時機。部分藥物經肝臟氧化後會產生具有生物活性的代謝產物（metabolites）。這些活性代謝產物會延長藥效，不利於肝功能受損者使用。勞拉西泮（lorazepam）主要經葡萄糖醛酸結合反應（glucuronidation）直接排出。因此適合老年或肝病患者。\n\n**選項解析**\n- (A) Flurazepam 屬於長效型藥物，其代謝產物desalkylflurazepam 仍具活性。\n- (B) 地西泮（diazepam）經肝臟代謝後，會產生去甲地西泮（nordiazepam）、奧沙西泮（oxazepam）等具有生物活性的代謝產物。\n- (C) 勞拉西泮不經過氧化代謝，直接與葡萄糖醛酸結合，因此不會產生活性代謝產物。\n- (D) 氯氮卓（chlordiazepoxide）在體內經代謝後，會生成去甲基氯氮卓（desmethylchlordiazepoxide）等活性物質。",
+      "text": "**答案：C**\n\n**關鍵觀念**\nbenzodiazepine 類藥物的代謝途徑差異，決定其臨床應用時機。部分藥物經肝臟氧化後會產生具有生物活性的代謝產物（metabolites）。這些活性代謝產物會延長藥效，不利於肝功能受損者使用。lorazepam 主要經葡萄糖醛酸結合反應（glucuronidation）直接排出。因此適合老年或肝病患者。\n\n**選項解析**\n- (A) Flurazepam 屬於長效型藥物，其代謝產物desalkylflurazepam 仍具活性。\n- (B) diazepam 經肝臟代謝後，會產生 nordiazepam、oxazepam 等具有生物活性的代謝產物。\n- (C) lorazepam 不經過氧化代謝，直接與葡萄糖醛酸結合，因此不會產生活性代謝產物。\n- (D) chlordiazepoxide 在體內經代謝後，會生成 desmethylchlordiazepoxide 等活性物質。",
       "level": "unchecked"
     },
     "60": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n苯二氮平類藥物（benzodiazepines）依半衰期（half-life）可分為短效、中效與長效。\n短效鎮靜安眠藥（sedative-hypnotics）主要用於治療入睡困難。\n因代謝迅速所以作用時間較短。\n三唑侖（Triazolam）屬於超短效製劑，其半衰期在選項中最短，不適合長期使用。\n\n**選項解析**\n- (A) 阿普唑侖（Alprazolam）屬於中效苯二氮平類藥物，半衰期約數小時，具抗焦慮作用（anxiolytic effect）。\n- (B) 三唑侖為超短效鎮靜安眠藥，半衰期僅約兩至五小時，故選此項。\n- (C) 誇西泮（Quazepam）屬於長效藥物，其代謝物（metabolites）亦具活性，作用時間較久，易造成宿醉效應。\n- (D) 地西泮（Diazepam）為典型長效製劑，且含有活性代謝物，半衰期可達數日，需謹慎使用。",
+      "text": "**答案：B**\n\n**關鍵觀念**\nbenzodiazepine 類藥物依半衰期（half-life）可分為短效、中效與長效。\n短效鎮靜安眠藥（sedative-hypnotics）主要用於治療入睡困難。\n因代謝迅速所以作用時間較短。\ntriazolam 屬於超短效製劑，其半衰期在選項中最短，不適合長期使用。\n\n**選項解析**\n- (A) alprazolam 屬於中效 benzodiazepine 類藥物，半衰期約數小時，具抗焦慮作用（anxiolytic effect）。\n- (B) triazolam 為超短效鎮靜安眠藥，半衰期僅約兩至五小時，故選此項。\n- (C) quazepam 屬於長效藥物，其代謝物（metabolites）亦具活性，作用時間較久，易造成宿醉效應。\n- (D) diazepam 為典型長效製劑，且含有活性代謝物，半衰期可達數日，需謹慎使用。",
       "level": "unchecked"
     },
     "61": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n藥理學 (Pharmacology) 探討藥物 (drug) 作用活性 (activity) 的參數定義。效能 (efficacy) 與效力 (potency) 是獨立概念，無必然連動關係。治療指數 (therapeutic index) 反映藥物安全範圍，需比較中毒與有效劑量。受體儲備 (spare receptor) 主要影響敏感度，非毒性主因。\n\n**選項解析**\n- (A) 效能 指最大效應，效力 指達效所需劑量，兩者無正相關性。\n- (B) 治療指數 為中毒劑量與有效劑量比值，非同等效應下劑量比較。\n- (C) 作用在同一受體的藥物，因受體組織 (tissue) 分布不同，會產生不同療效與毒性。例如心臟與支氣管受體分佈差異。\n- (D) 受體儲備 使低濃度藥物即可達最大效應，增加敏感性而非直接導致毒性。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n藥理學 (Pharmacology) 探討藥物 (drug) 作用活性 (activity) 的參數定義。效能 (efficacy) 與效力 (potency) 是獨立概念，無必然連動關係。治療指數 (therapeutic index) 反映藥物安全範圍，需比較中毒與有效劑量。受體儲備 (spare receptor) 主要影響敏感度，非毒性主因。\n\n**選項解析**\n- (A) 效能指最大效應，效力指達效所需劑量，兩者無正相關性。\n- (B) 治療指數為中毒劑量與有效劑量比值，非同等效應下劑量比較。\n- (C) 作用在同一受體的藥物，因受體組織 (tissue) 分布不同，會產生不同療效與毒性。例如心臟與支氣管受體分佈差異。\n- (D) 受體儲備使低濃度藥物即可達最大效應，增加敏感性而非直接導致毒性。",
       "level": "unchecked"
     },
     "62": {
@@ -246,55 +246,55 @@
       "level": "unchecked"
     },
     "63": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n藥物（drug）進入中樞神經（central nervous system）取決於脂溶性（lipid solubility）。血腦屏障（blood brain barrier）會阻擋親水性分子（molecule）。治療腦膜炎（meningitis）的抗生素（antibiotic）需具備高穿透力。\n\n**選項解析**\n- (A) 頭孢唑林（cefazolin）屬於第一代頭孢菌素（cephalosporin）。此藥親水性強，不易通過血腦屏障，故不適合單獨使用。\n- (B) 紅黴素（erythromycin）屬於大環內酯類（macrolide）。其穿透中樞神經的能力極差，無法達效。\n- (C) 慶大黴素（gentamicin）屬於胺基糖苷類（aminoglycoside）。此藥物極性高，進入腦脊髓液濃度不足，不宜用於中樞感染。\n- (D) 利福平（rifampin）具有高度脂溶性。它能快速通過血腦屏障治療腦膜炎，是常用藥物之一。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n藥物（drug）進入中樞神經（central nervous system）取決於脂溶性（lipid solubility）。血腦屏障（blood brain barrier）會阻擋親水性分子（molecule）。治療腦膜炎（meningitis）的抗生素（antibiotic）需具備高穿透力。\n\n**選項解析**\n- (A) cefazolin 屬於第一代頭孢菌素（cephalosporin）。此藥親水性強，不易通過血腦屏障，故不適合單獨使用。\n- (B) 紅黴素（erythromycin）屬於大環內酯類（macrolide）。其穿透中樞神經的能力極差，無法達效。\n- (C) gentamicin 屬於胺基糖苷類（aminoglycoside）。此藥物極性高，進入腦脊髓液濃度不足，不宜用於中樞感染。\n- (D) rifampin 具有高度脂溶性。它能快速通過血腦屏障治療腦膜炎，是常用藥物之一。",
       "level": "unchecked"
     },
     "64": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n萬古黴素（Vancomycin）為糖肽類抗生素（glycopeptide）。其作用機轉是與細菌細胞壁前驅物結合。此結合阻斷了細胞壁的交聯過程。它無法穿透革蘭氏陰性菌外膜。針對耐甲氧西林葡萄球菌感染（Methicillin-resistant staphylococcal infection）有效。\n\n**選項解析**\n- (A) β-內醯胺類（beta-lactam）藥物會抑制轉肽酶（transpeptidase）。萬古黴素不直接抑制該酵素活性，而是阻礙其作用底物。\n- (B) 萬古黴素與胜肽醣酐鍊（peptidoglycan）末端之 D-丙胺酸-D-丙胺酸（D-alanine-D-alanine）結合。此作用阻斷轉糖基化（transglycosylation）與轉肽化（transpeptidation）反應。因此正確。\n- (C) 抑制 D-Ala 生成並非萬古黴素的主要機轉。此選項描述不精確，非其制菌方式。\n- (D) 桿菌肽（bacitracin）會抑制細菌萜醇（bactoprenol）的去磷酸化作用。這與萬古黴素的作用位點不同，兩者機制有異。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n萬古黴素（Vancomycin）為糖肽類抗生素（glycopeptide）。其作用機轉是與細菌細胞壁前驅物結合。此結合阻斷了細胞壁的交聯過程。它無法穿透革蘭氏陰性菌外膜。針對耐甲氧西林葡萄球菌感染（Methicillin-resistant staphylococcal infection）有效。\n\n**選項解析**\n- (A) β-內醯胺類（beta-lactam）藥物會抑制轉肽酶（transpeptidase）。萬古黴素不直接抑制該酵素活性，而是阻礙其作用底物。\n- (B) 萬古黴素與胜肽醣酐鍊（peptidoglycan）末端之 D-丙胺酸-D-丙胺酸（D-alanine-D-alanine）結合。此作用阻斷轉糖基化（transglycosylation）與轉肽化（transpeptidation）反應。因此正確。\n- (C) 抑制 D-Ala 生成並非萬古黴素的主要機轉。此選項描述不精確，非其制菌方式。\n- (D) bacitracin 會抑制細菌萜醇（bactoprenol）的去磷酸化作用。這與萬古黴素的作用位點不同，兩者機制有異。",
       "level": "unchecked"
     },
     "65": {
-      "text": "**答案：（A）**\n\n**關鍵觀念**\n貝伐昔單抗 (bevacizumab) 是一種抗血管新生藥物。\n它屬於單株抗體（monoclonal antibody）。\n此藥能直接與血管內皮生長因子 A（vascular endothelial growth factor-A）結合。\n結合後可阻斷其與受體作用，進而抑制腫瘤之血管新生（angiogenesis）。\n這能切斷腫瘤營養來源，達到抗癌效果。\n\n**選項解析**\n- (A) 貝伐昔單抗 正確。此藥為抗 VEGF 單株抗體，直接結合血管內皮生長因子 A（vascular endothelial growth factor-A），阻止其促進血管生成。\n- (B) 西妥昔單抗 (cetuximab) 錯誤。此藥針對表皮生長因子受體（epidermal growth factor receptor），用於大腸直腸癌（colorectal cancer）治療，不影響 VEGF。\n- (C) panitumumab 錯誤。此藥亦為抗表皮生長因子受體單株抗體，作用機轉與西妥昔單抗 相似，非針對血管新生途徑。\n- (D) 曲妥珠單抗 (trastuzumab) 錯誤。此藥針對人類表皮生長因子受體 2（human epidermal growth factor receptor 2），主要用於乳癌（breast cancer）治療。",
+      "text": "**答案：（A）**\n\n**關鍵觀念**\nbevacizumab 是一種抗血管新生藥物。\n它屬於單株抗體（monoclonal antibody）。\n此藥能直接與血管內皮生長因子 A（vascular endothelial growth factor-A）結合。\n結合後可阻斷其與受體作用，進而抑制腫瘤之血管新生（angiogenesis）。\n這能切斷腫瘤營養來源，達到抗癌效果。\n\n**選項解析**\n- (A) bevacizumab 正確。此藥為抗 VEGF 單株抗體，直接結合血管內皮生長因子 A（vascular endothelial growth factor-A），阻止其促進血管生成。\n- (B) cetuximab 錯誤。此藥針對表皮生長因子受體（epidermal growth factor receptor），用於大腸直腸癌（colorectal cancer）治療，不影響 VEGF。\n- (C) panitumumab 錯誤。此藥亦為抗表皮生長因子受體單株抗體，作用機轉與 cetuximab 相似，非針對血管新生途徑。\n- (D) trastuzumab 錯誤。此藥針對人類表皮生長因子受體 2（human epidermal growth factor receptor 2），主要用於乳癌（breast cancer）治療。",
       "level": "unchecked"
     },
     "66": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n華法林（Warfarin）屬於口服抗凝血劑。它的作用機轉是抑制維生素 K 環氧化物還原酶（vitamin K epoxide reductase）。這個酵素負責將氧化型的維生素 K（vitamin K）還原為活性型。活性型維生素 K 是凝血因子（coagulation factor）II、VII、IX、X 進行γ-羧基化（gamma-carboxylation）的必需輔因子。缺乏此反應會導致凝血因子無法發揮功能。\n\n**選項解析**\n- (A) 肝素（Heparin）主要作用於增強抗凝血酶 III（antithrombin III）活性。它不影響維生素 K 循環或凝血因子合成。\n- (B) 華法林確實抑制維生素 K 環氧化物還原酶。這會阻斷凝血因子的活化，符合題目描述。\n- (C) 組織型纖維蛋白溶酶原活化劑（tissue plasminogen activator）用於溶解血栓。它將纖維蛋白溶酶原（plasminogen）轉為纖維蛋白溶酶（plasmin）。與凝血因子製造無關。\n- (D) 美拉加群（Melagatran）屬於直接凝血酶抑制劑（direct thrombin inhibitor）。它直接結合凝血酶（thrombin），不影響維生素 K 代謝途徑。",
+      "text": "**答案：B**\n\n**關鍵觀念**\nwarfarin 屬於口服抗凝血劑。它的作用機轉是抑制維生素 K 環氧化物還原酶（vitamin K epoxide reductase）。這個酵素負責將氧化型的維生素 K（vitamin K）還原為活性型。活性型維生素 K 是凝血因子（coagulation factor）II、VII、IX、X 進行γ-羧基化（gamma-carboxylation）的必需輔因子。缺乏此反應會導致凝血因子無法發揮功能。\n\n**選項解析**\n- (A) 肝素（Heparin）主要作用於增強抗凝血酶 III（antithrombin III）活性。它不影響維生素 K 循環或凝血因子合成。\n- (B) warfarin 確實抑制維生素 K 環氧化物還原酶。這會阻斷凝血因子的活化，符合題目描述。\n- (C) 組織型纖維蛋白溶酶原活化劑（tissue plasminogen activator）用於溶解血栓。它將纖維蛋白溶酶原（plasminogen）轉為纖維蛋白溶酶（plasmin）。與凝血因子製造無關。\n- (D) melagatran 屬於直接凝血酶抑制劑（direct thrombin inhibitor）。它直接結合凝血酶（thrombin），不影響維生素 K 代謝途徑。",
       "level": "unchecked"
     },
     "67": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n高濃度碘化物（Iodides）可用於甲狀腺切除手術（Thyroidectomy）前的準備。\n它能抑制甲狀腺激素的釋放，並減少甲狀腺的血流灌注。\n這樣能縮小甲狀腺體積並降低血管分布，減少術中出血風險。\n此機轉涉及抑制過氧化物酵素（Peroxidase）活性與阻斷有機化作用。\n通常需在手術前兩週使用以達到最佳效果。\n\n**選項解析**\n- (A) 放射性碘（Radioactive iodine）主要用於破壞甲狀腺細胞，不適合手術前短期使用以改善血管狀況。\n- (B) 左甲狀腺素（Levothyroxine）是外源性甲狀腺激素，會增加代謝率，無法減少血管分布。\n- (C) 碘化物能抑制過氧化物酵素活性，阻斷有機化作用並減少血流，符合題目描述。\n- (D) 三碘甲狀腺原胺酸（Liothyronine）為 T3（Triiodothyronine）製劑，作用類似左甲狀腺素，無法達到縮小血管的效果。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n高濃度碘化物（Iodides）可用於甲狀腺切除手術（Thyroidectomy）前的準備。\n它能抑制甲狀腺激素的釋放，並減少甲狀腺的血流灌注。\n這樣能縮小甲狀腺體積並降低血管分布，減少術中出血風險。\n此機轉涉及抑制過氧化物酵素（Peroxidase）活性與阻斷有機化作用。\n通常需在手術前兩週使用以達到最佳效果。\n\n**選項解析**\n- (A) 放射性碘（Radioactive iodine）主要用於破壞甲狀腺細胞，不適合手術前短期使用以改善血管狀況。\n- (B) levothyroxine 是外源性甲狀腺激素，會增加代謝率，無法減少血管分布。\n- (C) 碘化物能抑制過氧化物酵素活性，阻斷有機化作用並減少血流，符合題目描述。\n- (D) liothyronine 為 T3（Triiodothyronine）製劑，作用類似 levothyroxine，無法達到縮小血管的效果。",
       "level": "unchecked"
     },
     "68": {
-      "text": "**答案：(B)**\n\n**關鍵觀念**\n維生素 D（Vitamin D）代謝調節鈣離子（Calcium ion）吸收與骨骼礦化過程。\n兒童佝僂症（Rickets）及成年人骨軟化症（Osteomalacia）皆因缺乏維生素 D（Vitamin D）導致。\n膽鈣化醇（Cholecalciferol）是維生素 D3（Vitamin D3）。\n此藥物穩定且常用於食品強化與補充劑（Supplements）。\n此藥物需經肝臟（Liver）與腎臟（Kidney）酵素（Enzyme）代謝後才具生物活性。\n口服安全性高，適合一般人群預防性使用。\n\n**選項解析**\n- (A) 骨化三醇（Calcitriol）為活性形式，易致高血鈣症（Hypercalcemia），不常直接加入牛奶。\n- (B) 膽鈣化醇就是維生素 D3（Vitamin D3），安全性高，適合長期補充。\n- (C) 硝酸鎵（Gallium nitrate）用於惡性腫瘤引起之高血鈣症，非骨骼保健用藥。\n- (D) 賽維拉米爾（Sevelamer）為磷結合劑，用於慢性腎臟病（Chronic Kidney Disease）控制血磷濃度。",
+      "text": "**答案：(B)**\n\n**關鍵觀念**\n維生素 D（Vitamin D）代謝調節鈣離子（Calcium ion）吸收與骨骼礦化過程。\n兒童佝僂症（Rickets）及成年人骨軟化症（Osteomalacia）皆因缺乏維生素 D（Vitamin D）導致。\n膽鈣化醇（Cholecalciferol）是維生素 D3（Vitamin D3）。\n此藥物穩定且常用於食品強化與補充劑（Supplements）。\n此藥物需經肝臟（Liver）與腎臟（Kidney）酵素（Enzyme）代謝後才具生物活性。\n口服安全性高，適合一般人群預防性使用。\n\n**選項解析**\n- (A) calcitriol 為活性形式，易致高血鈣症（Hypercalcemia），不常直接加入牛奶。\n- (B) 膽鈣化醇就是維生素 D3（Vitamin D3），安全性高，適合長期補充。\n- (C) gallium nitrate 用於惡性腫瘤引起之高血鈣症，非骨骼保健用藥。\n- (D) sevelamer 為磷結合劑，用於慢性腎臟病（Chronic Kidney Disease）控制血磷濃度。",
       "level": "unchecked"
     },
     "69": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n拉諾拉嗪 (Ranolazine) 是一種新型抗心絞痛藥物 (anti-anginal drug)。其作用機轉為抑制心肌細胞膜 (myocardial cell membrane) 上的晚發鈉離子電流 (late Na⁺ current)。這能減少細胞內鈣離子 (calcium ion) 過載。進而改善心肌 (myocardium) 收縮與舒張功能，降低氧氣 (oxygen) 消耗。\n\n**選項解析**\n- (A) 正確。拉諾拉嗪主要抑制晚發鈉離子電流。這能減少細胞內鈣離子累積。\n- (B) 錯誤。此藥物不活化延遲整流鉀離子電流 (delayed rectifier K⁺ current)。活化鉀通道是其他類血管擴張劑的機轉。\n- (C) 錯誤。硝酸酯類藥物 (nitrate drugs) 才是 一氧化氮供體 (nitric oxide donor)。拉諾拉嗪不釋放一氧化氮。\n- (D) 錯誤。alpha-1 腎上腺素受體阻斷劑 (alpha-1 adrenergic receptor blocker) 是另一類降血壓藥。此選項與拉諾拉嗪作用無關。",
+      "text": "**答案：A**\n\n**關鍵觀念**\nranolazine 是一種新型抗心絞痛藥物 (anti-anginal drug)。其作用機轉為抑制心肌細胞膜 (myocardial cell membrane) 上的晚發鈉離子電流 (late Na⁺ current)。這能減少細胞內鈣離子 (calcium ion) 過載。進而改善心肌 (myocardium) 收縮與舒張功能，降低氧氣 (oxygen) 消耗。\n\n**選項解析**\n- (A) 正確。ranolazine 主要抑制晚發鈉離子電流。這能減少細胞內鈣離子累積。\n- (B) 錯誤。此藥物不活化延遲整流鉀離子電流 (delayed rectifier K⁺ current)。活化鉀通道是其他類血管擴張劑的機轉。\n- (C) 錯誤。硝酸酯類藥物 (nitrate drugs) 才是一氧化氮供體 (nitric oxide donor)。ranolazine 不釋放一氧化氮。\n- (D) 錯誤。alpha-1 腎上腺素受體阻斷劑 (alpha-1 adrenergic receptor blocker) 是另一類降血壓藥。此選項與 ranolazine 作用無關。",
       "level": "unchecked"
     },
     "70": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n臨床治療氣喘（asthma）時，需區分長效與短效藥物（drug）。\n長效型β₂-腎上腺素受體激動劑（long-acting β₂-adrenergic agonist）僅用於維持療法。\n其起效較慢，不適合急性發作。\n短效型藥物則用於症狀緩解。\n兩者作用時間不同，不可混淆使用。\n\n**選項解析**\n- (A) 沙丁胺醇（salbutamol）屬於短效型β₂-腎上腺素受體激動劑。\n它可用於急性氣喘發作的急救治療。\n- (B) 沙美特羅（salmeterol）是長效型β₂-腎上腺素受體激動劑。\n其作用時間長達十二小時以上，僅適合維持治療。\n- (C) 特布他林（terbutaline）屬於短效型β₂-腎上腺素受體激動劑。\n它與沙丁胺醇類似，可用於緩解急性呼吸困難。\n- (D) metaproterenol 是較早期的短效型藥物。\n它不適合用於長期控制氣喘病情。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n臨床治療氣喘（asthma）時，需區分長效與短效藥物（drug）。\n長效型β₂-腎上腺素受體致效劑（long-acting β₂-adrenergic agonist）僅用於維持療法。\n其起效較慢，不適合急性發作。\n短效型藥物則用於症狀緩解。\n兩者作用時間不同，不可混淆使用。\n\n**選項解析**\n- (A) salbutamol 屬於短效型β₂-腎上腺素受體致效劑。\n它可用於急性氣喘發作的急救治療。\n- (B) salmeterol 是長效型β₂-腎上腺素受體致效劑。\n其作用時間長達十二小時以上，僅適合維持治療。\n- (C) terbutaline 屬於短效型β₂-腎上腺素受體致效劑。\n它與 salbutamol 類似，可用於緩解急性呼吸困難。\n- (D) metaproterenol 是較早期的短效型藥物。\n它不適合用於長期控制氣喘病情。",
       "level": "unchecked"
     },
     "71": {
-      "text": "**答案：A、D**\n\n**關鍵觀念**\n偏頭痛（migraine）的治療策略需依據症狀嚴重程度分級。輕微到中度的疼痛（pain）通常使用非處方止痛藥（analgesic）。第一線藥物包含單純止痛藥或非類固醇消炎藥（NSAID）。嚴重發作則需用曲普坦類（triptan）藥物。不同藥物作用機轉略有差異，但皆能緩解疼痛。非類固醇消炎藥透過抑制環氧化酵素（cyclooxygenase）減少前列腺素（prostaglandin）合成。\n\n**選項解析**\n- (A) 乙醯胺酚（acetaminophen）是常用止痛藥，安全性高，適合輕微偏頭痛症狀緩解。\n- (B) 別嘌醇（allopurinol）用於痛風（gout），透過抑制黃嘌呤氧化酵素（xanthine oxidase）降低尿酸（uric acid）濃度。\n- (C) 塞來昔布（celecoxib）為選擇性環氧化酵素 -2 抑制劑（COX-2 inhibitor），主要治療骨關節炎（osteoarthritis）或類風濕性關節炎（rheumatoid arthritis）。\n- (D) 萘普生（naproxen）屬於非類固醇消炎藥，可減輕發炎與疼痛，是偏頭痛第一線用藥之一。",
+      "text": "**答案：A、D**\n\n**關鍵觀念**\n偏頭痛（migraine）的治療策略需依據症狀嚴重程度分級。輕微到中度的疼痛（pain）通常使用非處方止痛藥（analgesic）。第一線藥物包含單純止痛藥或非類固醇消炎藥（NSAID）。嚴重發作則需用 triptan 類藥物。不同藥物作用機轉略有差異，但皆能緩解疼痛。非類固醇消炎藥透過抑制環氧化酵素（cyclooxygenase）減少前列腺素（prostaglandin）合成。\n\n**選項解析**\n- (A) acetaminophen 是常用止痛藥，安全性高，適合輕微偏頭痛症狀緩解。\n- (B) allopurinol 用於痛風（gout），透過抑制黃嘌呤氧化酵素（xanthine oxidase）降低尿酸（uric acid）濃度。\n- (C) celecoxib 為選擇性環氧化酵素 -2 抑制劑（COX-2 inhibitor），主要治療骨關節炎（osteoarthritis）或類風濕性關節炎（rheumatoid arthritis）。\n- (D) naproxen 屬於非類固醇消炎藥，可減輕發炎與疼痛，是偏頭痛第一線用藥之一。",
       "level": "unchecked"
     },
     "72": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n神經—肌肉阻斷劑（neuromuscular blocker）依作用機轉分為去極化與非去極化兩大類。此類藥物（drugs）作用於菸鹼型乙醯膽鹼受體（nicotinic acetylcholine receptor）。去極化型藥物會造成肌膜持續去極化，引發初期肌肉收縮。但會被血漿膽鹼酯酶（plasma cholinesterase）快速水解。非去極化型藥物則多依賴肝臟（liver）代謝或霍夫曼消除（Hofmann elimination）來終止作用。\n\n**選項解析**\n- (A) 琥珀醯膽鹼（succinylcholine）為唯一去極化型阻斷劑，在治療劑量下作用時間最短，僅約五分鐘。\n- (B) 西薩庫溴銨（cisatracurium）屬非去極化型，經霍夫曼消除與酯酶水解，作用時間為中間型。\n- (C) 潘庫溴銨（pancuronium）為長效非去極化藥，主要經腎臟（kidney）排除未變藥物，作用時間最長。\n- (D) 維庫溴銨（vecuronium）亦為中效非去極化藥，部分經肝膽排泄，作用時間長於琥珀醯膽鹼。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n神經—肌肉阻斷劑（neuromuscular blocker）依作用機轉分為去極化與非去極化兩大類。此類藥物（drugs）作用於菸鹼型乙醯膽鹼受體（nicotinic acetylcholine receptor）。去極化型藥物會造成肌膜持續去極化，引發初期肌肉收縮。但會被血漿膽鹼酯酶（plasma cholinesterase）快速水解。非去極化型藥物則多依賴肝臟（liver）代謝或霍夫曼消除（Hofmann elimination）來終止作用。\n\n**選項解析**\n- (A) succinylcholine 為唯一去極化型阻斷劑，在治療劑量下作用時間最短，僅約五分鐘。\n- (B) cisatracurium 屬非去極化型，經霍夫曼消除與酯酶水解，作用時間為中間型。\n- (C) pancuronium 為長效非去極化藥，主要經腎臟（kidney）排除未變藥物，作用時間最長。\n- (D) vecuronium 亦為中效非去極化藥，部分經肝膽排泄，作用時間長於 succinylcholine。",
       "level": "unchecked"
     },
     "73": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n抗憂鬱藥物（antidepressants）依作用機轉分類。\n三環類抗憂鬱藥物（tricyclic antidepressants, TCAs）抑制血清素（serotonin）和正腎上腺素（norepinephrine）再回收。\n但 TCAs 同時阻斷 muscarinic acetylcholine receptor 及 alpha-adrenergic receptor。\n致口乾、便秘與姿勢性低血壓。\n血清素 - 正腎上腺素再回收抑制劑（SNRI）如文拉法辛（venlafaxine），選擇性抑制血清素和正腎上腺素再回收。\n其對 muscarinic acetylcholine receptor 或 alpha-adrenergic receptor 親和力極低。\n故抗膽鹼（anticholinergic）與α腎上腺素阻斷（alpha-adrenergic blocking）副作用較少。\n\n**選項解析**\n- (A) 阿米替林（amitriptyline）屬於 TCAs，具明顯抗膽鹼與α腎上腺素阻斷副作用。\n- (B) 文拉法辛為 SNRI，抑制血清素和正腎上腺素再回收且副作用較少，符合題目描述。\n- (C) 氟西汀（fluoxetine）主要為選擇性血清素再回收抑制劑（SSRI），對正腎上腺素再回收抑制作用較弱。\n- (D) 塞利吉林（selegiline）屬於單胺氧化酶抑制劑（MAOI），主要抑制單胺氧化酶 B（monoamine oxidase B），機制不同。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n抗憂鬱藥物（antidepressants）依作用機轉分類。\n三環類抗憂鬱藥物（tricyclic antidepressants, TCAs）抑制血清素（serotonin）和正腎上腺素（norepinephrine）再回收。\n但 TCAs 同時阻斷 muscarinic acetylcholine receptor 及 alpha-adrenergic receptor。\n致口乾、便秘與姿勢性低血壓。\n血清素 - 正腎上腺素再回收抑制劑（SNRI）如 venlafaxine，選擇性抑制血清素和正腎上腺素再回收。\n其對 muscarinic acetylcholine receptor 或 alpha-adrenergic receptor 親和力極低。\n故抗膽鹼（anticholinergic）與α腎上腺素阻斷（alpha-adrenergic blocking）副作用較少。\n\n**選項解析**\n- (A) amitriptyline 屬於 TCAs，具明顯抗膽鹼與α腎上腺素阻斷副作用。\n- (B) venlafaxine 為 SNRI，抑制血清素和正腎上腺素再回收且副作用較少，符合題目描述。\n- (C) fluoxetine 主要為選擇性血清素再回收抑制劑（SSRI），對正腎上腺素再回收抑制作用較弱。\n- (D) selegiline 屬於單胺氧化酶抑制劑（MAOI），主要抑制單胺氧化酶 B（monoamine oxidase B），機制不同。",
       "level": "unchecked"
     },
     "74": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n最小肺泡濃度 (minimal alveolar concentration; MAC) 是用來衡量吸入性麻醉劑 (inhalational anesthetics) 效力的標準化指標。MAC 數值與藥物效力成反比，數值越大代表藥物效力越弱。氧化亞氮 (nitrous oxide) 的 MAC 數值超過百分之百，是所有常用吸入性麻醉劑中最大的。這意味著它無法單獨產生外科手術所需的麻醉深度。\n\n**選項解析**\n- (A) 七氟烷 (sevoflurane) 的 MAC 約為百分之二，效力較強，數值遠小於氧化亞氮。\n- (B) 氧化亞氮 的 MAC 約為百分之一百零四，數值最大，代表其效力最弱。\n- (C) 氟烷 (halothane) 的 MAC 約為百分之零點七五，是效力較強的藥物，數值很小。\n- (D) 地氟烷 (desflurane) 的 MAC 約為百分之六至七，雖然大於七氟烷，但仍小於氧化亞氮。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n最小肺泡濃度 (minimal alveolar concentration; MAC) 是用來衡量吸入性麻醉劑 (inhalational anesthetics) 效力的標準化指標。MAC 數值與藥物效力成反比，數值越大代表藥物效力越弱。氧化亞氮 (nitrous oxide) 的 MAC 數值超過百分之百，是所有常用吸入性麻醉劑中最大的。這意味著它無法單獨產生外科手術所需的麻醉深度。\n\n**選項解析**\n- (A) sevoflurane 的 MAC 約為百分之二，效力較強，數值遠小於氧化亞氮。\n- (B) 氧化亞氮的 MAC 約為百分之一百零四，數值最大，代表其效力最弱。\n- (C) halothane 的 MAC 約為百分之零點七五，是效力較強的藥物，數值很小。\n- (D) desflurane 的 MAC 約為百分之六至七，雖然大於 sevoflurane，但仍小於氧化亞氮。",
       "level": "unchecked"
     },
     "75": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n二巰基丙醇（Dimercaprol）又稱英國抗路易氏劑（British anti-lewisite, BAL）。它屬於螯合劑（chelating agent），可用於治療急性砷（arsenic）中毒。其核心機轉是與重金屬離子形成穩定複合物。此複合物水溶性高，易經尿液（urine）排出體外。砷中毒會抑制含硫基（sulfhydryl-containing）酵素活性，導致細胞代謝障礙。\n\n**選項解析**\n- (A) 正確。二巰基丙醇能結合砷，避免其抑制含硫基酵素。\n- (B) 正確。若治療及時，可逆轉被砷所抑制的含硫基酵素功能。\n- (C) 正確。螯合作用增加砷在尿液中的溶解度，提高排出速率。\n- (D) 錯誤。二巰基丙醇是通過配位鍵結合金屬，並非化學還原反應。它不能將砷還原成無毒性代謝物。",
+      "text": "**答案：D**\n\n**關鍵觀念**\ndimercaprol 又稱英國抗路易氏劑（British anti-lewisite, BAL）。它屬於螯合劑（chelating agent），可用於治療急性砷（arsenic）中毒。其核心機轉是與重金屬離子形成穩定複合物。此複合物水溶性高，易經尿液（urine）排出體外。砷中毒會抑制含硫基（sulfhydryl-containing）酵素活性，導致細胞代謝障礙。\n\n**選項解析**\n- (A) 正確。dimercaprol 能結合砷，避免其抑制含硫基酵素。\n- (B) 正確。若治療及時，可逆轉被砷所抑制的含硫基酵素功能。\n- (C) 正確。螯合作用增加砷在尿液中的溶解度，提高排出速率。\n- (D) 錯誤。dimercaprol 是通過配位鍵結合金屬，並非化學還原反應。它不能將砷還原成無毒性代謝物。",
       "level": "unchecked"
     },
     "76": {
@@ -310,7 +310,7 @@
       "level": "unchecked"
     },
     "79": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n抗酸性染色（acid-fast stain）是利用染料與細胞壁（cell wall）中分枝菌酸（mycolic acid）的結合特性。\n此方法主要用於鑑別具有厚實脂質細胞壁的微生物，例如分枝桿菌屬（Mycobacterium）。\n真菌（fungus）缺乏這種特殊的細胞壁成分，因此不適用此染色技術進行診斷。\n\n**選項解析**\n- (A) 癩瘤性痲瘋（lepromatous leprosy）是由麻風分枝桿菌（Mycobacterium leprae）引起的慢性感染。\n  該細菌具有抗酸性，在染色後會呈現紅色陽性結果。\n- (B) 結核分枝桿菌（Mycobacterium tuberculosis）感染是引起結核病（tuberculosis）的主要病原體。\n  其細胞壁富含分枝菌酸，屬於典型的抗酸性陽性細菌範例。\n- (C) 鳥型分枝桿菌複合群（Mycobacterium avium-intracellulare complex）亦歸類於分枝桿菌屬。\n  同樣具有抗酸性特徵，可用此染色法輔助臨床診斷。\n- (D) 新型隱球菌（Cryptococcus neoformans）是一種有囊膜的酵母樣真菌（yeast-like fungus）。\n  其細胞壁不含分枝菌酸，故無法被抗酸性染色染成紅色。\n  實驗室診斷通常改用印度墨汁染色（India ink stain）觀察囊膜，或使用黏液卡門染色（mucicarmine stain）。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n抗酸性染色（acid-fast stain）是利用染料與細胞壁（cell wall）中分枝菌酸（mycolic acid）的結合特性。\n此方法主要用於鑑別具有厚實脂質細胞壁的微生物，例如分枝桿菌屬（Mycobacterium）。\n真菌（fungus）缺乏這種特殊的細胞壁成分，因此不適用此染色技術進行診斷。\n\n**選項解析**\n- (A) 癩瘤性痲瘋（lepromatous leprosy）是由痲瘋分枝桿菌（Mycobacterium leprae）引起的慢性感染。\n  該細菌具有抗酸性，在染色後會呈現紅色陽性結果。\n- (B) 結核分枝桿菌（Mycobacterium tuberculosis）感染是引起結核病（tuberculosis）的主要病原體。\n  其細胞壁富含分枝菌酸，屬於典型的抗酸性陽性細菌範例。\n- (C) 鳥型分枝桿菌複合群（Mycobacterium avium-intracellulare complex）亦歸類於分枝桿菌屬。\n  同樣具有抗酸性特徵，可用此染色法輔助臨床診斷。\n- (D) 新型隱球菌（Cryptococcus neoformans）是一種有囊膜的酵母樣真菌（yeast-like fungus）。\n  其細胞壁不含分枝菌酸，故無法被抗酸性染色染成紅色。\n  實驗室診斷通常改用印度墨汁染色（India ink stain）觀察囊膜，或使用黏液卡門染色（mucicarmine stain）。",
       "level": "unchecked"
     },
     "80": {
@@ -318,7 +318,7 @@
       "level": "unchecked"
     },
     "81": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n放射線照射會造成細胞 (cell) 的去氧核糖核酸 (DNA) 破壞。這會啟動 G₁ 期 (G1 phase) 檢查點 (checkpoint)，導致細胞週期停滯在 G₁ 期。p53 蛋白 (p53 protein) 會被活化，進而誘導 p21 蛋白 (p21 protein) 表現增加。p21 會抑制細胞週期素激酶 (Cdk) 的活性。\n\n**選項解析**\n- (A) 去氧核糖核酸 破壞是啟動檢查點的主要信號，關係密切。\n- (B) p21 蛋白 活化後會抑制細胞週期推進，導致停滯，關係密切。\n- (C) 環蛋白 D/細胞週期素激酶 4 複合物 (complex) 負責 G₁ 到 S 期的轉換，被抑制會造成停滯，關係密切。\n- (D) 環蛋白 A/細胞週期素激酶 1 複合物 主要在 S 期與 G₂ 期運作，活化會促進週期進行，與 G₁ 停滯現象關係最少。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n放射線照射會造成細胞 (cell) 的去氧核糖核酸 (DNA) 破壞。這會啟動 G₁ 期 (G1 phase) 檢查點 (checkpoint)，導致細胞週期停滯在 G₁ 期。p53 蛋白 (p53 protein) 會被活化，進而誘導 p21 蛋白 (p21 protein) 表現增加。p21 會抑制細胞週期素激酶 (Cdk) 的活性。\n\n**選項解析**\n- (A) 去氧核糖核酸破壞是啟動檢查點的主要訊號，關係密切。\n- (B) p21 蛋白活化後會抑制細胞週期推進，導致停滯，關係密切。\n- (C) 環蛋白 D/細胞週期素激酶 4 複合物 (complex) 負責 G₁ 到 S 期的轉換，被抑制會造成停滯，關係密切。\n- (D) 環蛋白 A/細胞週期素激酶 1 複合物主要在 S 期與 G₂ 期運作，活化會促進週期進行，與 G₁ 停滯現象關係最少。",
       "level": "unchecked"
     },
     "82": {
@@ -338,7 +338,7 @@
       "level": "unchecked"
     },
     "86": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n石棉塵肺症 (asbestosis) 是吸入石棉纖維導致的肺部 (lung) 間質性纖維化疾病。長期暴露會顯著增加肺癌 (lung cancer) 與間皮瘤 (mesothelioma) 的發生風險。石棉小體 (asbestos body) 是巨噬細胞 (macrophage) 吞噬纖維後形成的特徵性病理標記，並非中性白血球 (neutrophil) 產物。\n\n**選項解析**\n- (A) 閃石石棉 (amphibole) 的形狀較直且耐溶解，比溫石棉 (chrysotile) 更易滯留肺部並誘發間皮瘤。此敘述正確。\n- (B) 接觸石棉者罹患肺癌 的機率確實高於一般人群，尤其與吸菸合併時風險會更高。此敘述正確。\n- (C) 石棉小體是巨噬細胞吞噬石棉纖維後，鐵蛋白 (ferritin) 沉積形成的金黃色棒狀結構，而非中性白血球產物。此敘述錯誤。\n- (D) 職業性接觸石棉是造成間皮瘤最主要的原因，雖非所有病例皆由此引起，但關聯性極強。此敘述正確。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n石棉塵肺症 (asbestosis) 是吸入石棉纖維導致的肺部 (lung) 間質性纖維化疾病。長期暴露會顯著增加肺癌 (lung cancer) 與間皮瘤 (mesothelioma) 的發生風險。石棉小體 (asbestos body) 是巨噬細胞 (macrophage) 吞噬纖維後形成的特徵性病理標記，並非中性白血球 (neutrophil) 產物。\n\n**選項解析**\n- (A) 閃石石棉 (amphibole) 的形狀較直且耐溶解，比溫石棉 (chrysotile) 更易滯留肺部並誘發間皮瘤。此敘述正確。\n- (B) 接觸石棉者罹患肺癌的機率確實高於一般人群，尤其與吸菸合併時風險會更高。此敘述正確。\n- (C) 石棉小體是巨噬細胞吞噬石棉纖維後，鐵蛋白 (ferritin) 沉積形成的金黃色棒狀結構，而非中性白血球產物。此敘述錯誤。\n- (D) 職業性接觸石棉是造成間皮瘤最主要的原因，雖非所有病例皆由此引起，但關聯性極強。此敘述正確。",
       "level": "unchecked"
     },
     "87": {

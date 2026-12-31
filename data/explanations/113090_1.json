@@ -2,13 +2,8 @@
   "model": "Qwen3.6-27B",
   "questions": {
     "1": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n外側注視（lateral gaze）啟動依賴腦幹中樞。中線旁橋腦網狀結構（paramedian pontine reticular formation）接收皮質指令。該結構興奮同側外旋神經核（abducens nucleus）。其運動神經元支配同側外直肌（lateral rectus muscle）。互換神經元（internuclear neuron）經內側縱束（medial longitudinal fasciculus）連接對側動眼神經核（oculomotor nucleus）。此路徑確保雙眼同步轉動。\n\n**選項解析**\n- (A) 動眼神經核支配內直肌（medial rectus muscle）。它執行指令，非啟動中樞。\n- (B) 外旋神經核驅動眼球外轉。它需接受上游指令。\n- (C) 中線旁橋腦網狀結構為水平注視啟動中樞。它整合指令並同步活化雙側神經元。\n- (D) E-W神經核（Edinger-Westphal nucleus）屬副交感神經核（parasympathetic nucleus）。它調節瞳孔（pupil）與晶狀體（lens），與眼球轉動無關。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "internuclear neuron"
-        }
-      ]
+      "text": "**答案：C**\n\n**關鍵觀念**\n外側注視（lateral gaze）啟動依賴腦幹中樞。中線旁橋腦網狀結構（paramedian pontine reticular formation）接收皮質指令。該結構興奮同側外旋神經核（abducens nucleus）。其運動神經元支配同側外直肌（lateral rectus muscle）。核間神經元（internuclear neuron）經內側縱束（medial longitudinal fasciculus）連接對側動眼神經核（oculomotor nucleus）。此路徑確保雙眼同步轉動。\n\n**選項解析**\n- (A) 動眼神經核支配內直肌（medial rectus muscle）。它執行指令，非啟動中樞。\n- (B) 外旋神經核驅動眼球外轉。它需接受上游指令。\n- (C) 中線旁橋腦網狀結構為水平注視啟動中樞。它整合指令並同步活化雙側神經元。\n- (D) E-W神經核（Edinger-Westphal nucleus）屬副交感神經核（parasympathetic nucleus）。它調節瞳孔（pupil）與水晶體（lens），與眼球轉動無關。",
+      "level": "checked"
     },
     "2": {
       "text": "**答案：A**\n\n**關鍵觀念**\n基底核（basal ganglia）包含多個深部灰質核團。紋狀體（striatum）是基底核的主要輸入結構。紋狀體由尾核（caudate nucleus）與殼核（putamen）組成。這兩者神經組織結構相似，且均接受大腦皮質（cerebral cortex）的神經支配。\n\n**選項解析**\n- (A) 尾核與殼核神經組織相似，兩者合併構成紋狀體，符合題意。\n- (B) 蒼白球（globus pallidus）屬於舊紋狀體（paleostriatum），神經組織與尾核不同。\n- (C) 殼核屬於新紋狀體（neostriatum），蒼白球神經組織與之不同。\n- (D) 豆狀核（lentiform nucleus）由殼核與蒼白球組成，兩者神經組織並不相同。",
@@ -19,32 +14,20 @@
       "level": "checked"
     },
     "4": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n杏仁核（amygdala）屬邊緣系統（limbic system）核心構造。其情緒輸出依賴特定纖維束。終紋（stria terminalis）沿側腦室（lateral ventricle）走行，專一將訊號傳至下丘腦（hypothalamus）。此機轉調節自主神經反應。\n\n**選項解析**\n- (A) 終紋起自杏仁核。其纖維終止於下丘腦。符合題目描述，為正確答案。\n- (B) 穹窿（fornix）連接海馬迴（hippocampus）與乳頭體（mammillary body）。非杏仁核輸出路徑。\n- (C) 內側前腦束（medial forebrain bundle）連接中腦（midbrain）與前腦（forebrain）。不專一傳遞杏仁核訊號。\n- (D) 內側縱束（medial longitudinal fasciculus）位於腦幹（brainstem）。整合前庭神經核（vestibular nuclei）與眼動神經核（oculomotor nuclei）。與邊緣系統無關。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n杏仁核（amygdala）屬邊緣系統（limbic system）核心構造。其情緒輸出依賴特定纖維束。終紋（stria terminalis）沿側腦室（lateral ventricle）走行，專一將訊號傳至下視丘（hypothalamus）。此機轉調節自主神經反應。\n\n**選項解析**\n- (A) 終紋起自杏仁核。其纖維終止於下視丘。符合題目描述，為正確答案。\n- (B) 穹窿（fornix）連接海馬迴（hippocampus）與乳頭體（mammillary body）。非杏仁核輸出路徑。\n- (C) 內側前腦束（medial forebrain bundle）連接中腦（midbrain）與前腦（forebrain）。不專一傳遞杏仁核訊號。\n- (D) 內側縱束（medial longitudinal fasciculus）位於腦幹（brainstem）。整合前庭神經核（vestibular nuclei）與眼動神經核（oculomotor nuclei）。與邊緣系統無關。",
       "level": "checked"
     },
     "5": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n丘腦（thalamus）為感覺傳導中繼站。各核群處理特定訊號。嗅覺（olfaction）路徑獨特，主要繞過丘腦直達皮質。前核（anterior nucleus）主要參與邊緣系統（limbic system）迴路。\n\n**選項解析**\n- (A) 外膝狀體（lateral geniculate body）接收視神經（optic nerve）訊號，投射至視皮質（visual cortex）。此敘述正確。\n- (B) 前核主司記憶與情緒調節。嗅覺訊號主要投射至嗅球（olfactory bulb）與嗅皮質（olfactory cortex）。此敘述錯誤。\n- (C) 腹外側核（ventrolateral nucleus）接收小腦（cerebellum）訊號，參與錐體外運動系統（extrapyramidal system）協調。此敘述正確。\n- (D) 腹後外側核（ventral posterolateral nucleus）接收脊髓丘腦束（spinothalamic tract）與內側丘腦束（medial lemniscus）訊號，負責體感覺（somatic sensation）。此敘述正確。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "medial lemniscus",
-          "correct": "內側蹄系"
-        }
-      ]
+      "text": "**答案：B**\n\n**關鍵觀念**\n丘腦（thalamus）為感覺傳導中繼站。各核群處理特定訊號。嗅覺（olfaction）路徑獨特，主要繞過丘腦直達皮質。前核（anterior nucleus）主要參與邊緣系統（limbic system）迴路。\n\n**選項解析**\n- (A) 外膝狀體（lateral geniculate body）接收視神經（optic nerve）訊號，投射至視皮質（visual cortex）。此敘述正確。\n- (B) 前核主司記憶與情緒調節。嗅覺訊號主要投射至嗅球（olfactory bulb）與嗅皮質（olfactory cortex）。此敘述錯誤。\n- (C) 腹外側核（ventrolateral nucleus）接收小腦（cerebellum）訊號，參與錐體外運動系統（extrapyramidal system）協調。此敘述正確。\n- (D) 腹後外側核（ventral posterolateral nucleus）接收脊髓丘腦束（spinothalamic tract）與內側蹄系（medial lemniscus）訊號，負責體感覺（somatic sensation）。此敘述正確。",
+      "level": "checked"
     },
     "6": {
       "text": "**答案：D**\n\n**關鍵觀念**\n後下小腦動脈（posterior inferior cerebellar artery）供應延腦（medulla oblongata）外側部。該動脈阻塞會造成外側延腦症候群（lateral medullary syndrome）。此病變主要影響下小腦腳（inferior cerebellar peduncle）、脊髓丘腦束（spinothalamic tract）與疑核（nucleus ambiguus）。皮質脊髓束（corticospinal tract）位於延腦內側錐體（pyramid）。該路徑不受此動脈阻塞影響。\n\n**選項解析**\n- (A) 下小腦腳受損會導致小腦功能異常（cerebellar dysfunction）。此選項符合臨床表現。\n- (B) 脊髓丘腦束受損會造成對側肢體痛溫覺異常（contralateral pain and temperature loss）。此選項符合臨床表現。\n- (C) 疑核受損會影響舌咽神經（glossopharyngeal nerve）與迷走神經（vagus nerve）。患者會出現吞嚥困難（dysphagia）。此選項符合臨床表現。\n- (D) 皮質脊髓束位於延腦內側。該束負責對側肢體運動。外側延腦症候群不會損及此路徑。因此對側肢體無力（contralateral limb weakness）最不可能出現。",
       "level": "checked"
     },
     "7": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n中耳（middle ear）主要指顳骨（temporal bone）內的鼓室（tympanic cavity）。此空間主要容納聽小骨（auditory ossicles）。多條神經與血管會沿骨壁走過或穿過此區。掌握這些結構的相對位置，即可判斷何者不屬於中耳解剖範圍。\n\n**選項解析**\n- (A) 鼓索神經（chorda tympani nerve）自面神經管（facial canal）分出後，會橫越鼓室內側壁。\n- (B) 內頸動脈（internal carotid artery）走行於頸動管（carotid canal）內。該動脈位於鼓室前下方，兩者以骨壁相隔。\n- (C) 鐙骨肌（stapedius muscle）起源於錐隆起（pyramidal eminence）。此肌肉完全位於鼓室內。\n- (D) 岩小神經（lesser petrosal nerve）會與鼓室內側壁的鼓室神經叢（tympanic plexus）相連。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "carotid canal",
-          "correct": "頸動脈管"
-        }
-      ]
+      "text": "**答案：B**\n\n**關鍵觀念**\n中耳（middle ear）主要指顳骨（temporal bone）內的鼓室（tympanic cavity）。此空間主要容納聽小骨（auditory ossicles）。多條神經與血管會沿骨壁走過或穿過此區。掌握這些結構的相對位置，即可判斷何者不屬於中耳解剖範圍。\n\n**選項解析**\n- (A) 鼓索神經（chorda tympani nerve）自面神經管（facial canal）分出後，會橫越鼓室內側壁。\n- (B) 內頸動脈（internal carotid artery）走行於頸動脈管（carotid canal）內。該動脈位於鼓室前下方，兩者以骨壁相隔。\n- (C) 鐙骨肌（stapedius muscle）起源於錐隆起（pyramidal eminence）。此肌肉完全位於鼓室內。\n- (D) 岩小神經（lesser petrosal nerve）會與鼓室內側壁的鼓室神經叢（tympanic plexus）相連。",
+      "level": "checked"
     },
     "8": {
       "text": "**答案：D**\n\n**關鍵觀念**\n眼球外轉主要由外直肌（lateral rectus）執行。兩條斜肌的肌纖維走向使其具備次要的外轉功能。直肌的次要動作多為眼球內轉，會直接拮抗外轉。因此上直肌（superior rectus）與向外看的關聯最低。\n\n**選項解析**\n- (A) 外直肌受外展神經（abducens nerve）支配，是眼球外轉的主要肌肉。\n- (B) 上斜肌（superior oblique）受滑車神經（trochlear nerve）支配，主司眼球下轉與內旋，但具次要外轉功能。\n- (C) 下斜肌（inferior oblique）受動眼神經（oculomotor nerve）支配，主司眼球上轉與外旋，同樣具次要外轉功能。\n- (D) 上直肌受動眼神經支配，主司眼球上轉。其次要動作為眼球內轉與內旋。內轉會使眼球向鼻側移動，與外轉方向相反，故最不相關。",
@@ -99,7 +82,7 @@
       "level": "checked"
     },
     "21": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n提睪肌（cremaster muscle）的肌纖維源自腹內斜肌（internal oblique muscle）。該肌肉向下延伸並包繞精索（spermatic cord）。此結構主要負責提升陰囊（scrotum）與睪丸（testis）。其神經支配來自生殖股神經（genitofemoral nerve）的生殖支。臨床檢查時可觸摸此肌肉收縮。\n\n**選項解析**\n- (A) 腹橫肌（transversus abdominis）位於腹壁最內層。它向下形成精索內筋膜（internal spermatic fascia）。\n- (B) 腹內斜肌位於腹外斜肌深面。其下緣肌束向下延伸形成提睪肌。此為正確選項。\n- (C) 腹外斜肌（external oblique muscle）位於腹壁最外層。它向下形成精索外筋膜（external spermatic fascia）。\n- (D) 腹直肌（rectus abdominis）位於前腹壁正中線兩側。它與陰囊提升機制無關。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n提睪肌（cremaster muscle）的肌纖維源自腹內斜肌（internal oblique muscle）。該肌肉向下延伸並包繞精索（spermatic cord）。此結構主要負責提升陰囊（scrotum）與睪丸（testis）。其神經支配來自生殖股神經（genitofemoral nerve）的生殖支。臨床檢查時可觸摸此肌肉收縮。\n\n**選項解析**\n- (A) 腹橫肌（transversus abdominis）位於三層扁平肌的最內層。精索內筋膜（internal spermatic fascia）來自它深面的腹橫筋膜（transversalis fascia），不是這塊肌肉。\n- (B) 腹內斜肌位於腹外斜肌深面。其下緣肌束向下延伸形成提睪肌。此為正確選項。\n- (C) 腹外斜肌（external oblique muscle）位於腹壁最外層。它向下形成精索外筋膜（external spermatic fascia）。\n- (D) 腹直肌（rectus abdominis）位於前腹壁正中線兩側。它與陰囊提升機制無關。",
       "level": "conflict"
     },
     "22": {
@@ -147,18 +130,12 @@
       "level": "checked"
     },
     "33": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n肺臟（lung）發育分為五個連續時期。末囊期（terminal sac stage）發生於懷孕第二十二週至出生。此時末囊（terminal sac）壁變薄。血管（blood vessel）與上皮細胞（epithelial cell）緊密貼合。明顯的血氣障壁（blood-air barrier）開始形成。二型肺泡細胞（type II pneumocyte）大量增生。表面張力劑（surfactant）分泌量顯著增加。此階段具備初步呼吸功能。\n\n**選項解析**\n- (A) 偽腺期（pseudoglandular stage）發生於第五至十七週。此期主要進行支氣管樹（bronchial tree）分支。尚未形成氣體交換結構。故錯誤。\n- (B) 末囊期符合題幹描述。血氣障壁明顯化且表面張力劑大量產生。故正確。\n- (C) 小管期（canalicular stage）發生於第十至二十四週。此期血管開始長入間質。表面張力劑僅微量出現。故錯誤。\n- (D) 肺泡期（alveolar stage）發生於第三十六週至兒童期。此期主要增加肺泡（alveolus）數量。非血氣障壁初現時期。故錯誤。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n肺臟（lung）發育分為五個連續時期。末囊期（terminal sac stage）發生於懷孕第二十四週至出生。此時末囊（terminal sac）壁變薄。血管（blood vessel）與上皮細胞（epithelial cell）緊密貼合。明顯的血氣障壁（blood-air barrier）開始形成。二型肺泡細胞（type II pneumocyte）大量增生。表面張力劑（surfactant）分泌量顯著增加。此階段具備初步呼吸功能。\n\n**選項解析**\n- (A) 偽腺期（pseudoglandular stage）發生於第五至十七週。此期主要進行支氣管樹（bronchial tree）分支。尚未形成氣體交換結構。故錯誤。\n- (B) 末囊期符合題幹描述。血氣障壁明顯化且表面張力劑大量產生。故正確。\n- (C) 小管期（canalicular stage）發生於第十六至二十五週。此期血管開始長入間質。表面張力劑僅微量出現。故錯誤。\n- (D) 肺泡期（alveolar stage）發生於第三十六週至兒童期。此期主要增加肺泡（alveolus）數量。非血氣障壁初現時期。故錯誤。",
       "level": "conflict"
     },
     "34": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n下腔靜脈（Inferior vena cava）由胚胎期多組靜脈重組而成。肝臟段（Hepatic portion）主要源自右側卵黃靜脈（Right vitelline vein）。此段負責收集肝臟實質的靜脈血。發育過程中會與門靜脈系統（Portal venous system）建立連接。\n\n**選項解析**\n- (A) 卵黃靜脈（Vitelline vein）正確。右側卵黃靜脈直接發育為下腔靜脈的肝臟段。\n- (B) 臍靜脈（Umbilical vein）錯誤。臍靜脈主要發育為臍靜脈遺蹟（Ligamentum teres hepatis）與導血管（Ductus venosus）遺蹟。\n- (C) 下主靜脈（Subcardinal vein）錯誤。下主靜脈主要參與形成下腔靜脈的腎前段（Prerenal portion）與腎段（Renal portion）。\n- (D) 上主靜脈（Supracardinal vein）錯誤。上主靜脈主要參與形成下腔靜脈的腎後段（Postrenal portion）與奇靜脈（Azygos vein）。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "Ductus venosus",
-          "correct": "靜脈導管"
-        }
-      ]
+      "text": "**答案：A**\n\n**關鍵觀念**\n下腔靜脈（Inferior vena cava）由胚胎期多組靜脈重組而成。肝臟段（Hepatic portion）主要源自右側卵黃靜脈（Right vitelline vein）。此段負責收集肝臟實質的靜脈血。發育過程中會與門靜脈系統（Portal venous system）建立連接。\n\n**選項解析**\n- (A) 卵黃靜脈（Vitelline vein）正確。右側卵黃靜脈直接發育為下腔靜脈的肝臟段。\n- (B) 臍靜脈（Umbilical vein）錯誤。臍靜脈主要發育為臍靜脈遺蹟（Ligamentum teres hepatis）與靜脈導管（Ductus venosus）遺蹟。\n- (C) 下主靜脈（Subcardinal vein）錯誤。下主靜脈主要參與形成下腔靜脈的腎前段（Prerenal portion）與腎段（Renal portion）。\n- (D) 上主靜脈（Supracardinal vein）錯誤。上主靜脈主要參與形成下腔靜脈的腎後段（Postrenal portion）與奇靜脈（Azygos vein）。",
+      "level": "checked"
     },
     "35": {
       "text": "**答案：B**\n\n**關鍵觀念**\n體節（somite）的肌節（myotome）會分化為背側的軸上肌（epaxial muscle）與腹側的軸下肌（hypaxial muscle）。兩者以水平隔膜（horizontal septum）為界。軸上肌由脊神經背側支（dorsal ramus）支配。軸下肌由脊神經腹側支（ventral ramus）支配。\n\n**選項解析**\n- (A) 豎脊肌（erector spinae）屬於軸上肌。它由脊神經背側支支配。位置位於背部深層。\n- (B) 腹直肌（rectus abdominis）屬於軸下肌。它由脊神經腹側支支配。位置位於前腹壁。此為正確選項。\n- (C) 闊背肌（latissimus dorsi）雖源自軸下肌群，但胚胎期會遷移至上肢帶。臨床分類多歸於肢體肌肉。\n- (D) 棘肌（spinalis）為豎脊肌的內側部分。它同樣屬於軸上肌。由脊神經背側支支配。",
@@ -169,11 +146,11 @@
       "level": "checked"
     },
     "37": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n細胞內各胞器（organelle）具特定膜結構與功能。高基氏體（Golgi apparatus）接收內質網（endoplasmic reticulum）物質。該胞器執行蛋白質修飾（protein modification）與分類（sorting）。修飾後將物質運送至指定位置。\n\n**選項解析**\n- (A) 粒線體（mitochondria）為雙層膜。該胞器進行有氧呼吸（aerobic respiration）產生三磷酸腺苷（adenosine triphosphate）。選項單層膜與無氧呼吸（anaerobic respiration）皆錯。\n- (B) 核糖體RNA（ribosomal RNA）於核仁（nucleolus）合成。核糖體（ribosome）僅翻譯蛋白質（protein），不製造該分子。\n- (C) 平滑內質網（smooth endoplasmic reticulum）無核糖體。負責醣化（glycosylation）的是粗糙內質網（rough endoplasmic reticulum）。\n- (D) 高基氏體接收蛋白質後修飾。該胞器具分類功能。此敘述正確。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n細胞內各胞器（organelle）具特定膜結構與功能。高基氏體（Golgi apparatus）接收內質網（endoplasmic reticulum）物質。該胞器執行蛋白質修飾（protein modification）與分類（sorting）。修飾後將物質運送至指定位置。\n\n**選項解析**\n- (A) 粒線體（mitochondria）為雙層膜。該胞器進行有氧呼吸（aerobic respiration）產生三磷酸腺苷（adenosine triphosphate）。選項單層膜與無氧呼吸（anaerobic respiration）皆錯。\n- (B) 核糖體RNA（ribosomal RNA）於核仁（nucleolus）合成。核糖體（ribosome）僅轉譯蛋白質（protein），不製造該分子。\n- (C) 平滑內質網（smooth endoplasmic reticulum）無核糖體。負責醣化（glycosylation）的是粗糙內質網（rough endoplasmic reticulum）。\n- (D) 高基氏體接收蛋白質後修飾。該胞器具分類功能。此敘述正確。",
       "level": "checked"
     },
     "38": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n明視野顯微鏡（bright-field microscope）屬於光學顯微鏡（optical microscope）。其解析度（resolution）受可見光波長（wavelength）限制。根據阿貝衍射極限（Abbe diffraction limit），理論極限約為波長的一半。可見光波長約四百至七百奈米（nanometer）。因此最佳解析度約為零點二微米（micrometer）。此數值為組織學（histology）切片觀察的基礎標準。\n\n**選項解析**\n- (A) 毫米（millimeter）為肉眼可辨尺度。顯微鏡解析度遠小於此數值。此選項錯誤。\n- (B) 零點二微米符合光學顯微鏡理論極限。可清晰分辨細胞器（organelle）輪廓。此選項正確。\n- (C) 奈米尺度需依賴電子顯微鏡（electron microscope）。光學顯微鏡無法達到。此選項錯誤。\n- (D) 皮米（picometer）為原子級尺度。僅能透過高階物理儀器觀測。此選項錯誤。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n明視野顯微鏡（bright-field microscope）屬於光學顯微鏡（optical microscope）。其解析度（resolution）受可見光波長（wavelength）限制。根據阿貝衍射極限（Abbe diffraction limit），理論極限約為波長的一半。可見光波長約四百至七百奈米（nanometer）。因此最佳解析度約為零點二微米（micrometer）。此數值為組織學（histology）切片觀察的基礎標準。\n\n**選項解析**\n- (A) 毫米（millimeter）為肉眼可辨尺度。顯微鏡解析度遠小於此數值。此選項錯誤。\n- (B) 零點二微米符合光學顯微鏡理論極限。可清晰分辨胞器（organelle）輪廓。此選項正確。\n- (C) 奈米尺度需依賴電子顯微鏡（electron microscope）。光學顯微鏡無法達到。此選項錯誤。\n- (D) 皮米（picometer）為原子級尺度。僅能透過高階物理儀器觀測。此選項錯誤。",
       "level": "checked"
     },
     "39": {
@@ -205,7 +182,7 @@
       "level": "checked"
     },
     "46": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n腦下垂體後葉（posterior lobe of pituitary gland）屬於神經組織（nervous tissue）。該區域主要負責儲存與釋放激素（hormone）。這些激素由下視丘（hypothalamus）的神經元（neuron）合成。腦下垂體後葉本身缺乏合成激素的細胞器。\n\n**選項解析**\n- (A) 腦下垂體前葉（anterior lobe of pituitary gland）含有腺細胞（glandular cells）。這些細胞能獨立合成促激素（tropic hormones）。\n- (B) 腦下垂體後葉僅含神經膠質細胞（neuroglial cells）與軸突末梢（axon terminals）。該處細胞不具備合成激素的功能。\n- (C) 腎上腺皮質（adrenal cortex）由類固醇合成細胞（steroidogenic cells）組成。這些細胞能合成皮質醇（cortisol）。\n- (D) 腎上腺髓質（adrenal medulla）含有嗜鉻細胞（chromaffin cells）。這些細胞能合成腎上腺素（epinephrine）。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n腦下垂體後葉（posterior lobe of pituitary gland）屬於神經組織（nervous tissue）。該區域主要負責儲存與釋放激素（hormone）。這些激素由下視丘（hypothalamus）的神經元（neuron）合成。腦下垂體後葉本身缺乏合成激素的胞器。\n\n**選項解析**\n- (A) 腦下垂體前葉（anterior lobe of pituitary gland）含有腺細胞（glandular cells）。這些細胞能獨立合成促激素（tropic hormones）。\n- (B) 腦下垂體後葉僅含神經膠質細胞（neuroglial cells）與軸突末梢（axon terminals）。該處細胞不具備合成激素的功能。\n- (C) 腎上腺皮質（adrenal cortex）由類固醇合成細胞（steroidogenic cells）組成。這些細胞能合成皮質醇（cortisol）。\n- (D) 腎上腺髓質（adrenal medulla）含有嗜鉻細胞（chromaffin cells）。這些細胞能合成腎上腺素（epinephrine）。",
       "level": "checked"
     },
     "47": {
@@ -233,7 +210,7 @@
       "level": "checked"
     },
     "53": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n視路（visual pathway）傳導具交叉特性。左側視野（left visual field）光線投射至右側視束（right optic tract）。損傷會引發雙眼同側偏盲（homonymous hemianopia）。\n\n**選項解析**\n- (A) 正確。右側視束含左眼鼻側網膜（nasal retina）與右眼顳側網膜（temporal retina）訊號。損傷即致雙眼左視野消失。\n- (B) 錯誤。左側視神經（left optic nerve）受損僅致左眼全盲。右眼視野正常。\n- (C) 錯誤。視交叉（optic chiasm）受損多見於腦下垂體（pituitary gland）病變。典型表現為雙眼顳側偏盲（bitemporal hemianopia）。\n- (D) 錯誤。視神經乳頭（optic disc）為纖維匯聚處。此處無感光細胞，屬生理性盲點（physiological blind spot）。損傷不致視野缺損。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n視路（visual pathway）傳導具交叉特性。左側視野（left visual field）光線投射至右側視束（right optic tract）。損傷會引發雙眼同側偏盲（homonymous hemianopia）。\n\n**選項解析**\n- (A) 正確。右側視束含左眼鼻側網膜（nasal retina）與右眼顳側網膜（temporal retina）訊號。損傷即致雙眼左視野消失。\n- (B) 錯誤。左側視神經（left optic nerve）受損僅致左眼全盲。右眼視野正常。\n- (C) 錯誤。視交叉（optic chiasm）受損多見於腦下垂體（pituitary gland）病變。典型表現為雙眼顳側偏盲（bitemporal hemianopia）。\n- (D) 錯誤。視神經乳頭（optic disc）為纖維匯聚處。此處受損只影響同一眼的視野，不會讓兩眼的左視野同時消失。",
       "level": "unchecked"
     },
     "54": {
@@ -241,11 +218,11 @@
       "level": "checked"
     },
     "55": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n肌纖維（muscle fiber）收縮需三磷酸腺苷（ATP）供能。預存能量僅能維持極短暫收縮。磷酸肌酸（creatine phosphate）系統經肌酸激酶（creatine kinase）催化，可瞬間將磷酸基團轉移至二磷酸腺苷（ADP）。此途徑步驟最少，故供能最快。\n\n**選項解析**\n- (A) 有氧磷酸化（oxidative phosphorylation）發生於粒線體（mitochondria）。此過程需耗氧且路徑較長。反應速率較慢，主要供應持久性活動。\n- (B) 糖解作用（glycolysis）於細胞質（cytoplasm）進行。葡萄糖（glucose）分解可產生少量三磷酸腺苷。步驟較多，供能速度慢於磷酸肌酸系統。\n- (C) 肝糖分解作用（glycogenolysis）僅將肝糖（glycogen）分解為單糖。此步驟不直接生成三磷酸腺苷。需進入糖解作用才能產能。\n- (D) 磷酸肌酸直接儲存於肌細胞內。其磷酸基團轉移反應極為迅速。此系統能於數秒內快速補充三磷酸腺苷，為爆發性收縮之首要來源。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n肌纖維（muscle fiber）收縮需三磷酸腺苷（ATP）供能。預存能量僅能維持極短暫收縮。磷酸肌酸（creatine phosphate）系統經肌酸激酶（creatine kinase）催化，可瞬間將磷酸基團轉移至二磷酸腺苷（ADP）。此途徑步驟最少，故供能最快。\n\n**選項解析**\n- (A) 有氧磷酸化（oxidative phosphorylation）發生於粒線體（mitochondria）。此過程需耗氧且路徑較長。反應速率較慢，主要供應持久性活動。\n- (B) 糖解作用（glycolysis）於細胞質（cytoplasm）進行。葡萄糖（glucose）分解可產生少量三磷酸腺苷。步驟較多，供能速度慢於磷酸肌酸系統。\n- (C) 肝糖分解作用（glycogenolysis）僅將肝糖（glycogen）分解為單醣。此步驟不直接生成三磷酸腺苷。需進入糖解作用才能產能。\n- (D) 磷酸肌酸直接儲存於肌細胞內。其磷酸基團轉移反應極為迅速。此系統能於數秒內快速補充三磷酸腺苷，為爆發性收縮之首要來源。",
       "level": "checked"
     },
     "56": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n自發性去極化（spontaneous depolarization）指細胞不需外部刺激即可產生動作電位（action potential）。此特性主要存在於具節律性收縮的組織。特化心肌（specialized cardiac muscle）含起搏細胞（pacemaker cell），能自動產生節律電位。單元平滑肌（single-unit smooth muscle）細胞間具縫隙連接（gap junction），可同步產生自發電位。\n\n**選項解析**\n- (A) 骨骼肌（skeletal muscle）需運動神經元（motor neuron）刺激，無自發去極化能力。\n- (B) 多單元平滑肌（multi-unit smooth muscle）受自律神經（autonomic nervous system）支配，細胞獨立運作，不具自發電位。\n- (C) 多單元平滑肌依賴神經或荷爾蒙（hormone）刺激，無法自發去極化。\n- (D) 單元平滑肌與特化心肌皆含起搏細胞，具備自發性去極化能力。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n自發性去極化（spontaneous depolarization）指細胞不需外部刺激即可產生動作電位（action potential）。此特性主要存在於具節律性收縮的組織。特化心肌（specialized cardiac muscle）含起搏細胞（pacemaker cell），能自動產生節律電位。單元平滑肌（single-unit smooth muscle）細胞間具間隙接合（gap junction），可同步產生自發電位。\n\n**選項解析**\n- (A) 骨骼肌（skeletal muscle）需運動神經元（motor neuron）刺激，無自發去極化能力。\n- (B) 多單元平滑肌（multi-unit smooth muscle）受自律神經（autonomic nervous system）支配，細胞獨立運作，不具自發電位。\n- (C) 多單元平滑肌依賴神經或荷爾蒙（hormone）刺激，無法自發去極化。\n- (D) 單元平滑肌與特化心肌皆含起搏細胞，具備自發性去極化能力。",
       "level": "checked"
     },
     "57": {
@@ -253,14 +230,8 @@
       "level": "checked"
     },
     "58": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n心臟傳導系統（cardiac conduction system）的傳導速度取決於細胞直徑與縫合連接（gap junction）密度。浦金野氏系統（Purkinje system）細胞直徑最大且縫合連接最多，傳導速度最快。心房傳導路徑（atrial pathways）由心肌細胞（cardiomyocyte）組成，傳導速度中等。竇房結（SA node）細胞直徑最小且依賴鈣離子通道（calcium channel），傳導速度最慢。此差異確保心房（atrium）先收縮，心室（ventricle）亦有足夠時間充盈。\n\n**選項解析**\n- (A) 正確。浦金野氏系統傳導最快。心房傳導路徑次之。竇房結最慢。\n- (B) 錯誤。竇房結傳導速度慢於心房傳導路徑。\n- (C) 錯誤。竇房結傳導最慢。不可能排在首位。\n- (D) 錯誤。心房傳導路徑傳導速度慢於浦金野氏系統。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "gap junction",
-          "correct": "間隙接合"
-        }
-      ]
+      "text": "**答案：A**\n\n**關鍵觀念**\n心臟傳導系統（cardiac conduction system）的傳導速度取決於細胞直徑與間隙接合（gap junction）密度。浦金野氏系統（Purkinje system）細胞直徑最大且間隙接合最多，傳導速度最快。心房傳導路徑（atrial pathways）由心肌細胞（cardiomyocyte）組成，傳導速度中等。竇房結（SA node）細胞直徑最小且依賴鈣離子通道（calcium channel），傳導速度最慢。此差異確保心房（atrium）先收縮，心室（ventricle）亦有足夠時間充盈。\n\n**選項解析**\n- (A) 正確。浦金野氏系統傳導最快。心房傳導路徑次之。竇房結最慢。\n- (B) 錯誤。竇房結傳導速度慢於心房傳導路徑。\n- (C) 錯誤。竇房結傳導最慢。不可能排在首位。\n- (D) 錯誤。心房傳導路徑傳導速度慢於浦金野氏系統。",
+      "level": "checked"
     },
     "59": {
       "text": "**答案：A**\n\n**關鍵觀念**\n淋巴液（Lymph）循環依賴主動與被動機制維持單向流動。交感神經（Sympathetic nerve）興奮會增強淋巴管平滑肌（Lymphatic smooth muscle）收縮頻率。此作用會加速淋巴液回流至靜脈系統（Venous system）。骨骼肌（Skeletal muscle）擠壓與瓣膜（Valve）結構共同防止逆流。\n\n**選項解析**\n- (A) 錯誤。交感神經興奮會促進淋巴管平滑肌收縮。此機制會增加淋巴液流速而非減緩。\n- (B) 正確。骨骼肌收縮可擠壓淋巴管（Lymphatic vessel）。此肌肉泵（Muscle pump）作用能顯著提升淋巴液流速。\n- (C) 正確。淋巴管平滑肌具自發性節律收縮特性。此內在節律（Intrinsic rhythm）可主動推動淋巴液往心臟（Heart）方向流動。\n- (D) 正確。淋巴管內含單向瓣膜。瓣膜可防止淋巴液逆流，確保流向心臟。",
@@ -299,7 +270,7 @@
       "level": "checked"
     },
     "68": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n泌乳激素（prolactin）的分泌主要受下視丘（hypothalamus）的負向調節。下視丘會持續分泌多巴胺（dopamine）至腦下垂體前葉（anterior pituitary）並阻斷激素釋放。因此多巴胺是主要的抑制性神經傳導物質。任何解除抑制的因素都會促進其分泌。\n\n**選項解析**\n- (A) 錯誤。睡眠（sleep）期間副交感神經（parasympathetic nerve）活性上升。此狀態會解除下視丘的抑制作用。因此睡眠會促進泌乳激素分泌。\n- (B) 錯誤。壓力（stress）會活化交感神經（sympathetic nerve）系統。此生理反應會減少多巴胺的釋放。因此壓力會促進泌乳激素分泌。\n- (C) 錯誤。懷孕（pregnancy）期間胎盤會分泌人類胎盤催乳素（human placental lactogen）。同時雌激素（estrogen）會刺激腦下垂體前葉細胞增生。因此懷孕會顯著促進泌乳激素分泌。\n- (D) 正確。多巴胺受體致效劑（dopamine receptor agonist）會模擬多巴胺的作用。此藥物會直接結合並活化抑制性受體。因此此選項會抑制而非促進泌乳激素分泌。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n泌乳激素（prolactin）的分泌主要受下視丘（hypothalamus）的負向調節。下視丘會持續分泌多巴胺（dopamine）至腦下垂體前葉（anterior pituitary）並阻斷激素釋放。因此多巴胺是主要的抑制性神經傳導物質。任何解除抑制的因素都會促進其分泌。\n\n**選項解析**\n- (A) 錯誤。睡眠（sleep）期間副交感神經（parasympathetic nerve）活性上升。此狀態會解除下視丘的抑制作用。因此睡眠會促進泌乳激素分泌。\n- (B) 錯誤。壓力（stress）會活化交感神經（sympathetic nerve）系統。此生理反應會減少多巴胺的釋放。因此壓力會促進泌乳激素分泌。\n- (C) 錯誤。懷孕（pregnancy）期間胎盤會分泌人類胎盤泌乳素（human placental lactogen）。同時雌激素（estrogen）會刺激腦下垂體前葉細胞增生。因此懷孕會顯著促進泌乳激素分泌。\n- (D) 正確。多巴胺受體致效劑（dopamine receptor agonist）會模擬多巴胺的作用。此藥物會直接結合並活化抑制性受體。因此此選項會抑制而非促進泌乳激素分泌。",
       "level": "checked"
     },
     "69": {
@@ -343,7 +314,7 @@
       "level": "checked"
     },
     "79": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n端粒（telomere）富含鳥嘌呤（guanine）的單股序列會自我摺疊。四個鳥嘌呤殘基透過胡格斯坦鹼基配對（Hoogsteen base pairing）環狀排列。此平面堆疊後形成中央通道。通道內會結合鉀離子（potassium ion）。離子配位作用能大幅穩定整體構型。因此四股DNA結構（G-quadruplex）在細胞內最穩定。\n\n**選項解析**\n- (A) 雙股DNA結構（double-stranded DNA）依賴沃森克里克配對（Watson-Crick base pairing）。端粒單股缺乏互補胞嘧啶（cytosine），無法形成。\n- (B) 三股DNA結構（triple-stranded DNA）多見於H-DNA（H-DNA）。其形成需嘧啶（pyrimidine）或嘌呤（purine）富集區，非端粒特徵。\n- (C) 四股DNA結構（quadruple-stranded DNA）即G四股螺旋。端粒GGGG序列易摺疊成此構型。鉀離子居中穩定氫鍵。此為正確答案。\n- (D) 五股DNA結構（quintuple-stranded DNA）生理條件下極罕見。教科書未記載端粒會以此形態存在。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n端粒（telomere）富含鳥嘌呤（guanine）的單股序列會自我摺疊。四個鳥嘌呤殘基透過胡格斯坦鹼基配對（Hoogsteen base pairing）環狀排列。此平面堆疊後形成中央通道。通道內會結合鉀離子（potassium ion）。離子配位作用能大幅穩定整體構型。因此四股DNA結構（G-quadruplex）在細胞內最穩定。\n\n**選項解析**\n- (A) 雙股DNA結構（double-stranded DNA）依賴沃森克里克配對（Watson-Crick base pairing）。端粒單股缺乏互補胞嘧啶（cytosine），無法形成。\n- (B) 三股DNA結構（triple-stranded DNA）多見於H-DNA。其形成需嘧啶（pyrimidine）或嘌呤（purine）富集區，非端粒特徵。\n- (C) 四股DNA結構（quadruple-stranded DNA）即G四股螺旋。端粒GGGG序列易摺疊成此構型。鉀離子居中穩定氫鍵。此為正確答案。\n- (D) 五股DNA結構（quintuple-stranded DNA）生理條件下極罕見。教科書未記載端粒會以此形態存在。",
       "level": "checked"
     },
     "80": {
@@ -351,14 +322,8 @@
       "level": "checked"
     },
     "81": {
-      "text": "**答案：D**\n\n**關鍵觀念**\nDNA同源性重組（homologous recombination）是修復雙股去氧核醣核酸斷裂（double-strand DNA break）的重要機制。此過程依賴同源序列作為模板進行精準修復。細胞會利用姐妹染色單體（sister chromatid）或同源染色體（homologous chromosome）提供正確序列。修復過程需要多種蛋白參與識別斷裂處並促進鏈交換。\n\n**選項解析**\n- (A) BRCA1蛋白（BRCA1）參與斷裂處識別與末端切除。此蛋白協助啟動修復途徑。選項正確。\n- (B) MRN複合體（MRN complex）負責偵測去氧核醣核酸斷裂並招募下游因子。此複合體啟動末端切除反應。選項正確。\n- (C) RAD51蛋白（RAD51）會包覆單股去氧核醣核酸（single-stranded DNA）形成核蛋白絲。此結構負責搜尋同源序列並執行鏈侵入。選項正確。\n- (D) RAG1/2酵素（RAG1/2）是淋巴細胞（lymphocyte）中負責V(D)J重組（V(D)J recombination）的核酸內切酶（endonuclease）。此酵素參與免疫球蛋白（immunoglobulin）基因重排。此酵素不參與體細胞的修復途徑。選項錯誤。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "sister chromatid",
-          "correct": "姊妹染色分體"
-        }
-      ]
+      "text": "**答案：D**\n\n**關鍵觀念**\nDNA同源性重組（homologous recombination）是修復雙股去氧核醣核酸斷裂（double-strand DNA break）的重要機制。此過程依賴同源序列作為模板進行精準修復。細胞會利用姊妹染色分體（sister chromatid）或同源染色體（homologous chromosome）提供正確序列。修復過程需要多種蛋白參與識別斷裂處並促進鏈交換。\n\n**選項解析**\n- (A) BRCA1蛋白（BRCA1）參與斷裂處識別與末端切除。此蛋白協助啟動修復途徑。選項正確。\n- (B) MRN複合體（MRN complex）負責偵測去氧核醣核酸斷裂並招募下游因子。此複合體啟動末端切除反應。選項正確。\n- (C) RAD51蛋白（RAD51）會包覆單股去氧核醣核酸（single-stranded DNA）形成核蛋白絲。此結構負責搜尋同源序列並執行鏈侵入。選項正確。\n- (D) RAG1/2酵素（RAG1/2）是淋巴細胞（lymphocyte）中負責V(D)J重組（V(D)J recombination）的核酸內切酶（endonuclease）。此酵素參與免疫球蛋白（immunoglobulin）基因重排。此酵素不參與體細胞的修復途徑。選項錯誤。",
+      "level": "checked"
     },
     "82": {
       "text": "**答案：C**\n\n**關鍵觀念**\n大腸桿菌（Escherichia coli）的Dam甲基化酶（Dam methylase）作用於腺嘌呤（adenine）。該酵素會將特定序列中的腺嘌呤甲基化。DNA複製完成後，新合成股尚未甲基化。此半甲基化狀態可區分模板股與新合成股。細胞藉此啟動DNA錯誤配對修復（mismatch repair）機制。\n\n**選項解析**\n- (A) 錯誤。尿嘧啶（uracil）並非甲基化底物。尿嘧啶DNA糖基化酶（uracil DNA glycosylase）負責移除錯誤的尿嘧啶。\n- (B) 錯誤。胞嘧啶（cytosine）甲基化由Dcm甲基化酶（Dcm methylase）執行。Dam甲基化酶不作用於胞嘧啶。\n- (C) 正確。半甲基化狀態可引導MutH內切酶（MutH endonuclease）切割新合成股。此機制確保修復系統針對錯誤股進行切除。\n- (D) 錯誤。Dam甲基化酶負責添加甲基基團。移除甲基基團屬於去甲基化作用。此非該酵素功能。",
@@ -425,14 +390,8 @@
       "level": "checked"
     },
     "98": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n一氧化氮（nitric oxide）的合成依賴一氧化氮合成酶（NO synthase）。此酵素（enzyme）會將精胺酸（arginine）氧化為瓜氨酸（citrulline）。反應過程同時會產生一氧化氮。此機轉是血管舒張（vasodilation）與神經傳導的重要基礎。\n\n**選項解析**\n- (A) 天門冬醯胺（asparagine）主要參與蛋白質（protein）合成與尿素循環（urea cycle）。它不作為一氧化氮合成酶的底物。\n- (B) 穀胺酸（glutamate）是主要的興奮性神經傳導物質（neurotransmitter）。它不會直接轉化為一氧化氮。\n- (C) 精胺酸是一氧化氮合成酶的直接底物。酵素會催化其生成一氧化氮與瓜氨酸。此為正確答案。\n- (D) 酪胺酸（tyrosine）主要用於合成兒茶酚胺（catecholamine）類物質。它與一氧化氮的生成路徑無關。",
-      "level": "terms",
-      "terms": [
-        {
-          "en": "citrulline",
-          "correct": "瓜胺酸"
-        }
-      ]
+      "text": "**答案：C**\n\n**關鍵觀念**\n一氧化氮（nitric oxide）的合成依賴一氧化氮合成酶（NO synthase）。此酵素（enzyme）會將精胺酸（arginine）氧化為瓜胺酸（citrulline）。反應過程同時會產生一氧化氮。此機轉是血管舒張（vasodilation）與神經傳導的重要基礎。\n\n**選項解析**\n- (A) 天門冬醯胺（asparagine）主要參與蛋白質（protein）合成與尿素循環（urea cycle）。它不作為一氧化氮合成酶的底物。\n- (B) 麩胺酸（glutamate）是主要的興奮性神經傳導物質（neurotransmitter）。它不會直接轉化為一氧化氮。\n- (C) 精胺酸是一氧化氮合成酶的直接底物。酵素會催化其生成一氧化氮與瓜胺酸。此為正確答案。\n- (D) 酪胺酸（tyrosine）主要用於合成兒茶酚胺（catecholamine）類物質。它與一氧化氮的生成路徑無關。",
+      "level": "checked"
     },
     "99": {
       "text": "**答案：A**\n\n**關鍵觀念**\n磷脂酶C（phospholipase C）會水解細胞膜上的磷脂醯肌醇二磷酸（phosphatidylinositol 4,5-bisphosphate）。此反應直接生成兩種次級訊息傳遞者（second messenger）。其中一種為親脂性的二醯基甘油（diacylglycerol）。另一種為親水性的三磷酸肌醇（inositol 1,4,5-trisphosphate）。兩者會分別活化下游的蛋白激酶C（protein kinase C）與內質網鈣離子通道。\n\n**選項解析**\n- (A) 正確。該酵素切斷底物的磷酸二酯鍵。反應直接釋出二醯基甘油並留於膜內。\n- (B) 錯誤。磷脂醯肌醇（phosphatidylinositol）為膜脂前驅物。它並非此反應的直接產物。\n- (C) 錯誤。環磷酸腺苷（cyclic adenosine monophosphate）由腺苷酸環化酶（adenylyl cyclase）生成。它不屬於此酵素路徑。\n- (D) 錯誤。環磷酸鳥苷（cyclic guanosine monophosphate）由鳥苷酸環化酶（guanylyl cyclase）生成。它與此反應無關。",

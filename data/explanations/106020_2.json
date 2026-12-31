@@ -42,7 +42,7 @@
       "level": "unchecked"
     },
     "11": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n脈搏壓（pulse pressure）定義為收縮壓（systolic pressure）減去舒張壓（diastolic pressure）。\n它主要取決於心搏量（stroke volume）與動脈順應性（arterial compliance）。\n心搏量增加會使脈搏壓上升。\n動脈順應性降低也會使脈搏壓變大。\n\n**選項解析**\n- (A) 收縮壓增加時，若舒張壓增加幅度更大，脈搏壓數值反而可能會下降。\n- (B) 動脈順應性與脈搏壓呈反比，順應性降低會導致脈搏壓數值顯著上升。\n- (C) 心搏量增加時，射入大動脈（aorta）的血量增多，會直接推高收縮壓，使脈搏壓上升。\n- (D) 舒張壓上升通常意味著外周阻力（peripheral resistance）增加，若收縮壓維持不變，脈搏壓反而會下降。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n脈搏壓（pulse pressure）定義為收縮壓（systolic pressure）減去舒張壓（diastolic pressure）。\n它主要取決於心搏量（stroke volume）與動脈順應性（arterial compliance）。\n心搏量增加會使脈搏壓上升。\n動脈順應性降低也會使脈搏壓變大。\n\n**選項解析**\n- (A) 收縮壓增加時，若舒張壓增加幅度更大，脈搏壓數值反而可能會下降。\n- (B) 動脈順應性與脈搏壓呈反比，順應性降低會導致脈搏壓數值顯著上升。\n- (C) 心搏量增加時，射入大動脈（aorta）的血量增多，會直接推高收縮壓，使脈搏壓上升。\n- (D) 舒張壓上升通常意味著周邊阻力（peripheral resistance）增加，若收縮壓維持不變，脈搏壓反而會下降。",
       "level": "unchecked"
     },
     "12": {
@@ -186,7 +186,7 @@
       "level": "unchecked"
     },
     "48": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n蛋白激酶 A（Protein kinase A）是一種受環狀腺苷酸（cyclic AMP）調控的酵素（enzyme）。它由調節亞基（regulatory subunit）與催化亞基（catalytic subunit）組成全酶（holoenzyme）。在無環狀腺苷酸時，調節亞基抑制催化亞基活性。環狀腺苷酸與調節亞基上的異位性結合位點（allosteric site）非共價鍵（non-covalent bond）結合。此結合導致構型改變而活化酵素。此過程屬於異位性調控（allosteric regulation）。\n\n**選項解析**\n- (A) 環狀腺苷酸與蛋白激酶 A 並非形成共價鍵（covalent bond），而是可逆的非共價鍵結合。\n- (B) 環狀腺苷酸結合後會解除抑制狀態，使催化亞基釋放並活化，而非抑制酵素活性。\n- (C) 環狀腺苷酸確實與調節亞基上的異位性結合位點結合，引發構型變化而活化酵素。\n- (D) 環狀腺苷酸是此酵素的活化劑（activator），並非競爭性抑制劑（inhibitor），不會阻斷底物（substrate）結合。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n蛋白激酶 A（Protein kinase A）是一種受環狀腺苷酸（cyclic AMP）調控的酵素（enzyme）。它由調節次單元（regulatory subunit）與催化次單元（catalytic subunit）組成全酶（holoenzyme）。在無環狀腺苷酸時，調節次單元抑制催化次單元活性。環狀腺苷酸與調節次單元上的異位性結合位點（allosteric site）非共價鍵（non-covalent bond）結合。此結合導致構型改變而活化酵素。此過程屬於異位性調控（allosteric regulation）。\n\n**選項解析**\n- (A) 環狀腺苷酸與蛋白激酶 A 並非形成共價鍵（covalent bond），而是可逆的非共價鍵結合。\n- (B) 環狀腺苷酸結合後會解除抑制狀態，使催化次單元釋放並活化，而非抑制酵素活性。\n- (C) 環狀腺苷酸確實與調節次單元上的異位性結合位點結合，引發構型變化而活化酵素。\n- (D) 環狀腺苷酸是此酵素的活化劑（activator），並非競爭性抑制劑（inhibitor），不會阻斷底物（substrate）結合。",
       "level": "unchecked"
     },
     "49": {
@@ -198,31 +198,31 @@
       "level": "unchecked"
     },
     "52": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n西羅莫司（Sirolimus）與他克莫司（Tacrolimus）皆需先結合 FKBP12 蛋白（FK506-binding protein）。但西羅莫司-FKBP12 複合物抑制 mTOR 激酶（mammalian target of rapamycin），而非鈣調神經磷酸酶（Calcineurin）。他克莫司-FKBP12 複合物則抑制鈣調神經磷酸酶，阻斷介白素 -2（Interleukin-2）轉錄。兩者作用位點不同，副作用亦有所差異。西羅莫司主要影響細胞週期 G1 至 S 期轉換。\n\n**選項解析**\n- (A) 正確。西羅莫司需與 FKBP12 蛋白結合形成複合物才能發揮免疫抑制作用。\n- (B) 錯誤。西羅莫司不抑制鈣調神經磷酸酶，這是他克莫司與環孢靈（Cyclosporine）的作用機轉。鈣調神經磷酸酶負責去磷酸化活化 T 細胞核因子（NFAT），進而啟動細胞激素基因。\n- (C) 正確。西羅莫司對腎臟（Kidney）毒性較低，但可能引起血小板低下（Thrombocytopenia）或高血脂（Hyperlipidemia）等副作用。\n- (D) 正確。mTOR 激酶抑制會阻斷細胞週期與蛋白質合成，達到免疫抑制效果。",
+      "text": "**答案：B**\n\n**關鍵觀念**\nsirolimus 與 tacrolimus 皆需先結合 FKBP12 蛋白（FK506-binding protein）。但sirolimus-FKBP12 複合物抑制 mTOR 激酶（mammalian target of rapamycin），而非鈣調神經磷酸酶（Calcineurin）。tacrolimus-FKBP12 複合物則抑制鈣調神經磷酸酶，阻斷介白素 -2（Interleukin-2）轉錄。兩者作用位點不同，副作用亦有所差異。sirolimus 主要影響細胞週期 G1 至 S 期轉換。\n\n**選項解析**\n- (A) 正確。sirolimus 需與 FKBP12 蛋白結合形成複合物才能發揮免疫抑制作用。\n- (B) 錯誤。sirolimus 不抑制鈣調神經磷酸酶，這是 tacrolimus 與 cyclosporine 的作用機轉。鈣調神經磷酸酶負責去磷酸化活化 T 細胞核因子（NFAT），進而啟動細胞激素基因。\n- (C) 正確。sirolimus 對腎臟（Kidney）毒性較低，但可能引起血小板低下（Thrombocytopenia）或高血脂（Hyperlipidemia）等副作用。\n- (D) 正確。mTOR 激酶抑制會阻斷細胞週期與蛋白質合成，達到免疫抑制效果。",
       "level": "unchecked"
     },
     "53": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n硫氮雜環二酮類（Thiazolidinediones）藥物（drug）主要作用於細胞（cell）核（nucleus）內的過氧化體增殖物活化受體（receptor）-gamma（PPAR-γ）。\n它們作為受體激動劑，能增加周邊組織對胰島素（insulin）的敏感性。\n透過改善葡萄糖攝取能力，最終達到降低胰島素抗性（insulin resistance）的效果。\n此藥物不會直接刺激細胞分泌激素，而是調節基因表現來提升代謝效率。\n\n**選項解析**\n- (A) 正確。此類藥物能改善細胞對胰島素的反應，從而減少胰島素抗性的狀態。\n- (B) 錯誤。促進胰島素分泌是磺醯脲類（sulfonylureas）或格列奈類（glinides）的作用機轉。\n- (C) 錯誤。抑制代謝分解並非此類藥物機制，涉及肝臟酵素（enzyme）代謝的藥物類別不同。\n- (D) 錯誤。硫氮雜環二酮類是 PPAR-γ 受體的激動劑，會活化而非抑制其活性。",
+      "text": "**答案：A**\n\n**關鍵觀念**\nthiazolidinedione 類藥物（drug）主要作用於細胞（cell）核（nucleus）內的過氧化體增殖物活化受體（receptor）-gamma（PPAR-γ）。\n它們作為受體致效劑，能增加周邊組織對胰島素（insulin）的敏感性。\n透過改善葡萄糖攝取能力，最終達到降低胰島素抗性（insulin resistance）的效果。\n此藥物不會直接刺激細胞分泌激素，而是調節基因表現來提升代謝效率。\n\n**選項解析**\n- (A) 正確。此類藥物能改善細胞對胰島素的反應，從而減少胰島素抗性的狀態。\n- (B) 錯誤。促進胰島素分泌是 sulfonylurea 類或 glinide 類的作用機轉。\n- (C) 錯誤。抑制代謝分解並非此類藥物機制，涉及肝臟酵素（enzyme）代謝的藥物類別不同。\n- (D) 錯誤。thiazolidinedione 類是 PPAR-γ 受體的致效劑，會活化而非抑制其活性。",
       "level": "unchecked"
     },
     "54": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n依普利酮（Eplerenone）是一種選擇性醛固酮受體（Aldosterone receptor）拮抗劑。它屬於保鉀利尿劑（Potassium-sparing diuretic）類藥物。主要用於治療充血性心臟衰竭（Heart failure）及高血壓（Hypertension）。與螺內酯（Spironolactone）相比，依普利酮對雄激素受體（Androgen receptor）結合力極低。因此不會干擾男性荷爾蒙代謝。\n\n**選項解析**\n- (A) 正確。藥物阻斷醛固酮（Aldosterone）作用後，遠端腎小管（Renal tubule）減少鈉離子（Sodium ion）再吸收。鈉鹽隨尿液排出增加，達到利尿效果。\n- (B) 錯誤。螺內酯會結合雄激素受體引起男性女乳症（Gynecomastia）。依普利酮結構較特異，無此副作用。這是兩者主要臨床差異。\n- (C) 正確。醛固酮受體被阻斷後，腎臟減少鉀離子（Potassium ion）排泄。血鉀濃度因此上升，需監測高血鉀（Hyperkalemia）風險。\n- (D) 正確。藥物競爭性抑制醛固酮與細胞核內受體（Intranuclear receptor）結合。此機轉減少鈉水滯留並保護心肌。",
+      "text": "**答案：B**\n\n**關鍵觀念**\neplerenone 是一種選擇性醛固酮受體（Aldosterone receptor）拮抗劑。它屬於保鉀利尿劑（Potassium-sparing diuretic）類藥物。主要用於治療充血性心臟衰竭（Heart failure）及高血壓（Hypertension）。與 spironolactone 相比，eplerenone 對雄激素受體（Androgen receptor）結合力極低。因此不會干擾男性荷爾蒙代謝。\n\n**選項解析**\n- (A) 正確。藥物阻斷醛固酮（Aldosterone）作用後，遠端腎小管（Renal tubule）減少鈉離子（Sodium ion）再吸收。鈉鹽隨尿液排出增加，達到利尿效果。\n- (B) 錯誤。spironolactone 會結合雄激素受體引起男性女乳症（Gynecomastia）。eplerenone 結構較特異，無此副作用。這是兩者主要臨床差異。\n- (C) 正確。醛固酮受體被阻斷後，腎臟減少鉀離子（Potassium ion）排泄。血鉀濃度因此上升，需監測高血鉀（Hyperkalemia）風險。\n- (D) 正確。藥物競爭性抑制醛固酮與細胞核內受體（Intranuclear receptor）結合。此機轉減少鈉水滯留並保護心肌。",
       "level": "unchecked"
     },
     "55": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n內皮素（endothelin）是由血管內皮細胞（vascular endothelial cells）分泌的強效收縮肽類（peptide）。它與平滑肌細胞（smooth muscle cells）上的受體（receptor）結合後，會引發鈣離子（calcium ion）內流。這導致血管平滑肌收縮，使血壓上升。因此使用內皮素拮抗劑（endothelin antagonists）可阻斷此信號傳遞，進而產生血管擴張（vasodilation）。\n\n**選項解析**\n- (A) 內皮素拮抗劑能阻斷內皮素與其受體結合。這使血管平滑肌放鬆，導致全身或局部血管擴張。這是正確機轉。\n- (B) 激肽（kinin）如緩激肽具有促進血管擴張的作用。使用激肽拮抗劑（kinin antagonists）會抑制此效應，不會引起血管擴張，甚至可能導致收縮。\n- (C) 神經緊張素（neurotensin）主要涉及中樞神經系統（central nervous system）調節及疼痛感知。它並非臨床常用的外周血管擴張藥物（drug）機制。\n- (D) 血管加壓素（vasopressin）作用於 V1 受體（V1 receptor）時，會引起強烈的血管收縮。這常用於休克（shock）升壓，而非治療高血壓（hypertension）或擴張血管。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n內皮素（endothelin）是由血管內皮細胞（vascular endothelial cells）分泌的強效收縮肽類（peptide）。它與平滑肌細胞（smooth muscle cells）上的受體（receptor）結合後，會引發鈣離子（calcium ion）內流。這導致血管平滑肌收縮，使血壓上升。因此使用內皮素拮抗劑（endothelin antagonists）可阻斷此訊號傳遞，進而產生血管擴張（vasodilation）。\n\n**選項解析**\n- (A) 內皮素拮抗劑能阻斷內皮素與其受體結合。這使血管平滑肌放鬆，導致全身或局部血管擴張。這是正確機轉。\n- (B) 激肽（kinin）如緩激肽具有促進血管擴張的作用。使用激肽拮抗劑（kinin antagonists）會抑制此效應，不會引起血管擴張，甚至可能導致收縮。\n- (C) 神經緊張素（neurotensin）主要涉及中樞神經系統（central nervous system）調節及疼痛感知。它並非臨床常用的周邊血管擴張藥物（drug）機制。\n- (D) 血管加壓素（vasopressin）作用於 V1 受體（V1 receptor）時，會引起強烈的血管收縮。這常用於休克（shock）升壓，而非治療高血壓（hypertension）或擴張血管。",
       "level": "unchecked"
     },
     "56": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n阿托品 (atropine) 是一種抗膽鹼藥物 (antimuscarinic agents)。它主要作用於阻斷毒蕈鹼受體 (muscarinic receptors)。在眼部會造成瞳孔放大 (mydriasis) 與睫狀肌麻痺 (cycloplegia)。這會導致眼內壓 (intraocular pressure) 升高。因此狹角青光眼 (narrow-angle glaucoma) 患者禁用，以免閉鎖性發作。\n\n**選項解析**\n- (A) 阿托品會使瞳孔放大，增加房水流出阻力。這會升高眼內壓，加重狹角青光眼病情。所以這不是臨床用途，而是禁忌症。\n- (B) 阿托品阻斷睫狀肌上的毒蕈鹼受體，造成麻痺。這是調節麻痺作用，可用於驗光或治療虹膜睫狀體炎 (iritocyclitis)。\n- (C) 阿托品抑制腺體分泌，包括支氣管分泌。手術前使用可保持呼吸道乾燥，防止吸入性肺炎 (aspiration pneumonia)。\n- (D) 有機磷中毒會導致乙醯膽鹼 (acetylcholine) 堆積。阿托品能拮抗毒蕈鹼症狀，是急性中毒之重要解救藥物。",
+      "text": "**答案：A**\n\n**關鍵觀念**\natropine 是一種抗膽鹼藥物 (antimuscarinic agents)。它主要作用於阻斷毒蕈鹼受體 (muscarinic receptors)。在眼部會造成瞳孔放大 (mydriasis) 與睫狀肌麻痺 (cycloplegia)。這會導致眼內壓 (intraocular pressure) 升高。因此狹角青光眼 (narrow-angle glaucoma) 患者禁用，以免閉鎖性發作。\n\n**選項解析**\n- (A) atropine 會使瞳孔放大，增加房水流出阻力。這會升高眼內壓，加重狹角青光眼病情。所以這不是臨床用途，而是禁忌症。\n- (B) atropine 阻斷睫狀肌上的毒蕈鹼受體，造成麻痺。這是調節麻痺作用，可用於驗光或治療虹膜睫狀體炎 (iritocyclitis)。\n- (C) atropine 抑制腺體分泌，包括支氣管分泌。手術前使用可保持呼吸道乾燥，防止吸入性肺炎 (aspiration pneumonia)。\n- (D) 有機磷中毒會導致乙醯膽鹼 (acetylcholine) 堆積。atropine 能拮抗毒蕈鹼症狀，是急性中毒之重要解救藥物。",
       "level": "unchecked"
     },
     "57": {
-      "text": "**答案：(C)**\n\n**關鍵觀念**\n非類固醇消炎藥 (NSAIDs) 主要透過抑制環氧合酶 (cyclooxygenase, COX) 酵素，阻斷花生四烯酸 (arachidonic acid) 代謝。此路徑產生前列腺素 (prostaglandin)，引發發炎與疼痛反應。一般藥物僅作用於 COX 路徑，但酮洛芬 (ketoprofen) 例外。它同時抑制脂氧合酶 (lipoxygenase)，影響白三烯 (leukotriene) 合成。此雙重機轉使其在特定發炎模型中表現不同。\n\n**選項解析**\n- (A) 阿斯匹靈 (aspirin) 主要不可逆結合 COX，對血小板 (platelets) 凝集有獨特作用，非脂氧合酶抑制劑。\n- (B) Etodolac 偏向選擇性抑制 COX-2，無顯著脂氧合酶活性阻斷效果。\n- (C) 酮洛芬 為非選擇性環氧合酶抑制劑，具有抑制脂氧合酶的雙重特性。\n- (D) 納普生 (naproxen) 主要抑制環氧合酶，不具備明顯的脂氧合酶抑制作用。",
+      "text": "**答案：(C)**\n\n**關鍵觀念**\n非類固醇消炎藥 (NSAIDs) 主要透過抑制環氧合酶 (cyclooxygenase, COX) 酵素，阻斷花生四烯酸 (arachidonic acid) 代謝。此路徑產生前列腺素 (prostaglandin)，引發發炎與疼痛反應。一般藥物僅作用於 COX 路徑，但 ketoprofen 例外。它同時抑制脂氧合酶 (lipoxygenase)，影響白三烯 (leukotriene) 合成。此雙重機轉使其在特定發炎模型中表現不同。\n\n**選項解析**\n- (A) 阿斯匹靈 (aspirin) 主要不可逆結合 COX，對血小板 (platelets) 凝集有獨特作用，非脂氧合酶抑制劑。\n- (B) Etodolac 偏向選擇性抑制 COX-2，無顯著脂氧合酶活性阻斷效果。\n- (C) ketoprofen 為非選擇性環氧合酶抑制劑，具有抑制脂氧合酶的雙重特性。\n- (D) naproxen 主要抑制環氧合酶，不具備明顯的脂氧合酶抑制作用。",
       "level": "unchecked"
     },
     "58": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n吸入性麻醉劑（inhalation anesthetic）的誘導速度主要取決於血氣分配係數（blood-gas partition coefficient）。\n該係數代表藥物在血液與氣體間的溶解度比例。\n係數越低，藥物進入血液的量越少。\n這使得肺泡濃度上升越快。\n高溶解度的藥物需要更多時間來飽和血液。\n這才能提升肺泡分壓。\n因此低溶解度的氣體能更快達到外科麻醉所需的肺泡分壓。\n\n**選項解析**\n- (A) 氧化亞氮（nitrous oxide）的血氣分配係數極低，數值約為 0.47。\n  這代表它在血液中溶解度最低。\n  其誘導時間最短。\n  恢復速度也最快。\n- (B) 苯二氮平類（benzodiazepines）主要用於靜脈注射鎮靜或抗焦慮。\n  它們通常不單獨作為吸入性麻醉劑使用於外科手術誘導。\n- (C) 甲氧氟烷（methoxyflurane）的血氣分配係數很高，數值約為 12。\n  這導致藥物在血液蓄積多。\n  誘導時間長。\n  恢復緩慢。\n- (D) 氟烷（halothane）的血氣分配係數約為 2.4。\n  它可用於全身麻醉。\n  其誘導速度遠慢於氧化亞氮。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n吸入性麻醉劑（inhalation anesthetic）的誘導速度主要取決於血氣分配係數（blood-gas partition coefficient）。\n該係數代表藥物在血液與氣體間的溶解度比例。\n係數越低，藥物進入血液的量越少。\n這使得肺泡濃度上升越快。\n高溶解度的藥物需要更多時間來飽和血液。\n這才能提升肺泡分壓。\n因此低溶解度的氣體能更快達到外科麻醉所需的肺泡分壓。\n\n**選項解析**\n- (A) 氧化亞氮（nitrous oxide）的血氣分配係數極低，數值約為 0.47。\n  這代表它在血液中溶解度最低。\n  其誘導時間最短。\n  恢復速度也最快。\n- (B) benzodiazepine 類主要用於靜脈注射鎮靜或抗焦慮。\n  它們通常不單獨作為吸入性麻醉劑使用於外科手術誘導。\n- (C) methoxyflurane 的血氣分配係數很高，數值約為 12。\n  這導致藥物在血液蓄積多。\n  誘導時間長。\n  恢復緩慢。\n- (D) halothane 的血氣分配係數約為 2.4。\n  它可用於全身麻醉。\n  其誘導速度遠慢於氧化亞氮。",
       "level": "unchecked"
     },
     "59": {
@@ -230,19 +230,19 @@
       "level": "unchecked"
     },
     "60": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n四環黴素類（Tetracyclines）抗生素主要結合至細菌（bacteria）之 30S 核醣體（ribosome），干擾蛋白質（protein）合成。此類藥物屬於抑菌劑，對立克次體（Rickettsia）等胞內菌具良好活性。立克次體感染如斑疹傷寒（typhus），臨床首選即為四環黴素類藥物。\n\n**選項解析**\n- (A) 錯誤。此類藥物結合至細菌之 30S 核醣體，而非 50S 核醣體。大環內酯類（macrolides）才作用於 50S 部位。\n- (B) 錯誤。制酸劑（antacids）含金屬離子（metal ions），會與四環黴素螯合，降低藥物吸收率。併用時需間隔兩小時以上。\n- (C) 正確。立克次體感染為四環黴素類之經典適應症，常作為治療首選藥物。斑疹傷寒亦適用此類藥物。\n- (D) 錯誤。多西環素（doxycycline）口服吸收受食物干擾較少，可與食物併用。其他四環黴素則需空腹服用。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n四環黴素類（Tetracyclines）抗生素主要結合至細菌（bacteria）之 30S 核醣體（ribosome），干擾蛋白質（protein）合成。此類藥物屬於抑菌劑，對立克次體（Rickettsia）等胞內菌具良好活性。立克次體感染如斑疹傷寒（typhus），臨床首選即為四環黴素類藥物。\n\n**選項解析**\n- (A) 錯誤。此類藥物結合至細菌之 30S 核醣體，而非 50S 核醣體。大環內酯類（macrolides）才作用於 50S 部位。\n- (B) 錯誤。制酸劑（antacids）含金屬離子（metal ions），會與四環黴素螯合，降低藥物吸收率。併用時需間隔兩小時以上。\n- (C) 正確。立克次體感染為四環黴素類之經典適應症，常作為治療首選藥物。斑疹傷寒亦適用此類藥物。\n- (D) 錯誤。doxycycline 口服吸收受食物干擾較少，可與食物併用。其他四環黴素則需空腹服用。",
       "level": "unchecked"
     },
     "61": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n手術前預防性感染主要針對皮膚共生菌（Skin flora）。\n首選藥物需對革蘭氏陽性球菌（Gram-positive cocci）具活性。\n第一代頭孢菌素（Cephalosporins）因安全性高且抗菌譜合適，常作為首選。\n\n**選項解析**\n- (A) 頭孢唑林（Cefazolin）是第一代頭孢菌素。\n  對金黃色葡萄球菌（Staphylococcus aureus）活性強。\n  是頭頸部、心臟血管及開顱手術預防感染的首選藥物。\n- (B) 頭孢吡肟（Cefepime）是第四代頭孢菌素。\n  抗菌譜廣，通常用於多重抗藥性細菌感染。\n  不作為一般手術預防性感染的首選藥物。\n- (C) 頭孢他啶（Ceftazidime）是第三代頭孢菌素。\n  主要針對綠膿桿菌（Pseudomonas aeruginosa）。\n  對革蘭氏陽性球菌活性不如第一代，不適合首選。\n- (D) 頭孢曲松（Ceftriaxone）是第三代頭孢菌素。\n  半衰期長但抗菌譜較廣。\n  易導致抗藥性產生，非手術預防性感染之標準首選。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n手術前預防性感染主要針對皮膚共生菌（Skin flora）。\n首選藥物需對革蘭氏陽性球菌（Gram-positive cocci）具活性。\n第一代頭孢菌素（Cephalosporins）因安全性高且抗菌譜合適，常作為首選。\n\n**選項解析**\n- (A) cefazolin 是第一代頭孢菌素。\n  對金黃色葡萄球菌（Staphylococcus aureus）活性強。\n  是頭頸部、心臟血管及開顱手術預防感染的首選藥物。\n- (B) cefepime 是第四代頭孢菌素。\n  抗菌譜廣，通常用於多重抗藥性細菌感染。\n  不作為一般手術預防性感染的首選藥物。\n- (C) ceftazidime 是第三代頭孢菌素。\n  主要針對綠膿桿菌（Pseudomonas aeruginosa）。\n  對革蘭氏陽性球菌活性不如第一代，不適合首選。\n- (D) ceftriaxone 是第三代頭孢菌素。\n  半衰期長但抗菌譜較廣。\n  易導致抗藥性產生，非手術預防性感染之標準首選。",
       "level": "unchecked"
     },
     "62": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n本題考抗生素（antibiotics）抑制細菌細胞壁（cell wall）生成的作用機轉。大部分β-內醯胺類藥物會結合青黴素結合蛋白（penicillin-binding proteins），抑制轉肽酶（transpeptidase）活性。bacitracin 則是在更早階段阻斷脂質載體（lipid carrier）的再生。\n\n**選項解析**\n- (A) aztreonam屬於單環β-內醯胺類。其作用為抑制轉肽酶。\n- (B) imipenem屬於碳青黴烯類。同樣結合青黴素結合蛋白發揮作用。\n- (C) nafcillin屬於抗葡萄球菌青黴素。亦透過抑制轉肽酶阻斷細胞壁合成。\n- (D) bacitracin主要干擾細菌細胞膜上的脂質載體去磷酸化。不直接抑制轉肽酶。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n本題考抗生素（antibiotics）抑制細菌細胞壁（cell wall）生成的作用機轉。大部分β-內醯胺類藥物會結合青黴素結合蛋白（penicillin-binding proteins），抑制轉肽酶（transpeptidase）活性。bacitracin 則是在更早階段阻斷脂質載體（lipid carrier）的再生。\n\n**選項解析**\n- (A) aztreonam 屬於單環β-內醯胺類。其作用為抑制轉肽酶。\n- (B) imipenem 屬於碳青黴烯類。同樣結合青黴素結合蛋白發揮作用。\n- (C) nafcillin 屬於抗葡萄球菌青黴素。亦透過抑制轉肽酶阻斷細胞壁合成。\n- (D) bacitracin 主要干擾細菌細胞膜上的脂質載體去磷酸化。不直接抑制轉肽酶。",
       "level": "unchecked"
     },
     "63": {
-      "text": "**答案：B**\n\n**關鍵觀念**\nABVD 療法是用於治療何杰金氏淋巴瘤（Hodgkin's lymphoma）的標準化學療法組合。此療法包含四種藥物，分別針對不同細胞週期作用。其中蒽環類抗生素（Anthracycline antibiotics）藥物能干擾 去氧核醣核酸（DNA）複製過程。Doxorubicin 透過抑制 拓撲異構酶 II（topoisomerase II）酵素活性，導致 DNA 雙股斷裂。\n\n**選項解析**\n- (A) 博來黴素（Bleomycin）主要產生自由基（free radicals），造成 DNA 單股或雙股斷裂，並非抑制 topoisomerase II。\n- (B) Doxorubicin 屬於蒽環類抗生素，能嵌入 DNA 並抑制 topoisomerase II，進而阻斷癌細胞分裂與存活。此藥亦可能引起心臟毒性，需監測心電圖。\n- (C) Vincristine 為微管蛋白抑制劑（microtubule inhibitor），結合微管蛋白阻止紡錘體形成，影響有絲分裂。ABVD 的 V 其實是 vinblastine，機轉相同。\n- (D) 達卡巴嗪（Dacarbazine）屬於烷化劑（alkylating agent），透過甲基化 DNA 鹼基來破壞遺傳物質功能。",
+      "text": "**答案：B**\n\n**關鍵觀念**\nABVD 療法是用於治療何杰金氏淋巴瘤（Hodgkin's lymphoma）的標準化學療法組合。此療法包含四種藥物，分別針對不同細胞週期作用。其中 anthracycline 類抗生素藥物能干擾去氧核醣核酸（DNA）複製過程。Doxorubicin 透過抑制拓撲異構酶 II（topoisomerase II）酵素活性，導致 DNA 雙股斷裂。\n\n**選項解析**\n- (A) bleomycin 主要產生自由基（free radicals），造成 DNA 單股或雙股斷裂，並非抑制 topoisomerase II。\n- (B) Doxorubicin 屬於 anthracycline 類抗生素，能嵌入 DNA 並抑制 topoisomerase II，進而阻斷癌細胞分裂與存活。此藥亦可能引起心臟毒性，需監測心電圖。\n- (C) Vincristine 為微管蛋白抑制劑（microtubule inhibitor），結合微管蛋白阻止紡錘體形成，影響有絲分裂。ABVD 的 V 其實是 vinblastine，機轉相同。\n- (D) dacarbazine 屬於烷化劑（alkylating agent），透過甲基化 DNA 鹼基來破壞遺傳物質功能。",
       "level": "unchecked"
     },
     "64": {
@@ -250,11 +250,11 @@
       "level": "unchecked"
     },
     "65": {
-      "text": "**答案：(B)**\n\n**關鍵觀念**\n甲狀腺風暴 (thyroid storm) 是嚴重的甲狀腺功能亢進 (hyperthyroidism) 急症。\n治療需快速控制交感神經 (sympathetic nervous system) 興奮症狀並抑制周邊轉換。\n普萘洛爾 (propranolol) 為非選擇性乙型阻斷劑 (beta-blocker)，可緩解心跳過快與焦慮。\n此外它能抑制四碘甲狀腺原激素 (thyroxine) 轉化為三碘甲狀腺原激素 (triiodothyronine)，降低活性荷爾蒙濃度。\n此藥物能迅速改善臨床症狀，是風暴初期的首選輔助治療藥物。\n高劑量普萘洛爾可快速逆轉交感神經過度興奮的危急狀態。\n\n**選項解析**\n- (A) 腎上腺素 (epinephrine) 會加重心跳過速與高血壓，絕對禁忌使用於此類患者。\n- (B) 普萘洛爾 能迅速控制自律神經 (autonomic nervous system) 症狀，並阻斷外周 T4 轉為 T3。\n- (C) 放射性碘 (radioactive iodine) 起效緩慢，不適用於急性風暴的初期治療。\n- (D) 胺碘酮 (amiodarone) 含有大量碘離子，可能加重甲狀腺毒症 (thyrotoxicosis) 症狀。",
+      "text": "**答案：(B)**\n\n**關鍵觀念**\n甲狀腺風暴 (thyroid storm) 是嚴重的甲狀腺功能亢進 (hyperthyroidism) 急症。\n治療需快速控制交感神經 (sympathetic nervous system) 興奮症狀並抑制周邊轉換。\npropranolol 為非選擇性乙型阻斷劑 (beta-blocker)，可緩解心跳過快與焦慮。\n此外它能抑制四碘甲狀腺原激素 (thyroxine) 轉化為三碘甲狀腺原激素 (triiodothyronine)，降低活性荷爾蒙濃度。\n此藥物能迅速改善臨床症狀，是風暴初期的首選輔助治療藥物。\n高劑量 propranolol 可快速逆轉交感神經過度興奮的危急狀態。\n\n**選項解析**\n- (A) 腎上腺素 (epinephrine) 會加重心跳過速與高血壓，絕對禁忌使用於此類患者。\n- (B) propranolol 能迅速控制自律神經 (autonomic nervous system) 症狀，並阻斷周邊 T4 轉為 T3。\n- (C) 放射性碘 (radioactive iodine) 起效緩慢，不適用於急性風暴的初期治療。\n- (D) amiodarone 含有大量碘離子，可能加重甲狀腺毒症 (thyrotoxicosis) 症狀。",
       "level": "unchecked"
     },
     "66": {
-      "text": "**答案：（D）**\n\n**關鍵觀念**\n第一型糖尿病（Type 1 Diabetes Mellitus）患者發生酮酸中毒（Ketoacidosis）時，屬於醫療急症。\n必須使用速效胰島素（Insulin）進行靜脈注射以快速降低血糖並抑制酮體生成。\n常規胰島素（Regular Insulin）是此情況下的首選藥物。\n\n**選項解析**\n- (A) 格列本脲（glyburide）屬於磺醯脲類（Sulfonylureas）口服降血糖藥。\n第一型糖尿病患者的胰臟貝塔細胞（Beta Cell）已受損，無法對此類藥物產生反應。\n且此藥作用緩慢，不適用於酮酸中毒的急救。\n- (B) 丁磺醯脲（tolbutamide）同樣屬於磺醯脲類口服降血糖藥。\n其作用機制與格列本脲類似，無法用於靜脈注射治療急症。\n- (C) 甘精胰島素（insulin glargine）是一種長效胰島素（Long-acting Insulin）。\n此製劑設計為皮下注射提供基礎血中濃度，不可靜脈注射使用。\n其作用過慢，無法迅速控制酮酸中毒的危急狀況。\n- (D) 結晶鋅胰島素（crystalline zinc insulin）即常規胰島素。\n此製劑可經靜脈注射，起效快且半衰期短，便於調整劑量。\n因此是處理糖尿病酮酸中毒（Diabetic Ketoacidosis）的標準用藥。",
+      "text": "**答案：（D）**\n\n**關鍵觀念**\n第一型糖尿病（Type 1 Diabetes Mellitus）患者發生酮酸中毒（Ketoacidosis）時，屬於醫療急症。\n必須使用速效胰島素（Insulin）進行靜脈注射以快速降低血糖並抑制酮體生成。\n常規胰島素（Regular Insulin）是此情況下的首選藥物。\n\n**選項解析**\n- (A) glyburide 屬於 sulfonylurea 類口服降血糖藥。\n第一型糖尿病患者的胰臟貝塔細胞（Beta Cell）已受損，無法對此類藥物產生反應。\n且此藥作用緩慢，不適用於酮酸中毒的急救。\n- (B) tolbutamide 同樣屬於 sulfonylurea 類口服降血糖藥。\n其作用機制與 glyburide 類似，無法用於靜脈注射治療急症。\n- (C) insulin glargine 是一種長效胰島素（Long-acting Insulin）。\n此製劑設計為皮下注射提供基礎血中濃度，不可靜脈注射使用。\n其作用過慢，無法迅速控制酮酸中毒的危急狀況。\n- (D) 結晶鋅胰島素（crystalline zinc insulin）即常規胰島素。\n此製劑可經靜脈注射，起效快且半衰期短，便於調整劑量。\n因此是處理糖尿病酮酸中毒（Diabetic Ketoacidosis）的標準用藥。",
       "level": "unchecked"
     },
     "67": {
@@ -262,27 +262,27 @@
       "level": "unchecked"
     },
     "68": {
-      "text": "**答案：B**\n\n**關鍵觀念**\nα受體阻斷藥（alpha-receptor-blocking drugs）主要作用於血管平滑肌（vascular smooth muscle），產生血管擴張效果。這類藥物可用於治療高血壓（hypertension）、雷諾氏現象（Raynaud's phenomenon）及良性攝護腺肥大（benign prostatic hypertrophy）。注意力不足過動症（attention deficit hyperactivity disorder）則通常使用中樞神經興奮劑或α2-agonist（alpha-2 agonists）治療。\n\n**選項解析**\n- (A) α受體阻斷藥能降低周邊血管阻力（peripheral vascular resistance），可用於高血壓治療，如普樂沙（Prazosin）。\n- (B) 注意力不足過動症主要使用興奮劑或α2-agonist，非α1-blockers（alpha-1 blockers）的適應症。\n- (C) 雷諾氏現象因血管痙攣（vasospasm）引起，α受體阻斷藥可改善末梢血流（peripheral blood flow）。\n- (D) 良性攝護腺肥大時，藥物可放鬆攝護腺平滑肌，改善排尿困難（dysuria）症狀。",
+      "text": "**答案：B**\n\n**關鍵觀念**\nα受體阻斷藥（alpha-receptor-blocking drugs）主要作用於血管平滑肌（vascular smooth muscle），產生血管擴張效果。這類藥物可用於治療高血壓（hypertension）、雷諾氏現象（Raynaud's phenomenon）及良性攝護腺肥大（benign prostatic hypertrophy）。注意力不足過動症（attention deficit hyperactivity disorder）則通常使用中樞神經興奮劑或α2-agonist（alpha-2 agonists）治療。\n\n**選項解析**\n- (A) α受體阻斷藥能降低周邊血管阻力（peripheral vascular resistance），可用於高血壓治療，如 prazosin。\n- (B) 注意力不足過動症主要使用興奮劑或α2-agonist，非α1-blockers（alpha-1 blockers）的適應症。\n- (C) 雷諾氏現象因血管痙攣（vasospasm）引起，α受體阻斷藥可改善末梢血流（peripheral blood flow）。\n- (D) 良性攝護腺肥大時，藥物可放鬆攝護腺平滑肌，改善排尿困難（dysuria）症狀。",
       "level": "unchecked"
     },
     "69": {
-      "text": "**答案：（D）**\n\n**關鍵觀念**\n質子幫浦抑制劑（proton pump inhibitor）屬於前驅藥物（prodrug），需進入胃壁細胞（gastric parietal cell）後活化。\n它們在酸性小管（canaliculi）環境中轉化為活性形式，與氫離子鉀離子 ATP 酶（H⁺/K⁺-ATPase）共價結合。\n此作用為不可逆抑制，能長期阻斷胃酸（gastric acid）分泌機制。\n\n**選項解析**\n- (A) 甲氧氯普胺（metoclopramide）為多巴胺受體拮抗劑（dopamine receptor antagonist），主要用於促進腸胃蠕動，不影響質子幫浦。\n- (B) 西咪替丁（cimetidine）屬於 H2 受體阻斷劑（H2 receptor antagonist），作用可逆，不需進入小管活化後才發揮不可逆抑制。\n- (C) 地芬諾酯（diphenoxylate）為鴉片類藥物（opioid drug），用於止瀉，與胃酸分泌機制無關。\n- (D) 埃索美拉唑（esomeprazole）屬於質子幫浦抑制劑，需堆積於小管內轉化後，才不可逆抑制氫離子鉀離子 ATP 酶（H⁺/K⁺-ATPase）。",
+      "text": "**答案：（D）**\n\n**關鍵觀念**\n質子幫浦抑制劑（proton pump inhibitor）屬於前驅藥物（prodrug），需進入胃壁細胞（gastric parietal cell）後活化。\n它們在酸性小管（canaliculi）環境中轉化為活性形式，與氫離子鉀離子 ATP 酶（H⁺/K⁺-ATPase）共價結合。\n此作用為不可逆抑制，能長期阻斷胃酸（gastric acid）分泌機制。\n\n**選項解析**\n- (A) metoclopramide 為多巴胺受體拮抗劑（dopamine receptor antagonist），主要用於促進腸胃蠕動，不影響質子幫浦。\n- (B) cimetidine 屬於 H2 受體阻斷劑（H2 receptor antagonist），作用可逆，不需進入小管活化後才發揮不可逆抑制。\n- (C) diphenoxylate 為鴉片類藥物（opioid drug），用於止瀉，與胃酸分泌機制無關。\n- (D) esomeprazole 屬於質子幫浦抑制劑，需堆積於小管內轉化後，才不可逆抑制氫離子鉀離子 ATP 酶（H⁺/K⁺-ATPase）。",
       "level": "unchecked"
     },
     "70": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n非類固醇消炎藥（Non-steroidal anti-inflammatory drugs）可用於急性疼痛管理。部分藥物可經靜脈注射（intravenous）給藥，適合手術後疼痛（postoperative pain）治療。選擇時需考量藥物劑型與臨床適應症。\n\n**選項解析**\n- (A) 酮咯酸（Ketorolac）屬於非類固醇消炎藥。此藥可經靜脈注射或肌肉注射給藥。它常用於短期控制中重度急性疼痛，如手術後疼痛。\n- (B) 美洛昔康（Meloxicam）亦為非類固醇消炎藥。其主要劑型為口服製劑，半衰期較長。臨床上較少用於手術後即刻的靜脈注射止痛。\n- (C) 舒馬曲坦（Sumatriptan）屬於 triptan 類藥物。此藥主要用於治療急性偏頭痛（migraine）發作。它透過收縮血管發揮作用，無顯著全身性止痛效果。\n- (D) 右美沙芬（Dextromethorphan）為鎮咳藥（antitussive）。此藥結構類似鴉片類藥物（opioids），但無鎮痛作用。主要用於抑制咳嗽反射，不適用於疼痛治療。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n非類固醇消炎藥（Non-steroidal anti-inflammatory drugs）可用於急性疼痛管理。部分藥物可經靜脈注射（intravenous）給藥，適合手術後疼痛（postoperative pain）治療。選擇時需考量藥物劑型與臨床適應症。\n\n**選項解析**\n- (A) ketorolac 屬於非類固醇消炎藥。此藥可經靜脈注射或肌肉注射給藥。它常用於短期控制中重度急性疼痛，如手術後疼痛。\n- (B) meloxicam 亦為非類固醇消炎藥。其主要劑型為口服製劑，半衰期較長。臨床上較少用於手術後即刻的靜脈注射止痛。\n- (C) sumatriptan 屬於 triptan 類藥物。此藥主要用於治療急性偏頭痛（migraine）發作。它透過收縮血管發揮作用，無顯著全身性止痛效果。\n- (D) dextromethorphan 為鎮咳藥（antitussive）。此藥結構類似鴉片類藥物（opioids），但無鎮痛作用。主要用於抑制咳嗽反射，不適用於疼痛治療。",
       "level": "unchecked"
     },
     "71": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n羅庫溴銨（Rocuronium）是常用的麻醉輔助用肌肉鬆弛劑（muscle relaxants）。它屬於非去極化神經肌肉阻斷劑（nondepolarizing neuromuscular blocking drugs）。此藥物主要作用於神經肌肉接點（neuromuscular junction）。口服投與時吸收極差，臨床必須靜脈注射使用。\n\n**選項解析**\n- (A) 錯誤。羅庫溴銨為季銨化合物（quaternary ammonium compounds）。此結構導致其水溶性高且脂溶性低。因此口服無法有效吸收進入血液循環。臨床僅能靜脈注射或肌肉注射給藥。\n- (B) 正確。它競爭性結合骨骼肌運動終板上的尼古丁受體（nicotinic receptor）。阻斷乙醯膽鹼（acetylcholine）與受體結合。導致肌肉無法收縮而產生鬆弛作用。\n- (C) 正確。新斯的明（neostigmine）為乙醯膽鹼酯酶抑制劑（acetylcholinesterase inhibitor）。可增加神經肌肉接點處乙醯膽鹼濃度。從而競爭性地拮抗羅庫溴銨的作用。\n- (D) 正確。此藥物主要經肝臟（liver）代謝或隨膽汁（bile）排泄。少部分以原形由腎臟（kidney）排出。因此肝功能異常者需調整劑量。",
+      "text": "**答案：A**\n\n**關鍵觀念**\nrocuronium 是常用的麻醉輔助用肌肉鬆弛劑（muscle relaxants）。它屬於非去極化神經肌肉阻斷劑（nondepolarizing neuromuscular blocking drugs）。此藥物主要作用於神經肌肉接點（neuromuscular junction）。口服投與時吸收極差，臨床必須靜脈注射使用。\n\n**選項解析**\n- (A) 錯誤。rocuronium 為四級銨化合物（quaternary ammonium compounds）。此結構導致其水溶性高且脂溶性低。因此口服無法有效吸收進入血液循環。臨床僅能靜脈注射或肌肉注射給藥。\n- (B) 正確。它競爭性結合骨骼肌運動終板上的尼古丁受體（nicotinic receptor）。阻斷乙醯膽鹼（acetylcholine）與受體結合。導致肌肉無法收縮而產生鬆弛作用。\n- (C) 正確。neostigmine 為乙醯膽鹼酯酶抑制劑（acetylcholinesterase inhibitor）。可增加神經肌肉接點處乙醯膽鹼濃度。從而競爭性地拮抗 rocuronium 的作用。\n- (D) 正確。此藥物主要經肝臟（liver）代謝或隨膽汁（bile）排泄。少部分以原形由腎臟（kidney）排出。因此肝功能異常者需調整劑量。",
       "level": "unchecked"
     },
     "72": {
-      "text": "**答案：（D）**\n\n**關鍵觀念**\n丙戊酸（Valproic acid）是一種廣效型抗癲癇藥物（antiepileptic drugs），可用於多種癲癇發作類型。此藥主要作用機轉為抑制鈉離子通道（sodium ion channels），並增加腦內抑制性神經傳導物質（neurotransmitters）伽馬胺基丁酸（GABA）濃度。此外，該藥物在精神醫學領域亦具重要地位，除抗癲癇外，亦常用於情緒穩定及預防偏頭痛治療。\n\n**選項解析**\n- (A) 錯誤。丙戊酸並非僅限於失神發作（absence seizures），對部分性發作或全身型強直陣攣發作皆有效。\n- (B) 錯誤。其作用機轉不僅抑制鈉離子通道，亦會增加 GABA 系統活性，兩者皆有貢獻，非單一途徑。\n- (C) 錯誤。丙戊酸會競爭性抑制肝臟（liver）代謝酵素（metabolic enzymes），並與蛋白質（proteins）結合，導致苯妥英（phenytoin）血中濃度升高，而非促進代謝造成藥物清除加快。\n- (D) 正確。此藥具有情緒穩定特性，臨床核准用於躁鬱症（bipolar disorder）治療及偏頭痛（migraine）預防，為適應症之一。",
+      "text": "**答案：（D）**\n\n**關鍵觀念**\nvalproic acid 是一種廣效型抗癲癇藥物（antiepileptic drugs），可用於多種癲癇發作類型。此藥主要作用機轉為抑制鈉離子通道（sodium ion channels），並增加腦內抑制性神經傳導物質（neurotransmitters）伽馬胺基丁酸（GABA）濃度。此外，該藥物在精神醫學領域亦具重要地位，除抗癲癇外，亦常用於情緒穩定及預防偏頭痛治療。\n\n**選項解析**\n- (A) 錯誤。valproic acid 並非僅限於失神發作（absence seizures），對部分性發作或全身型強直陣攣發作皆有效。\n- (B) 錯誤。其作用機轉不僅抑制鈉離子通道，亦會增加 GABA 系統活性，兩者皆有貢獻，非單一途徑。\n- (C) 錯誤。valproic acid 會競爭性抑制肝臟（liver）代謝酵素（metabolic enzymes），並與蛋白質（proteins）結合，導致 phenytoin 血中濃度升高，而非促進代謝造成藥物清除加快。\n- (D) 正確。此藥具有情緒穩定特性，臨床核准用於躁鬱症（bipolar disorder）治療及偏頭痛（migraine）預防，為適應症之一。",
       "level": "unchecked"
     },
     "73": {
-      "text": "**答案：(A)**\n\n**關鍵觀念**\n左旋多巴（Levodopa）在進入中樞神經系統（central nervous system）前，會被周邊組織代謝。芳香族 L-胺基酸脫羧酵素（aromatic L-amino acid decarboxylase）會將其轉化為多巴胺（dopamine）。這過程會產生副作用並降低藥物利用率。卡比多巴（Carbidopa）能抑制周邊的該酵素活性。它無法穿透血腦屏障（blood-brain barrier），因此不影響中樞代謝。\n\n**選項解析**\n- (A) 卡比多巴是外周性脫羧酵素抑制劑。它能減少左旋多巴在周邊被代謝成多巴胺。這可降低副作用並提高有效劑量。\n- (B) Ropinirole 是多巴胺受體促效劑。它直接刺激受體，不影響酵素代謝途徑。\n- (C) Amantadine 能促進多巴胺釋放並阻斷 NMDA 受體（NMDA receptor）。它沒有抑制脫羧酵素的藥理作用。\n- (D) Benztropine 是抗膽鹼性藥物。主要用於改善震顫，與酵素代謝無關。",
+      "text": "**答案：(A)**\n\n**關鍵觀念**\nlevodopa 在進入中樞神經系統（central nervous system）前，會被周邊組織代謝。芳香族 L-胺基酸脫羧酵素（aromatic L-amino acid decarboxylase）會將其轉化為多巴胺（dopamine）。這過程會產生副作用並降低藥物利用率。carbidopa 能抑制周邊的該酵素活性。它無法穿透血腦屏障（blood-brain barrier），因此不影響中樞代謝。\n\n**選項解析**\n- (A) carbidopa 是周邊性脫羧酵素抑制劑。它能減少 levodopa 在周邊被代謝成多巴胺。這可降低副作用並提高有效劑量。\n- (B) Ropinirole 是多巴胺受體促效劑。它直接刺激受體，不影響酵素代謝途徑。\n- (C) Amantadine 能促進多巴胺釋放並阻斷 NMDA 受體（NMDA receptor）。它沒有抑制脫羧酵素的藥理作用。\n- (D) Benztropine 是抗膽鹼性藥物。主要用於改善震顫，與酵素代謝無關。",
       "level": "unchecked"
     },
     "74": {
@@ -346,7 +346,7 @@
       "level": "unchecked"
     },
     "89": {
-      "text": "**答案：C**\n\n**關鍵觀念**\nB型肝炎 (Hepatitis B) 病毒感染是肝細胞癌 (Hepatocellular carcinoma) 最常見之成因。\n惡性腫瘤常侵犯鄰近血管，造成門靜脈 (Portal vein) 內腫瘤栓塞現象，涉及肝臟 (Liver)。\n肝細胞 (Hepatocyte) 具有代謝膽色素 (Bile pigment) 功能，故癌細胞內可見此沉積物。\n\n**選項解析**\n- (A) 膽管癌 (Cholangiocarcinoma) 起源於膽管上皮細胞 (Bile duct epithelial cells)，通常不具備合成與儲存膽色素之能力。\n- (B) 肝臟血管瘤 (Hemangioma) 屬於良性血管畸形，缺乏惡性腫瘤之血管侵犯及色素沉積特徵。\n- (C) 肝細胞癌 符合患者 B型肝炎病史、影像學門靜脈栓塞及組織學膽色素表現。\n- (D) 轉移性膽囊癌 (Metastatic gallbladder cancer) 雖可能侵犯肝臟，但較無原發性肝癌 (Primary liver cancer) 之典型門靜脈侵犯模式與色素特徵。",
+      "text": "**答案：C**\n\n**關鍵觀念**\nB型肝炎 (Hepatitis B) 病毒感染是肝細胞癌 (Hepatocellular carcinoma) 最常見之成因。\n惡性腫瘤常侵犯鄰近血管，造成門靜脈 (Portal vein) 內腫瘤栓塞現象，涉及肝臟 (Liver)。\n肝細胞 (Hepatocyte) 具有代謝膽色素 (Bile pigment) 功能，故癌細胞內可見此沉積物。\n\n**選項解析**\n- (A) 膽管癌 (Cholangiocarcinoma) 起源於膽管上皮細胞 (Bile duct epithelial cells)，通常不具備合成與儲存膽色素之能力。\n- (B) 肝臟血管瘤 (Hemangioma) 屬於良性血管畸形，缺乏惡性腫瘤之血管侵犯及色素沉積特徵。\n- (C) 肝細胞癌符合患者 B型肝炎病史、影像學門靜脈栓塞及組織學膽色素表現。\n- (D) 轉移性膽囊癌 (Metastatic gallbladder cancer) 雖可能侵犯肝臟，但較無原發性肝癌 (Primary liver cancer) 之典型門靜脈侵犯模式與色素特徵。",
       "level": "unchecked"
     },
     "90": {
@@ -354,7 +354,7 @@
       "level": "unchecked"
     },
     "91": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n黏液浮腫（myxedema）是嚴重甲狀腺機能不足（hypothyroidism）的臨床表現。此疾病特徵為皮膚與內臟組織堆積親水性物質。診斷時需區分原發性與次發性病因。因下視丘腦下垂體軸功能不同。\n\n**選項解析**\n- (A) 成人或較大孩童發生甲狀腺機能不足時稱為黏液浮腫。嬰兒期發生則稱為呆小症（cretinism）。此敘述正確。\n- (B) 皮膚與皮下組織會貯積糖胺聚醣（glycosaminoglycans）及透明質酸（hyaluronic acid）。這些物質親水，導致非凹陷性水腫。此敘述正確。\n- (C) 原發性甲狀腺機能不足患者血清（serum）甲狀腺刺激素（TSH）上升。但次發性病因因腦下垂體（pituitary gland）病變，TSH 可能正常或下降。故「所有病人」均上升為錯誤敘述。此選項最不適當。\n- (D) 黏液浮腫定義為嚴重甲狀腺機能不足。因此血清甲狀素（T4）通常顯著下降。此敘述在臨床情境下視為正確。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n黏液浮腫（myxedema）是嚴重甲狀腺機能不足（hypothyroidism）的臨床表現。此疾病特徵為皮膚與內臟組織堆積親水性物質。診斷時需區分原發性與次發性病因。因下視丘腦下垂體軸功能不同。\n\n**選項解析**\n- (A) 成人或較大孩童發生甲狀腺機能不足時稱為黏液浮腫。嬰兒期發生則稱為呆小症（cretinism）。此敘述正確。\n- (B) 皮膚與皮下組織會貯積糖胺聚醣（glycosaminoglycans）及玻尿酸（hyaluronic acid）。這些物質親水，導致非凹陷性水腫。此敘述正確。\n- (C) 原發性甲狀腺機能不足患者血清（serum）甲狀腺刺激素（TSH）上升。但次發性病因因腦下垂體（pituitary gland）病變，TSH 可能正常或下降。故「所有病人」均上升為錯誤敘述。此選項最不適當。\n- (D) 黏液浮腫定義為嚴重甲狀腺機能不足。因此血清甲狀素（T4）通常顯著下降。此敘述在臨床情境下視為正確。",
       "level": "unchecked"
     },
     "93": {

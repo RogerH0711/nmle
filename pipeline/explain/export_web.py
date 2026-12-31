@@ -15,14 +15,18 @@
 只匯出模型生成的文字和判定結果，不含學生詳解的任何內容。
 
 content_review.json 是逐題讀過之後的修正，匯出時直接改進內文（格式見 README.md）。修正對不到原文就停下來，不寫檔案。
+所有題目最後都統一用語（WORDS）、把藥名換成英文（drug_names.py）。
 """
 import argparse
 import re
 import sys
+from pathlib import Path
 
+import drug_names
 from common import ROOT, all_exam_ids, out_dir, read_json, write_json
 
 DEST = ROOT / "data" / "explanations"
+QUESTIONS = ROOT / "data" / "questions"
 REVIEW = ROOT / "pipeline" / "explain" / "content_review.json"
 MODEL = "qwen3.6:27b-fp8-v2"
 CHECK_LABEL = "vllm-27b-think"
@@ -36,6 +40,7 @@ EN_PAREN = re.compile(r"(?<=[一-鿿])\s*[（(]\s*([A-Za-z][A-Za-z0-9 ,.'\-]{2,7
 FIXES = {
     "奧昔メタ唑啉（oxymetazoline）": "oxymetazoline ",  # 111100_2 #65，混了日文假名
     "苯並[ghi]䓛（Benzo[ghi]perylene, BghiP）": "Benzo[ghi]perylene（BghiP）",  # 105020_1 #90，䓛是 chrysene
+    "melarsporol": "melarsoprol",  # 109100_2 #4，拼錯
 }
 
 
@@ -99,21 +104,23 @@ WORDS = [(re.compile(a), b) for a, b in [
     ("酰", "醯"),
     ("對?乙醯氨基酚", "乙醯胺酚"),
     ("煙醯胺", "菸鹼醯胺"),
-    ("[谷穀]氨酸", "麩胺酸"),
-    ("賴氨酸", "離胺酸"),
-    ("亮氨酸", "白胺酸"),
+    ("[谷穀][氨胺]酸", "麩胺酸"),
+    ("賴[氨胺]酸", "離胺酸"),
+    ("亮[氨胺]酸", "白胺酸"),
     ("氨(?=酸|基|酶)|(?<=[脫轉])氨", "胺"),
     ("谷胱甘肽", "穀胱甘肽"),
     ("線粒體", "粒線體"),
-    ("脫氧(?=核|皮質|胸苷)", "去氧"),
+    ("脫氧(?=核|皮質|[胸尿腺鳥胞]苷)", "去氧"),
     ("下丘腦", "下視丘"),
     ("白(?:細胞)?介素", "介白素"),
+    ("(?<!蛋)白細胞", "白血球"),
     ("(?<![異正非])常染色體", "體染色體"),
     ("甲狀旁腺", "副甲狀腺"),
     ("甘油三酯", "三酸甘油酯"),
     ("催乳素", "泌乳素"),
     ("去甲腎上腺素", "正腎上腺素"),
     ("促甲狀腺激素", "甲狀腺刺激素"),
+    ("(?:胰高血糖素|升糖素)樣(?=胜?肽)", "類升糖素"),
     ("胰高血糖素", "升糖素"),
     ("生長抑素", "體抑素"),
     ("血管緊張素", "血管收縮素"),
@@ -125,7 +132,7 @@ WORDS = [(re.compile(a), b) for a, b in [
     ("自然殺傷細胞", "自然殺手細胞"),
     ("自身(?=免疫|抗體)", "自體"),
     ("系膜", "繫膜"),
-    ("細胞器", "胞器"),
+    ("細胞器(?!官)", "胞器"),
     ("過氧化物酶體", "過氧化體"),
     ("翻譯", "轉譯"),
     ("多糖", "多醣"),
@@ -144,17 +151,117 @@ WORDS = [(re.compile(a), b) for a, b in [
     ("霉菌", "黴菌"),
     ("柯薩奇", "克沙奇"),
     ("阿司匹林", "阿斯匹靈"),
+    ("甲型(?=[或與和及、][乙丙丁戊]型肝炎)", "A型"),
+    ("乙型(?=[或與和及、][丙丁戊]型肝炎)", "B型"),
+    ("甲型(?=肝炎)", "A型"),
+    ("乙型(?=肝炎)", "B型"),
+    ("丙型(?=肝炎)", "C型"),
+    ("丁型(?=肝炎)", "D型"),
+    ("戊型(?=肝炎)", "E型"),
+    ("([高低])([鉀鈉鈣脂])血症", r"\1血\2症"),
+    ("雙鏈(?!球)", "雙股"),
+    ("逆轉錄", "反轉錄"),
+    ("(?<![物介])質粒(?![線子徑])", "質體"),
+    ("亞基(?!因)", "次單元"),
+    ("半胱天冬酶[^（\n]{0,3}（(caspase[^）]*)）", r"\1"),
+    ("外周(?![圍邊])", "周邊"),
+    ("毛細血管", "微血管"),
+    ("胸導管", "胸管"),
+    ("晶狀體", "水晶體"),
+    ("信號", "訊號"),
+    ("激動劑", "致效劑"),
+    ("抗原呈遞", "抗原呈現"),
+    ("呈遞給", "呈現給"),
+    ("糖酵解", "糖解"),
+    ("(?<=[單雙])糖(?!尿)", "醣"),
+    ("透明質酸", "玻尿酸"),
+    ("卵泡刺激素", "濾泡刺激素"),
+    ("應激反應", "壓力反應"),
+    ("相對危險度", "相對危險性"),
+    ("靈敏度", "敏感度"),
+    ("(?<![隔拒杜斷])絕經(?![由過])", "停經"),
+    ("驚厥", "抽搐"),
+    ("乳腺癌", "乳癌"),
+    ("銀屑病", "乾癬"),
+    ("暴發性(?=肝炎)", "猛爆性"),
+    ("滅活(?=疫苗)", "不活化"),
+    ("內啡肽", "腦內啡"),
+    ("孕激素", "黃體素"),
+    ("叔[胺銨]", "三級胺"),
+    ("季銨", "四級銨"),
+    ("(?:間隙|縫隙)連接", "間隙接合"),
+    ("姐妹", "姊妹"),
+    ("染色單體", "染色分體"),
+    ("腮弓", "咽弓"),
+    ("漏鬥", "漏斗"),
+    ("肝豆狀核變性", "威爾森氏症"),
+    ("麻風", "痲瘋"),
+    ("沙眼", "砂眼"),
+    ("衣原體", "披衣菌"),
+    ("支原體", "黴漿菌"),
+    ("弓形蟲", "弓漿蟲"),
+    ("按蚊", "瘧蚊"),
+    ("微絲蚴", "微絲蟲"),
+    ("(?<=囊尾|六鉤|裂頭)蚴", "幼蟲"),
+    ("囊蚴", "囊幼"),
+    ("尾蚴", "尾動幼蟲"),
 ]]
 # 「DNA（DNA）」「Avidin（avidin）」：括號裡和前面一樣
 SAME_ENGLISH = re.compile(
     r"(?<![A-Za-z0-9])([A-Za-z0-9α-ω][A-Za-z0-9α-ω'\-]*(?: [A-Za-z0-9α-ω'\-]+)*)\s*[（(]\s*\1\s*[)）]", re.I)
 
 
-def polish(text):
-    """逐題讀過的考卷最後再整理一次：統一用語、拿掉重複的英文。"""
+# 拿掉重複的英文之後，中文和中文之間會多出空格
+GAP = re.compile("(?<=[一-鿿]) +(?=[一-鿿])")
+
+
+def unify(text):
     for pattern, word in WORDS:
         text = pattern.sub(word, text)
-    return SAME_ENGLISH.sub(r"\1", text)
+    return text
+
+
+DRUGS = drug_names.load(unify)
+
+
+def polish(text, question=""):
+    """每一題最後都整理一次：統一用語、藥名只留英文、拿掉重複的英文和多出來的空格。
+
+    question 是那一題的題目和選項：裡面用到的中文藥名不換。
+    """
+    text = DRUGS.convert(SAME_ENGLISH.sub(r"\1", unify(text)), question)
+    return GAP.sub("", DRUGS.space(SAME_ENGLISH.sub(r"\1", text)))
+
+
+def was_read(review, key):
+    """content_review.json 的 read：整份讀過寫題數，只讀了一部分寫題號清單。"""
+    read = (review or {}).get("read", [])
+    return isinstance(read, int) or int(key) in read
+
+
+def questions_of(exam_id):
+    """題號 → 題目和選項的文字"""
+    data = read_json(QUESTIONS / f"{exam_id}.json", {"questions": []})
+    return {str(q["number"]): "\n".join([q["stem"], *q["options"]]) for q in data["questions"]}
+
+
+def hints(flagged, text, question):
+    """要在詳解下面提示的名詞：名詞檢查判定譯錯，而且那個中文名還留在內文裡。
+
+    沒有 correct 的是以英文為準（terms.py 的 review）。有 correct 但不在 known（國教院和題庫的譯名）裡的是模型自己想的，
+    整筆不放：10/22 抽樣約 12% 比原文還差（毛地黃→地高辛、利福平→利福黴素，docs/design.md）
+    """
+    wrong = {}
+    for t in flagged:
+        if t.get("judge") != "wrong" or ("correct" in t and t["correct"] not in t["known"]):
+            continue
+        if polish(t["zh"], question) != t["zh"] or t["zh"] not in text:
+            continue  # 用語統一或換成英文藥名時改過了，或逐題修正時改掉了
+        if t["zh"].replace("糖", "醣").endswith(tuple(k.replace("糖", "醣") for k in t["known"])):
+            continue  # 去氧核糖核酸、去氧核醣核酸都對
+        # 名詞檢查是逐處標記，同一個名詞出現幾次就有幾筆；網站只需要列一次
+        wrong.setdefault(t["en"].lower(), {k: t[k] for k in ("en", "correct") if k in t})
+    return list(wrong.values())
 
 
 def level_of(check, wrong_terms):
@@ -174,29 +281,23 @@ def export(exam_id, args):
     checks = read_json(folder / f"{exam_id}.check.{args.check_label}.json", {})
     terms = read_json(folder / f"{exam_id}.terms.json", {})
     review = read_json(REVIEW, {}).get(exam_id)
+    asked = questions_of(exam_id)
     questions, skipped = {}, 0
     for key, g in sorted(gen["questions"].items(), key=lambda x: int(x[0])):
         if g.get("done_reason") == "length" or not g.get("text"):
             skipped += 1
             continue
-        # 沒有 correct 的是以英文為準（terms.py 的 review）。有 correct 但不在 known（國教院和題庫的譯名）裡的是模型自己想的，
-        # 整筆不放：10/22 抽樣約 12% 比原文還差（毛地黃→地高辛、利福平→利福黴素，docs/design.md）
-        # 逐題讀過的考卷（review）譯名已經直接改進內文，不用再提示
-        wrong = {}
-        for t in [] if review else terms.get(key, {}).get("flagged", []):
-            if t.get("judge") != "wrong" or ("correct" in t and t["correct"] not in t["known"]):
-                continue
-            # 名詞檢查是逐處標記，同一個名詞出現幾次就有幾筆；網站只需要列一次
-            wrong.setdefault(t["en"].lower(), {k: t[k] for k in ("en", "correct") if k in t})
-        wrong = list(wrong.values())
+        fixes = (review or {}).get("fixes", {}).get(key, [])
         text = drop_repeated_english(clean(g["text"]))
-        if review:
-            text = polish(apply_fixes(text, review["fixes"].get(key, []), f"{exam_id} 第 {key} 題"))
+        text = polish(apply_fixes(text, fixes, f"{exam_id} 第 {key} 題"), asked.get(key, ""))
+        # 讀過或修正過的題目，提示的譯名都看過、直接改進內文了，不用再提示
+        seen = fixes or was_read(review, key)
+        wrong = [] if seen else hints(terms.get(key, {}).get("flagged", []), text, asked.get(key, ""))
         item = {"text": text, "level": level_of(checks.get(key), wrong)}
         if wrong:
             item["terms"] = wrong
         questions[key] = item
-    write_json(DEST / f"{exam_id}.json", {"model": args.model_name, "questions": questions})
+    write_json(args.dest / f"{exam_id}.json", {"model": args.model_name, "questions": questions})
     counts = {}
     for q in questions.values():
         counts[q["level"]] = counts.get(q["level"], 0) + 1
@@ -210,9 +311,10 @@ def main():
     ap.add_argument("--model", default=MODEL)
     ap.add_argument("--check-label", default=CHECK_LABEL)
     ap.add_argument("--model-name", default=MODEL_NAME, help="網站上顯示的模型名稱")
+    ap.add_argument("--dest", type=Path, default=DEST, help="寫到別的資料夾，先和現在的比對再換")
     args = ap.parse_args()
     exams = all_exam_ids() if args.exams == ["all"] else args.exams
-    DEST.mkdir(parents=True, exist_ok=True)
+    args.dest.mkdir(parents=True, exist_ok=True)
     for exam_id in exams:
         r = export(exam_id, args)
         if r is None:

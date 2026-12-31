@@ -6,6 +6,14 @@
 
 **更新方式**：做完一段，在這裡改狀態、刪掉做完的待辦；做法和理由寫進 `docs/design.md` 對應的段落。這份保持在一兩頁以內，不寫細節。
 
+## 換電腦
+
+12/31 整理過 git 歷史，commit 編號全部換了。Mac 上的舊資料夾**不要 `git pull` 或 `git push`**：先確認裡面沒有還沒推的改動，再重新 clone 一份。每台電腦都要設定匿名信箱：
+
+```bash
+git config --global user.email "265466983+RogerH0711@users.noreply.github.com"
+```
+
 ## 目前狀態
 
 網址：https://nmle.me/ （12/31 從 https://rogerh0711.github.io/nmle/ 搬過來，舊網址會轉過去）。還沒公開，剩下的步驟在 `docs/launch.md`。10/18 起幾位朋友在用（邀請訊息 `docs/invite.md`）。

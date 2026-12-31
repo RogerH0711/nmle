@@ -18,7 +18,7 @@
 - **新增的 migration**（`question_marks`、`question_stats`、`client_errors`、`report_device`）：讀過，寫入都有每日上限，彙總表看不出是誰。登入後的情況只在本機的 PGlite 測過（真的登入要過人機驗證，沒辦法自動測）。
 - **前端**：沒有 `innerHTML` 之類的寫法；登入走 PKCE，網址上的錯誤訊息只接受代碼格式；備份檔蓋不掉登入權杖；線上的 CSP 有生效。
 - **套件**：網站用到的 0 個漏洞；打包工具有 4 個中度的（`minimatch`，不會進到網站）。
-- **git 歷史**：掃過 173 個 commit，沒有金鑰、備份或學生詳解。學號信箱還是查得到（I1）。
+- **git 歷史**：掃過 173 個 commit，沒有金鑰、備份或學生詳解。commit 信箱已經全部改成 GitHub 的匿名信箱（I1）。
 - **剩下的風險**：別人可以把網站嵌進 iframe（GitHub Pages 設不了標頭）；照公開的正解作答可以衝排行榜；有人刻意灌爆的話，匿名回報當天會停收；`nmle.me` 沒有 DMARC，可能被冒名寄信。最該防的是 GitHub、Google、Supabase、Namecheap、Cloudflare 的帳號被盜，要開兩步驟驗證。
 
 ## 嚴重度定義
@@ -48,7 +48,7 @@
 | L4 | 低 | `answers.synced_at`、`profiles.created_at` 可以由前端指定或修改 | 已修（synced_at 在 `20261025180000`，created_at 在 `20261025220000`） |
 | L5 | 低 | 刪除帳號與登出後，這台裝置上還留有資料；刪除時有 race | 已修（`web/src/account.ts`） |
 | L6 | 低 | 帳號名稱可以被列舉（註冊時回「已經有人用了」） | 推論 |
-| I1 | 資訊 | repo 沒有發現金鑰；commit 作者 email 是學號信箱 | 事實 |
+| I1 | 資訊 | repo 沒有發現金鑰；commit 作者 email 是個人信箱（12/31 已改成匿名信箱） | 事實 |
 | I2 | 資訊 | design.md 裡「送出作答後才向伺服器拿正解」的方案已經沒有意義 | design.md 已更新 |
 
 Bug 與效能（B1–B7）在後半段。
@@ -312,7 +312,7 @@ React 會把暱稱當文字輸出，**沒有 XSS**（排行榜 `web/src/Leaderbo
 
 - 工作目錄與 67 個 commit 的歷史都掃過（`sb_secret_`、`service_role` JWT、`GOCSPX`、`hf_`、`ghp_`、`sk-`、`AKIA`、私鑰、`.env`），**沒有找到秘密金鑰**。gitignore 的 `NMLE_DE/`、`raw/`、`.venv*` 也從來沒進過 git 歷史。
 - 公開的只有本來就該公開的：Supabase publishable key 與 project ref（`web/src/supabase.ts:5-6`、`supabase/README.md`）、Turnstile site key（`web/src/turnstile.ts:5`）、Google Search Console 驗證檔。
-- **所有 commit 的作者 email 是學校信箱，帳號就是學號**（`<學號>@gs.ncku.edu.tw`）。plan.md 記錄 10/21 Roger 決定不改；公開到 Dcard 後，任何人 `git log` 都能看到學號與學校，等於網站和真實身分連在一起。若之後改主意，只能改之後的 commit（`git config user.email <GitHub noreply>`），改歷史要 force-push。
+- **commit 的作者 email 原本是個人信箱**，12/31 公開前全部改成 GitHub 的匿名信箱。每台電腦都要先設定（`plan.md`「換電腦」），不然新的 commit 又會帶到。
 - `docs/design.md:221` 有陽明醫國考詳解作者群的公開聯絡信箱，是他們網站上公開的，沒問題；但 design.md 同一段寫了「學生詳解」的使用方式，公開前可以再讀一次，確認措辭是 Roger 願意讓作者群看到的。
 - `docs/screenshots/` 的排行榜是虛構暱稱（plan.md 有寫），沒有真實使用者資料。
 

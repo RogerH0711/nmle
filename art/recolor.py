@@ -8,7 +8,7 @@
 膚色、腮紅、白袍、私服的米色風衣都不受影響。data/characters/fei/ 底下 18 張（6 個表情 × 基本、私服、晚禮服）都已套用。
 之後用 outfits.py、recut.py 匯出的立繪會經過 save_portrait 自動調色；用其他方式放進 data/ 的，要再跑一次這支。
 調過的檔案在 EXIF 的 ImageDescription 記一筆，重跑會跳過，不會調兩次。
-原圖在 git（commit 9ddbc82 以前）。
+原圖在 git（commit 119a304 以前）。
 
     .venv-gpu\\Scripts\\python.exe art\\recolor.py fei
 """

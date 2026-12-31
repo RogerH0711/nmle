@@ -8,7 +8,7 @@
 
 ## 換電腦
 
-12/31 整理過 git 歷史，commit 編號全部換了。Mac 上的舊資料夾**不要 `git pull` 或 `git push`**：先確認裡面沒有還沒推的改動，再重新 clone 一份。其他公開的 repo 當天也整理過，做法一樣（家裡 Windows 的 `GitHubCode` 裡有 `digital-logic-notes`、`td235-photo-assistant`、`td235-rag` 三個舊資料夾）。每台電腦都要設定匿名信箱（家裡 Windows 和 WSL 12/31 設好了）：
+12/31 整理過 git 歷史，commit 編號全部換了。Mac 上的舊資料夾**不要 `git pull` 或 `git push`**：先確認裡面沒有還沒推的改動，再重新 clone 一份。其他公開的 repo 當天也整理過，Mac 上的舊資料夾做法一樣（家裡 Windows 的已經更新）。每台電腦都要設定匿名信箱（家裡 Windows 和 WSL 12/31 設好了）：
 
 ```bash
 git config --global user.email "265466983+RogerH0711@users.noreply.github.com"
@@ -69,7 +69,8 @@ git config --global user.email "265466983+RogerH0711@users.noreply.github.com"
 2. **全面檢查剩下的項目**（`reports/improvement-review.md`，狀態在開頭的表）：
    - 先問 Roger 要不要：一般模式的能力值（32）、匿名計數（36）。
 3. **詳解的下一步**（先問 Roger）：110–115 年「已比對」的 1,939 題沒有逐題讀過，只比對過結論。抽查過的錯誤比例見「詳解與題目正確率」。
-4. **之後再說**：好感度門檻與書籤賺法（等實際升階速度的資料）、劇情 CG（要先訓練 LoRA）。
+4. **語音先下載的收尾**（12/31 發現，不影響使用）：在地圖畫面也會先下載題目的語音，用不到，網路慢時還會搶頻寬；音效裝置卡住時念不完，劇情的自動播放會一直等。
+5. **之後再說**：好感度門檻與書籤賺法（等實際升階速度的資料）、劇情 CG（要先訓練 LoRA）。
 
 **Roger**
 
@@ -87,7 +88,7 @@ git config --global user.email "265466983+RogerH0711@users.noreply.github.com"
 
 - [x] Google 登入：品牌驗證通過並發布（12/31）
 - [x] 搬到自訂網域 `nmle.me`（security review L3）：12/31 完成
-- [ ] 確認 Dcard 站規與醫師板板規（擋自動讀取，要 Roger 自己看）
+- [x] 確認 Dcard 站規與醫師板板規：12/31 Roger 看過公告，沒問題
 - [ ] Roger 看過 `data/privacy.html`（12/23 加了全站正確率那一項）
 
 ## 里程碑

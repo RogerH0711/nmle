@@ -5,6 +5,20 @@ import { LoadError } from './LoadError'
 import { relabelExplanation, type Order } from './options'
 import { RichText } from './RichText'
 
+/** 通常一下就載入好：先留位子，0.4 秒後還沒好才顯示文字 */
+function Loading() {
+  const [slow, setSlow] = useState(false)
+  useEffect(() => {
+    const t = setTimeout(() => setSlow(true), 400)
+    return () => clearTimeout(t)
+  }, [])
+  return (
+    <div className="explanation">
+      <span className="explanation-loading">{slow && '詳解載入中…'}</span>
+    </div>
+  )
+}
+
 /**
  * 作答後的「看詳解」：AI 生成，預設收合，按了才展開。
  * 依比對結果標示分級；這份考卷或這題沒有詳解時不顯示任何東西。還在下載時說明一下，不然看起來像沒有詳解。
@@ -29,12 +43,7 @@ export function ExplanationPanel({ questionId, number, order }: { questionId: st
   }, [questionId, number, attempt])
 
   if (failed) return <LoadError what="詳解" onRetry={retry} />
-  if (data === undefined)
-    return (
-      <div className="explanation">
-        <span className="explanation-loading">詳解載入中…</span>
-      </div>
-    )
+  if (data === undefined) return <Loading />
   if (!data) return null
   const { item, model } = data
   const level = LEVELS[item.level]

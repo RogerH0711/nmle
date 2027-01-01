@@ -1,6 +1,8 @@
 import type { AuthChangeEvent, SupabaseClient, User } from '@supabase/supabase-js'
+import { WEEKLY_MIN_ANSWERS } from './boardRules'
 import { reportError } from './errorReport'
 import { usernameEmail } from './login'
+import { STREAK_MIN_DAILY } from './messages'
 import { loginReturn, needsSupabase, SESSION_KEY, userOf } from './session'
 import { SUPABASE_KEY, SUPABASE_URL } from './supabaseConfig'
 
@@ -228,9 +230,6 @@ export interface StreakRow {
   streak: number
   is_me: boolean
 }
-
-export const WEEKLY_MIN_ANSWERS = 50
-export const STREAK_MIN_DAILY = 10
 
 export async function fetchWeekly(): Promise<WeeklyRow[]> {
   const supabase = await loadSignedIn()

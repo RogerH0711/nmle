@@ -894,7 +894,7 @@ export default function App() {
 
       <main>
       {view === 'leaderboard' ? (
-        <Leaderboard user={user} index={index} onLogin={() => setLoginOpen(true)} onClose={() => setView('quiz')} />
+        <Leaderboard user={user} index={index} answeredToday={answeredToday} onLogin={() => setLoginOpen(true)} onClose={() => setView('quiz')} />
       ) : view === 'mock' ? (
         mockView
       ) : view === 'bank' ? (

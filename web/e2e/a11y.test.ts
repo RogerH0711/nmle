@@ -7,6 +7,7 @@ import { readFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import type { BrowserContext, Page } from 'playwright'
 import type { AxeResults, RunOptions } from 'axe-core'
+import { FakeSupabase } from './fakeSupabase.ts'
 import { answerExplained, browser, open } from './helpers.ts'
 
 const AXE = readFileSync(createRequire(import.meta.url).resolve('axe-core/axe.min.js'), 'utf-8')
@@ -168,6 +169,26 @@ for (const [variant, options] of Object.entries(VARIANTS)) {
         await confirm.getByRole('button', { name: '交卷' }).click()
         await page.locator('.mock-result').waitFor()
         await check(page, '模擬考成績')
+        await ctx.close()
+      })(),
+      (async () => {
+        const ctx = await context({ characterMode: false, serviceWorkers: false })
+        const db = new FakeSupabase()
+        await db.install(ctx)
+        await db.signIn(ctx, db.addUser('roger_test@users.invalid', 'correct-horse', '小明'))
+        const other = { display_name: '同學A1B2', answered: 12, correct: 6, accuracy: 50, qualified: false, is_me: false }
+        db.board.weekly.push(other)
+        const page = await open(ctx)
+        await page.getByRole('button', { name: '排行榜', exact: true }).click()
+        await page.getByRole('button', { name: '看目前的名單' }).click()
+        await check(page, '排行榜（上榜不到 5 人）')
+        await page.getByRole('tab', { name: '連續作答天數' }).click()
+        await page.getByText('就是連續第 1 天').waitFor()
+        await check(page, '排行榜：連續作答天數（還沒有人上榜）')
+        db.board.weekly.push(...Array.from({ length: 4 }, () => ({ ...other, answered: 70, qualified: true })))
+        await page.getByRole('tab', { name: '週榜正確率' }).click()
+        await page.getByRole('columnheader', { name: '名次' }).waitFor()
+        await check(page, '排行榜（排名次）')
         await ctx.close()
       })(),
       (async () => {

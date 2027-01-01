@@ -1,13 +1,14 @@
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useState, type ReactNode } from 'react'
 import type { User } from '@supabase/supabase-js'
-import {
-  fetchMock, fetchStreaks, fetchWeekly, STREAK_MIN_DAILY, WEEKLY_MIN_ANSWERS,
-  type MockRow, type StreakRow, type WeeklyRow,
-} from './supabase'
+import { fetchMock, fetchStreaks, fetchWeekly, type MockRow, type StreakRow, type WeeklyRow } from './supabase'
 import type { Index } from './types'
 import { paperLabel } from './bank'
+import {
+  MIN_BOARD, mockProgress, rankedLine, streakProgress, WEEKLY_MIN_ANSWERS, weeklyProgress, weeklyRanked, type Progress,
+} from './boardRules'
 import { reportError } from './errorReport'
 import { LoadError } from './LoadError'
+import { STREAK_MIN_DAILY } from './messages'
 import { formatClock, MIN_RANKED_ANSWERS, MIN_RANKED_MINUTES } from './mock'
 
 type Tab = 'weekly' | 'streak' | 'mock'
@@ -18,8 +19,14 @@ const TABS: { id: Tab; label: string }[] = [
   { id: 'mock', label: '模擬考' },
 ]
 
-export function Leaderboard(props: { user: User | null; index: Index; onLogin: () => void; onClose: () => void }) {
-  const { user, index, onLogin, onClose } = props
+export function Leaderboard(props: {
+  user: User | null
+  index: Index
+  answeredToday: number // 這台裝置上今天作答幾題
+  onLogin: () => void
+  onClose: () => void
+}) {
+  const { user, index, answeredToday, onLogin, onClose } = props
   const [tab, setTab] = useState<Tab>('weekly')
   const [weekly, setWeekly] = useState<WeeklyRow[] | null>(null)
   const [streaks, setStreaks] = useState<StreakRow[] | null>(null)
@@ -80,7 +87,7 @@ export function Leaderboard(props: { user: User | null; index: Index; onLogin: (
       ) : tab === 'weekly' ? (
         <WeeklyTable rows={weekly} />
       ) : tab === 'streak' ? (
-        <StreakTable rows={streaks} />
+        <StreakTable rows={streaks} answeredToday={answeredToday} />
       ) : (
         <MockTable rows={mock} index={index} paper={mockPaper} onPaper={setMockPaper} />
       )}
@@ -88,77 +95,116 @@ export function Leaderboard(props: { user: User | null; index: Index; onLogin: (
   )
 }
 
+/** 上榜的人還太少（boardRules.ts）：不排名次，先講自己的進度；想看別人的可以打開名單 */
+function Sparse(props: { progress: Progress; ranked: number; mine: boolean; others: number; children: ReactNode }) {
+  const { progress, ranked, mine, others, children } = props
+  const [open, setOpen] = useState(false)
+  const { text, bar } = progress
+  return (
+    <>
+      <div className="board-sparse">
+        <strong>{text}</strong>
+        {bar && (
+          <span className="goal-bar" aria-hidden>
+            <span style={{ width: `${Math.min(100, (bar.done / bar.goal) * 100)}%` }} />
+          </span>
+        )}
+        <p>{rankedLine(ranked, mine)}</p>
+        {others > 0 && (
+          <button className="ghost small" aria-expanded={open} onClick={() => setOpen(!open)}>
+            {open ? '收起名單' : '看目前的名單'}
+          </button>
+        )}
+      </div>
+      {open && children}
+    </>
+  )
+}
+
 function WeeklyTable({ rows }: { rows: WeeklyRow[] | null }) {
   if (!rows) return <p className="board-empty">載入中…</p>
+  const ranked = weeklyRanked(rows)
+  const sparse = ranked < MIN_BOARD
   let rank = 0
+  const table = (
+    <table className={sparse ? 'board-table unranked' : 'board-table'}>
+      <thead>
+        <tr>
+          {!sparse && <th>名次</th>}
+          <th>暱稱</th>
+          <th>正確率</th>
+          <th>題數</th>
+        </tr>
+      </thead>
+      <tbody>
+        {rows.map((r, i) => (
+          <tr key={i} className={r.is_me ? 'me' : undefined}>
+            {!sparse && <td>{r.qualified ? ++rank : '—'}</td>}
+            <td>
+              {r.display_name}
+              {r.is_me && <span className="you">你</span>}
+            </td>
+            <td>{r.accuracy.toFixed(1)}%</td>
+            <td>
+              {r.answered}
+              {!r.qualified && <span className="pending">差 {WEEKLY_MIN_ANSWERS - r.answered}</span>}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  )
   return (
     <>
       <p className="board-note">
         本週（週一 00:00 起）的作答。同一題只算本週第一次作答，送分題不算，至少 {WEEKLY_MIN_ANSWERS} 題才排名。
       </p>
-      {rows.length === 0 ? (
-        <p className="board-empty">這週還沒有人作答。</p>
+      {sparse ? (
+        <Sparse progress={weeklyProgress(rows)} ranked={ranked} mine={rows.some((r) => r.is_me && r.qualified)} others={rows.filter((r) => !r.is_me).length}>
+          {table}
+        </Sparse>
       ) : (
-        <table className="board-table">
-          <thead>
-            <tr>
-              <th>名次</th>
-              <th>暱稱</th>
-              <th>正確率</th>
-              <th>題數</th>
-            </tr>
-          </thead>
-          <tbody>
-            {rows.map((r, i) => (
-              <tr key={i} className={r.is_me ? 'me' : undefined}>
-                <td>{r.qualified ? ++rank : '—'}</td>
-                <td>
-                  {r.display_name}
-                  {r.is_me && <span className="you">你</span>}
-                </td>
-                <td>{r.accuracy.toFixed(1)}%</td>
-                <td>
-                  {r.answered}
-                  {!r.qualified && <span className="pending">差 {WEEKLY_MIN_ANSWERS - r.answered}</span>}
-                </td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
+        table
       )}
     </>
   )
 }
 
-function StreakTable({ rows }: { rows: StreakRow[] | null }) {
+function StreakTable({ rows, answeredToday }: { rows: StreakRow[] | null; answeredToday: number }) {
   if (!rows) return <p className="board-empty">載入中…</p>
+  const sparse = rows.length < MIN_BOARD
+  const table = (
+    <table className={sparse ? 'board-table unranked' : 'board-table'}>
+      <thead>
+        <tr>
+          {!sparse && <th>名次</th>}
+          <th>暱稱</th>
+          <th>連續天數</th>
+        </tr>
+      </thead>
+      <tbody>
+        {rows.map((r, i) => (
+          <tr key={i} className={r.is_me ? 'me' : undefined}>
+            {!sparse && <td>{i + 1}</td>}
+            <td>
+              {r.display_name}
+              {r.is_me && <span className="you">你</span>}
+            </td>
+            <td>{r.streak} 天</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  )
   return (
     <>
       <p className="board-note">一天至少作答 {STREAK_MIN_DAILY} 題才算一天；今天或昨天有作答才算還在連續中。離線作答超過 3 天才同步的不算。</p>
-      {rows.length === 0 ? (
-        <p className="board-empty">目前沒有人在連續作答中。</p>
+      {sparse ? (
+        <Sparse progress={streakProgress(rows, answeredToday)} ranked={rows.length} mine={rows.some((r) => r.is_me)} others={rows.filter((r) => !r.is_me).length}>
+          {table}
+        </Sparse>
       ) : (
-        <table className="board-table">
-          <thead>
-            <tr>
-              <th>名次</th>
-              <th>暱稱</th>
-              <th>連續天數</th>
-            </tr>
-          </thead>
-          <tbody>
-            {rows.map((r, i) => (
-              <tr key={i} className={r.is_me ? 'me' : undefined}>
-                <td>{i + 1}</td>
-                <td>
-                  {r.display_name}
-                  {r.is_me && <span className="you">你</span>}
-                </td>
-                <td>{r.streak} 天</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
+        table
       )}
     </>
   )
@@ -170,6 +216,41 @@ function MockTable(props: { rows: MockRow[] | null; index: Index; paper: string 
     const p = index.papers.find((x) => x.id === id)
     return p ? paperLabel(p) : id
   }
+  const sparse = !!rows && rows.length < MIN_BOARD
+  const table = rows && (
+    <table className={sparse ? 'board-table unranked' : 'board-table'}>
+      <thead>
+        <tr>
+          {!sparse && <th>名次</th>}
+          <th>暱稱</th>
+          <th>分數</th>
+          <th>用時</th>
+        </tr>
+      </thead>
+      <tbody>
+        {rows.map((r, i) => (
+          <tr key={i} className={r.is_me ? 'me' : undefined}>
+            {!sparse && <td>{i + 1}</td>}
+            <td>
+              {r.display_name}
+              {r.is_me && <span className="you">你</span>}
+              {!paper && (
+                <span className="pending">
+                  {label(r.paper_id)}
+                  {r.papers > 1 && `・考過 ${r.papers} 份`}
+                </span>
+              )}
+            </td>
+            <td>
+              {r.score}
+              {r.total !== 100 && <span className="pending">/ {r.total}</span>}
+            </td>
+            <td>{formatClock(r.seconds * 1000)}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  )
   return (
     <>
       <div className="board-filter">
@@ -185,41 +266,18 @@ function MockTable(props: { rows: MockRow[] | null; index: Index; paper: string 
       <p className="board-note">每份考卷只採計第一次模擬考，作答不到 {MIN_RANKED_MINUTES} 分鐘就交卷、寫不到 {MIN_RANKED_ANSWERS} 題的不算；同分時用時短的排前面。</p>
       {!rows ? (
         <p className="board-empty">載入中…</p>
-      ) : rows.length === 0 ? (
-        <p className="board-empty">{paper ? '這份考卷還沒有人考過模擬考。' : '還沒有人考過模擬考。'}</p>
+      ) : sparse ? (
+        <Sparse
+          key={paper}
+          progress={mockProgress(rows, paper, label)}
+          ranked={rows.length}
+          mine={rows.some((r) => r.is_me)}
+          others={rows.filter((r) => !r.is_me).length}
+        >
+          {table}
+        </Sparse>
       ) : (
-        <table className="board-table">
-          <thead>
-            <tr>
-              <th>名次</th>
-              <th>暱稱</th>
-              <th>分數</th>
-              <th>用時</th>
-            </tr>
-          </thead>
-          <tbody>
-            {rows.map((r, i) => (
-              <tr key={i} className={r.is_me ? 'me' : undefined}>
-                <td>{i + 1}</td>
-                <td>
-                  {r.display_name}
-                  {r.is_me && <span className="you">你</span>}
-                  {!paper && (
-                    <span className="pending">
-                      {label(r.paper_id)}
-                      {r.papers > 1 && `・考過 ${r.papers} 份`}
-                    </span>
-                  )}
-                </td>
-                <td>
-                  {r.score}
-                  {r.total !== 100 && <span className="pending">/ {r.total}</span>}
-                </td>
-                <td>{formatClock(r.seconds * 1000)}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
+        table
       )}
     </>
   )

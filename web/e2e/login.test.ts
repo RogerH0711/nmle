@@ -5,11 +5,10 @@ import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import type { BrowserContext, Page } from 'playwright'
-import { FakeSupabase } from './fakeSupabase.ts'
+import { FakeSupabase, SESSION_KEY } from './fakeSupabase.ts'
 import { answerCount, downloads, newContext, open, problems, replaced, SITE, waitForCachedQuestions, waitForCount, waitUntil, WEBKIT } from './helpers.ts'
 
 const PASSWORD = 'correct-horse'
-const SESSION_KEY = 'sb-gppcwxkhkzfogdfudebu-auth-token' // supabase-js 存登入狀態的鍵
 const DIST = fileURLToPath(new URL('../dist/', import.meta.url))
 const SUPABASE_JS = `/assets/${readdirSync(`${DIST}assets`).find((f) => /^supabase-.*\.js$/.test(f))}`
 const timesLoaded = () => downloads.filter((d) => d === SUPABASE_JS).length // 所有測試合計，比較前後的差
@@ -27,18 +26,11 @@ async function setup(options?: Parameters<typeof newContext>[0]) {
   return { ctx, db }
 }
 
-/** 已經登入的瀏覽器：直接放好登入狀態，不走登入畫面。expiresIn 是權杖還有幾秒過期 */
+/** 已經登入的瀏覽器（fakeSupabase.ts 的 signIn） */
 async function signedIn(options?: Parameters<typeof newContext>[0], expiresIn = 3600) {
   const { ctx, db } = await setup(options)
   const user = db.addUser('roger_test@users.invalid', PASSWORD, '小明')
-  await ctx.addInitScript(
-    ([key, session]) => {
-      if (location.protocol === 'about:' || sessionStorage.getItem('e2e.seeded')) return
-      sessionStorage.setItem('e2e.seeded', '1') // 只放一次：之後登出、更新權杖的結果要留著
-      localStorage.setItem(key, session)
-    },
-    [SESSION_KEY, JSON.stringify(db.session(user, expiresIn))] as const,
-  )
+  await db.signIn(ctx, user, expiresIn)
   return { ctx, db, user }
 }
 
@@ -551,7 +543,8 @@ test('模擬考、收藏在登入時一起併進帳號；排行榜、改暱稱',
   await page.locator('.board').getByRole('button', { name: '登入' }).click()
   const dialog = await fillLogin(page, 'roger_test', PASSWORD)
   await dialog.getByRole('button', { name: '登入', exact: true }).click()
-  await page.locator('.board-table').getByText('小明').waitFor() // 登入後排行榜直接出現，不用重開
+  await page.locator('.board').getByText('你上榜了：這週寫了 60 題，正確率 75.0%').waitFor() // 登入後排行榜直接出現，不用重開
+  await page.locator('.board').getByText('目前只有你上榜').waitFor()
 
   await page.waitForFunction((o) => localStorage.getItem(`nmle.mocks.v1.${o}`)?.includes('"synced":true'), user.id)
   await page.waitForFunction((o) => localStorage.getItem(`nmle.marks.v1.${o}`)?.includes('"synced":true'), user.id)
@@ -566,6 +559,35 @@ test('模擬考、收藏在登入時一起併進帳號；排行榜、改暱稱',
   await account(page).getByRole('button', { name: '儲存' }).click()
   await nameButton(page, '夜讀中').waitFor()
   assert.equal(user.displayName, '夜讀中')
+  await ctx.close()
+})
+
+test('排行榜：上榜不到 5 人先講自己的進度，滿 5 人才排名次', async () => {
+  const { ctx, db } = await signedIn()
+  const other = (i: number) => ({ display_name: `同學${i}`, answered: 80, correct: 40, accuracy: 50, qualified: true, is_me: false })
+  db.board.weekly.push(other(1), other(2), other(3))
+  const page = await open(ctx)
+  const board = page.locator('.board')
+  const names = board.locator('.board-table tbody tr')
+  await page.getByRole('button', { name: '排行榜', exact: true }).click()
+  await board.getByText('目前 4 人上榜，滿 5 人就會排出名次').waitFor()
+  assert.equal(await names.count(), 0, '名單要自己打開')
+  await board.getByRole('button', { name: '看目前的名單' }).click()
+  assert.equal(await names.count(), 4)
+  assert.deepEqual(await board.locator('.board-table th').allTextContents(), ['暱稱', '正確率', '題數'])
+
+  await board.getByRole('tab', { name: '連續作答天數' }).click()
+  await board.getByText('今天寫滿 10 題，就是連續第 1 天').waitFor()
+  await board.getByText('還沒有人上榜，你可以是第一個').waitFor()
+  assert.equal(await board.getByRole('button', { name: '看目前的名單' }).count(), 0)
+  await board.getByRole('tab', { name: '模擬考' }).click()
+  await board.getByText('選一份沒考過的考卷，考完模擬考就上榜').waitFor()
+
+  db.board.weekly.push(other(4)) // 第 5 個人
+  await board.getByRole('tab', { name: '週榜正確率' }).click()
+  await names.nth(4).waitFor()
+  assert.deepEqual(await board.locator('.board-table tbody td:first-child').allTextContents(), ['1', '2', '3', '4', '5'])
+  assert.equal(await board.locator('.board-sparse').count(), 0)
   await ctx.close()
 })
 

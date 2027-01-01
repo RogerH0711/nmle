@@ -27,7 +27,11 @@ const OWNED = ['answers', 'mock_exams', 'gifts', 'question_marks'] // 每個人�
 const CORS = { 'access-control-allow-origin': '*' }
 const dbTime = () => new Date().toISOString().replace('Z', '+00:00') // 資料庫回傳的時間格式
 
+export const SESSION_KEY = 'sb-gppcwxkhkzfogdfudebu-auth-token' // supabase-js 存登入狀態的鍵
+
 export class FakeSupabase {
+  /** 排行榜上的其他人 */
+  readonly board: { weekly: Row[]; streaks: Row[]; mock: Row[] } = { weekly: [], streaks: [], mock: [] }
   readonly tables: Record<string, Row[]> = { answers: [], mock_exams: [], gifts: [], question_marks: [], reports: [], question_stats: [] }
   readonly calls: Call[] = []
   readonly unexpected: string[] = []
@@ -53,6 +57,18 @@ export class FakeSupabase {
             contentType: 'text/javascript',
             body: `let pass; window.turnstile = { render: (el, o) => { (pass = () => setTimeout(() => o.callback('captcha-ok'), 0))(); return 'w' }, reset: () => pass(), remove() {} }`,
           }),
+    )
+  }
+
+  /** 讓這個瀏覽器一打開就是登入的：直接放好登入狀態，不走登入畫面。expiresIn 是權杖還有幾秒過期 */
+  async signIn(ctx: BrowserContext, user: User, expiresIn = 3600) {
+    await ctx.addInitScript(
+      ([key, session]) => {
+        if (location.protocol === 'about:' || sessionStorage.getItem('e2e.seeded')) return
+        sessionStorage.setItem('e2e.seeded', '1') // 只放一次：之後登出、更新權杖的結果要留著
+        localStorage.setItem(key, session)
+      },
+      [SESSION_KEY, JSON.stringify(this.session(user, expiresIn))] as const,
     )
   }
 
@@ -134,8 +150,11 @@ export class FakeSupabase {
       if (fn === 'ping_usage' || fn === 'report_error') return [204]
       if (fn === 'leaderboard_weekly') {
         const me = this.users.find((u) => u.id === userId)
-        return [200, me ? [{ display_name: me.displayName, answered: 60, correct: 45, accuracy: 75, qualified: true, is_me: true }] : []]
+        const mine = { display_name: me?.displayName, answered: 60, correct: 45, accuracy: 75, qualified: true, is_me: true }
+        return [200, me ? [mine, ...this.board.weekly] : []]
       }
+      if (fn === 'leaderboard_streaks') return [200, this.board.streaks]
+      if (fn === 'leaderboard_mock') return [200, this.board.mock]
       if (fn === 'delete_my_account' && userId) {
         for (const t of OWNED) this.tables[t] = this.tables[t].filter((r) => r.user_id !== userId)
         this.users = this.users.filter((u) => u.id !== userId)

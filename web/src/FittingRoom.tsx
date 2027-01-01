@@ -96,7 +96,7 @@ export function FittingRoom(props: Props) {
   const [asking, setAsking] = useState(false) // 按了「送給她」，等確認
   const [speech, setSpeech] = useState<string | null>(null) // 剛收到衣服時她說的話
   const [touched, setTouched] = useState(false) // 試穿過就不用再提示怎麼用
-  const dialogRef = useDialog(props.onClose) // Esc、Tab、焦點（dialog.ts）
+  const dialogRef = useDialog(props.onClose) // Esc、點外面、Tab、焦點（dialog.ts）
   const swipeFrom = useRef<{ x: number; y: number } | null>(null)
 
   const c = characters.find((x) => x.id === cid)
@@ -163,7 +163,7 @@ export function FittingRoom(props: Props) {
   }
 
   return (
-    <div className="modal-backdrop fitting-backdrop" onClick={props.onClose}>
+    <div className="modal-backdrop fitting-backdrop">
       <div
         className={closed ? 'fitting closed' : 'fitting'}
         role="dialog"
@@ -172,7 +172,6 @@ export function FittingRoom(props: Props) {
         ref={dialogRef}
         tabIndex={-1}
         style={{ '--char': c.color } as React.CSSProperties}
-        onClick={(e) => e.stopPropagation()}
         onKeyDown={(e) => {
           if (e.key === 'ArrowRight') step(1)
           else if (e.key === 'ArrowLeft') step(-1)
@@ -193,9 +192,10 @@ export function FittingRoom(props: Props) {
           <p>每一套都能先試穿。寫題目賺書籤，喜歡就送她。</p>
         </div>
 
-        {/* 點她可以拉近、拉遠（下面有一樣功能的按鈕，鍵盤用那個）；左右滑換衣服 */}
+        {/* 點她可以拉近、拉遠；左右滑換衣服。下面有一樣功能的按鈕，鍵盤和螢幕閱讀器用那個，所以這裡標成 presentation（不是控制項） */}
         <div
           className={near ? 'fit-stage near' : 'fit-stage'}
+          role="presentation"
           onClick={() => setNear(!near)}
           onTouchStart={(e) => {
             swipeFrom.current = e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY } : null

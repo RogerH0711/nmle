@@ -1,9 +1,9 @@
 import { useEffect, useRef } from 'react'
 
-// 對話框共用的鍵盤與焦點處理（商店、說明、登入、訊息、能力值、稱呼、劇情清單）：
+// 對話框共用的鍵盤、焦點與「點外面關掉」（商店、說明、登入、訊息、能力值、稱呼、劇情清單）：
 // - 打開時把焦點移到對話框（螢幕閱讀器會念出對話框的名稱；不直接跳到輸入框，免得手機一打開就彈出鍵盤）。
 // - Tab 只在對話框裡面循環，不會跑到後面被蓋住的按鈕。
-// - Esc 只關最上面那個對話框。
+// - Esc 只關最上面那個對話框；點外面的背景（.modal-backdrop）和 Esc 一樣。
 // - 關掉後焦點回到打開它的那個按鈕。
 // 沒有改用原生 <dialog>：它的 top layer 會蓋過現有的 z-index 疊放（訊息通知、劇情），要整套重排 CSS。
 
@@ -49,8 +49,8 @@ window.addEventListener('keydown', (e) => {
 export const dialogOpen = () => stack.length > 0
 
 /**
- * 把回傳的 ref 接到對話框本體（role="dialog" 那個元素）。onClose 不給的話 Esc 不會關（例如第一次選稱呼是必選的）。
- * 對話框本體要加 tabIndex={-1} 才能接收焦點。
+ * 把回傳的 ref 接到對話框本體（role="dialog" 那個元素），外層是 className="modal-backdrop" 的背景。
+ * onClose 不給的話，Esc 和點外面都不會關（例如第一次選稱呼是必選的）。對話框本體要加 tabIndex={-1} 才能接收焦點。
  */
 export function useDialog<T extends HTMLElement = HTMLDivElement>(onClose?: () => void) {
   const ref = useRef<T>(null)
@@ -67,5 +67,15 @@ export function useDialog<T extends HTMLElement = HTMLDivElement>(onClose?: () =
       if (previous?.isConnected) previous.focus({ preventScroll: true })
     }
   }, [])
+  // 直接掛在背景上，不能改掛在 window：iPhone 的 Safari 點到沒有處理點擊的 div，不會把 click 往上送。
+  // 每次畫面更新都重掛：對話框可能晚一點才畫出來（試衣間要等服裝清單）
+  useEffect(() => {
+    const backdrop = ref.current?.closest('.modal-backdrop')
+    const onClick = (e: Event) => {
+      if (e.target === backdrop) closeRef.current?.() // 點在對話框裡面的不算
+    }
+    backdrop?.addEventListener('click', onClick)
+    return () => backdrop?.removeEventListener('click', onClick)
+  })
   return ref
 }

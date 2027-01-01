@@ -68,11 +68,11 @@ function ConfirmDialog({ req }: { req: Request }) {
   const [typed, setTyped] = useState('')
   const id = useId()
   const cancel = () => settle(req.id, false)
-  const dialogRef = useDialog(cancel) // Esc、Tab、焦點（dialog.ts）
+  const dialogRef = useDialog(cancel) // Esc、點外面、Tab、焦點（dialog.ts）
   useBack(true, cancel) // 手機返回鍵（backStack.ts）
   const ready = !req.requireText || typed.trim() === req.requireText
   return (
-    <div className="modal-backdrop confirm-backdrop" onClick={cancel}>
+    <div className="modal-backdrop confirm-backdrop">
       <div
         className={req.danger ? 'modal confirm danger' : 'modal confirm'}
         role="alertdialog"
@@ -81,7 +81,6 @@ function ConfirmDialog({ req }: { req: Request }) {
         aria-describedby={`${id}-message`}
         ref={dialogRef}
         tabIndex={-1}
-        onClick={(e) => e.stopPropagation()}
       >
         <h2 id={`${id}-title`}>{req.title}</h2>
         <p className="confirm-message" id={`${id}-message`}>

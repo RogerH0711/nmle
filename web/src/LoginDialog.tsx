@@ -20,7 +20,7 @@ export function LoginDialog({ onClose }: { onClose: () => void }) {
   const [busy, setBusy] = useState(false)
   const [loadFailed, setLoadFailed] = useState(false)
 
-  const dialogRef = useDialog(onClose) // Esc、Tab、焦點（dialog.ts）
+  const dialogRef = useDialog(onClose) // Esc、點外面、Tab、焦點（dialog.ts）
 
   // 帳號密碼登入前的真人驗證（turnstile.ts）
   const captchaRef = useRef<HTMLDivElement>(null)
@@ -98,8 +98,8 @@ export function LoginDialog({ onClose }: { onClose: () => void }) {
   }
 
   return (
-    <div className="modal-backdrop" onClick={onClose}>
-      <div className="modal login" role="dialog" aria-modal="true" ref={dialogRef} tabIndex={-1} aria-label="登入" onClick={(e) => e.stopPropagation()}>
+    <div className="modal-backdrop">
+      <div className="modal login" role="dialog" aria-modal="true" ref={dialogRef} tabIndex={-1} aria-label="登入">
         <h2>登入</h2>
         <p className="login-why">
           不登入也能刷題，紀錄存在這台裝置的瀏覽器裡。登入後紀錄會同步到各裝置，也能上排行榜；登入前在這台裝置寫的題目會併進帳號。

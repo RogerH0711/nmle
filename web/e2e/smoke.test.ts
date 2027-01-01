@@ -171,6 +171,30 @@ test('對話框：焦點移進去、Tab 不跑出去、Esc 關掉後焦點回到
   await ctx.close()
 })
 
+test('對話框：點外面會關掉，點裡面不會', async () => {
+  const ctx = await newContext({ characterMode: true })
+  const page = await open(ctx)
+  for (const [name, button] of [
+    ['怎麼玩', page.getByRole('button', { name: '說明' })],
+    ['登入', page.getByRole('button', { name: '登入', exact: true }).first()],
+    ['考試倒數與每日目標', page.locator('.goal-status')],
+    ['選擇稱呼', page.getByRole('button', { name: /^稱呼/ })],
+    ['商店', page.getByRole('button', { name: /^商店/ })],
+    ['訊息', page.getByRole('button', { name: /^訊息/ })],
+    ['能力值', page.getByRole('button', { name: '能力值' })],
+    ['圖書館', page.locator('.pin-review, .spot-review .spot-main').first()],
+    [/的劇情$/, page.locator('.spot-story, .roster-story').first()],
+  ] as const) {
+    await button.click()
+    const dialog = page.getByRole('dialog', { name })
+    await dialog.getByRole('heading').first().click()
+    assert.equal(await dialog.count(), 1, `點${name}裡面的字，不應該關掉`)
+    await page.mouse.click(5, 5) // 外面的背景：四周至少留 16 px
+    await dialog.waitFor({ state: 'detached' })
+  }
+  await ctx.close()
+})
+
 test('備份：匯入會合併，重複匯入不會重複計算', async () => {
   const ctx = await newContext()
   const page = await open(ctx)
@@ -431,7 +455,7 @@ test('陪讀時先預載她的全部表情：第一次換表情不會空白一�
   await ctx.close()
 })
 
-test('確認對話框：模擬考的開始與交卷；Esc、返回鍵等於取消，對話框開著時數字鍵不會作答', async () => {
+test('確認對話框：模擬考的開始與交卷；Esc、點外面、返回鍵等於取消，對話框開著時數字鍵不會作答', async () => {
   const ctx = await newContext({ mobile: true })
   const page = await open(ctx)
   await page.locator('button.option').first().waitFor()
@@ -443,6 +467,12 @@ test('確認對話框：模擬考的開始與交卷；Esc、返回鍵等於取�
   await dialog.waitFor()
   assert.match((await dialog.textContent()) ?? '', /限時/)
   await page.keyboard.press('Escape')
+  await dialog.waitFor({ state: 'detached' })
+  assert.equal(await page.locator('.mock-bar').count(), 0, '取消後不會開始')
+
+  await startButton.click()
+  await dialog.waitFor()
+  await page.mouse.click(5, 5) // 點外面
   await dialog.waitFor({ state: 'detached' })
   assert.equal(await page.locator('.mock-bar').count(), 0, '取消後不會開始')
 

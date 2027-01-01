@@ -47,6 +47,8 @@ test('第一次打開：封面只有「開始」，接著是學姊們的漫畫�
   await page.reload()
   await page.getByRole('dialog', { name: '選擇稱呼' }).waitFor()
   assert.equal(await guide.count(), 0)
+  await page.mouse.click(5, 5)
+  assert.equal(await page.getByRole('dialog', { name: '選擇稱呼' }).count(), 1, '第一次是必選的，點外面不會關')
   await ctx.close()
 })
 
@@ -128,6 +130,47 @@ test('只用鍵盤：從封面、說明、選稱呼、地圖、劇情一路走�
   await question(page).waitFor()
   await page.keyboard.press('1')
   await page.locator('.feedback').waitFor()
+  await ctx.close()
+})
+
+test('劇情用點的：點畫面是下一句，按鈕之間的空隙不算；紀錄點一下就回來；自動播放時點一下切回手動', async () => {
+  const ctx = await newContext({ characterMode: true })
+  const page = await open(ctx)
+  await map(page).click()
+  await page.locator('.story').waitFor()
+  const line = () => page.locator('.story-box .sr-only').innerText()
+  const tap = () => page.mouse.click(300, 250) // 人物那一帶，沒有按鈕
+  const typed = () => page.locator('.story-more').waitFor() // 這句的字都打完了，再點就是下一句
+  const first = await line()
+  await typed()
+  await tap()
+  const second = await line()
+  assert.notEqual(second, first)
+  await typed()
+
+  await page.getByRole('button', { name: '紀錄' }).click()
+  await page.locator('.story-backlog').click()
+  await page.locator('.story-backlog').waitFor({ state: 'detached' })
+  assert.equal(await line(), second, '關掉紀錄，還停在同一句')
+  const [auto, fast] = [page.getByRole('button', { name: '自動' }), page.getByRole('button', { name: '快轉' })]
+  const [a, b] = [(await auto.boundingBox())!, (await fast.boundingBox())!]
+  assert.ok(b.x - (a.x + a.width) > 2, '兩個按鈕之間要有空隙')
+  await page.mouse.click((a.x + a.width + b.x) / 2, a.y + a.height / 2)
+  assert.equal(await line(), second, '點到按鈕之間的空隙，不應該跳下一句')
+  await auto.click()
+  assert.equal(await auto.getAttribute('aria-pressed'), 'true')
+  await tap()
+  assert.equal(await auto.getAttribute('aria-pressed'), 'false')
+
+  const choices = page.locator('.story-choices')
+  for (let i = 0; i < 80 && !(await choices.count()); i++) await tap()
+  await choices.waitFor()
+  const asked = await page.locator('.story-box').innerText()
+  await tap() // 要選一個才會往下
+  assert.equal(await choices.count(), 1)
+  await choices.getByRole('button').first().click()
+  await choices.waitFor({ state: 'detached' })
+  assert.notEqual(await page.locator('.story-box').innerText(), asked)
   await ctx.close()
 })
 
@@ -393,6 +436,11 @@ test('試衣間：沒解鎖的也能試穿但不會真的換上；送給她就�
   await page.getByRole('img', { name: '溫芷薰穿著「草帽與長裙」的全身圖' }).waitFor()
   await page.goBack()
   await page.getByRole('dialog', { name: '分享圖' }).waitFor({ state: 'detached' })
+  await room.getByRole('button', { name: '分享這身穿搭' }).click()
+  await page.getByRole('dialog', { name: '分享圖' }).waitFor()
+  await page.mouse.click(5, 5) // 點外面也一樣
+  await page.getByRole('dialog', { name: '分享圖' }).waitFor({ state: 'detached' })
+  assert.equal(await room.count(), 1)
   await page.goBack()
   await room.waitFor({ state: 'detached' })
   assert.match((await page.locator('.pin').filter({ hasText: '溫芷薰' }).locator('img').getAttribute('src'))!, /\/zhixun\/summer\//)

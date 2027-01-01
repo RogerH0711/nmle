@@ -20,10 +20,10 @@ export function Library(props: {
   onClose: () => void
 }) {
   const { review, unsure, favorite, onReview, onList, onClose } = props
-  const dialogRef = useDialog(onClose) // Esc、Tab、焦點（dialog.ts）
+  const dialogRef = useDialog(onClose) // Esc、點外面、Tab、焦點（dialog.ts）
   return (
-    <div className="modal-backdrop" onClick={onClose}>
-      <div className="modal library" role="dialog" aria-modal="true" aria-label="圖書館" ref={dialogRef} tabIndex={-1} onClick={(e) => e.stopPropagation()}>
+    <div className="modal-backdrop">
+      <div className="modal library" role="dialog" aria-modal="true" aria-label="圖書館" ref={dialogRef} tabIndex={-1}>
         <h2>圖書館</h2>
         <ul className="library-lists">
           <li>

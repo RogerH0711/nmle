@@ -41,11 +41,11 @@ export function MessageCenter({ messages, characters, initial, onRead, onAction,
     if (open) onRead(open)
   }, [open, messages.length]) // eslint-disable-line react-hooks/exhaustive-deps
 
-  const dialogRef = useDialog(onClose) // Esc、Tab、焦點（dialog.ts）
+  const dialogRef = useDialog(onClose) // Esc、點外面、Tab、焦點（dialog.ts）
 
   return (
-    <div className="modal-backdrop" onClick={onClose}>
-      <div className={open ? 'messages has-thread' : 'messages'} role="dialog" aria-modal="true" ref={dialogRef} tabIndex={-1} aria-label="訊息" onClick={(e) => e.stopPropagation()}>
+    <div className="modal-backdrop">
+      <div className={open ? 'messages has-thread' : 'messages'} role="dialog" aria-modal="true" ref={dialogRef} tabIndex={-1} aria-label="訊息">
         <div className="messages-head">
           {open && (
             <button className="ghost small messages-back" onClick={() => setOpen(null)} aria-label="回到訊息列表">

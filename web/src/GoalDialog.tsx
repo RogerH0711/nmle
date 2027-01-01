@@ -26,7 +26,7 @@ export function GoalDialog(props: { goal: Goal; today: string; unseen: number; o
   const { today, unseen, onSave, onClose } = props
   const [examDate, setExamDate] = useState(props.goal.examDate ?? '')
   const [daily, setDaily] = useState(props.goal.daily?.toString() ?? '')
-  const dialogRef = useDialog(onClose) // Esc、Tab、焦點（dialog.ts）
+  const dialogRef = useDialog(onClose) // Esc、點外面、Tab、焦點（dialog.ts）
 
   const next: Goal = { examDate: examDate || null, daily: clampDaily(daily === '' ? null : Number(daily)) }
   const days = daysLeft(next, today)
@@ -35,8 +35,8 @@ export function GoalDialog(props: { goal: Goal; today: string; unseen: number; o
   const exam = exams.find((e) => e.date === examDate)
 
   return (
-    <div className="modal-backdrop" onClick={onClose}>
-      <div className="modal goal" role="dialog" aria-modal="true" aria-label="考試倒數與每日目標" ref={dialogRef} tabIndex={-1} onClick={(e) => e.stopPropagation()}>
+    <div className="modal-backdrop">
+      <div className="modal goal" role="dialog" aria-modal="true" aria-label="考試倒數與每日目標" ref={dialogRef} tabIndex={-1}>
         <h2>考試倒數與每日目標</h2>
         <form
           onSubmit={(e) => {

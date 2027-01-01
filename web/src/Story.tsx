@@ -153,14 +153,21 @@ export function StoryPlayer(props: {
   const textLine = choosing ? [...shownLines].reverse().find((l) => l.speaker !== 'choice') : line
   const speaker = textLine && nameOf(textLine)
   const dialogRef = useDialog(onClose) // 焦點移進來、Tab 不跑到後面的地圖；按鍵由上面的 onKey 處理
-  const stop = (e: React.MouseEvent) => e.stopPropagation()
   const toggle = (m: Mode) => {
     if (mode === 'fast') finishTyping() // 從快轉切出來時，這句已經整句顯示了，不要重打
     setMode(mode === m ? 'manual' : m)
   }
+  // 點畫面任何地方：往下一句；自動、快轉時切回手動；打開紀錄時關掉紀錄
+  const onClick = (e: React.MouseEvent) => {
+    if ((e.target as Element).closest('.story-choices, .story-controls')) return // 選項和下面那排由按鈕自己處理，點到按鈕之間的空隙也不算
+    if (backlog) setBacklog(false)
+    else if (mode === 'manual') next()
+    else toggle(mode)
+  }
 
   return (
-    <div
+    // 鍵盤由上面的 onKey 處理（掛在 window，焦點跑掉也收得到），SonarCloud 看不到，會說只有滑鼠能用（S1082）
+    <div // NOSONAR
       className={`story bg-${scene.background}`}
       style={{ '--char': character.color } as React.CSSProperties}
       role="dialog"
@@ -168,7 +175,7 @@ export function StoryPlayer(props: {
       aria-label={`${character.name}・${scene.title}`}
       ref={dialogRef}
       tabIndex={-1}
-      onClick={() => (mode === 'manual' ? next() : toggle(mode))}
+      onClick={onClick}
     >
       {!missingBg.has(bg) && (
         <img
@@ -199,7 +206,7 @@ export function StoryPlayer(props: {
       </div>
 
       {choosing && (
-        <div className="story-choices" onClick={stop}>
+        <div className="story-choices">
           {line.options?.map((o, i) => (
             <button key={i} onClick={() => choose(i)}>
               {fillPlayer(o.text, player)}
@@ -233,7 +240,7 @@ export function StoryPlayer(props: {
             </p>
           )}
         </div>
-        <nav className="story-controls" onClick={stop}>
+        <nav className="story-controls">
           <button className={mode === 'auto' ? 'on' : ''} onClick={() => toggle('auto')} aria-pressed={mode === 'auto'}>
             自動
           </button>
@@ -246,10 +253,7 @@ export function StoryPlayer(props: {
       </div>
 
       {backlog && (
-        <div className="story-backlog" onClick={(e) => {
-            stop(e)
-            setBacklog(false)
-          }}>
+        <div className="story-backlog">
           <h2>紀錄</h2>
           <ol>
             {shownLines
@@ -279,9 +283,9 @@ export function StoryList(props: {
   onClose: () => void
 }) {
   const { character, scenes, affection, seen, onPlay, onClose } = props
-  const dialogRef = useDialog(onClose) // Esc、Tab、焦點（dialog.ts）
+  const dialogRef = useDialog(onClose) // Esc、點外面、Tab、焦點（dialog.ts）
   return (
-    <div className="modal-backdrop" onClick={onClose}>
+    <div className="modal-backdrop">
       <div
         className="modal story-list"
         style={{ '--char': character.color } as React.CSSProperties}
@@ -290,7 +294,6 @@ export function StoryList(props: {
         ref={dialogRef}
         tabIndex={-1}
         aria-label={`${character.name}的劇情`}
-        onClick={(e) => e.stopPropagation()}
       >
         <h2>{character.name}的劇情</h2>
         <ol>

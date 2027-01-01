@@ -70,11 +70,11 @@ export function Guide({
     onClose()
   }
 
-  const dialogRef = useDialog(close) // Esc、Tab、焦點（dialog.ts）
+  const dialogRef = useDialog(close) // Esc、點外面、Tab、焦點（dialog.ts）
 
   return (
-    <div className="modal-backdrop" onClick={close}>
-      <div className="modal guide" role="dialog" aria-modal="true" aria-label="怎麼玩" ref={dialogRef} tabIndex={-1} onClick={(e) => e.stopPropagation()}>
+    <div className="modal-backdrop">
+      <div className="modal guide" role="dialog" aria-modal="true" aria-label="怎麼玩" ref={dialogRef} tabIndex={-1}>
         <div className="guide-head">
           <h2>怎麼玩</h2>
           <button className="ghost small" onClick={close}>

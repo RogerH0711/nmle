@@ -6,7 +6,7 @@ import { H, W, type SharePicture } from './sharePicture'
 export function ShareDialog({ picture, onClose }: { picture: SharePicture; onClose: () => void }) {
   const [image, setImage] = useState<{ url: string; file: File } | null>(null)
   const [error, setError] = useState<string | null>(null)
-  const dialogRef = useDialog(onClose) // Esc、Tab、焦點（dialog.ts）
+  const dialogRef = useDialog(onClose) // Esc、點外面、Tab、焦點（dialog.ts）
 
   useEffect(() => {
     let alive = true
@@ -42,8 +42,8 @@ export function ShareDialog({ picture, onClose }: { picture: SharePicture; onClo
   }
 
   return (
-    <div className="modal-backdrop share-backdrop" onClick={onClose}>
-      <div className="modal share" role="dialog" aria-modal="true" aria-label="分享圖" ref={dialogRef} tabIndex={-1} onClick={(e) => e.stopPropagation()}>
+    <div className="modal-backdrop share-backdrop">
+      <div className="modal share" role="dialog" aria-modal="true" aria-label="分享圖" ref={dialogRef} tabIndex={-1}>
         <h2>分享圖</h2>
         {image ? <img className="share-preview" src={image.url} width={W} height={H} alt={picture.alt} /> : <p className="center-note">{error ? '' : '產生圖片中…'}</p>}
         <p className="goal-note" role="status">

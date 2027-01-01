@@ -19,12 +19,12 @@ export function PlayerChoice({
   const { settings } = useAudio()
   const first = !onClose
   const [picked, setPicked] = useState<PlayerTitle | null>(current)
-  const dialogRef = useDialog(onClose) // Esc、Tab、焦點（dialog.ts）
+  const dialogRef = useDialog(onClose) // Esc、點外面、Tab、焦點（dialog.ts）
 
   const shown = first ? picked : current
   return (
-    <div className="modal-backdrop" onClick={onClose}>
-      <div className="modal player-choice" role="dialog" aria-modal="true" ref={dialogRef} tabIndex={-1} aria-label="選擇稱呼" onClick={(e) => e.stopPropagation()}>
+    <div className="modal-backdrop">
+      <div className="modal player-choice" role="dialog" aria-modal="true" ref={dialogRef} tabIndex={-1} aria-label="選擇稱呼">
         <h2>學姊們要怎麼叫你？</h2>
         <p>台詞和劇情裡的稱呼會跟著改，其他內容都一樣。之後可以在地圖下方的「稱呼」更改。</p>
         <div className="player-options">

@@ -54,7 +54,7 @@ export function GiftShop(props: Props) {
   const [picking, setPicking] = useState<Gift | null>(null) // 點了禮物、還沒按送出
   const [given, setGiven] = useState<Given | null>(null) // 剛送出後她的反應
 
-  const dialogRef = useDialog(props.onClose) // Esc、Tab、焦點（dialog.ts）
+  const dialogRef = useDialog(props.onClose) // Esc、點外面、Tab、焦點（dialog.ts）
 
   // 送禮後升階：放升階音效
   const leveled = !!given && (affections.get(given.character)?.stage ?? 0) > given.stageBefore
@@ -87,8 +87,8 @@ export function GiftShop(props: Props) {
   }
 
   return (
-    <div className="modal-backdrop" onClick={props.onClose}>
-      <div className="shop" role="dialog" aria-modal="true" ref={dialogRef} tabIndex={-1} aria-label="商店" onClick={(e) => e.stopPropagation()}>
+    <div className="modal-backdrop">
+      <div className="shop" role="dialog" aria-modal="true" ref={dialogRef} tabIndex={-1} aria-label="商店">
         <div className="status-head">
           <div>
             <h2>

@@ -63,11 +63,11 @@ export function StatusPanel({ characters, subjectNames, records, map, onStudy, s
     onPractice(ids, `${name(subject)}・${sub.name}`)
   }
 
-  const dialogRef = useDialog(onClose) // Esc、Tab、焦點（dialog.ts）
+  const dialogRef = useDialog(onClose) // Esc、點外面、Tab、焦點（dialog.ts）
 
   return (
-    <div className="modal-backdrop" onClick={onClose}>
-      <div className="status" role="dialog" aria-modal="true" ref={dialogRef} tabIndex={-1} aria-label="能力值" onClick={(e) => e.stopPropagation()}>
+    <div className="modal-backdrop">
+      <div className="status" role="dialog" aria-modal="true" ref={dialogRef} tabIndex={-1} aria-label="能力值">
         <div className="status-head">
           <div>
             <h2>能力值</h2>

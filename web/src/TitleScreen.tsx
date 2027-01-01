@@ -52,7 +52,11 @@ export function TitleScreen({ onStart }: { onStart: () => void }) {
   }, [onStart])
 
   return (
-    <main className="title-screen" onClick={start}>
+    // 鍵盤由上面的 onKey 處理（掛在 window），SonarCloud 看不到，會說只有滑鼠能用（S1082）
+    <main // NOSONAR
+      className="title-screen"
+      onClick={start}
+    >
       <div className="title-backdrop landscape" style={{ backgroundImage: `url(${COVER})` }} aria-hidden="true" />
       <div className="title-backdrop portrait" style={{ backgroundImage: `url(${COVER_MOBILE})` }} aria-hidden="true" />
       <div className="title-frame">

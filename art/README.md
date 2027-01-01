@@ -13,7 +13,8 @@
 | 服裝立繪 | `outfits.py` |
 | 去背後處理、重新去背 | `defringe.py`、`recut.py` |
 | 立繪局部修改 | `portrait_props.py`（道具）、`recolor.py`（顏緋的顏色） |
-| 劇情背景、校園地圖 | `backgrounds.ipynb`（Colab） |
+| 劇情背景 | `backgrounds.ipynb`（Colab） |
+| 校園地圖 | `campus/`：用程式蓋一座 3D 校園，同一座校園拍成電腦版和手機版。`plan.py`（道路、步道、球場、種樹）、`scene.py`（建築、車）、`people.py`（人）、`render.py`（算圖）、`publish.py`（換進網站） |
 | 封面 | `cover_restyle.py`；Logo 是 `cover_logo.html` |
 | 標誌與網站圖示 | `logo.mjs`（原圖）、`icons.py`（縮成各種大小） |
 | BGM | `bgm.py` 生成 → `bgm_listen.py` 試聽頁 → `bgm_loop.py` 切循環點、匯出 |

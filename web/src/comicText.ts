@@ -8,7 +8,7 @@ export const COMIC = {
     say: '你來啦！\n一階考古題，\n我們五個陪你刷！',
   },
   map: {
-    note: (n: number) => `點一位學姊，一次一起讀 ${n} 題。`,
+    note: (n: number) => `點一位學姊，\n一次一起讀 ${n} 題。`,
     say: '想讀哪一科，\n就去找誰。\n解剖找我。',
   },
   answer: {
@@ -42,9 +42,9 @@ export const SAMPLE = {
 
 /** 第二格的學姊標在地圖上的位置（直式地圖的百分比）。和 data/map.json 的 tall 一樣，comicText.test.ts 會檢查 */
 export const PINS: Record<string, [number, number]> = {
-  anatomy_lab: [22, 42],
-  lab: [62, 32],
-  hospital: [86, 47],
-  cafe: [78, 64],
-  track: [32, 64],
+  anatomy_lab: [10, 53],
+  lab: [88, 26],
+  hospital: [63, 19],
+  cafe: [56, 75],
+  track: [50, 51],
 }

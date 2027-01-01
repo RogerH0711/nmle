@@ -230,7 +230,7 @@
 .guide .cp-map {
   --tl: var(--cut);
   --bl: var(--cut);
-  aspect-ratio: 832 / 1216;
+  aspect-ratio: 832 / 1360; /* 比地圖高一點：咖啡廳在地圖下方，對話框和靜澄要放在它下面 */
   margin-top: calc(-1 * var(--cut));
 }
 
@@ -246,12 +246,12 @@
   );
 }
 
-/* 直式地圖照原本的比例放，標記才對得準 */
+/* 直式地圖照原本的比例放，標記才對得準。左右各超出 6%，高度才蓋得滿格子 */
 .guide .cp-campus > div {
   position: absolute;
   top: 0;
-  right: 0;
-  left: 0;
+  right: -6%;
+  left: -6%;
   aspect-ratio: 832 / 1216;
 }
 

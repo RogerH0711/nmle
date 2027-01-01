@@ -2,30 +2,30 @@
   "_說明": "角色模式首頁的校園地圖。wide 給電腦（橫式圖），tall 給手機（直式圖）。image 是 data/backgrounds/ 的檔名（不含 .webp）。spots 是各地點在圖上的位置，[x, y] 是佔圖片寬、高的百分比，標記的底部中間對準這個點。地點 id 對應 characters.json 的 location；library 是錯題複習，fitting_room 是試衣間。圖還沒做好（載入失敗）時，首頁改用地點卡片排成的格子。width、height 是圖片的像素尺寸，讓瀏覽器在圖片下載前先留好位置（換圖要一起改，content.test.ts 會檢查）。",
   "wide": {
     "image": "campus_map",
-    "width": 1216,
-    "height": 832,
+    "width": 1824,
+    "height": 1248,
     "spots": {
-      "anatomy_lab": [15, 42],
-      "lab": [66, 22],
-      "hospital": [82, 38],
-      "cafe": [58, 84],
-      "library": [27, 28],
-      "track": [50, 50],
-      "fitting_room": [79, 58]
+      "anatomy_lab": [23, 44],
+      "lab": [85, 44],
+      "hospital": [75, 25],
+      "cafe": [32, 86],
+      "library": [43, 23],
+      "track": [49, 58],
+      "fitting_room": [65, 70]
     }
   },
   "tall": {
     "image": "campus_map_tall",
-    "width": 832,
-    "height": 1216,
+    "width": 1248,
+    "height": 1824,
     "spots": {
-      "anatomy_lab": [22, 42],
-      "lab": [62, 32],
-      "hospital": [86, 47],
-      "cafe": [78, 64],
-      "library": [27, 20],
-      "track": [32, 64],
-      "fitting_room": [86, 26]
+      "anatomy_lab": [10, 53],
+      "lab": [88, 26],
+      "hospital": [63, 19],
+      "cafe": [56, 75],
+      "library": [19, 31],
+      "track": [50, 51],
+      "fitting_room": [83, 51]
     }
   }
 }

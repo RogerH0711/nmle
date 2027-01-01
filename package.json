@@ -12,7 +12,7 @@
     "db:backup": "node supabase/backup.mjs"
   },
   "devDependencies": {
-    "@electric-sql/pglite": "^0.5.10",
+    "@electric-sql/pglite": "^0.6.4",
     "supabase": "2.121.0"
   }
 }

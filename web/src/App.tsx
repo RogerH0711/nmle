@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { User } from '@supabase/supabase-js'
 import type { Index, Letter, Question } from './types'
+import { Brand } from './Brand'
 import { dataUrl, loadIndex, loadPaper, loadQuestions, paperLabel, paperOf, questionMap } from './bank'
 import { reportError } from './errorReport'
 import { useSubtopics } from './subtopics'
@@ -152,6 +153,12 @@ export default function App() {
   const quickStart = () => {
     setGuideOpen(false)
     setOnMap(false)
+  }
+  // 點左上角的網站名稱：角色模式回地圖，一般模式回題目
+  const goHome = () => {
+    setView('quiz')
+    setOnMap(true)
+    window.scrollTo({ top: 0 })
   }
   const [messagesOpen, setMessagesOpen] = useState<string | null | false>(false) // false：關著；null：訊息列表；字串：那位學姊的對話
   const gifts = useGifts() // 送給學姊的禮物（giftStore.ts）
@@ -715,7 +722,7 @@ export default function App() {
     return (
       <div className="app">
         <header className="bar">
-          <h1>醫師一階攻略</h1>
+          <Brand />
         </header>
         {/* 搬家後舊網站讀不到沒存過的檔案，會停在這裡，公告也要看得到 */}
         <MoveNotice signedIn={!!user} />
@@ -776,7 +783,7 @@ export default function App() {
     return (
       <div className="app">
         <header className="bar">
-          <h1>醫師一階攻略</h1>
+          <Brand />
           <span className="tag warn">模擬考進行中</span>
         </header>
         <main>
@@ -834,7 +841,7 @@ export default function App() {
   return (
     <div className={stage ? 'app wide' : 'app'}>
       <header className="bar">
-        <h1>醫師一階攻略</h1>
+        <Brand onHome={goHome} hint={characterMode && characters.length > 0 ? '回到地圖' : '回到題目'} />
         <div className="bar-right">
           {characters.length > 0 && (
             <label className="toggle">

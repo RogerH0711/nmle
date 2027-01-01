@@ -63,7 +63,7 @@ for (const [name, scale] of [['logo', 425], ['logo-maskable', 345]]) {
   writeFileSync(path(`./${name}.webp`), Buffer.from(webp, 'base64'))
 }
 
-// 分頁的圖示很小，臉會糊掉，用同樣排列的五顆愛心
-await page.setContent(`<style>body { margin: 0 }</style>${readFileSync(path('./logo-hearts.svg'), 'utf-8')}`)
+// 分頁的圖示很小，臉會糊掉，用同樣排列的五顆愛心。向量檔放在 web/src/，標題列也用同一張（Brand.tsx）
+await page.setContent(`<style>body { margin: 0 }</style>${readFileSync(path('../web/src/logo-hearts.svg'), 'utf-8')}`)
 await page.screenshot({ path: path('./logo-hearts.png') })
 await browser.close()

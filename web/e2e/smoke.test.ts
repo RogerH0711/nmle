@@ -73,6 +73,36 @@ test('角色模式：劇情、題目畫面按返回都回到上一層', async ()
   await ctx.close()
 })
 
+test('點左上角的網站名稱：角色模式從題目、題庫都回到地圖，一般模式回到題目', async () => {
+  const ctx = await newContext({ characterMode: true, mobile: true })
+  const page = await open(ctx)
+  const home = page.getByRole('button', { name: '醫師一階攻略' })
+  const spot = page.locator('.pin, .spot-main').first()
+  await spot.click()
+  await page.locator('.story').waitFor()
+  await page.goBack() // 跳過劇情，開始讀書
+  await page.locator('button.option').first().waitFor()
+  await home.click()
+  await spot.waitFor()
+  await page.getByRole('button', { name: '題庫', exact: true }).click()
+  await spot.waitFor({ state: 'detached' })
+  await home.click()
+  await spot.waitFor()
+  await page.getByRole('button', { name: '排行榜', exact: true }).click() // 回地圖之後，返回鍵照常只退一層
+  await spot.waitFor({ state: 'detached' })
+  await page.goBack()
+  await spot.waitFor()
+  await ctx.close()
+
+  const plain = await newContext()
+  const quiz = await open(plain)
+  await quiz.getByRole('button', { name: '排行榜', exact: true }).click()
+  await quiz.locator('button.option').first().waitFor({ state: 'detached' })
+  await quiz.getByRole('button', { name: '醫師一階攻略' }).click()
+  await quiz.locator('button.option').first().waitFor()
+  await plain.close()
+})
+
 test('手機標題列：360 px 寬時第一行放得下，畫面不會橫向捲動', async () => {
   const ctx = await newContext({ mobile: true })
   const page = await open(ctx)

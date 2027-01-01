@@ -164,6 +164,33 @@ textarea {
   font-size: 1.15rem;
 }
 
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand img {
+  flex: none;
+  border-radius: 6px;
+}
+
+/* 網站名稱可以點，回到地圖（App.tsx 的 goHome） */
+.bar .home {
+  min-height: 36px;
+  padding: 0;
+  border: none;
+  background: none;
+  font-weight: inherit;
+  cursor: pointer;
+}
+
+@media (hover: hover) {
+  .bar .home:hover {
+    color: var(--accent-text);
+  }
+}
+
 .controls {
   display: flex;
   flex-wrap: wrap;
@@ -1055,6 +1082,15 @@ button.link:hover {
     white-space: nowrap;
   }
 
+  .brand {
+    gap: 5px;
+  }
+
+  .brand img {
+    width: 20px;
+    height: 20px;
+  }
+
   .bar-right {
     display: contents;
   }
@@ -1116,6 +1152,28 @@ button.link:hover {
 
   .card {
     padding: 14px 12px;
+  }
+}
+
+/* 360、375 px 寬的手機：標題前面多了標誌，第一行要再縮一點才放得下 */
+@media (max-width: 389px) {
+  .bar h1 {
+    font-size: 1rem;
+  }
+
+  .brand {
+    gap: 4px;
+  }
+
+  .brand img {
+    width: 18px;
+    height: 18px;
+  }
+
+  .bar > .bar-right > button.small,
+  .bar .sound > button.small {
+    padding: 0 6px;
+    font-size: 0.8125rem;
   }
 }
 

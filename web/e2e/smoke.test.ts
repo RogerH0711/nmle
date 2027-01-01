@@ -330,6 +330,69 @@ test('語音：播過的離線也聽得到，用自己的快取，不會擠掉�
   await ctx.close()
 })
 
+test('iPhone 的靜音模式：自己按開啟聲音的這次照樣出聲；重新打開、離開十分鐘以上就改回跟著靜音模式', async () => {
+  const iphone = async (canOverride: boolean) => {
+    const ctx = await newContext({ characterMode: true, serviceWorkers: false })
+    await ctx.addInitScript((canOverride) => {
+      const ua = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0 Mobile/15E148 Safari/604.1'
+      Object.defineProperty(navigator, 'userAgent', { get: () => ua })
+      Object.defineProperty(navigator, 'audioSession', { value: canOverride ? { type: 'auto' } : undefined })
+    }, canOverride)
+    const page = await open(ctx)
+    await page.getByRole('button', { name: /^聲音/ }).click()
+    const panel = page.getByRole('dialog', { name: '聲音' })
+    return { ctx, page, panel, toggle: panel.getByRole('checkbox', { name: '開啟聲音' }), again: panel.getByRole('button', { name: '這次照樣出聲' }) }
+  }
+  const { ctx, page, panel, toggle, again } = await iphone(true)
+  const type = () => page.evaluate(() => (navigator as unknown as { audioSession: { type: string } }).audioSession.type)
+  assert.equal(await again.count(), 0, '聲音關著，不用提醒')
+  await toggle.check()
+  assert.equal(await type(), 'playback')
+  assert.equal(await again.count(), 0)
+  await toggle.uncheck()
+  assert.equal(await type(), 'auto')
+  await toggle.check()
+
+  /** 切到別的 App，幾分鐘後再回來 */
+  const away = (minutes: number) =>
+    page.evaluate((ms) => {
+      const now = Date.now
+      const turn = (hidden: boolean) => {
+        Object.defineProperty(document, 'hidden', { configurable: true, get: () => hidden })
+        document.dispatchEvent(new Event('visibilitychange'))
+      }
+      turn(true)
+      Date.now = () => now() + ms
+      turn(false)
+      Date.now = now
+    }, minutes * 60_000)
+  await away(9)
+  assert.equal(await type(), 'playback')
+  await away(11)
+  assert.equal(await type(), 'auto')
+  await again.click()
+  assert.equal(await type(), 'playback')
+  assert.equal(await again.count(), 0)
+
+  // 重新打開：記得要開聲音，但這次還沒按，跟著靜音模式。從「稱呼」再按一次「開啟聲音」也可以
+  await page.reload()
+  await page.getByRole('button', { name: /^稱呼/ }).click()
+  assert.equal(await type(), 'auto')
+  const player = page.getByRole('dialog', { name: '選擇稱呼' })
+  assert.match(await player.innerText(), /開著靜音模式也會出聲/)
+  await player.getByRole('button', { name: '開啟聲音' }).click()
+  assert.equal(await type(), 'playback')
+  assert.equal(await panel.count(), 0)
+  await ctx.close()
+
+  // iOS 16 以前沒辦法改，只能提醒
+  const old = await iphone(false)
+  await old.toggle.check()
+  assert.match(await old.panel.innerText(), /先關掉靜音模式/)
+  assert.equal(await old.again.count(), 0)
+  await old.ctx.close()
+})
+
 test('聲音：切到別的 App 再回來，被系統中斷、恢復失敗、卡住都會自己好', { skip: WEBKIT && '測試用的 WebKit 不一定有音效裝置' }, async () => {
   const ctx = await newContext()
   await ctx.addInitScript(() => {

@@ -120,7 +120,7 @@ order by 裝置數 desc, 最後發生 desc;
 
 ## 查使用統計
 
-`usage_daily` 是匿名的使用統計：每台裝置每天一筆（隨機的裝置代碼、當天在這台裝置作答幾題、有沒有開角色模式、有沒有登入）。沒登入的人也會記到，所以比 `profiles` 準。一台裝置不等於一個人：同一人用手機和電腦算兩台，清掉瀏覽器資料會換新代碼。
+`usage_daily` 是匿名的使用統計：每台裝置每天一筆（隨機的裝置代碼、當天在這台裝置作答幾題、最遠走到哪一步、聽了幾句配音、有沒有開角色模式和聲音、有沒有登入）。沒登入的人也會記到，所以比 `profiles` 準。一台裝置不等於一個人：同一人用手機和電腦算兩台，清掉瀏覽器資料會換新代碼。
 
 在 Dashboard → [SQL Editor](https://supabase.com/dashboard/project/gppcwxkhkzfogdfudebu/sql/new) 執行，一次貼一段（貼好幾段只看得到最後一段的結果）。想知道現在的狀況，看第一段就好：
 
@@ -161,11 +161,19 @@ with first_day as (
   from usage_daily
   where build is distinct from 'dev'
   order by device_id, day
+),
+arrivals as (
+  select *,
+         answered = 0 and step <= 1 and coalesce(
+           least(first_seen - lag(first_seen) over (order by first_seen),
+                 lead(first_seen) over (order by first_seen) - first_seen) <= interval '5 seconds', false) as twin
+  from first_day
 )
 select to_char(day, 'MM/DD') as 日期,
        count(*) as 第一次來,
-       count(*) filter (where answered = 0 and step = 0) as 還沒載入好,
-       count(*) filter (where answered = 0 and step = 1) as 封面,
+       count(*) filter (where twin) as 重複打開,
+       count(*) filter (where answered = 0 and step = 0 and not twin) as 還沒載入好,
+       count(*) filter (where answered = 0 and step = 1 and not twin) as 封面,
        count(*) filter (where answered = 0 and step = 2) as 說明,
        count(*) filter (where answered = 0 and step = 3) as 選稱呼,
        count(*) filter (where answered = 0 and step = 4) as 地圖,
@@ -173,16 +181,73 @@ select to_char(day, 'MM/DD') as 日期,
        count(*) filter (where answered = 0 and step = 6) as 題庫,
        count(*) filter (where answered = 0 and step = 7) as 看到題目,
        count(*) filter (where answered > 0) as 有作答
-from first_day
+from arrivals
 where step is not null and day > (now() at time zone 'Asia/Taipei')::date - 14
 group by day
 order by day desc;
 ```
 
-- 每台裝置只算一次，算在最遠的那一步，後面九格加起來就是「第一次來」：「說明」是看到說明就離開，「看到題目」是題目在眼前但沒有作答。
-- 「封面」包含 App 預覽連結時自動打開的，不一定是人；也包含按了「開始」、還在載入就離開的。
+- 每台裝置只算一次，算在最遠的那一步，後面十格加起來就是「第一次來」：「說明」是看到說明就離開，「看到題目」是題目在眼前但沒有作答。
+- 「重複打開」是停在封面、而且和另一台裝置差 5 秒內出現的：多半是同一個人，App 把連結開了兩次（推論；公開第一晚 25 台裡有 4 台這樣）。「封面」是扣掉這些之後的，也包含按了「開始」、還在載入就離開的。
 - 「題庫」包含從搜尋結果或別人分享的連結直接進題庫的人，他們看不到封面和說明；還沒載入好就離開的算在「還沒載入好」。
 - 選稱呼、地圖、劇情只有角色模式才有；關掉的人看完說明就是題目。
+
+有沒有人回來：
+
+```sql
+-- 最近 14 天，每天第一次來的裝置，隔天以後有沒有再回來，每天一列
+with visits as (
+  select device_id, day, answered,
+         first_seen - lag(last_seen) over (partition by device_id order by day) > interval '3 hours' as back
+  from usage_daily
+  where build is distinct from 'dev'
+),
+devices as (
+  select min(day) as day,
+         (array_agg(answered order by day))[1] > 0 as tried,
+         coalesce(bool_or(back), false) as back
+  from visits
+  group by device_id
+)
+select to_char(day, 'MM/DD') as 日期,
+       count(*) as 第一次來,
+       count(*) filter (where back) as 之後有回來,
+       count(*) filter (where tried) as 第一天有作答,
+       count(*) filter (where tried and back) as 其中有回來
+from devices
+where day > (now() at time zone 'Asia/Taipei')::date - 14
+group by day
+order by day desc;
+```
+
+- 隔天以後、離上次至少 3 小時再打開，才算「回來」。不要用第一段的「打開網站」減「第一次來」算：開著網站過了午夜的人，隔天也會算一次。
+- 從 Dcard、LINE 裡點開，之後改用 Safari 或 Chrome 的人會算成新的裝置，所以實際回來的比這裡多。
+
+有沒有開聲音、聽配音（`sound`、`voices`，說明在 `20270102040000_usage_sound.sql`）：
+
+```sql
+-- 最近 14 天，角色模式裡到過地圖、劇情或題目的裝置，有幾台開聲音、聽配音，只有一列
+with devices as (
+  select device_id, max(step) as step, sum(answered) as answered, bool_or(sound) as sound, sum(voices) as voices
+  from usage_daily
+  where build is distinct from 'dev' and character_mode and sound is not null
+    and day > (now() at time zone 'Asia/Taipei')::date - 14
+  group by device_id
+)
+select count(*) as 有機會聽到,
+       count(*) filter (where sound) as 開過聲音,
+       count(*) filter (where voices > 0) as 聽過配音,
+       percentile_cont(0.5) within group (order by voices) filter (where voices > 0) as 聽了幾句,
+       percentile_cont(0.5) within group (order by answered) filter (where sound) as 開聲音的作答幾題,
+       percentile_cont(0.5) within group (order by answered) filter (where not sound) as 沒開的作答幾題
+from devices
+where step in (4, 5, 7);
+```
+
+- 後面三格是中位數：一半的裝置比它多，一半比它少。
+- 念了一半以上才算一句，一路快按過去的不算。網頁測不到音量和靜音模式，所以「聽過」是有念出來，不保證真的聽到。
+
+作答了幾天、幾題：
 
 ```sql
 -- 最近 7 天有作答的裝置數，以及每台裝置作答幾天、幾題

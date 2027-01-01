@@ -3463,6 +3463,12 @@ button.danger {
   font-size: 0.75rem;
 }
 
+.sound-note button {
+  display: block;
+  margin: 6px 0 2px;
+  color: var(--text); /* 不跟著說明文字變淡，才看得出來可以按 */
+}
+
 /* 開頭畫面（TitleScreen），整個畫面都可以點。10/25 Roger：封面縮小、按鈕放在外面很奇怪；手機要專門做一個版本。
    電腦（橫式）：16:9 的封面盡量放大、完整顯示（Logo 在圖的下方，不能裁），比例不合時旁邊用同一張圖放大模糊接著；
    「開始」疊在封面右下角（芷薰的白袍下襬旁），大小跟著封面縮放。

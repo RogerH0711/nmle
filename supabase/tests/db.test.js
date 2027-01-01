@@ -663,6 +663,28 @@ describe('匿名使用統計', () => {
     assert.equal((await db.query(`select 1 from pg_proc where proname = 'ping_usage'`)).rows.length, 1)
   })
 
+  test('聲音：今天開過一次就算有開，聽了幾句只增不減；舊版前端不帶這兩個參數，不會清掉', async () => {
+    const device = 'abababab-0000-4000-8000-000000000003'
+    const old = { device, answered: 0, character_mode: true, signed_in: false, build: 'abc1234', step: 4 }
+    const call = (args) =>
+      tryAs(db, null, `select public.ping_usage(${Object.keys(args).map((n, i) => `${n} => $${i + 1}`).join(', ')})`, Object.values(args))
+    for (const [sent, kept] of [
+      [{}, [null, null]], // 舊版前端
+      [{ sound: false, voices: 0 }, [false, 0]],
+      [{}, [false, 0]],
+      [{ sound: true, voices: 3 }, [true, 3]],
+      [{ sound: false, voices: 1 }, [true, 3]], // 關掉了，或舊的晚到
+      [{}, [true, 3]],
+    ]) {
+      const r = await call({ ...old, ...sent })
+      assert.equal(r.ok, true, r.error)
+      const { sound, voices } = (await row(device))[0]
+      assert.deepEqual([sound, voices], kept, `送 ${JSON.stringify(sent)}`)
+    }
+    for (const voices of [-1, 5001]) assert.equal((await call({ ...old, sound: true, voices })).ok, false)
+    assert.equal((await db.query(`select 1 from pg_proc where proname = 'ping_usage'`)).rows.length, 1)
+  })
+
   test('不記錄 user id：登入時呼叫也連不回是誰', async () => {
     const cols = (await db.query(`select column_name from information_schema.columns where table_name = 'usage_daily'`)).rows.map((c) => c.column_name)
     assert.ok(!cols.includes('user_id'), cols.join(','))
@@ -1366,14 +1388,16 @@ describe('supabase/README.md 裡貼到 Dashboard 執行的查詢', () => {
     await own.close()
   })
 
-  test('停在哪一步：只看第一次來的那一天，有作答的另外算，舊版前端和測試用的 dev 不算', async () => {
+  test('停在哪一步：只看第一次來的那一天，有作答、重複打開的另外算，舊版前端和測試用的 dev 不算', async () => {
     const own = await createDb()
     for (const m of migrations) await applyMigration(own, m)
-    const put = (n, daysAgo, answered, step, build = 'aaaaaaa') =>
+    // at 是當天幾點來（秒），預設每台錯開十分鐘
+    const put = (n, daysAgo, answered, step, { build = 'aaaaaaa', at = n * 600 } = {}) =>
       own.query(
-        `insert into public.usage_daily (device_id, day, answered, character_mode, signed_in, build, step)
-         values ($1, (now() at time zone 'Asia/Taipei')::date - $2::int, $3, true, false, $4, $5)`,
-        [`abababab-0000-4000-8000-${String(n).padStart(12, '0')}`, daysAgo, answered, build, step],
+        `with t as (select (now() at time zone 'Asia/Taipei')::date - $2::int as day)
+         insert into public.usage_daily (device_id, day, answered, character_mode, signed_in, build, step, first_seen)
+         select $1, day, $3, true, false, $4, $5, (day + $6 * interval '1 second') at time zone 'Asia/Taipei' from t`,
+        [`abababab-0000-4000-8000-${String(n).padStart(12, '0')}`, daysAgo, answered, build, step, at],
       )
     await put(1, 1, 0, 2) // 昨天看了說明就走，今天回來有作答：算停在說明
     await put(1, 0, 5, 7)
@@ -1381,12 +1405,74 @@ describe('supabase/README.md 裡貼到 Dashboard 執行的查詢', () => {
     await put(3, 0, 0, 7) // 看到題目沒有作答
     await put(4, 0, 9, 7)
     await put(5, 0, 0, null) // 舊版前端
-    await put(6, 0, 0, 1, 'dev')
+    await put(6, 0, 0, 1, { build: 'dev' })
     await put(7, 14, 0, 4) // 14 天前
+    await put(8, 0, 0, 1) // 停在封面
+    await put(9, 0, 0, 1, { at: 4 * 600 + 2 }) // 4 號來了之後 2 秒又多一台：重複打開
     const r = await own.query(queries.find((q) => q.includes('最遠走到')))
     const rows = r.rows.map(({ 日期, ...x }) => (assert.match(日期, /^\d\d\/\d\d$/), x))
-    const nobody = { 還沒載入好: 0, 封面: 0, 說明: 0, 選稱呼: 0, 地圖: 0, 劇情: 0, 題庫: 0, 看到題目: 0, 有作答: 0 }
-    assert.deepEqual(rows, [{ 第一次來: 3, ...nobody, 說明: 1, 看到題目: 1, 有作答: 1 }, { 第一次來: 1, ...nobody, 說明: 1 }])
+    const nobody = { 重複打開: 0, 還沒載入好: 0, 封面: 0, 說明: 0, 選稱呼: 0, 地圖: 0, 劇情: 0, 題庫: 0, 看到題目: 0, 有作答: 0 }
+    assert.deepEqual(rows, [{ 第一次來: 5, ...nobody, 重複打開: 1, 封面: 1, 說明: 1, 看到題目: 1, 有作答: 1 }, { 第一次來: 1, ...nobody, 說明: 1 }])
+    await own.close()
+  })
+
+  test('有沒有開聲音：只算角色模式裡到過地圖、劇情或題目的，同一台幾天合在一起；舊版前端不算', async () => {
+    const own = await createDb()
+    for (const m of migrations) await applyMigration(own, m)
+    const put = (n, daysAgo, step, sound, voices, { answered = 0, mode = true, build = 'aaaaaaa' } = {}) =>
+      own.query(
+        `insert into public.usage_daily (device_id, day, answered, character_mode, signed_in, build, step, sound, voices)
+         values ($1, (now() at time zone 'Asia/Taipei')::date - $2::int, $3, $4, false, $5, $6, $7, $8)`,
+        [`abababab-0000-4000-8000-${String(n).padStart(12, '0')}`, daysAgo, answered, mode, build, step, sound, voices],
+      )
+    await put(1, 1, 5, false, 0, { answered: 2 }) // 昨天沒開，今天開了、聽了 6 句
+    await put(1, 0, 7, true, 6, { answered: 10 })
+    await put(2, 0, 7, true, 20, { answered: 30 })
+    await put(3, 0, 4, true, 0) // 開了，還沒聽到配音
+    await put(4, 0, 7, false, 0, { answered: 4 })
+    await put(5, 0, 1, false, 0) // 停在封面，還沒機會聽
+    await put(6, 0, 6, false, 0) // 只逛題庫
+    await put(7, 0, 7, false, 0, { mode: false })
+    await put(8, 0, 7, null, null) // 舊版前端
+    await put(9, 0, 7, true, 9, { build: 'dev' })
+    await put(10, 14, 7, true, 9) // 14 天前
+    const r = await own.query(queries.find((q) => q.includes('聽過配音')))
+    assert.deepEqual(r.rows, [{ 有機會聽到: 4, 開過聲音: 3, 聽過配音: 2, 聽了幾句: 13, 開聲音的作答幾題: 12, 沒開的作答幾題: 4 }])
+    await own.close()
+  })
+
+  test('有沒有回來：隔天以後、離上次 3 小時以上才算，開著網站過午夜的不算', async () => {
+    const own = await createDb()
+    for (const m of migrations) await applyMigration(own, m)
+    // from、to 是離今天半夜 12 點（台灣時間）幾小時，例如 -2 是昨天晚上十點
+    const put = (n, from, to, answered, build = 'aaaaaaa') =>
+      own.query(
+        `with t as (select date_trunc('day', now() at time zone 'Asia/Taipei') as midnight)
+         insert into public.usage_daily (device_id, day, answered, character_mode, signed_in, build, first_seen, last_seen)
+         select $1, (midnight + $2 * interval '1 hour')::date, $4, true, false, $5,
+                (midnight + $2 * interval '1 hour') at time zone 'Asia/Taipei', (midnight + $3 * interval '1 hour') at time zone 'Asia/Taipei' from t`,
+        [`abababab-0000-4000-8000-${String(n).padStart(12, '0')}`, from, to, answered, build],
+      )
+    await put(1, -2, -0.2, 5) // 開著過了午夜，不算回來
+    await put(1, 0.1, 0.6, 3)
+    await put(2, -4, -3.5, 10) // 昨晚寫過題目，今天早上又來
+    await put(2, 9, 9.5, 0)
+    await put(3, -12, -12, 0) // 昨天沒作答，今天又來
+    await put(3, 10, 10, 2)
+    await put(4, -5, -5, 0)
+    await put(5, 1, 2, 1) // 今天才第一次來
+    await put(6, -30, -30, 9, 'dev')
+    await put(6, 3, 3, 9, 'dev')
+    await put(7, -14 * 24 + 1, -14 * 24 + 1, 4) // 14 天前
+    await put(7, 5, 5, 4)
+    const r = await own.query(queries.find((q) => q.includes('有沒有再回來')))
+    assert.deepEqual(
+      r.rows.map(({ 日期, ...x }) => (assert.match(日期, /^\d\d\/\d\d$/), x)),
+      [
+        { 第一次來: 1, 之後有回來: 0, 第一天有作答: 1, 其中有回來: 0 },
+        { 第一次來: 4, 之後有回來: 2, 第一天有作答: 2, 其中有回來: 1 },
+      ],
+    )
     await own.close()
   })
 })

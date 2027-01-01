@@ -1,12 +1,9 @@
 import { useEffect, useRef, useState } from 'react'
-import { setAudio, sfx, useAudio } from './audio'
-import { hasSilentMode } from './browserRules'
-
-const SILENT_MODE = hasSilentMode(navigator.userAgent, navigator.maxTouchPoints)
+import { CAN_OVERRIDE_SILENT, setAudio, sfx, SILENT_MODE, useAudio } from './audio'
 
 /** 標題列的「聲音」按鈕：總開關和三個聲道的音量。預設靜音 */
 export function SoundSettings() {
-  const { settings, manifest } = useAudio()
+  const { settings, manifest, overSilent } = useAudio()
   const [open, setOpen] = useState(false)
   const ref = useRef<HTMLDivElement>(null)
   const hasBgm = Object.keys(manifest.bgm).length > 0
@@ -73,7 +70,21 @@ export function SoundSettings() {
           {slider('sfx', '音效', true)}
           {slider('bgm', '音樂', hasBgm)}
           {slider('voice', '語音', hasVoice)}
-          {SILENT_MODE && <p className="sound-note">沒有聲音？先關掉靜音模式。</p>}
+          {SILENT_MODE && !CAN_OVERRIDE_SILENT && <p className="sound-note">沒有聲音？先關掉靜音模式。</p>}
+          {CAN_OVERRIDE_SILENT && settings.enabled && !overSilent && (
+            <p className="sound-note">
+              沒有聲音？可能開著靜音模式。
+              <button
+                className="ghost small"
+                onClick={() => {
+                  setAudio({ enabled: true })
+                  setTimeout(() => sfx('correct'), 300) // 等設定生效，讓人聽到已經有聲音了
+                }}
+              >
+                這次照樣出聲
+              </button>
+            </p>
+          )}
           <p className="sound-note">音樂只在角色模式播放，模擬考時不播。音樂和語音由 AI 生成。</p>
         </div>
       )}

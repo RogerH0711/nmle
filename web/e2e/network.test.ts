@@ -296,6 +296,40 @@ test('語音先下載：劇情播到前面時，後面幾句已經下載好，�
   await ctx.close()
 })
 
+test('使用統計記聲音：記得要開的也算有開；配音念了一半以上才算一句，一路快按過去的不算', NO_AUDIO, async () => {
+  const pings: { sound: boolean; voices: number }[] = []
+  const { ctx, page, downloaded, visit } = await openWithVoice([], {
+    before: (c) =>
+      c.route(/\/rpc\/ping_usage/, async (r) => {
+        if (r.request().method() === 'POST') pings.push(r.request().postDataJSON() as (typeof pings)[number])
+        await r.fulfill({ status: 204, headers: { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*' } })
+      }),
+  })
+  const count = (key: 'started' | 'heard') =>
+    page.evaluate((key) => Number(key === 'heard' ? JSON.parse(localStorage.getItem('nmle.usage.v1')!).voices : document.documentElement.dataset.voices ?? 0), key)
+  await map(page).waitFor()
+  assert.deepEqual([pings.at(-1)?.sound, pings.at(-1)?.voices], [true, 0])
+  await visit()
+  await page.getByRole('dialog').first().waitFor()
+  await downloaded('fei-story-0', 2)
+  // 第一句剛開始念就一路按到第二句，第二句聽完
+  for (let i = 0; i < 40 && (await count('started')) < 2; i++) {
+    await page.keyboard.press('Enter')
+    await page.waitForTimeout(50)
+  }
+  assert.equal(await count('started'), 2)
+  assert.equal(await count('heard'), 0, '沒念到一半就按掉的不算')
+  await page.waitForFunction(() => JSON.parse(localStorage.getItem('nmle.usage.v1')!).voices === 1, undefined, { timeout: 20_000 })
+  // 關掉或切走分頁時，把還沒送的送出去
+  await page.evaluate(() => {
+    Object.defineProperty(document, 'visibilityState', { configurable: true, get: () => 'hidden' })
+    document.dispatchEvent(new Event('visibilitychange'))
+  })
+  for (let i = 0; i < 40 && pings.at(-1)?.voices !== 1; i++) await page.waitForTimeout(50)
+  assert.deepEqual([pings.at(-1)?.sound, pings.at(-1)?.voices], [true, 1])
+  await ctx.close()
+})
+
 test('音檔清單第一次載不到：點一下畫面就自己再試，語音照樣念', NO_AUDIO, async () => {
   let failed = 0
   const { ctx, page, played, visit } = await openWithVoice(['fei-0'], {

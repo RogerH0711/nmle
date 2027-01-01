@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { setAudio, useAudio } from './audio'
+import { CAN_OVERRIDE_SILENT, setAudio, SILENT_MODE, useAudio } from './audio'
 import { PLAYER_TITLES, type PlayerTitle } from './player'
 import { useDialog } from './dialog'
 
@@ -41,7 +41,10 @@ export function PlayerChoice({
         </div>
         {/* 點按鈕本身就是使用者操作，瀏覽器才允許開始播放聲音 */}
         <h3>要開聲音嗎？</h3>
-        <p>背景音樂、音效和學姊的配音。之後可以在標題列的喇叭按鈕調整。</p>
+        <p>
+          背景音樂、音效和學姊的配音。之後可以在標題列的喇叭按鈕調整。
+          {SILENT_MODE && (CAN_OVERRIDE_SILENT ? '開著靜音模式也會出聲。' : '要先關掉靜音模式才聽得到。')}
+        </p>
         <div className="player-options sound-options">
           <button className={settings.enabled ? 'primary' : 'ghost'} aria-pressed={settings.enabled} onClick={() => setAudio({ enabled: true })}>
             開啟聲音

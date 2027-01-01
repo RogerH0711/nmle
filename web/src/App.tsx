@@ -44,7 +44,7 @@ import {
   boughtOutfits, loadOutfits, nextOutfit, outfitsOf, outfitStatus, pickOutfitLine, switchOutfitUser, useOutfits, wear, type Outfit, type OutfitStatus,
 } from './outfits'
 import { FittingRoom, NextOutfit } from './FittingRoom'
-import { playVoice, preloadVoice, setBgm, sfx } from './audio'
+import { playVoice, preloadVoice, setBgm, sfx, useSoundOn } from './audio'
 import { chooseBgm, namedVoiceId } from './audioRules'
 import { SoundSettings } from './SoundSettings'
 import { QuestionBank } from './QuestionBank'
@@ -396,7 +396,7 @@ export default function App() {
   // 看排行榜、模擬考、題庫時不算在地圖上（稱呼對話框和訊息通知只在地圖上跳出）
   const showMap = characterMode && characters.length > 0 && onMap && view === 'quiz'
 
-  // 匿名使用統計（usage.ts）：打開網站、走到新的一步、切換角色模式或登入時送一次
+  // 匿名使用統計（usage.ts）：打開網站、走到新的一步、切換角色模式、開聲音或登入時送一次
   const step = stepOf({
     title: titleOpen,
     ready: !!index && !!run,
@@ -408,7 +408,8 @@ export default function App() {
     named: !!player,
     question: view === 'quiz' && !(characterMode && onMap) && !!current, // 角色還沒載入時，地圖的位置會先閃過題目，不算
   })
-  useEffect(() => reportUsage({ characterMode, signedIn: !!user, step }), [characterMode, user, step])
+  const sound = useSoundOn()
+  useEffect(() => reportUsage({ characterMode, signedIn: !!user, step, sound }), [characterMode, user, step, sound])
 
   // 這題畫面上的選項順序：關掉打亂、或回合裡沒有這題的順序（檢討模擬考）就是原順序
   const optionOrder = (current && shuffleOptions && run?.orders?.[current.id]) || IDENTITY

@@ -1,7 +1,9 @@
 import { useSyncExternalStore } from 'react'
 import { dataUrl } from './bank'
 import { clockMoves, keepRecent, normalizeAudio, voiceKeys, type AudioSettings } from './audioRules'
+import { hasSilentMode } from './browserRules'
 import type { PlayerTitle } from './player'
+import { countVoice } from './usage'
 
 // 聲音：音效、BGM、語音三個聲道，全部走 Web Audio。
 // - 預設靜音，設定存在瀏覽器（audioRules.ts）。
@@ -9,6 +11,7 @@ import type { PlayerTitle } from './player'
 // - 音效用振盪器即時合成，不用音檔；BGM 和語音的音檔列在 data/audio/manifest.json，沒列的就不播。
 // - 分頁切到背景時整個暫停；語音播放時 BGM 調小聲。
 // - iPhone 切到別的 App 再回來，聲音會被系統中斷，要自己恢復（wake、checkStuck）。
+// - iPhone、iPad 開著靜音模式時，只有自己按「開啟聲音」的這一次會出聲（overrideSilent）。
 // - 語音輪到那一句才下載的話，網路一慢就來不及念，所以先下載接下來可能會念的（preloadVoice）。
 
 const SETTINGS_KEY = 'nmle.audio.v1'
@@ -32,26 +35,28 @@ function loadSettings(): AudioSettings {
 
 let settings = loadSettings()
 let manifest: Manifest = { bgm: {}, voice: [] }
+let overSilent = false // 這次不管靜音模式（overrideSilent）
 const listeners = new Set<() => void>()
-let snapshot = { settings, manifest }
+let snapshot = { settings, manifest, overSilent }
 
 function emit() {
-  snapshot = { settings, manifest }
+  snapshot = { settings, manifest, overSilent }
   listeners.forEach((l) => l())
 }
 
-export function useAudio() {
-  return useSyncExternalStore(
-    (l) => {
-      listeners.add(l)
-      return () => listeners.delete(l)
-    },
-    () => snapshot,
-  )
+function subscribe(l: () => void) {
+  listeners.add(l)
+  return () => listeners.delete(l)
 }
+
+export const useAudio = () => useSyncExternalStore(subscribe, () => snapshot)
+
+/** 只看有沒有開聲音：調音量時不用跟著重畫 */
+export const useSoundOn = () => useSyncExternalStore(subscribe, () => settings.enabled)
 
 export function setAudio(patch: Partial<AudioSettings>) {
   settings = normalizeAudio({ ...settings, ...patch })
+  if (patch.enabled !== undefined) overrideSilent(patch.enabled)
   try {
     localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings))
   } catch {
@@ -82,6 +87,33 @@ function loadManifest(): Promise<void> {
 }
 void loadManifest()
 
+// ---------- iPhone、iPad 的靜音模式 ----------
+
+/** 這台裝置有靜音模式，網頁的聲音預設會跟著關掉（bugs.webkit.org/show_bug.cgi?id=237322） */
+export const SILENT_MODE = hasSilentMode(navigator.userAgent, navigator.maxTouchPoints)
+
+// iOS 17 起可以改成不管靜音模式。TypeScript 還沒有這個型別
+const session = SILENT_MODE ? (navigator as Navigator & { audioSession?: { type: string } }).audioSession : undefined
+export const CAN_OVERRIDE_SILENT = !!session
+
+const AWAY_MS = 10 * 60_000 // 離開這麼久再回來，就改回跟著靜音模式
+
+/**
+ * 自己按「開啟聲音」的這一次，開著靜音模式也出聲；關掉聲音就改回來。
+ * 不能每次打開都這樣：開聲音的設定會記住，在家開過的人，之後在圖書館打開網站會突然出聲。
+ * playback 也會讓手機正在放的音樂停下來（developer.mozilla.org/docs/Web/API/AudioSession/type）
+ */
+function overrideSilent(on: boolean) {
+  if (!session || on === overSilent) return
+  try {
+    session.type = on ? 'playback' : 'auto'
+  } catch {
+    return // 不給改就照舊，跟著靜音模式
+  }
+  overSilent = on
+  suspect = true // 換了類型，恢復後確認聲音有在走
+}
+
 // ---------- AudioContext ----------
 
 let ctx: AudioContext | null = null
@@ -95,6 +127,7 @@ function unlock() {
   if (!settings.enabled) return
   void loadManifest()
   if (!ctx) {
+    if (!('AudioContext' in window)) return // 瀏覽器沒有 Web Audio：當作沒有聲音，不要每點一下就出錯
     ctx = new AudioContext()
     ctx.onstatechange = () => {
       if (ctx?.state === 'interrupted') suspect = true
@@ -168,13 +201,19 @@ async function checkStuck(c: AudioContext) {
 // iPhone 上手指按下去（pointerdown）還不算「使用者點過」，放開後的 click 才算
 for (const type of ['pointerdown', 'click', 'keydown'] as const) window.addEventListener(type, unlock, { capture: true })
 
+let leftAt = 0
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) {
+    leftAt = Date.now()
     ctx?.suspend().catch(() => {})
     return
   }
   suspect = true
-  wake()
+  if (!overSilent || Date.now() - leftAt < AWAY_MS) return wake()
+  // 離開一陣子才回來，人可能已經在圖書館了：改回跟著靜音模式。改了要一下子才生效，晚一點再恢復聲音
+  overrideSilent(false)
+  emit()
+  setTimeout(wake, 300)
 })
 
 const running = () => !!ctx && ctx.state === 'running' && settings.enabled
@@ -352,12 +391,15 @@ export async function playVoice(lineId: string | null, player: PlayerTitle): Pro
   if (!key || !(await ready())) return false
   const buffer = await loadBuffer('voice', `voice/${key}.mp3`, (await voiceVersions())[key])
   if (!buffer || !running() || request !== voiceRequest) return false
-  const source = ctx!.createBufferSource()
+  const c = ctx!
+  const source = c.createBufferSource()
   source.buffer = buffer
   source.connect(voiceGain)
+  const began = c.currentTime
   const ended = new Promise<boolean>((resolve) => {
     voiceEnded = () => resolve(true)
     source.onended = () => {
+      if (settings.voice > 0 && c.currentTime - began >= buffer.duration / 2) countVoice() // 念了一半以上才算聽過，一路快按過去的不算
       resolve(true)
       if (voice !== source) return
       voice = null

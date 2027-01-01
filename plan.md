@@ -1,10 +1,19 @@
 # 醫師一階刷題 galgame：目前狀態與待辦
 
-最後更新：2026-12-31
+最後更新：2027-01-01 下午
 
 開工只讀這份。各功能怎麼做、為什麼這樣決定、過去的回饋都在 `docs/design.md`（需要時查對應段落）；角色與台詞在 `characters.md`。
 
 **更新方式**：做完一段，在這裡改狀態、刪掉做完的待辦；做法和理由寫進 `docs/design.md` 對應的段落。這份保持在一兩頁以內，不寫細節。
+
+## 接下來（1/1 下午交接）
+
+1. **推上去讓網站更新**（等 Roger 開口）：線上還是 `9668946`。排行榜的新畫面（`0964173`）和「詳解載入中」改用計時器（`d8884ca`）推過，但 GitHub 的測試失敗，沒有部署。失敗的測試已經修好（`87eae48`），再推一次就會部署，約 6 分鐘。上線後從外面核對排行榜，再把下面「還沒上線的」改成已上線。
+2. **匿名記「最遠走到哪一步」**（等 Roger 決定，還沒動手）：第一天沒寫題目就走的占 63%，現在的紀錄看不出停在哪裡（數字見「漫畫版說明」）。知道停在哪一步，才決定開頭要不要改。
+   - `usage_daily` 加一欄，記封面、說明、選稱呼、地圖、劇情、看到題目裡最遠的一步，只往前不往回；走到新的一步才送一次，不記內容。
+   - `ping_usage` 加一個有預設值的參數，線上舊版前端才叫得動。要先 drop 舊的再建：兩個同名函式並存，舊版的呼叫會對不上是哪一個。以 `20261025200000_rate_limits.sql` 的版本為準，權限要重新設定。
+   - 同一次上線：`data/privacy.html` 的「匿名使用統計」、`supabase/README.md` 的查詢、`supabase/tests/` 的測試。Roger 先備份、跑 `db:push`，之後才推前端。
+3. **看有沒有人回來**：`supabase/README.md`「查使用統計」的第一段查詢裡，1/2 的「打開網站」減掉「第一次來」就是回來的裝置。
 
 ## 換電腦
 
@@ -74,19 +83,20 @@ git config --global user.email "265466983+RogerH0711@users.noreply.github.com"
 
 1. **台詞與劇情**：11/06 五位都照「台詞寫法」改寫完，等 Roger 和同學看過再決定要不要調整。
 2. **全面檢查剩下的項目**（`reports/improvement-review.md`，狀態在開頭的表）：
-   - 先問 Roger 要不要：一般模式的能力值（32）、匿名計數（36）。匿名計數已經有理由做了：1/1 第一次來的裝置超過 50 台，沒寫的還是超過一半，要知道停在哪一步才能決定改什麼（數字見「漫畫版說明」）。
+   - 先問 Roger 要不要：一般模式的能力值（32）。匿名計數（36）見最上面的「接下來」。
 3. **詳解的下一步**（先問 Roger）：110–115 年「已比對」的 1,939 題沒有逐題讀過，只比對過結論。抽查過的錯誤比例見「詳解與題目正確率」。
 4. **之後再說**：好感度門檻與書籤賺法（等實際升階速度的資料）、劇情 CG（要先訓練 LoRA）、醫師二階版（1/1 有讀者留言問）。
 
 **Roger**
 
 - **公開後的頭幾天每天看一次**：`supabase/README.md`「查使用統計」的第一段查詢，一次看到幾個人來、寫幾題、有沒有回報和出錯；Dcard 的留言也看一下。有問題就貼給 Claude。
-- **線上資料備份**：最近一次 12/31（存在家裡 Windows 的 `~/nmle-backups`）。每週一次、`db:push` 有新 migration 之前也跑（`supabase/README.md`「備份線上資料」）。
+- **線上資料備份**：最近一次 1/1（存在家裡 Windows 的 `~/nmle-backups`）。每週一次、`db:push` 有新 migration 之前也跑（`supabase/README.md`「備份線上資料」）。
 - **Supabase Pro**：12/31 用 75 美元的額度升級，付到 3 月底左右。續用的話之後每月從卡片扣 25 美元；不續用就在 2027/3/25 前先備份、再改回免費方案，並改掉隱私權頁的備份說明。
 - **看線上錯誤**：每次部署隔天、還有每週備份時，照 `supabase/README.md`「查線上錯誤」查一次。
 - 在電腦和 iPhone 各登入、登出一次（真的 Google 和 Turnstile 沒辦法自動測）。
 - 清掉測試送進線上的假統計（`dev`，查詢本來就排除，不急）：Supabase 的 SQL Editor 執行 `delete from public.usage_daily where build = 'dev';`。
-- 搬到 `nmle.me`、登入確認正常後，發一次通知給朋友（搬家和配音一起講）：草稿在 `docs/invite.md` 最後面。
+- 用 iPhone 試兩件事：開聲音後切到別的 App 再回來，聽聲音還在不在；從 Dcard App 裡點開網站，看有沒有出現「App 內建的瀏覽器」提醒。
+- Search Console 提交 `https://nmle.me/sitemap.xml`。PR #11（套件更新）留言 `@dependabot recreate`，讓它依新的歷史重做。
 - 看五位學姊的劇本、調整語氣（10/25：之後再說）。
 
 - 看過 `data/privacy.html`（12/23 加了全站正確率、12/31 改了聯絡方式和備份說明）。
@@ -106,6 +116,7 @@ git config --global user.email "265466983+RogerH0711@users.noreply.github.com"
 - 改 pipeline 後先跑 `python -m pytest pipeline`（要有原始 PDF，會列出哪些題目變了），都符合預期再重跑 `pipeline/build_exam.py --years 105 115`，確認每份考卷的自動檢查都通過；正解有變動就重跑 `pipeline/export_keys.py`，再請 Roger 執行 `npm run db:push`；最後跑 `npm --prefix web run topics` 更新常考排行。
 - 資料庫變更：`supabase/migrations/` 新檔案加 `supabase/tests/` 的測試（`npm run test:db`），每張新表開 RLS；推送後從外部測一次未登入的讀寫。流程見 `supabase/README.md`。
 - 有 migration 的 PR：合併前先在 branch 上 `npm run db:push`，確認線上舊版前端正常再合併（合併就會自動部署前端）。所以 migration 要寫成和舊版前端相容。
-- push 到 main 後 GitHub Actions 先跑測試，沒過不部署。
+- push 到 main 後 GitHub Actions 先跑測試，沒過不部署。推完要看到部署成功才算上線。
+- 線上核對、等部署、拆解使用統計的腳本備份在 `art/bakeoff/scratch-0101/`（不進 repo，只有家裡 Windows 有），在 `web/` 裡執行。連線上網站測試時要擋掉 `supabase.co` 和 service worker，不然會混進使用統計。
 - `data/google329b5f494802031d.html` 是 Search Console 的驗證檔，不能刪。
 - 本機 GPU 環境：`.venv-gpu/`（PyTorch + CUDA）、Windows 版 Ollama；都不進 repo，只有家裡 Windows 有。

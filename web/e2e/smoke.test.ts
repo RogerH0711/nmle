@@ -439,6 +439,7 @@ test('考試倒數與每日目標：設定後顯示倒數和進度，重新整�
   const ctx = await newContext()
   const page = await open(ctx)
   const status = page.locator('.goal-status')
+  assert.match((await status.textContent()) ?? '', /^設定考試倒數・今天已作答 0 題/, '沒設定時也看得出這裡有倒數')
   await status.click()
   const dialog = page.getByRole('dialog', { name: '考試倒數與每日目標' })
   await dialog.getByLabel('我的考試日期').fill(`${new Date().getFullYear() + 2}-07-17`)

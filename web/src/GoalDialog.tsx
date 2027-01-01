@@ -7,14 +7,10 @@ import { clampDaily, DAILY_CHOICES, DAILY_MAX, DAILY_MIN, daysLeft, EXAMS, goalL
 /** 距離考試幾天、今天寫了幾題。整塊可以點，打開設定 */
 export function GoalStatus({ goal, today, answeredToday, onOpen }: { goal: Goal; today: string; answeredToday: number; onOpen: () => void }) {
   const { exam, daily } = goalLines(goal, today, answeredToday)
-  const unset = goal.examDate === null && goal.daily === null
   return (
     <button className="goal-status" onClick={onOpen} title="設定考試日期和每天的題數">
       <span>
-        {exam && <strong>{exam}</strong>}
-        {exam && '・'}
-        {daily}
-        {unset && '・設定目標'}
+        <strong>{exam ?? '設定考試倒數'}</strong>・{daily}
       </span>
       {goal.daily !== null && (
         <span className="goal-bar" aria-hidden>

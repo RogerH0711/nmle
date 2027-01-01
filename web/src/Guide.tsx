@@ -123,7 +123,7 @@ export function Guide({
         {tab === 'progress' && (
           <section role="tabpanel">
             <h3>考試倒數與每日目標</h3>
-            <p>點「今天已作答」那一塊，設定考試日期和每天要寫幾題。只存在這台裝置。</p>
+            <p>在地圖上方點「設定考試倒數」，選考試日期和每天要寫幾題。只存在這台裝置。</p>
             <h3>錯題複習</h3>
             <p>
               答錯的題目會在 {INTERVALS.join('、')} 天後回來。到期後答對才排下一次，第 {INTERVALS.length} 次也答對就「攻略完成」；中途答錯從頭來。

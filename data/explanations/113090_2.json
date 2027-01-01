@@ -34,7 +34,7 @@
       "level": "checked"
     },
     "9": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n甲硝唑（Metronidazole）屬於硝基咪唑類（nitroimidazole）抗菌藥物。此藥需經微生物細胞（cell）內還原酶（reductase）還原活化。活化後會產生游離基（free radicals）。游離基會破壞去氧核糖核酸（DNA）結構。此藥物主要針對厭氧菌（anaerobic bacteria）與特定原蟲（protozoa）具殺菌作用。臨床常用於腹腔感染（intra-abdominal infection）。\n\n**選項解析**\n- (A) 霍亂弧菌（Vibrio cholerae）屬兼性厭氧菌。甲硝唑對此菌無效。霍亂（Cholera）治療以靜脈補液為主。\n- (B) 甲硝唑本身為前藥（prodrug）。進入菌體後需還原活化才具毒性。並非直接造成毒性。\n- (C) 鬆脆類桿菌（Bacteroides fragilis）為專性厭氧菌。甲硝唑可破壞其去氧核糖核酸。此選項正確。\n- (D) 好氧菌（aerobic bacteria）缺乏還原環境。甲硝唑無法活化。故對好氧菌無效。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n甲硝唑（Metronidazole）屬於硝基咪唑類（nitroimidazole）抗菌藥物。此藥需經微生物細胞（cell）內還原酶（reductase）還原活化。活化後會產生游離基（free radicals）。游離基會破壞去氧核糖核酸（DNA）結構。此藥物主要針對厭氧菌（anaerobic bacteria）與特定原蟲（protozoa）具殺菌作用。臨床常用於腹腔感染（intra-abdominal infection）。\n\n**選項解析**\n- (A) 霍亂弧菌（Vibrio cholerae）屬兼性厭氧菌。甲硝唑對此菌無效。霍亂（Cholera）治療以補充水分與電解質為主，多數可以口服，嚴重脫水才用靜脈輸液。\n- (B) 甲硝唑本身為前藥（prodrug）。進入菌體後需還原活化才具毒性。並非直接造成毒性。\n- (C) 鬆脆類桿菌（Bacteroides fragilis）為專性厭氧菌。甲硝唑可破壞其去氧核糖核酸。此選項正確。\n- (D) 好氧菌（aerobic bacteria）缺乏還原環境。甲硝唑無法活化。故對好氧菌無效。",
       "level": "checked"
     },
     "10": {
@@ -58,7 +58,7 @@
       "level": "checked"
     },
     "15": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n人類免疫缺陷病毒（Human Immunodeficiency Virus）屬反轉錄病毒（retrovirus）。病毒複製高度依賴自身編碼的調節蛋白與酵素（enzyme）。病毒蛋白酶（protease）專一性切割病毒多勝肽（polyprotein）。此機轉確保病毒粒子成熟與具感染性。病毒基因表現具嚴格時序性。\n\n**選項解析**\n- (A) 病毒蛋白酶主要切割病毒自身的前驅多勝肽。它不會作用於宿主細胞（host cell）蛋白質。此敘述錯誤。\n- (B) 病毒Rev蛋白質（Rev protein）結合未剪接（unspliced）的病毒信使核糖核酸（messenger RNA）。它促進該核酸轉運至細胞質（cytoplasm）。此敘述正確。\n- (C) 病毒Tat蛋白質（Tat protein）結合前病毒（provirus）長末端重複序列（long terminal repeat）。它作為轉活化因子（transactivator）增強轉錄。此敘述正確。\n- (D) 病毒複製早期會產生高度剪接（spliced）的信使核糖核酸。這些核酸主要轉譯調控蛋白。此敘述正確。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n人類免疫缺陷病毒（Human Immunodeficiency Virus）屬反轉錄病毒（retrovirus）。病毒複製高度依賴自身編碼的調節蛋白與酵素（enzyme）。病毒蛋白酶（protease）專一性切割病毒多勝肽（polyprotein）。此機轉確保病毒粒子成熟與具感染性。病毒基因表現具嚴格時序性。\n\n**選項解析**\n- (A) 病毒蛋白酶主要切割病毒自身的前驅多勝肽。它不會作用於宿主細胞（host cell）蛋白質。此敘述錯誤。\n- (B) 病毒Rev蛋白質（Rev protein）結合未剪接（unspliced）的病毒信使核糖核酸（messenger RNA）。它促進該核酸轉運至細胞質（cytoplasm）。此敘述正確。\n- (C) 病毒Tat蛋白質（Tat protein）結合剛轉錄出來的病毒RNA前端的TAR構造（由長末端重複序列轉錄而來）。它作為轉活化因子（transactivator）增強轉錄。此敘述正確。\n- (D) 病毒複製早期會產生高度剪接（spliced）的信使核糖核酸。這些核酸主要轉譯調控蛋白。此敘述正確。",
       "level": "checked"
     },
     "16": {
@@ -74,7 +74,7 @@
       "level": "checked"
     },
     "19": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n補體系統（complement system）屬於先天性免疫防禦機制。其活化包含經典途徑（classical pathway）、備解素途徑（lectin pathway）與替代途徑（alternative pathway）。抗體（antibody）僅啟動經典途徑。病原菌（pathogenic bacteria）表面分子可直接啟動備解素途徑或替代途徑。\n\n**選項解析**\n- (A) 補體分子C5活化後會結合C6至C9。此複合體稱為膜攻擊複合體（membrane-attack complex）。該結構可於細胞膜（cell membrane）形成孔洞並導致裂解。敘述正確。\n- (B) 補體活化並非僅由抗體啟動。備解素途徑可由病原菌表面碳水化合物（carbohydrate）啟動。替代途徑可由微生物（microorganism）表面直接啟動。此敘述錯誤且為最不適當選項。\n- (C) 活化補體片段C3b可結合於病原體表面。此過程稱為調理作用（opsonization）。該作用能增強吞噬細胞（phagocyte）的吞噬反應（phagocytosis）。敘述正確。\n- (D) 活化補體片段C3a與C5a屬於過敏毒素（anaphylatoxin）。此兩分子可結合肥大細胞（mast cell）表面受體（receptor）。結合後會促使細胞釋放組織胺（histamine）並引發發炎反應（inflammatory response）。敘述正確。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n補體系統（complement system）屬於先天性免疫防禦機制。其活化包含經典途徑（classical pathway）、凝集素途徑（lectin pathway）與替代途徑（alternative pathway）。抗體（antibody）僅啟動經典途徑。病原菌（pathogenic bacteria）表面分子可直接啟動凝集素途徑或替代途徑。\n\n**選項解析**\n- (A) 補體分子C5活化後會結合C6至C9。此複合體稱為膜攻擊複合體（membrane-attack complex）。該結構可於細胞膜（cell membrane）形成孔洞並導致裂解。敘述正確。\n- (B) 補體活化並非僅由抗體啟動。凝集素途徑可由病原菌表面碳水化合物（carbohydrate）啟動。替代途徑可由微生物（microorganism）表面直接啟動。此敘述錯誤且為最不適當選項。\n- (C) 活化補體片段C3b可結合於病原體表面。此過程稱為調理作用（opsonization）。該作用能增強吞噬細胞（phagocyte）的吞噬反應（phagocytosis）。敘述正確。\n- (D) 活化補體片段C3a與C5a屬於過敏毒素（anaphylatoxin）。此兩分子可結合肥大細胞（mast cell）表面受體（receptor）。結合後會促使細胞釋放組織胺（histamine）並引發發炎反應（inflammatory response）。敘述正確。",
       "level": "checked"
     },
     "20": {
@@ -110,7 +110,7 @@
       "level": "checked"
     },
     "28": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n超急性排斥反應（hyperacute rejection）發生於移植手術（transplantation surgery）後數分鐘內。此反應由受者體內預存抗體（preformed antibodies）與移植物血管內皮細胞（vascular endothelial cells）結合所引發。結合後會活化補體系統（complement system）並導致廣泛血栓形成（thrombosis）。移植物因此迅速缺血壞死。\n\n**選項解析**\n- (A) 正確。此反應由預存抗體介導，發生於移植手術後數分鐘內。\n- (B) 錯誤。此時間範圍屬於急性排斥反應（acute rejection）的常見發病期。急性排斥反應主要由T細胞（T cells）或新產生抗體（de novo antibodies）引起。\n- (C) 錯誤。此時間範圍亦屬急性排斥反應的發病窗口。臨床表現以器官功能逐漸下降為主。\n- (D) 錯誤。此時間範圍屬於慢性排斥反應（chronic rejection）的發病期。慢性排斥反應以血管壁增厚與間質纖維化（interstitial fibrosis）為特徵。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n超急性排斥反應（hyperacute rejection）發生於移植手術（transplantation surgery）後數分鐘內。此反應由受者體內預存抗體（preformed antibodies）與移植物血管內皮細胞（vascular endothelial cells）結合所引發。結合後會活化補體系統（complement system）並導致廣泛血栓形成（thrombosis）。移植物因此迅速缺血壞死。\n\n**選項解析**\n- (A) 正確。此反應由預存抗體介導，發生於移植手術後數分鐘內。\n- (B) 錯誤。此時間範圍屬於急性排斥反應（acute rejection）的常見發病期。急性排斥反應主要由T細胞（T cells）或新產生抗體（de novo antibodies）引起。\n- (C) 錯誤。此時間範圍亦屬急性排斥反應的發病窗口。臨床表現以器官功能逐漸下降為主。\n- (D) 錯誤。慢性排斥反應（chronic rejection）通常在移植後數個月到數年才出現。慢性排斥反應以血管壁增厚與間質纖維化（interstitial fibrosis）為特徵。",
       "level": "checked"
     },
     "29": {
@@ -134,7 +134,7 @@
       "level": "checked"
     },
     "34": {
-      "text": "**答案：B、D**\n\n**關鍵觀念**\n隱孢子蟲（Cryptosporidium spp.）為寄生原蟲（protozoa）。其發育緊貼腸道上皮細胞（intestinal epithelial cells）頂端。臨床診斷依賴糞便檢查（stool examination）發現卵囊（oocysts）。\n\n**選項解析**\n- (A) 人隱孢子蟲（Cryptosporidium hominis）與小隱孢子蟲（Cryptosporidium parvum）為主要致病菌株。此敘述正確。\n- (B) 該寄生蟲會侵入細胞膜（plasma membrane）形成寄生空泡（parasitophorous vacuole）。其位置並非僅限於刷狀緣（brush border）。此敘述錯誤。\n- (C) 該疾病常因飲用受污染水源而爆發。水傳播（waterborne transmission）為主要途徑。此敘述正確。\n- (D) 患者糞便中排出的是具感染性的卵囊。活動體（trophozoites）主要存在於腸黏膜（intestinal mucosa）。糞便中不會找到大量活動體。此敘述錯誤。",
+      "text": "**答案：B、D**\n\n**關鍵觀念**\n隱孢子蟲（Cryptosporidium spp.）為寄生原蟲（protozoa）。其發育緊貼腸道上皮細胞（intestinal epithelial cells）頂端。臨床診斷依賴糞便檢查（stool examination）發現卵囊（oocysts）。\n\n**選項解析**\n- (A) 人隱孢子蟲（Cryptosporidium hominis）與小隱孢子蟲（Cryptosporidium parvum）為主要致病菌株。此敘述正確。\n- (B) 該寄生蟲會侵入細胞膜（plasma membrane）形成寄生空泡（parasitophorous vacuole）。免疫低下者的膽道與呼吸道也可能受感染，並非僅限於腸道刷狀緣（brush border）。此敘述錯誤。\n- (C) 該疾病常因飲用受污染水源而爆發。水傳播（waterborne transmission）為主要途徑。此敘述正確。\n- (D) 患者糞便中排出的是具感染性的卵囊。活動體（trophozoites）主要存在於腸黏膜（intestinal mucosa）。糞便中不會找到大量活動體。此敘述錯誤。",
       "level": "checked"
     },
     "35": {
@@ -162,7 +162,7 @@
       "level": "checked"
     },
     "41": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n空氣品質指標（Air Quality Index）用於評估大氣污染物對健康的影響程度。該指標依數值高低劃分六個等級。數值越高代表空氣污染越嚴重。最高等級對應的數值大於三百。此等級代表對所有族群均有嚴重健康危害。醫師應建議患者減少外出。\n\n**選項解析**\n- (A) 褐紅色（或咖啡色）代表空氣品質指標數值大於三百。此為最嚴重等級。民眾應避免戶外活動。\n- (B) 紫色代表數值介於二百零一至三百之間。此為嚴重等級。非最嚴重程度。\n- (C) 紅色代表數值介於一百五十一至二百之間。此為對敏感族群不健康等級。非最嚴重程度。\n- (D) 橘色代表數值介於一百零一至一百五十之間。此為對敏感族群不健康等級。非最嚴重程度。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n空氣品質指標（Air Quality Index）用於評估大氣污染物對健康的影響程度。該指標依數值高低劃分六個等級。數值越高代表空氣污染越嚴重。最高等級對應的數值大於三百。此等級代表對所有族群均有嚴重健康危害。醫師應建議患者減少外出。\n\n**選項解析**\n- (A) 褐紅色（或咖啡色）代表空氣品質指標數值大於三百。此為最嚴重等級。民眾應避免戶外活動。\n- (B) 紫色代表數值介於二百零一至三百之間。此為非常不健康等級。非最嚴重程度。\n- (C) 紅色代表數值介於一百五十一至二百之間。此為對所有族群不健康等級。非最嚴重程度。\n- (D) 橘色代表數值介於一百零一至一百五十之間。此為對敏感族群不健康等級。非最嚴重程度。",
       "level": "checked"
     },
     "42": {
@@ -194,7 +194,7 @@
       "level": "checked"
     },
     "49": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n社會保險（Social Insurance）的核心在於互助與強制參與。制度設計依賴大數法則（Law of Large Numbers）來精算風險。同時透過共付機制控制道德危害（Moral Hazard）。其精神強調群體連帶，而非純粹的個人自由與精算公平。\n\n**選項解析**\n- (A) 社會保險採強制納保與收入再分配。制度不講求絕對的個人自由與精算公平。此項非基本原理，為正確答案。\n- (B) 風險分擔（Risk Sharing）是保險運作基礎。全體保戶共同攤提醫療支出。此為正確特質。\n- (C) 道德危害指保障過高導致過度就醫。保險制度會設計免賠額來避免此現象。此為正確特質。\n- (D) 大數法則確保保戶越多，實際損失越接近預期。此為精算基礎，屬正確特質。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n社會保險（Social Insurance）的核心在於互助與強制參與。制度設計依賴大數法則（Law of Large Numbers）來精算風險。同時透過共付機制控制道德危害（Moral Hazard）。其精神強調群體連帶，而非純粹的個人自由與精算公平。\n\n**選項解析**\n- (A) 社會保險採強制納保與收入再分配。制度不講求絕對的個人自由與精算公平。此項非基本原理，為正確答案。\n- (B) 風險分擔（Risk Sharing）是保險運作基礎。全體保戶共同攤提醫療支出。此為正確特質。\n- (C) 道德危害指保障過高導致過度就醫。保險制度會設計部分負擔或自負額來避免此現象。此為正確特質。\n- (D) 大數法則確保保戶越多，實際損失越接近預期。此為精算基礎，屬正確特質。",
       "level": "checked"
     },
     "50": {
@@ -254,11 +254,11 @@
       "level": "checked"
     },
     "64": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n反射性心律加快（reflex tachycardia）主要發生於血管擴張劑（vasodilator）。血壓（blood pressure）下降會刺激頸動脈竇（carotid sinus）壓力感受器（baroreceptor）。交感神經（sympathetic nervous system）會代償性活化。心率（heart rate）與心輸出量（cardiac output）因而上升。\n\n**選項解析**\n- (A) carvedilol 為β受體阻斷劑（beta-blocker）。此藥會抑制心臟β受體（cardiac beta receptor）。心率會下降。\n- (B) diltiazem 為非二氫吡啶類鈣離子通道阻斷劑（calcium channel blocker）。此藥會直接減慢心室傳導。心率通常減慢。\n- (C) nifedipine 為二氫吡啶類鈣離子通道阻斷劑（dihydropyridine calcium channel blocker）。此藥主要擴張周邊動脈（peripheral arteries）。血壓驟降會引發交感神經反射性興奮。因此最容易導致反射性心律加快。\n- (D) propranolol 為β受體阻斷劑。此藥會阻斷心臟節律點（cardiac pacemaker）的β受體。心率會顯著減慢。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n反射性心律加快（reflex tachycardia）主要發生於血管擴張劑（vasodilator）。血壓（blood pressure）下降會刺激頸動脈竇（carotid sinus）壓力感受器（baroreceptor）。交感神經（sympathetic nervous system）會代償性活化。心率（heart rate）與心輸出量（cardiac output）因而上升。\n\n**選項解析**\n- (A) carvedilol 為β受體阻斷劑（beta-blocker）。此藥會抑制心臟β受體（cardiac beta receptor）。心率會下降。\n- (B) diltiazem 為非二氫吡啶類鈣離子通道阻斷劑（calcium channel blocker）。此藥會直接減慢房室結（atrioventricular node）傳導。心率通常減慢。\n- (C) nifedipine 為二氫吡啶類鈣離子通道阻斷劑（dihydropyridine calcium channel blocker）。此藥主要擴張周邊動脈（peripheral arteries）。血壓驟降會引發交感神經反射性興奮。因此最容易導致反射性心律加快。\n- (D) propranolol 為β受體阻斷劑。此藥會阻斷心臟節律點（cardiac pacemaker）的β受體。心率會顯著減慢。",
       "level": "checked"
     },
     "65": {
-      "text": "**答案：B**\n\n**關鍵觀念**\natropine 為競爭性毒蕈鹼型乙醯膽鹼受體（Muscarinic acetylcholine receptor）阻斷劑。此藥物會競爭性結合受體並抑制副交感神經（Parasympathetic nervous system）作用。過量時會引發典型抗膽鹼（Anticholinergic）中毒表現。臨床特徵主要包含腺體分泌抑制與平滑肌鬆弛。\n\n**選項解析**\n- (A) 藥物阻斷心臟迷走神經（Vagus nerve）末梢受體，會解除迷走張力抑制。此機制會直接導致心搏過速（Tachycardia）。\n- (B) atropine 會強烈抑制唾液腺（Salivary gland）的腺泡細胞分泌。患者會出現明顯口腔乾燥。過量時絕不會引發唾液大量分泌。\n- (C) 藥物阻斷虹膜瞳孔括約肌（Sphincter pupillae muscle）的收縮指令。此作用會使瞳孔散大（Mydriasis）並伴隨調節痙攣。\n- (D) atropine 會鬆弛膀胱逼尿肌（Detrusor muscle）並收縮膀胱括約肌（Bladder sphincter）。此平滑肌效應會直接造成尿液滯留（Urinary retention）。",
+      "text": "**答案：B**\n\n**關鍵觀念**\natropine 為競爭性毒蕈鹼型乙醯膽鹼受體（Muscarinic acetylcholine receptor）阻斷劑。此藥物會競爭性結合受體並抑制副交感神經（Parasympathetic nervous system）作用。過量時會引發典型抗膽鹼（Anticholinergic）中毒表現。臨床特徵主要包含腺體分泌抑制與平滑肌鬆弛。\n\n**選項解析**\n- (A) 藥物阻斷心臟迷走神經（Vagus nerve）末梢受體，會解除迷走張力抑制。此機制會直接導致心搏過速（Tachycardia）。\n- (B) atropine 會強烈抑制唾液腺（Salivary gland）的腺泡細胞分泌。患者會出現明顯口腔乾燥。過量時絕不會引發唾液大量分泌。\n- (C) 藥物阻斷虹膜瞳孔括約肌（Sphincter pupillae muscle）的收縮指令。此作用會使瞳孔散大（Mydriasis），同時麻痺睫狀肌，造成調節麻痺（cycloplegia）。\n- (D) atropine 會鬆弛膀胱逼尿肌（Detrusor muscle）並收縮膀胱括約肌（Bladder sphincter）。此平滑肌效應會直接造成尿液滯留（Urinary retention）。",
       "level": "checked"
     },
     "66": {
@@ -270,7 +270,7 @@
       "level": "checked"
     },
     "68": {
-      "text": "**答案：D**\n\n**關鍵觀念**\nloperamide 與 diphenoxylate 皆為腸道局部作用的鴉片類受體（opioid receptor）作用劑。兩者主要作用於胃腸道（gastrointestinal tract）平滑肌。它們極難穿透血腦屏障（blood-brain barrier），故中樞濃度極低。因此不會引發中樞神經系統（central nervous system）的鎮痛或呼吸抑制副作用。\n\n**選項解析**\n- (A) 錯誤。兩者於治療劑量下不會產生耐藥性（tolerance）。\n- (B) 錯誤。兩者皆為P糖蛋白（P-glycoprotein）的基質。它們會被主動運出腦組織，故無法通過血腦屏障。\n- (C) 錯誤。因缺乏中樞作用，長期使用不會造成成癮性（addiction）。\n- (D) 正確。兩者僅具腸道蠕動抑制效果。它們皆不具止痛作用（analgesia）。",
+      "text": "**答案：D**\n\n**關鍵觀念**\nloperamide 與 diphenoxylate 皆為腸道局部作用的鴉片類受體（opioid receptor）作用劑。兩者主要作用於胃腸道（gastrointestinal tract）平滑肌。loperamide 幾乎不穿透血腦屏障（blood-brain barrier）；diphenoxylate 一般劑量下沒有中樞作用，但高劑量仍會影響中樞。因此一般劑量下，兩者都沒有鎮痛作用。\n\n**選項解析**\n- (A) 錯誤。兩者於治療劑量下不會產生耐藥性（tolerance）。\n- (B) 錯誤。loperamide 會被P糖蛋白（P-glycoprotein）運出腦組織，無法通過血腦屏障；diphenoxylate 高劑量時仍會進入中樞。\n- (C) 錯誤。loperamide 不會成癮；diphenoxylate 長期高劑量使用可能產生依賴，所以製劑會加入少量 atropine 防止濫用。\n- (D) 正確。兩者僅具腸道蠕動抑制效果。它們皆不具止痛作用（analgesia）。",
       "level": "checked"
     },
     "69": {
@@ -282,7 +282,7 @@
       "level": "conflict"
     },
     "71": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n非固醇類抗發炎藥（Nonsteroidal anti-inflammatory drugs, NSAIDs）主要抑制環氧合酶（Cyclooxygenase, COX）。此酵素負責合成前列腺素（Prostaglandins）。前列腺素會促進血管舒張與疼痛傳導。抑制該酵素可減少發炎介質生成。\n\n**選項解析**\n- (A) 正確。前列腺素會放大血管對緩激肽（Bradykinin）與組織胺（Histamine）的反應。NSAIDs 減少前列腺素，故降低血管敏感性。\n- (B) 正確。NSAIDs 具脂溶性與低蛋白結合率特性。重複給藥後可滲透至關節滑液（Synovial fluid）。此特性有利於治療關節炎（Arthritis）。\n- (C) 錯誤。NSAIDs 抑制前列腺素合成。前列腺素原本會引起血管舒張。抑制後反而會減弱發炎導致的血管舒張作用。此選項敘述與藥理機轉相反。\n- (D) 正確。選擇性環氧合酶二型抑制劑（Selective COX-2 inhibitors）會減少前列環素（Prostacyclin）生成。前列環素具抗血小板與血管舒張作用。缺乏後易導致水腫（Edema）、高血壓（Hypertension）或心肌梗塞（Myocardial infarction）。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n非固醇類抗發炎藥（Nonsteroidal anti-inflammatory drugs, NSAIDs）主要抑制環氧合酶（Cyclooxygenase, COX）。此酵素負責合成前列腺素（Prostaglandins）。前列腺素會促進血管舒張與疼痛傳導。抑制該酵素可減少發炎介質生成。\n\n**選項解析**\n- (A) 正確。前列腺素會放大血管對緩激肽（Bradykinin）與組織胺（Histamine）的反應。NSAIDs 減少前列腺素，故降低血管敏感性。\n- (B) 正確。NSAIDs 多為弱酸，血漿蛋白結合率很高。重複給藥後可滲透至關節滑液（Synovial fluid）。此特性有利於治療關節炎（Arthritis）。\n- (C) 錯誤。NSAIDs 抑制前列腺素合成。前列腺素原本會引起血管舒張。抑制後反而會減弱發炎導致的血管舒張作用。此選項敘述與藥理機轉相反。\n- (D) 正確。選擇性環氧合酶二型抑制劑（Selective COX-2 inhibitors）會減少前列環素（Prostacyclin）生成。前列環素具抗血小板與血管舒張作用。缺乏後易導致水腫（Edema）、高血壓（Hypertension）或心肌梗塞（Myocardial infarction）。",
       "level": "checked"
     },
     "72": {
@@ -294,15 +294,15 @@
       "level": "checked"
     },
     "74": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n本題考查鴉片類藥物（opioid drugs）的藥理特性。dextromethorphan 為嗎啡（morphine）的立體異構物衍生物。該藥物主要作用於延髓咳嗽中樞（medullary cough center）。其成癮性與鎮痛作用極低，為非處方止咳藥首選。\n\n**選項解析**\n- (A) methadone 為合成鴉片類藥物（synthetic opioid）。主要用於成癮替代療法與慢性疼痛。其中樞作用強，成癮性高。\n- (B) dextromethorphan 為嗎啡衍生物。主要抑制延髓咳嗽中樞以發揮止咳效果。該藥物不易產生成癮作用。符合題幹描述。\n- (C) codeine 為天然鴉片鹼（natural opiate）。具鎮痛與止咳雙重功效。其代謝產物為嗎啡，具明確成癮風險。\n- (D) loperamide 為周邊性鴉片受體作用劑（peripheral opioid receptor agonist）。主要作用於腸道平滑肌（intestinal smooth muscle）以治療腹瀉。該藥物無中樞止咳作用。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n本題考查鴉片類藥物（opioid drugs）的藥理特性。dextromethorphan 是鴉片類藥物 levorphanol 甲基衍生物的右旋異構物。該藥物主要作用於延髓咳嗽中樞（medullary cough center）。其成癮性與鎮痛作用極低，為非處方止咳藥首選。\n\n**選項解析**\n- (A) methadone 為合成鴉片類藥物（synthetic opioid）。主要用於成癮替代療法與慢性疼痛。其中樞作用強，成癮性高。\n- (B) dextromethorphan 為鴉片類衍生物。主要抑制延髓咳嗽中樞以發揮止咳效果。該藥物不易產生成癮作用。符合題幹描述。\n- (C) codeine 為天然鴉片鹼（natural opiate）。具鎮痛與止咳雙重功效。其代謝產物為嗎啡，具明確成癮風險。\n- (D) loperamide 為周邊性鴉片受體作用劑（peripheral opioid receptor agonist）。主要作用於腸道平滑肌（intestinal smooth muscle）以治療腹瀉。該藥物無中樞止咳作用。",
       "level": "checked"
     },
     "75": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n甲醇（Methanol）於肝臟代謝時，需經乙醇去氫酶（Alcohol dehydrogenase）催化生成甲酸（Formic acid）。甲酸會抑制細胞色素c氧化酶（Cytochrome c oxidase）並引發代謝性酸中毒（Metabolic acidosis）。臨床治療必須使用競爭性抑制劑阻斷該酵素活性。\n\n**選項解析**\n- (A) flumazenil 為 benzodiazepine 類受體拮抗劑。此藥用於逆轉鎮靜作用。它不影響醇類代謝。\n- (B) fomepizole 為乙醇去氫酶競爭性抑制劑。它能阻斷甲醇轉化為毒性代謝物。此藥為甲醇中毒（Methanol poisoning）首選解毒劑。\n- (C) pralidoxime 可再生化乙醯膽鹼酯酶（Acetylcholinesterase）。此藥專用於有機磷中毒（Organophosphate poisoning）。它與醇類代謝無關。\n- (D) physostigmine 為可穿透血腦障壁（Blood-brain barrier）的乙醯膽鹼酯酶抑制劑。此藥用於抗膽鹼藥物過量（Anticholinergic toxicity）。它無抑制醇去氫酶作用。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n甲醇（Methanol）於肝臟代謝時，先由乙醇去氫酶（Alcohol dehydrogenase）轉成甲醛，再氧化成甲酸（Formic acid）。甲酸會抑制細胞色素c氧化酶（Cytochrome c oxidase）並引發代謝性酸中毒（Metabolic acidosis）。臨床治療必須使用競爭性抑制劑阻斷該酵素活性。\n\n**選項解析**\n- (A) flumazenil 為 benzodiazepine 類受體拮抗劑。此藥用於逆轉鎮靜作用。它不影響醇類代謝。\n- (B) fomepizole 為乙醇去氫酶競爭性抑制劑。它能阻斷甲醇轉化為毒性代謝物。此藥為甲醇中毒（Methanol poisoning）首選解毒劑。\n- (C) pralidoxime 可再生化乙醯膽鹼酯酶（Acetylcholinesterase）。此藥專用於有機磷中毒（Organophosphate poisoning）。它與醇類代謝無關。\n- (D) physostigmine 為可穿透血腦障壁（Blood-brain barrier）的乙醯膽鹼酯酶抑制劑。此藥用於抗膽鹼藥物過量（Anticholinergic toxicity）。它無抑制醇去氫酶作用。",
       "level": "checked"
     },
     "76": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n皮下出血會引發紅血球（erythrocyte）破壞。巨噬細胞（macrophage）會吞噬破裂的紅血球。血紅素（hemoglobin）分解後會釋放鐵質。鐵質會與轉鐵蛋白（transferrin）結合形成血鐵素（hemosiderin）。此色素會沉積於局部組織。\n\n**選項解析**\n- (A) 脂褐素（lipofuscin）屬於細胞老化產物。它常見於心肌細胞（cardiomyocyte）或肝臟細胞（hepatocyte）。它與外傷性出血無關。\n- (B) 膽紅素（bilirubin）是血紅素分解的代謝產物。它主要隨膽汁排泄。它不會在皮下瘀青處形成黃棕色沉積。\n- (C) 黑色素（melanin）由黑色素細胞（melanocyte）合成。它主要分佈於表皮層（epidermis）。它與紅血球破壞機轉無關。\n- (D) 血鐵素為含鐵色素。巨噬細胞吞噬紅血球後會將其儲存。切片呈現黃棕色顆粒。這符合瘀青兩週後的病理變化。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n皮下出血會引發紅血球（erythrocyte）破壞。巨噬細胞（macrophage）會吞噬破裂的紅血球。血紅素（hemoglobin）分解後會釋放鐵質。鐵質先以鐵蛋白（ferritin）的形式儲存，鐵蛋白聚集後形成血鐵素（hemosiderin）。此色素會沉積於局部組織。\n\n**選項解析**\n- (A) 脂褐素（lipofuscin）屬於細胞老化產物。它常見於心肌細胞（cardiomyocyte）或肝臟細胞（hepatocyte）。它與外傷性出血無關。\n- (B) 膽紅素（bilirubin）是血紅素分解的代謝產物。它主要隨膽汁排泄。瘀青後期的黃綠色和它有關，但切片上的黃棕色顆粒是血鐵素。\n- (C) 黑色素（melanin）由黑色素細胞（melanocyte）合成。它主要分佈於表皮層（epidermis）。它與紅血球破壞機轉無關。\n- (D) 血鐵素為含鐵色素。巨噬細胞吞噬紅血球後會將其儲存。切片呈現黃棕色顆粒。這符合瘀青兩週後的病理變化。",
       "level": "checked"
     },
     "77": {
@@ -330,11 +330,11 @@
       "level": "checked"
     },
     "83": {
-      "text": "**答案：B、C、D**\n\n**關鍵觀念**\n血管炎（vasculitis）依組織學分為肉芽腫型與非肉芽腫型。肉芽腫性血管炎（granulomatous vasculitis）特徵為類上皮細胞（epithelioid cells）聚集。非肉芽腫型以中性球（neutrophils）浸潤為主。本題考查各疾病顯微鏡特徵。臨床分類需結合抗體檢測與受累血管大小。病理報告需明確記載發炎細胞組成。醫師需熟悉各類血管炎之組織學差異。\n\n**選項解析**\n- (A) 邱格史特勞斯症候群（Churg-Strauss syndrome）屬嗜酸性肉芽腫性多發性血管炎（eosinophilic granulomatosis with polyangiitis）。切片常見嗜酸性球（eosinophils）與肉芽腫（granuloma）。此選項不符合題意。\n- (B) 鏡下型多發性血管炎（microscopic polyangiitis）屬小血管炎（small vessel vasculitis）。病理為壞死性血管炎（necrotizing vasculitis）。切片幾乎無肉芽腫。此選項符合題意。\n- (C) 川崎氏症（Kawasaki disease）屬中大型血管炎（medium to large vessel vasculitis）。病變為動脈壁全層發炎（panarteritis）。切片見多形核白血球（polymorphonuclear leukocytes）浸潤。無肉芽腫。此選項符合題意。\n- (D) 血栓閉塞性血管炎（thromboangiitis obliterans）又稱布爾格氏症（Buerger disease）。特徵為高度發炎性血栓（highly inflammatory thrombus）。切片見巨噬細胞（macrophages）聚集。無肉芽腫。此選項符合題意。",
+      "text": "**答案：B、C、D**\n\n**關鍵觀念**\n血管炎（vasculitis）依組織學分為肉芽腫型與非肉芽腫型。肉芽腫性血管炎（granulomatous vasculitis）特徵為類上皮細胞（epithelioid cells）聚集。非肉芽腫型以中性球（neutrophils）浸潤為主。本題考查各疾病顯微鏡特徵。臨床分類需結合抗體檢測與受累血管大小。病理報告需明確記載發炎細胞組成。醫師需熟悉各類血管炎之組織學差異。\n\n**選項解析**\n- (A) 邱格史特勞斯症候群（Churg-Strauss syndrome）屬嗜酸性肉芽腫性多發性血管炎（eosinophilic granulomatosis with polyangiitis）。切片常見嗜酸性球（eosinophils）與肉芽腫（granuloma）。此選項不符合題意。\n- (B) 鏡下型多發性血管炎（microscopic polyangiitis）屬小血管炎（small vessel vasculitis）。病理為壞死性血管炎（necrotizing vasculitis）。切片幾乎無肉芽腫。此選項符合題意。\n- (C) 川崎氏症（Kawasaki disease）屬中型血管炎（medium vessel vasculitis）。病變為動脈壁全層發炎（panarteritis）。切片見多形核白血球（polymorphonuclear leukocytes）浸潤。無肉芽腫。此選項符合題意。\n- (D) 血栓閉塞性血管炎（thromboangiitis obliterans）又稱布爾格氏症（Buerger disease）。特徵為高度發炎性血栓（highly inflammatory thrombus）。血栓內可見微小膿瘍，周圍可能有肉芽腫性反應，但一般不歸類為肉芽腫性血管炎。此選項符合題意。",
       "level": "checked"
     },
     "84": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n馬凡氏症候群（Marfan syndrome）屬小纖維蛋白（fibrillin-1）基因缺陷。此缺陷使結締組織（connective tissue）強度下降。心臟瓣膜（heart valve）因而發生黏液性變性（myxomatous degeneration）。此變化最常累及二尖瓣（mitral valve）。\n\n**選項解析**\n- (A) 主動脈瓣連合處融合（commissural fusion of aortic valve）屬風濕性心臟病（rheumatic heart disease）表現。\n- (B) 主動脈瓣鈣化（aortic valve calcification）多為高齡退化性變化所致。\n- (C) 二尖瓣出現黏液性變性為正確選項。細胞外基質（extracellular matrix）異常堆積會使瓣膜變薄。\n- (D) 二尖瓣連合處融合（commissural fusion of mitral valve）為風濕性心臟病典型病變。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n馬凡氏症候群（Marfan syndrome）屬小纖維蛋白（fibrillin-1）基因缺陷。此缺陷使結締組織（connective tissue）強度下降。心臟瓣膜（heart valve）因而發生黏液性變性（myxomatous degeneration）。此變化最常累及二尖瓣（mitral valve）。\n\n**選項解析**\n- (A) 主動脈瓣連合處融合（commissural fusion of aortic valve）屬風濕性心臟病（rheumatic heart disease）表現。\n- (B) 主動脈瓣鈣化（aortic valve calcification）多為高齡退化性變化所致。\n- (C) 二尖瓣出現黏液性變性為正確選項。細胞外基質（extracellular matrix）異常堆積，瓣葉變得肥厚、鬆弛而脫垂。\n- (D) 二尖瓣連合處融合（commissural fusion of mitral valve）為風濕性心臟病典型病變。",
       "level": "checked"
     },
     "85": {
@@ -378,7 +378,7 @@
       "level": "checked"
     },
     "96": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n前列腺特定抗原（prostatic-specific antigen）由前列腺腺泡上皮細胞（prostate acinar epithelial cells）分泌。此分子屬於絲胺酸蛋白酶（serine protease）。血清濃度受腺體體積與血前列腺屏障完整性影響。游離前列腺特定抗原（free PSA）與總前列腺特定抗原（total PSA）比值具鑑別診斷價值。前列腺癌（prostate cancer）患者因細胞外基質結合蛋白減少，游離型比例通常較低。\n\n**選項解析**\n- (A) 正確。該抗原主要由前列腺腺泡上皮細胞合成並分泌。\n- (B) 正確。良性前列腺增生症（benign prostatic hyperplasia）與前列腺炎（prostatitis）會破壞血前列腺屏障，使抗原漏入血液。\n- (C) 正確。前列腺癌患者的上升速率（PSA velocity）通常較高，每年增幅多超過零點七五奈克每毫升。\n- (D) 錯誤。前列腺癌患者的游離與總比值通常低於百分之十。良性前列腺疾病（benign prostatic disease）患者的比值反而較高。此選項敘述與臨床事實相反。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n前列腺特定抗原（prostatic-specific antigen）由前列腺腺泡上皮細胞（prostate acinar epithelial cells）分泌。此分子屬於絲胺酸蛋白酶（serine protease）。血清濃度受腺體體積與血前列腺屏障完整性影響。游離前列腺特定抗原（free PSA）與總前列腺特定抗原（total PSA）比值具鑑別診斷價值。前列腺癌（prostate cancer）患者的PSA較多與α1-antichymotrypsin結合，游離型比例通常較低。\n\n**選項解析**\n- (A) 正確。該抗原主要由前列腺腺泡上皮細胞合成並分泌。\n- (B) 正確。良性前列腺增生症（benign prostatic hyperplasia）與前列腺炎（prostatitis）會破壞血前列腺屏障，使抗原漏入血液。\n- (C) 正確。前列腺癌患者的上升速率（PSA velocity）通常較高，每年增幅多超過零點七五奈克每毫升。\n- (D) 錯誤。前列腺癌患者的游離與總比值通常低於百分之十。良性前列腺疾病（benign prostatic disease）患者的比值反而較高。此選項敘述與臨床事實相反。",
       "level": "checked"
     },
     "97": {
@@ -386,7 +386,7 @@
       "level": "checked"
     },
     "98": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n骨質重塑（bone remodeling）依賴造骨母細胞（osteoblasts）與蝕骨細胞（osteoclasts）的平衡。造骨母細胞或骨間質細胞（stromal cells）會分泌RANK ligand（RANKL）。此分子可促進蝕骨細胞前驅細胞（osteoclast precursors）分化。同時這些細胞也會分泌骨保護素（osteoprotegerin）。骨保護素為可溶性誘導受體。它能特異性結合RANK ligand（RANKL）。此結合可阻斷RANK ligand（RANKL）與RANK（receptor activator of nuclear factor kappa-B）的交互作用。進而抑制蝕骨細胞的活化。\n\n**選項解析**\n- (A) Wnt是調節造骨母細胞增殖的訊號分子。它不直接結合RANK ligand（RANKL）。\n- (B) LRP5/6（low-density lipoprotein receptor-related protein 5/6）是Wnt路徑的共受體。它參與骨量調節而非阻斷RANK ligand（RANKL）。\n- (C) 骨保護素由造骨母細胞分泌。它能結合RANK ligand（RANKL）並阻斷其與RANK（receptor activator of nuclear factor kappa-B）的作用。此為正確答案。\n- (D) RUNX2（runt-related transcription factor 2）是造骨母細胞分化的關鍵轉錄因子。它不具結合RANK ligand（RANKL）的功能。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n骨質重塑（bone remodeling）依賴造骨母細胞（osteoblasts）與蝕骨細胞（osteoclasts）的平衡。造骨母細胞或骨間質細胞（stromal cells）會分泌RANK ligand（RANKL）。此分子可促進蝕骨細胞前驅細胞（osteoclast precursors）分化。同時這些細胞也會分泌骨保護素（osteoprotegerin）。骨保護素為可溶性的誘餌受體（decoy receptor）。它能特異性結合RANK ligand（RANKL）。此結合可阻斷RANK ligand（RANKL）與RANK（receptor activator of nuclear factor kappa-B）的交互作用。進而抑制蝕骨細胞的活化。\n\n**選項解析**\n- (A) Wnt是調節造骨母細胞增殖的訊號分子。它不直接結合RANK ligand（RANKL）。\n- (B) LRP5/6（low-density lipoprotein receptor-related protein 5/6）是Wnt路徑的共受體。它參與骨量調節而非阻斷RANK ligand（RANKL）。\n- (C) 骨保護素由造骨母細胞分泌。它能結合RANK ligand（RANKL）並阻斷其與RANK（receptor activator of nuclear factor kappa-B）的作用。此為正確答案。\n- (D) RUNX2（runt-related transcription factor 2）是造骨母細胞分化的關鍵轉錄因子。它不具結合RANK ligand（RANKL）的功能。",
       "level": "checked"
     },
     "99": {

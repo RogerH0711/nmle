@@ -30,7 +30,7 @@
       "level": "checked"
     },
     "8": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n抗病毒藥物（Antiviral drugs）主要干擾病毒複製週期。臨床常採聯合用藥以延緩抗藥性。藥物設計需針對特定病毒酵素。\n\n**選項解析**\n- (A) 高效抗反轉錄病毒療法（Highly Active Antiretroviral Therapy, HAART）需聯合多種藥物。單一用藥會加速抗藥性病毒株（Drug-resistant viral strains）出現。\n- (B) C 型肝炎病毒（Hepatitis C virus, HCV）現行治療使用直接作用抗病毒藥物（Direct-Acting Antivirals, DAAs）。其成分包含蛋白酶抑制劑（Protease Inhibitor, PI）與非結構蛋白抑制劑（Non-structural protein inhibitors）。並非全針對 RNA 聚合酶（RNA polymerase）。\n- (C) 抗病毒藥物具廣效性。acyclovir 即可治療多種皰疹病毒（Herpesviruses）。\n- (D) Zidovudine（Retrovir）為核苷類反轉錄酶抑制劑（Nucleoside Reverse Transcriptase Inhibitor, NRTI）。此藥可競爭性抑制反轉錄酶（Reverse transcriptase）。確實用於人類免疫缺乏病毒（Human Immunodeficiency Virus, HIV）治療。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n抗病毒藥物（Antiviral drugs）主要干擾病毒複製週期。臨床常採聯合用藥以延緩抗藥性。藥物設計需針對特定病毒酵素。\n\n**選項解析**\n- (A) 高效抗反轉錄病毒療法（Highly Active Antiretroviral Therapy, HAART）需聯合多種藥物。單一用藥會加速抗藥性病毒株（Drug-resistant viral strains）出現。\n- (B) C 型肝炎病毒（Hepatitis C virus, HCV）現行治療使用直接作用抗病毒藥物（Direct-Acting Antivirals, DAAs）。其成分包含蛋白酶抑制劑（Protease Inhibitor, PI）與非結構蛋白抑制劑（Non-structural protein inhibitors）。並非全針對 RNA 聚合酶（RNA polymerase）。\n- (C) 有些抗病毒藥物可以用在不只一種病毒。acyclovir 即可治療多種皰疹病毒（Herpesviruses）。\n- (D) Zidovudine（Retrovir）為核苷類反轉錄酶抑制劑（Nucleoside Reverse Transcriptase Inhibitor, NRTI）。此藥可競爭性抑制反轉錄酶（Reverse transcriptase）。確實用於人類免疫缺乏病毒（Human Immunodeficiency Virus, HIV）治療。",
       "level": "checked"
     },
     "9": {
@@ -42,7 +42,7 @@
       "level": "checked"
     },
     "11": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n塔拉菌病（Talaromycosis）由塔拉青黴菌（Talaromyces marneffei）引起。該病原菌在攝氏三十七度環境下會轉化為酵母型態。其細胞分裂方式為二分裂（binary fission）。此機制不同於一般真菌的出芽生殖。因此可在巨噬細胞（macrophages）內觀察到具中央橫隔的裂殖酵母（fission yeasts）。此形態特徵為臨床上鑑別診斷的關鍵依據。\n\n**選項解析**\n- (A) Emergomycosis 的病原菌在組織中多呈雪茄型酵母。該菌不會出現裂殖現象。\n- (B) 球孢子菌病（Coccidioidomycosis）在組織內會形成大型球形體（spherules）。囊內含有內孢子，並非酵母型態。\n- (C) 組織胞漿菌病（Histoplasmosis）的病原菌寄生於巨噬細胞內。該菌以出芽方式繁殖，屬於出芽酵母。\n- (D) 塔拉菌病的病原菌在吞噬細胞（phagocytes）內進行二分裂。該菌呈現典型的裂殖酵母形態。此為本題正確答案。",
+      "text": "**答案：D**\n\n**關鍵觀念**\nTalaromycosis 由 Talaromyces marneffei（舊名 Penicillium marneffei）引起。該病原菌在攝氏三十七度環境下會轉化為酵母型態。其細胞分裂方式為二分裂（binary fission）。此機制不同於一般真菌的出芽生殖。因此可在巨噬細胞（macrophages）內觀察到具中央橫隔的裂殖酵母（fission yeasts）。此形態特徵為臨床上鑑別診斷的關鍵依據。\n\n**選項解析**\n- (A) Emergomycosis 的病原菌在組織中多呈小型的出芽酵母。該菌不會出現裂殖現象。\n- (B) 球孢子菌病（Coccidioidomycosis）在組織內會形成大型球形體（spherules）。囊內含有內孢子，並非酵母型態。\n- (C) 組織胞漿菌病（Histoplasmosis）的病原菌寄生於巨噬細胞內。該菌以出芽方式繁殖，屬於出芽酵母。\n- (D) Talaromyces marneffei 在吞噬細胞（phagocytes）內進行二分裂。該菌呈現典型的裂殖酵母形態。此為本題正確答案。",
       "level": "checked"
     },
     "12": {
@@ -66,7 +66,7 @@
       "level": "checked"
     },
     "17": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n第一型干擾素（Type I interferon）會誘導細胞（Cell）表現干擾素刺激基因（Interferon-stimulated genes）。這些基因產物會建立抗病毒狀態。其中蛋白質激酶R（Protein kinase R）會磷酸化真核起始因子2α（Eukaryotic initiation factor 2α）。此作用會阻斷核糖體（Ribosome）結合訊息核糖核酸（Messenger RNA）。病毒蛋白質合成（Viral protein synthesis）因此受到強烈抑制。\n\n**選項解析**\n- (A) 干擾素不直接阻斷病毒與細胞受體結合。病毒入侵（Viral entry）並非主要作用目標。\n- (B) 干擾素可間接影響病毒轉錄（Viral transcription）。但核心機制仍聚焦於抑制轉譯過程。\n- (C) 干擾素誘導的酵素（Enzyme）會直接阻斷核糖體功能。病毒蛋白質合成為最主要抑制步驟。\n- (D) 干擾素不直接干擾病毒粒子結構。病毒組裝（Viral assembly）非其主要作用階段。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n第一型干擾素（Type I interferon）會誘導細胞（Cell）表現干擾素刺激基因（Interferon-stimulated genes）。這些基因產物會建立抗病毒狀態。其中蛋白質激酶R（Protein kinase R）會磷酸化真核起始因子2α（Eukaryotic initiation factor 2α）。此作用會阻斷轉譯的起始。病毒蛋白質合成（Viral protein synthesis）因此受到強烈抑制。\n\n**選項解析**\n- (A) 干擾素不直接阻斷病毒與細胞受體結合。病毒入侵（Viral entry）並非主要作用目標。\n- (B) 干擾素可間接影響病毒轉錄（Viral transcription）。但核心機制仍聚焦於抑制轉譯過程。\n- (C) 干擾素誘導的酵素（Enzyme）會直接阻斷核糖體功能。病毒蛋白質合成為最主要抑制步驟。\n- (D) 干擾素不直接干擾病毒粒子結構。病毒組裝（Viral assembly）非其主要作用階段。",
       "level": "checked"
     },
     "18": {
@@ -114,7 +114,7 @@
       "level": "checked"
     },
     "29": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n旋毛蟲（Trichinella spiralis）感染人體後，幼蟲會經血液循環遷移至橫紋肌（skeletal muscle）。第三期幼蟲（third-stage larva）在肌細胞（muscle cell）內捲曲並形成囊包（cyst）。臨床診斷主要依賴肌肉活檢（muscle biopsy）找到囊包，此時期即為診斷期（diagnostic stage）。\n\n**選項解析**\n- (A) 錯誤。犬蛔蟲（Toxocara canis）幼蟲主要引起臟器幼蟲移行症（visceral larva migrans）。幼蟲會在肝臟（liver）與肺部（lungs）持續游走。幼蟲不會在肌肉形成囊包。\n- (B) 錯誤。廣東住血線蟲（Angiostrongylus cantonensis）成蟲寄生於腦底動脈（basilar artery）。幼蟲主要引起嗜酸性腦膜炎（eosinophilic meningitis）。蟲體不會形成肌肉囊包。\n- (C) 錯誤。菲律賓毛線蟲（Capillaria philippinensis）成蟲寄生於小腸黏膜（small intestinal mucosa）。蟲體會在腸道（intestinal tract）內直接繁殖。蟲體不會侵入橫紋肌。\n- (D) 正確。旋毛蟲第三期幼蟲確實會侵入橫紋肌。幼蟲在肌細胞內形成囊包。此時期為臨床診斷期。肌肉切片可發現特徵性囊包結構。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n旋毛蟲（Trichinella spiralis）感染人體後，幼蟲會經血液循環遷移至橫紋肌（skeletal muscle）。第三期幼蟲（third-stage larva）在肌細胞（muscle cell）內捲曲並形成囊包（cyst）。臨床診斷主要依賴肌肉活檢（muscle biopsy）找到囊包，此時期即為診斷期（diagnostic stage）。\n\n**選項解析**\n- (A) 錯誤。犬蛔蟲（Toxocara canis）幼蟲主要引起臟器幼蟲移行症（visceral larva migrans）。幼蟲會在肝臟（liver）與肺部（lungs）持續游走。幼蟲不會在肌肉形成囊包。\n- (B) 錯誤。廣東住血線蟲（Angiostrongylus cantonensis）成蟲寄生於老鼠的肺動脈。幼蟲主要引起嗜酸性腦膜炎（eosinophilic meningitis）。蟲體不會形成肌肉囊包。\n- (C) 錯誤。菲律賓毛線蟲（Capillaria philippinensis）成蟲寄生於小腸黏膜（small intestinal mucosa）。蟲體會在腸道（intestinal tract）內直接繁殖。蟲體不會侵入橫紋肌。\n- (D) 正確。旋毛蟲第三期幼蟲確實會侵入橫紋肌。幼蟲在肌細胞內形成囊包。此時期為臨床診斷期。肌肉切片可發現特徵性囊包結構。",
       "level": "checked"
     },
     "30": {
@@ -234,7 +234,7 @@
       "level": "checked"
     },
     "59": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n促進胰島素分泌藥物主要包含 sulfonylurea 類與 meglitinide 類。這類藥物會結合胰島素β細胞（Pancreatic beta cells）膜上的受體。結合後會關閉ATP敏感性鉀通道（ATP-sensitive potassium channels）。細胞去極化會引發鈣離子內流。鈣離子內流最終觸發胰島素（Insulin）釋放。\n\n**選項解析**\n- (A) nateglinide 屬於 meglitinide 類藥物。它能促進胰島素分泌。此選項錯誤。\n- (B) glimepiride 屬於 sulfonylurea 類藥物。它能促進胰島素分泌。此選項錯誤。\n- (C) sulpiride 為多巴胺D2受體阻斷劑（Dopamine D2 receptor antagonist）。它主要用於治療精神分裂症（Schizophrenia）。它不具有促進胰島素分泌的作用。此選項正確。\n- (D) repaglinide 屬於 meglitinide 類藥物。它能促進胰島素分泌。此選項錯誤。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n促進胰島素分泌藥物主要包含 sulfonylurea 類與 meglitinide 類。這類藥物會結合胰臟β細胞（Pancreatic beta cells）膜上的受體。結合後會關閉ATP敏感性鉀通道（ATP-sensitive potassium channels）。細胞去極化會引發鈣離子內流。鈣離子內流最終觸發胰島素（Insulin）釋放。\n\n**選項解析**\n- (A) nateglinide 屬於 meglitinide 類藥物。它能促進胰島素分泌。此選項錯誤。\n- (B) glimepiride 屬於 sulfonylurea 類藥物。它能促進胰島素分泌。此選項錯誤。\n- (C) sulpiride 為多巴胺D2受體阻斷劑（Dopamine D2 receptor antagonist）。它主要用於治療思覺失調症（Schizophrenia）。它不具有促進胰島素分泌的作用。此選項正確。\n- (D) repaglinide 屬於 meglitinide 類藥物。它能促進胰島素分泌。此選項錯誤。",
       "level": "checked"
     },
     "60": {
@@ -250,7 +250,7 @@
       "level": "checked"
     },
     "63": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n奈普利西酶抑制劑（neprilysin inhibitor）可阻斷多種胜肽降解。此藥會同時提升利鈉胜肽（natriuretic peptide）與血管收縮物質濃度。臨床需搭配血管收縮素受體阻斷劑（angiotensin receptor blocker）以平衡效應。\n\n**選項解析**\n- (A) 奈普利西酶（neprilysin）負責分解腦利鈉胜肽（brain natriuretic peptide）與心房利鈉胜肽（atrial natriuretic peptide）。抑制該酵素可延長兩者半衰期。此敘述正確。\n- (B) 該酵素亦會代謝血管收縮素一（angiotensin I）與血管收縮素二（angiotensin II）。抑制後兩者濃度上升，故需合併血管收縮素二受體阻斷劑（angiotensin II receptor blocker）拮抗。此敘述正確。\n- (C) 血管收縮素二受體阻斷劑選擇性阻斷血管收縮素一型受體（AT₁ receptor）。阻斷後可解除對血管收縮素二型受體（AT₂ receptor）的抑制，促進血管擴張。此敘述正確。\n- (D) 該酵素同時參與緩激肽（bradykinin）分解。抑制後會導致緩激肽累積，進而增加血管性水腫（angioedema）風險。此敘述錯誤，為本題答案。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n奈普利西酶抑制劑（neprilysin inhibitor）可阻斷多種胜肽降解。此藥會同時提升利鈉胜肽（natriuretic peptide）與血管收縮物質濃度。臨床需搭配血管收縮素受體阻斷劑（angiotensin receptor blocker）以平衡效應。\n\n**選項解析**\n- (A) 奈普利西酶（neprilysin）負責分解腦利鈉胜肽（brain natriuretic peptide）與心房利鈉胜肽（atrial natriuretic peptide）。抑制該酵素可延長兩者半衰期。此敘述正確。\n- (B) 該酵素亦會代謝血管收縮素一（angiotensin I）與血管收縮素二（angiotensin II）。抑制後兩者濃度上升，故需合併血管收縮素二受體阻斷劑（angiotensin II receptor blocker）拮抗。此敘述正確。\n- (C) 血管收縮素二受體阻斷劑選擇性阻斷血管收縮素一型受體（AT₁ receptor）。阻斷後，較多的血管收縮素二會轉而作用在血管收縮素二型受體（AT₂ receptor），促進血管擴張。此敘述正確。\n- (D) 該酵素同時參與緩激肽（bradykinin）分解。抑制後會導致緩激肽累積，進而增加血管性水腫（angioedema）風險。此敘述錯誤，為本題答案。",
       "level": "checked"
     },
     "64": {
@@ -266,11 +266,11 @@
       "level": "checked"
     },
     "67": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n本題考查單株抗體（monoclonal antibody）應用。omalizumab 結合游離型免疫球蛋白E（immunoglobulin E, IgE）。此作用降低肥大細胞（mast cell）受體密度。此機轉抑制過敏性氣喘（allergic asthma）、慢性復發蕁麻疹（chronic recurrent urticaria）及花生過敏（peanut allergy）。\n\n**選項解析**\n- (A) albuterol 為短效β2受體促效劑（short-acting β2 receptor agonist）。此藥緩解急性氣喘（asthma）支氣管痙攣。此藥無抗IgE作用，不治蕁麻疹或食物過敏。\n- (B) dupilumab 為介白素4受體α次單元（interleukin-4 receptor alpha subunit, IL-4Rα）阻斷劑。此藥用於特應性皮膚炎（atopic dermatitis）與嗜酸性氣喘（eosinophilic asthma）。此藥不適用慢性蕁麻疹或花生過敏。\n- (C) roflumilast 為磷酸二酯酶4（phosphodiesterase 4, PDE4）抑制劑。此藥預防重度慢性阻塞性肺病（chronic obstructive pulmonary disease, COPD）急性惡化。此藥與蕁麻疹或食物過敏無關。\n- (D) omalizumab 為抗IgE單株抗體（anti-IgE monoclonal antibody）。此藥結合游離IgE並減少過敏介質釋放。此藥已核准用於過敏性氣喘、慢性復發蕁麻疹及花生過敏。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n本題考查單株抗體（monoclonal antibody）應用。omalizumab 結合游離型免疫球蛋白E（immunoglobulin E, IgE）。此作用降低肥大細胞（mast cell）受體密度。此機轉抑制過敏性氣喘（allergic asthma）、慢性復發蕁麻疹（chronic recurrent urticaria）及花生過敏（peanut allergy）。\n\n**選項解析**\n- (A) albuterol 為短效β2受體促效劑（short-acting β2 receptor agonist）。此藥緩解急性氣喘（asthma）支氣管痙攣。此藥無抗IgE作用，不治蕁麻疹或食物過敏。\n- (B) dupilumab 為介白素4受體α次單元（interleukin-4 receptor alpha subunit, IL-4Rα）阻斷劑。此藥用於特應性皮膚炎（atopic dermatitis）與嗜酸性氣喘（eosinophilic asthma）。此藥沒有花生過敏的適應症。\n- (C) roflumilast 為磷酸二酯酶4（phosphodiesterase 4, PDE4）抑制劑。此藥預防重度慢性阻塞性肺病（chronic obstructive pulmonary disease, COPD）急性惡化。此藥與蕁麻疹或食物過敏無關。\n- (D) omalizumab 為抗IgE單株抗體（anti-IgE monoclonal antibody）。此藥結合游離IgE並減少過敏介質釋放。此藥已核准用於過敏性氣喘、慢性復發蕁麻疹及花生過敏。",
       "level": "checked"
     },
     "68": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n此題考查胃腸道藥物（gastrointestinal drugs）機轉。crofelemer 為囊性纖維化跨膜電導調節因子（cystic fibrosis transmembrane conductance regulator）抑制劑。該藥能減少腸道氯離子與水分分泌。此特性可有效改善抗反轉錄病毒藥物（antiretroviral drugs）引起的腹瀉（diarrhea）。\n\n**選項解析**\n- (A) linaclotide 為鳥苷酸環化酶（guanylate cyclase）C 受體致效劑。它會增加腸道液體分泌。此藥用於慢性特發性便秘（chronic idiopathic constipation）。\n- (B) crofelemer 為囊性纖維化跨膜電導調節因子抑制劑。它能阻斷腸道氯離子通道。此作用可減少腸腔水分，最適合治療 HIV 藥物引起的腹瀉。\n- (C) diphenoxylate 為鴉片受體（opioid receptor）部分致效劑。它透過減緩腸道蠕動止瀉。此藥非目標機轉藥物。\n- (D) docusate 為陰離子界面活性劑（anionic surfactant）。它屬於潤便劑（stool softener）。此藥用於緩解便秘（constipation），無止瀉效果。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n此題考查胃腸道藥物（gastrointestinal drugs）機轉。crofelemer 為囊性纖維化跨膜電導調節因子（cystic fibrosis transmembrane conductance regulator）抑制劑。該藥能減少腸道氯離子與水分分泌。此特性可有效改善抗反轉錄病毒藥物（antiretroviral drugs）引起的腹瀉（diarrhea）。\n\n**選項解析**\n- (A) linaclotide 為鳥苷酸環化酶（guanylate cyclase）C 受體致效劑。它會增加腸道液體分泌。此藥用於慢性特發性便秘（chronic idiopathic constipation）。\n- (B) crofelemer 為囊性纖維化跨膜電導調節因子抑制劑。它能阻斷腸道氯離子通道。此作用可減少腸腔水分，最適合治療 HIV 藥物引起的腹瀉。\n- (C) diphenoxylate 為鴉片受體（opioid receptor）致效劑。它透過減緩腸道蠕動止瀉。此藥非目標機轉藥物。\n- (D) docusate 為陰離子界面活性劑（anionic surfactant）。它屬於潤便劑（stool softener）。此藥用於緩解便秘（constipation），無止瀉效果。",
       "level": "checked"
     },
     "69": {
@@ -322,7 +322,7 @@
       "level": "checked"
     },
     "81": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n心肌梗塞（Myocardial infarction）的肉眼病變會隨缺血（Ischemia）時間演變。發病後零至四小時內，心肌（Myocardium）尚未出現明顯壞死（Necrosis）或顏色改變。此時肉眼檢查心臟通常看不出變化。病理診斷需依賴顯微鏡觀察早期凝固性壞死（Coagulative necrosis）特徵。\n\n**選項解析**\n- (A) 正確。發病三小時屬於早期階段。肉眼尚無明顯病變。\n- (B) 錯誤。暗紅色且質地較軟的變化通常出現在發病四至十二小時後。\n- (C) 錯誤。黃色且質地較軟的病灶多見於發病三天至七天之間。\n- (D) 錯誤。邊界清楚且質地較硬的凹陷區域屬於瘢痕（Scar）。此變化需數週至數月才會形成。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n心肌梗塞（Myocardial infarction）的肉眼病變會隨缺血（Ischemia）時間演變。發病後零至四小時內，心肌（Myocardium）尚未出現明顯壞死（Necrosis）或顏色改變。此時肉眼檢查心臟通常看不出變化。顯微鏡下的凝固性壞死（Coagulative necrosis）也要四小時後才逐漸明顯。發病兩到三小時後，可用TTC（triphenyltetrazolium chloride）染色顯示梗塞範圍。\n\n**選項解析**\n- (A) 正確。發病三小時屬於早期階段。肉眼尚無明顯病變。\n- (B) 錯誤。暗紅色且質地較軟的變化通常出現在發病四至十二小時後。\n- (C) 錯誤。黃色且質地較軟的病灶多見於發病三天至七天之間。\n- (D) 錯誤。邊界清楚且質地較硬的凹陷區域屬於瘢痕（Scar）。此變化需數週至數月才會形成。",
       "level": "checked"
     },
     "82": {
@@ -342,7 +342,7 @@
       "level": "checked"
     },
     "86": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n乳糜瀉（celiac disease）是一種由麩質（gluten）引發的自體免疫性腸病（autoimmune enteropathy）。其發病與人類白血球抗原（human leukocyte antigen）基因型密切相關。腸黏膜活檢可見絨毛萎縮（villous atrophy）與上皮內淋巴球增多（intraepithelial lymphocytosis）。患者長期未控制時，發生腸病相關T細胞淋巴瘤（enteropathy-associated T-cell lymphoma）的風險顯著升高。\n\n**選項解析**\n- (A) 敘述正確。該疾病因對麩質過敏而得名，臨床亦稱麩質敏感腸病（gluten-sensitive enteropathy）。\n- (B) 敘述正確。遺傳易感性主要與人類白血球抗原DQ2或DQ8等位基因有關。\n- (C) 敘述正確。組織病理學典型表現包含絨毛萎縮、隱窩增生（crypt hyperplasia）及上皮內淋巴球增多。\n- (D) 敘述最不適當。乳糜瀉最常合併的惡性腫瘤為腸病相關T細胞淋巴瘤，而非B細胞淋巴瘤（B-cell lymphoma）。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n乳糜瀉（celiac disease）是一種由麩質（gluten）引發的自體免疫性腸病（autoimmune enteropathy）。其發病與人類白血球抗原（human leukocyte antigen）基因型密切相關。腸黏膜活檢可見絨毛萎縮（villous atrophy）與上皮內淋巴球增多（intraepithelial lymphocytosis）。患者長期未控制時，發生腸病相關T細胞淋巴瘤（enteropathy-associated T-cell lymphoma）的風險顯著升高。\n\n**選項解析**\n- (A) 敘述正確。該疾病因對麩質敏感而得名，臨床亦稱麩質敏感腸病（gluten-sensitive enteropathy）。\n- (B) 敘述正確。遺傳易感性主要與人類白血球抗原DQ2或DQ8等位基因有關。\n- (C) 敘述正確。組織病理學典型表現包含絨毛萎縮、隱窩增生（crypt hyperplasia）及上皮內淋巴球增多。\n- (D) 敘述最不適當。乳糜瀉最常合併的惡性腫瘤為腸病相關T細胞淋巴瘤，而非B細胞淋巴瘤（B-cell lymphoma）。",
       "level": "checked"
     },
     "87": {
@@ -370,7 +370,7 @@
       "level": "checked"
     },
     "93": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n自體免疫性肝炎（autoimmune hepatitis）屬於慢性肝臟發炎疾病。其診斷需依賴血清自體抗體檢測。第一型與第二型在抗體標記上有所差異。本病典型血清學特徵為免疫球蛋白G（immunoglobulin G）升高。免疫球蛋白M（immunoglobulin M）升高並非本病表現。\n\n**選項解析**\n- (A) 正確。本病發病與人類白血球抗原（human leukocyte antigen）DR3、DR4 及 DRB1 等位基因密切相關。\n- (B) 正確。第一型自體免疫性肝炎（type 1 autoimmune hepatitis）患者常帶有抗核抗體（antinuclear antibody）。此型亦常合併抗平滑肌抗體（anti-smooth muscle antibody）。\n- (C) 正確。第二型自體免疫性肝炎（type 2 autoimmune hepatitis）好發於兒童。其特徵性標記為抗肝腎微粒體一型抗體（anti-liver kidney microsomal type 1 antibody）。\n- (D) 錯誤。本病典型表現為免疫球蛋白G（immunoglobulin G）顯著上升。血清免疫球蛋白M（immunoglobulin M）升高常見於原發性膽管炎（primary biliary cholangitis）。此為膽管系統疾病之特徵。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n自體免疫性肝炎（autoimmune hepatitis）屬於慢性肝臟發炎疾病。其診斷需依賴血清自體抗體檢測。第一型與第二型在抗體標記上有所差異。本病典型血清學特徵為免疫球蛋白G（immunoglobulin G）升高。免疫球蛋白M（immunoglobulin M）升高並非本病表現。\n\n**選項解析**\n- (A) 正確。本病發病與人類白血球抗原（human leukocyte antigen）DR3、DR4 及 DRB1 等位基因密切相關。\n- (B) 正確。第一型自體免疫性肝炎（type 1 autoimmune hepatitis）患者常帶有抗核抗體（antinuclear antibody）。此型亦常合併抗平滑肌抗體（anti-smooth muscle antibody）。\n- (C) 正確。第二型自體免疫性肝炎（type 2 autoimmune hepatitis）好發於兒童。其特徵性標記為抗肝腎微粒體一型抗體（anti-liver kidney microsomal type 1 antibody）。\n- (D) 錯誤。本病典型表現為免疫球蛋白G（immunoglobulin G）顯著上升。血清免疫球蛋白M（immunoglobulin M）升高常見於原發性膽汁性膽管炎（primary biliary cholangitis）。此為膽管系統疾病之特徵。",
       "level": "checked"
     },
     "94": {
@@ -382,15 +382,15 @@
       "level": "checked"
     },
     "96": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n本題考查局部節段型腎絲球硬化症（focal segmental glomerulosclerosis, FSGS）的病理特徵。原發性 FSGS 病變起始於近髓質（juxtamedullary）腎絲球（glomerulus）。此區域承受較高濾過壓力。該處易發生超濾過損傷（hyperfiltration injury）。足突（foot process）融合為主要電子顯微鏡（electron microscopy）發現。\n\n**選項解析**\n- (A) 錯誤。兒童腎病症候群（nephrotic syndrome）最常見原因為微小病變型腎絲球腎炎（minimal change disease）。FSGS 較常見於成人。\n- (B) 正確。原發性 FSGS 病變確實最先發生於近髓質腎絲球。該處壓力較高且易受損。\n- (C) 錯誤。電子顯微鏡主要見足突廣泛融合。本病通常缺乏大量免疫沉澱物（immune deposit）。\n- (D) 錯誤。FSGS 對類固醇（corticosteroid）治療反應較差。許多患者屬於類固醇抵抗型。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n本題考查局部節段型腎絲球硬化症（focal segmental glomerulosclerosis, FSGS）的病理特徵。原發性 FSGS 病變起始於近髓質（juxtamedullary）腎絲球（glomerulus）。此區域承受較高濾過壓力。該處易發生超濾過損傷（hyperfiltration injury）。足突（foot process）融合為主要電子顯微鏡（electron microscopy）發現。\n\n**選項解析**\n- (A) 錯誤。兒童腎病症候群（nephrotic syndrome）最常見原因為微小病變腎病（minimal change disease）。FSGS 較常見於成人。\n- (B) 正確。原發性 FSGS 病變確實最先發生於近髓質腎絲球。該處壓力較高且易受損。\n- (C) 錯誤。電子顯微鏡主要見足突廣泛融合。本病通常缺乏大量免疫沉澱物（immune deposit）。\n- (D) 錯誤。FSGS 對類固醇（corticosteroid）治療反應較差。許多患者屬於類固醇抵抗型。",
       "level": "checked"
     },
     "97": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n橋本氏甲狀腺炎（Hashimoto thyroiditis）屬於器官特異性自體免疫疾病（organ-specific autoimmune disease）。病變主要針對甲狀腺濾泡細胞（thyroid follicular cells）。患者血清最常偵測到抗甲狀腺球蛋白抗體（antithyroglobulin antibody）。同時也會出現抗甲狀腺過氧化物酶抗體（antithyroid peroxidase antibody）。這兩種抗體會引發慢性淋巴細胞浸潤。濾泡上皮細胞會增生並形成嗜酸性變。最終導致甲狀腺機能低下（hypothyroidism）。\n\n**選項解析**\n- (A) 正確。抗甲狀腺球蛋白抗體與抗甲狀腺過氧化物酶抗體為本病最特異的標記。臨床診斷常依賴這兩項檢驗。\n- (B) 錯誤。抗TSH受體抗體（anti-TSH receptor antibody）主要見於葛瑞夫氏病（Graves disease）。該抗體會刺激甲狀腺分泌過多荷爾蒙。\n- (C) 錯誤。抗核抗體（antinuclear antibody）為全身性自體免疫疾病（systemic autoimmune disease）的常見標記。例如紅斑性狼瘡（systemic lupus erythematosus）患者常呈陽性。\n- (D) 錯誤。抗粒線體抗體（antimitochondrial antibody）為原發性膽汁性膽管炎（primary biliary cholangitis）的特異性抗體。與甲狀腺病變無直接關聯。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n橋本氏甲狀腺炎（Hashimoto thyroiditis）屬於器官特異性自體免疫疾病（organ-specific autoimmune disease）。病變主要針對甲狀腺濾泡細胞（thyroid follicular cells）。患者血清最常偵測到抗甲狀腺球蛋白抗體（antithyroglobulin antibody）。同時也會出現抗甲狀腺過氧化物酶抗體（antithyroid peroxidase antibody）。這兩種抗體會引發慢性淋巴細胞浸潤。濾泡會萎縮，上皮細胞變成細胞質嗜酸性的Hürthle細胞（Hürthle cell）。最終導致甲狀腺機能低下（hypothyroidism）。\n\n**選項解析**\n- (A) 正確。抗甲狀腺球蛋白抗體與抗甲狀腺過氧化物酶抗體為本病最特異的標記。臨床診斷常依賴這兩項檢驗。\n- (B) 錯誤。抗TSH受體抗體（anti-TSH receptor antibody）主要見於葛瑞夫氏病（Graves disease）。該抗體會刺激甲狀腺分泌過多荷爾蒙。\n- (C) 錯誤。抗核抗體（antinuclear antibody）為全身性自體免疫疾病（systemic autoimmune disease）的常見標記。例如紅斑性狼瘡（systemic lupus erythematosus）患者常呈陽性。\n- (D) 錯誤。抗粒線體抗體（antimitochondrial antibody）為原發性膽汁性膽管炎（primary biliary cholangitis）的特異性抗體。與甲狀腺病變無直接關聯。",
       "level": "checked"
     },
     "98": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n乳房乳突狀病變的鑑別核心在於肌上皮細胞（myoepithelial cell）的存續。良性乳突瘤（papilloma）的乳突表面保留完整肌上皮細胞層。惡性乳突狀原位癌（papillary ductal carcinoma in situ）則因細胞失去極性而缺乏此層。病理切片常以平滑肌肌動蛋白（smooth muscle actin）染色確認。此特徵能明確區分良性增生與早期惡性腫瘤。\n\n**選項解析**\n- (A) 正確。惡性腫瘤會破壞基底膜（basement membrane）並消失肌上皮細胞。此為鑑別良惡性乳突狀病變的黃金標準。\n- (B) 錯誤。兩者乳突中央皆含有纖維血管組織（fibrovascular core）。此結構為乳突狀生長的基本支架。\n- (C) 錯誤。出血現象（hemorrhage）非特異性表現。良性腫瘤因血管脆弱亦常出現。\n- (D) 錯誤。組織壞死（necrosis）多見於侵襲性癌（invasive carcinoma）。原位癌階段較少以此作為主要鑑別點。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n乳房乳突狀病變的鑑別核心在於肌上皮細胞（myoepithelial cell）的存續。良性乳突瘤（papilloma）的乳突表面保留完整肌上皮細胞層。惡性乳突狀原位癌（papillary ductal carcinoma in situ）則因細胞失去極性而缺乏此層。病理切片常以平滑肌肌動蛋白（smooth muscle actin）染色確認。此特徵能明確區分良性增生與早期惡性腫瘤。\n\n**選項解析**\n- (A) 正確。乳突狀原位癌的乳突沒有肌上皮細胞，但腫瘤仍侷限在導管內，沒有突破基底膜（basement membrane）。此為鑑別良惡性乳突狀病變的黃金標準。\n- (B) 錯誤。兩者乳突中央皆含有纖維血管組織（fibrovascular core）。此結構為乳突狀生長的基本支架。\n- (C) 錯誤。出血現象（hemorrhage）非特異性表現。良性腫瘤因血管脆弱亦常出現。\n- (D) 錯誤。組織壞死（necrosis）在高惡性度的原位癌和梗塞的良性乳突瘤都可能看到，鑑別力不如肌上皮細胞。",
       "level": "checked"
     },
     "99": {
@@ -398,7 +398,7 @@
       "level": "conflict"
     },
     "100": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n杜雷特氏出血（Duret hemorrhage）是腦幹（brainstem）的微小動脈（small arteries）撕裂所致。此病變常見於經小腦天幕脫出（transtentorial herniation）。腦組織向下移位會牽拉基底動脈（basilar artery）及其分支。牽拉力導致腦橋（pons）與中腦（midbrain）的穿支動脈（penetrating arteries）破裂。出血通常位於腦幹的腹側區域。\n\n**選項解析**\n- (A) 大腦鎌下脫出（subfalcine herniation）主要壓迫前大腦動脈（anterior cerebral artery）。此脫出較少引起腦幹出血。\n- (B) 扣帶脫出（cingulate herniation）發生於大腦半球的額葉（frontal lobe）下方。此脫出主要壓迫額葉底部組織。\n- (C) 經小腦天幕脫出會造成腦幹向下移位。此移位直接引發杜雷特氏出血。\n- (D) 小腦扁桃體脫出（tonsillar herniation）主要壓迫延髓（medulla oblongata）。此脫出會導致呼吸心跳停止，而非典型杜雷特氏出血。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n杜雷特氏出血（Duret hemorrhage）是腦幹（brainstem）的微小動脈（small arteries）撕裂所致。此病變常見於經小腦天幕脫出（transtentorial herniation）。腦組織向下移位會牽拉基底動脈（basilar artery）及其分支。牽拉力導致腦橋（pons）與中腦（midbrain）的穿支動脈（penetrating arteries）破裂。出血通常位於腦幹的腹側區域。\n\n**選項解析**\n- (A) 大腦鎌下脫出（subfalcine herniation）主要壓迫前大腦動脈（anterior cerebral artery）。此脫出較少引起腦幹出血。\n- (B) 扣帶脫出（cingulate herniation）就是大腦鎌下脫出的另一個名稱，是扣帶回（cingulate gyrus）被擠到大腦鎌下方，較少引起腦幹出血。\n- (C) 經小腦天幕脫出會造成腦幹向下移位。此移位直接引發杜雷特氏出血。\n- (D) 小腦扁桃體脫出（tonsillar herniation）主要壓迫延髓（medulla oblongata）。此脫出會導致呼吸心跳停止，而非典型杜雷特氏出血。",
       "level": "checked"
     }
   }

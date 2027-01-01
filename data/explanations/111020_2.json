@@ -10,7 +10,7 @@
       "level": "conflict"
     },
     "3": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n白喉毒素（Diphtheria toxin）屬於AB型外毒素（Exotoxin）。B次單元（B subunit）負責結合宿主細胞（Host cell）接受器（Receptor）。A次單元（A subunit）進入細胞後發揮酵素（Enzyme）活性。該酵素會將ADP核糖（ADP-ribose）轉移至延長因子二（Elongation factor-2）。此修飾作用會使延長因子二失去功能。細胞內的蛋白質合成（Protein synthesis）過程因此被中斷。\n\n**選項解析**\n- (A) 核糖體（Ribosome）40S次單元主要參與轉譯（Translation）起始。白喉毒素不直接作用於此構造。\n- (B) 核糖體60S次單元參與肽鏈（Peptide chain）延伸。白喉毒素的作用目標並非此處。\n- (C) 延長因子二負責運送胺基酸-tRNA（Aminoacyl-tRNA）。白喉毒素A次單元會使其ADP核糖化。此選項正確。\n- (D) 延長因子三（Elongation factor-3）主要存在於酵母（Yeast）等真菌（Fungi）。人類細胞中缺乏此因子。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n白喉毒素（Diphtheria toxin）屬於AB型外毒素（Exotoxin）。B次單元（B subunit）負責結合宿主細胞（Host cell）接受器（Receptor）。A次單元（A subunit）進入細胞後發揮酵素（Enzyme）活性。該酵素會將ADP核糖（ADP-ribose）轉移至延長因子二（Elongation factor-2）。此修飾作用會使延長因子二失去功能。細胞內的蛋白質合成（Protein synthesis）過程因此被中斷。\n\n**選項解析**\n- (A) 核糖體（Ribosome）40S次單元主要參與轉譯（Translation）起始。白喉毒素不直接作用於此構造。\n- (B) 核糖體60S次單元參與肽鏈（Peptide chain）延伸。白喉毒素的作用目標並非此處。\n- (C) 延長因子二負責讓核糖體沿著mRNA轉位（Translocation）。白喉毒素A次單元會使其ADP核糖化。此選項正確。\n- (D) 延長因子三（Elongation factor-3）主要存在於酵母（Yeast）等真菌（Fungi）。人類細胞中缺乏此因子。",
       "level": "checked"
     },
     "4": {
@@ -54,7 +54,7 @@
       "level": "checked"
     },
     "15": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n登革病毒（Dengue virus）屬於黃病毒科（Flaviviridae）。該病毒具有脂質包膜（lipid envelope）。包膜遇有機溶劑會溶解。因此乙醚（ether）或氯仿（chloroform）可使其失活。目前尚無特效抗病毒藥物（antiviral drugs）。\n\n**選項解析**\n- (A) 錯誤。登革病毒為包膜病毒（enveloped virus）。其脂質包膜遇乙醚或氯仿會破壞。病毒失去活性。\n- (B) 正確。登革病毒與C型肝炎病毒（Hepatitis C virus）同屬黃病毒科。兩者皆為單股正鏈RNA病毒（single-stranded positive-sense RNA virus）。\n- (C) 錯誤。登革病毒缺乏血球凝集素（hemagglutinin）。無法以血球凝集抑制實驗（hemagglutination inhibition test）分型。分型需靠中和試驗（neutralization test）。\n- (D) 錯誤。目前無專效抗登革熱藥物（anti-dengue drugs）。臨床僅能採支持性療法（supportive therapy）。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n登革病毒（Dengue virus）屬於黃病毒科（Flaviviridae）。該病毒具有脂質包膜（lipid envelope）。包膜遇有機溶劑會溶解。因此乙醚（ether）或氯仿（chloroform）可使其失活。目前尚無特效抗病毒藥物（antiviral drugs）。\n\n**選項解析**\n- (A) 錯誤。登革病毒為包膜病毒（enveloped virus）。其脂質包膜遇乙醚或氯仿會破壞。病毒失去活性。\n- (B) 正確。登革病毒與C型肝炎病毒（Hepatitis C virus）同屬黃病毒科。兩者皆為單股正鏈RNA病毒（single-stranded positive-sense RNA virus）。\n- (C) 錯誤。登革病毒有血球凝集活性，但血球凝集抑制實驗（hemagglutination inhibition test）在各型之間的交叉反應太強，無法分型。分型需靠中和試驗（neutralization test）。\n- (D) 錯誤。目前無專效抗登革熱藥物（anti-dengue drugs）。臨床僅能採支持性療法（supportive therapy）。",
       "level": "checked"
     },
     "16": {
@@ -74,7 +74,7 @@
       "level": "checked"
     },
     "20": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n腫瘤免疫監視（Tumor immune surveillance）依賴T細胞（T lymphocyte）與自然殺手細胞（Natural killer cell）清除異常細胞。CAR-T細胞療法（Chimeric antigen receptor T-cell therapy）臨床標準採用自體T細胞（Autologous T cell）。使用自身細胞可避免移植物抗宿主病（Graft-versus-host disease）。\n\n**選項解析**\n- (A) 敘述正確。健康人體具備免疫監視機制。T細胞與自然殺手細胞能辨識腫瘤抗原並執行細胞毒性作用。\n- (B) 敘述正確。單株抗體（Monoclonal antibody）如 rituximab 與 trastuzumab 結合腫瘤抗原。此結合可啟動補體依賴性細胞毒性（Complement-dependent cytotoxicity）與抗體依賴性細胞介導的細胞毒性（Antibody-dependent cell-mediated cytotoxicity）。\n- (C) 敘述錯誤。CAR-T細胞療法提取的是病人自身的T細胞。使用健康捐贈者細胞會引發嚴重排斥反應。臨床不採用異體來源。\n- (D) 敘述正確。免疫檢查點抑制劑（Immune checkpoint inhibitor）如抗CTLA-4抗體（Anti-CTLA-4 antibody）與抗PD-1抗體（Anti-PD-1 antibody）可阻斷抑制性訊號。此機制能解除T細胞的免疫耐受狀態。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n腫瘤免疫監視（Tumor immune surveillance）依賴T細胞（T lymphocyte）與自然殺手細胞（Natural killer cell）清除異常細胞。CAR-T細胞療法（Chimeric antigen receptor T-cell therapy）臨床標準採用自體T細胞（Autologous T cell）。使用自身細胞可避免移植物抗宿主病（Graft-versus-host disease）。\n\n**選項解析**\n- (A) 敘述正確。健康人體具備免疫監視機制。T細胞與自然殺手細胞能辨識腫瘤抗原並執行細胞毒性作用。\n- (B) 敘述正確。單株抗體（Monoclonal antibody）如 rituximab 與 trastuzumab 結合腫瘤抗原。此結合可啟動補體依賴性細胞毒性（Complement-dependent cytotoxicity）與抗體依賴性細胞介導的細胞毒性（Antibody-dependent cell-mediated cytotoxicity）。\n- (C) 敘述錯誤。CAR-T細胞療法提取的是病人自身的T細胞。使用健康捐贈者的細胞有移植物抗宿主病的風險，不是目前的標準作法。\n- (D) 敘述正確。免疫檢查點抑制劑（Immune checkpoint inhibitor）如抗CTLA-4抗體（Anti-CTLA-4 antibody）與抗PD-1抗體（Anti-PD-1 antibody）可阻斷抑制性訊號。此機制能解除T細胞的免疫耐受狀態。",
       "level": "checked"
     },
     "21": {
@@ -82,11 +82,11 @@
       "level": "checked"
     },
     "22": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n調理作用（opsonization）是指調理素（opsonin）結合於病原體（pathogen）表面，進而促進吞噬細胞（phagocytic cell）進行吞噬的過程。常見的調理素包含免疫球蛋白G（Immunoglobulin G）與補體片段（complement fragment）。吞噬細胞表面具備特定受體（receptor），可專一性辨識這些附著於病菌上的調理素。此結合機轉能顯著提升吞噬效率，屬於先天免疫（innate immunity）與後天免疫（adaptive immunity）的重要橋樑。\n\n**選項解析**\n- (A) Toll樣受體（Toll-like receptors）主要辨識病原相關分子模式（pathogen-associated molecular patterns），不直接結合調理素。\n- (B) 補體受體（complement receptors）可辨識結合於病菌表面的補體片段，進而啟動吞噬作用，為正確答案。\n- (C) 凝集素樣受體（lectin-like receptors）主要參與甘露糖結合途徑（mannose-binding lectin pathway），非調理作用的主要辨識受體。\n- (D) 趨化因子受體（chemokine receptors）負責引導白血球（leukocyte）趨化移動，與調理素辨識無關。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n調理作用（opsonization）是指調理素（opsonin）結合於病原體（pathogen）表面，進而促進吞噬細胞（phagocytic cell）進行吞噬的過程。常見的調理素包含免疫球蛋白G（Immunoglobulin G）與補體片段（complement fragment）。吞噬細胞表面具備特定受體（receptor），可專一性辨識這些附著於病菌上的調理素。此結合機轉能顯著提升吞噬效率，屬於先天免疫（innate immunity）與後天免疫（adaptive immunity）的重要橋樑。\n\n**選項解析**\n- (A) Toll樣受體（Toll-like receptors）主要辨識病原相關分子模式（pathogen-associated molecular patterns），不直接結合調理素。\n- (B) 補體受體（complement receptors）可辨識結合於病菌表面的補體片段，進而啟動吞噬作用，為正確答案。\n- (C) 凝集素樣受體（lectin-like receptors）直接辨識病原體表面的醣類，不是辨識調理素。\n- (D) 趨化因子受體（chemokine receptors）負責引導白血球（leukocyte）趨化移動，與調理素辨識無關。",
       "level": "checked"
     },
     "23": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n共濟失調微血管擴張症候群（ataxia-telangiectasia）屬遺傳疾病。患者ATM蛋白（ATM protein）失活。該蛋白專司DNA雙股斷裂（DNA double-strand break）修復。V(D)J重組（V(D)J recombination）需依賴此路徑。修復缺陷會阻斷B細胞（B cell）與T細胞（T cell）成熟。淋巴球（lymphocyte）數量因而下降。\n\n**選項解析**\n- (A) 正確。V(D)J重組（V(D)J recombination）會製造DNA雙股斷裂。ATM蛋白缺陷使修復失敗，直接導致淋巴球發育受阻。\n- (B) 錯誤。無法產生IgM抗體（IgM antibody）屬次發現象。此非根本機轉。\n- (C) 錯誤。MHC class I（major histocompatibility complex class I）負責內源性抗原呈現。其缺陷與本病無關。\n- (D) 錯誤。MHC class II（major histocompatibility complex class II）負責外源性抗原呈現。其缺陷非致病主因。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n共濟失調微血管擴張症候群（ataxia-telangiectasia）屬遺傳疾病。患者ATM蛋白（ATM protein）失活。該蛋白專司DNA雙股斷裂（DNA double-strand break）修復。V(D)J重組（V(D)J recombination）需依賴此路徑。修復缺陷會阻斷B細胞（B cell）與T細胞（T cell）成熟。淋巴球（lymphocyte）數量因而下降。\n\n**選項解析**\n- (A) 正確。V(D)J重組（V(D)J recombination）會製造DNA雙股斷裂。ATM蛋白缺陷使修復失敗，直接導致淋巴球發育受阻。\n- (B) 錯誤。患者常見的是IgA、IgE或IgG亞型偏低，IgM抗體（IgM antibody）通常正常或偏高。\n- (C) 錯誤。MHC class I（major histocompatibility complex class I）負責內源性抗原呈現。其缺陷與本病無關。\n- (D) 錯誤。MHC class II（major histocompatibility complex class II）負責外源性抗原呈現。其缺陷非致病主因。",
       "level": "checked"
     },
     "24": {
@@ -106,19 +106,19 @@
       "level": "checked"
     },
     "28": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n氣喘（Asthma）與異位性皮膚炎（Atopic dermatitis）屬第一型過敏反應（Type I hypersensitivity）。此機轉由輔助型T細胞第二型（Th2 cell）主導。該細胞分泌介白素五（Interleukin-5, IL-5）與介白素四（Interleukin-4, IL-4）。介白素四誘導B細胞（B cell）轉換。轉換後之B細胞會分泌免疫球蛋白E（Immunoglobulin E, IgE）。患者血清因此呈現高濃度免疫球蛋白E（Immunoglobulin E, IgE）。\n\n**選項解析**\n- (A) 免疫球蛋白A（Immunoglobulin A, IgA）主要分佈於黏膜。它不參與此類過敏反應。\n- (B) 輔助型T細胞第二型分泌介白素五。此細胞激素促使血清免疫球蛋白E（Immunoglobulin E, IgE）升高。正確。\n- (C) 干擾素伽瑪（Interferon-gamma, IFN-γ）屬輔助型T細胞第一型（Th1 cell）產物。此物質會抑制過敏反應。\n- (D) 干擾素伽瑪（Interferon-gamma, IFN-γ）不參與過敏機轉。此組合與臨床表現不符。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n氣喘（Asthma）與異位性皮膚炎（Atopic dermatitis）屬第一型過敏反應（Type I hypersensitivity）。此機轉由輔助型T細胞第二型（Th2 cell）主導。該細胞分泌介白素五（Interleukin-5, IL-5）與介白素四（Interleukin-4, IL-4）。介白素四誘導B細胞（B cell）轉換。轉換後之B細胞會分泌免疫球蛋白E（Immunoglobulin E, IgE）。患者血清因此呈現高濃度免疫球蛋白E（Immunoglobulin E, IgE）。\n\n**選項解析**\n- (A) 免疫球蛋白A（Immunoglobulin A, IgA）主要分佈於黏膜。它不參與此類過敏反應。\n- (B) 正確。輔助型T細胞第二型分泌的介白素五會活化嗜酸性球，介白素四則使血清免疫球蛋白E（Immunoglobulin E, IgE）升高。\n- (C) 干擾素伽瑪（Interferon-gamma, IFN-γ）屬輔助型T細胞第一型（Th1 cell）產物。此物質會抑制過敏反應。\n- (D) 干擾素伽瑪（Interferon-gamma, IFN-γ）不參與過敏機轉。此組合與臨床表現不符。",
       "level": "checked"
     },
     "29": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n本題考查食源性寄生蟲感染的臨床表現與傳播途徑。有棘頜口線蟲（Gnathostoma spinigerum）的感染源為未煮熟的淡水魚（freshwater fish）。幼蟲進入人體後會在皮下組織（subcutaneous tissue）遷移。遷移過程會引發嗜酸性白血球（eosinophil）浸潤。眼眶周圍浮腫（edema）與腹痛（abdominal pain）為典型早期症狀。\n\n**選項解析**\n- (A) 蟠尾絲蟲（Onchocerca volvulus）由黑蠅（blackfly）叮咬傳播。主要引起皮膚結節與視網膜炎（retinitis）。與食用生魚片無關。\n- (B) 有棘頜口線蟲符合病史。食用生淡水魚後幼蟲侵入腸道（intestine）。幼蟲穿過腸壁進入體腔與皮下組織。眼眶浮腫與摘除小型幼蟲為特徵性表現。\n- (C) 東方眼蟲（Thelazia callipaeda）寄生於結膜囊（conjunctival sac）。由果蠅（fruit fly）媒介傳播。不會因吃生魚感染。亦不引起深部組織浮腫。\n- (D) 麥地那線蟲（Dracunculus medinensis）透過飲用含劍水蚤（copepod）的生水感染。成蟲體長可達數十公分。主要引起下肢水泡（blister）與潰瘍（ulcer）。與本題蟲體大小不符。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n本題考查食源性寄生蟲感染的臨床表現與傳播途徑。有棘頜口線蟲（Gnathostoma spinigerum）的感染源為未煮熟的淡水魚（freshwater fish）。幼蟲進入人體後會在皮下組織（subcutaneous tissue）遷移。遷移過程會引發嗜酸性白血球（eosinophil）浸潤。眼眶周圍浮腫（edema）與腹痛（abdominal pain）為典型早期症狀。\n\n**選項解析**\n- (A) 蟠尾絲蟲（Onchocerca volvulus）由黑蠅（blackfly）叮咬傳播。主要引起皮膚結節與角膜炎（keratitis）。與食用生魚片無關。\n- (B) 有棘頜口線蟲符合病史。食用生淡水魚後幼蟲侵入腸道（intestine）。幼蟲穿過腸壁進入體腔與皮下組織。眼眶浮腫與摘除小型幼蟲為特徵性表現。\n- (C) 東方眼蟲（Thelazia callipaeda）寄生於結膜囊（conjunctival sac）。由果蠅（fruit fly）媒介傳播。不會因吃生魚感染。亦不引起深部組織浮腫。\n- (D) 麥地那線蟲（Dracunculus medinensis）透過飲用含劍水蚤（copepod）的生水感染。成蟲體長可達數十公分。主要引起下肢水泡（blister）與潰瘍（ulcer）。與本題蟲體大小不符。",
       "level": "checked"
     },
     "30": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n鞭蟲（Trichuris trichiura）的生活史屬於直接型。感染性蟲卵經口進入人體。幼蟲在十二指腸（duodenum）孵化。幼蟲隨後移行並定居於盲腸（cecum）與結腸（colon）。蟲體在此處直接發育為成蟲。此過程無需經過其他器官遷移。\n\n**選項解析**\n- (A) 正確。幼蟲在腸道內直接發育為成蟲。此特徵符合直接型生活史。\n- (B) 正確。成蟲前端鑽入大腸（large intestine）黏膜。蟲體主要寄生於盲腸與結腸。\n- (C) 錯誤。鞭蟲不會引起自體感染（autoinfection）。自體感染常見於蛔蟲（Ascaris lumbricoides）。鞭蟲蟲卵需於外界土壤中發育。成熟後才具感染性。\n- (D) 正確。幼童重度感染會刺激腸黏膜。患者會出現頻繁腹瀉。排便動作可能導致直腸脫垂（rectal prolapse）。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n鞭蟲（Trichuris trichiura）的生活史屬於直接型。感染性蟲卵經口進入人體。幼蟲在十二指腸（duodenum）孵化。幼蟲隨後移行並定居於盲腸（cecum）與結腸（colon）。蟲體在此處直接發育為成蟲。此過程無需經過其他器官遷移。\n\n**選項解析**\n- (A) 正確。幼蟲在腸道內直接發育為成蟲。此特徵符合直接型生活史。\n- (B) 正確。成蟲前端鑽入大腸（large intestine）黏膜。蟲體主要寄生於盲腸與結腸。\n- (C) 錯誤。鞭蟲不會引起自體感染（autoinfection）。自體感染常見於糞小桿線蟲（Strongyloides stercoralis）與蟯蟲（Enterobius vermicularis）。鞭蟲蟲卵需於外界土壤中發育。成熟後才具感染性。\n- (D) 正確。幼童重度感染會刺激腸黏膜。患者會出現頻繁腹瀉。排便動作可能導致直腸脫垂（rectal prolapse）。",
       "level": "checked"
     },
     "31": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n本題考查腸道寄生蟲（intestinal parasite）的感染途徑與臨床表現。廣節裂頭絛蟲（Diphyllobothrium latum）成蟲（adult worm）寄生於人體空腸（jejunum）近端。蟲體（worm body）會競爭性攝取宿主（host）腸道內的維他命B₁₂（vitamin B12）。此機轉會導致患者出現巨幼紅血球貧血（megaloblastic anemia）。\n\n**選項解析**\n- (A) 錯誤。中華肝吸蟲（Clonorchis sinensis）主要寄生於膽管（bile duct）。不會造成維他命B₁₂缺乏。\n- (B) 錯誤。橫川吸蟲（Metagonimus yokogawai）寄生於人體小腸（small intestine）。臨床症狀（clinical symptoms）輕微且無貧血表現。\n- (C) 正確。廣節裂頭絛蟲符合題幹敘述。頭節沒有吸盤，兩側各有一條吸溝（bothrium）。會競爭性吸收維他命B₁₂而引發貧血。\n- (D) 錯誤。增生性裂頭幼蟲（Sparganum proliferum）為裂頭絛蟲（Diphyllobothrium）的幼蟲階段。主要寄生於皮下組織（subcutaneous tissue）或眼部（eye）。不會寄生於腸道。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n本題考查腸道寄生蟲（intestinal parasite）的感染途徑與臨床表現。廣節裂頭絛蟲（Diphyllobothrium latum）成蟲（adult worm）寄生於人體空腸（jejunum）近端。蟲體（worm body）會競爭性攝取宿主（host）腸道內的維他命B₁₂（vitamin B12）。此機轉會導致患者出現巨幼紅血球貧血（megaloblastic anemia）。\n\n**選項解析**\n- (A) 錯誤。中華肝吸蟲（Clonorchis sinensis）主要寄生於膽管（bile duct）。不會造成維他命B₁₂缺乏。\n- (B) 錯誤。橫川吸蟲（Metagonimus yokogawai）寄生於人體小腸（small intestine）。臨床症狀（clinical symptoms）輕微且無貧血表現。\n- (C) 正確。廣節裂頭絛蟲符合題幹敘述。頭節沒有吸盤，兩側各有一條吸溝（bothrium）。會競爭性吸收維他命B₁₂而引發貧血。\n- (D) 錯誤。增生性裂頭幼蟲（Sparganum proliferum）為另一類裂頭絛蟲的幼蟲階段，不是廣節裂頭絛蟲。主要寄生於皮下組織（subcutaneous tissue）或眼部（eye）。不會寄生於腸道。",
       "level": "checked"
     },
     "32": {
@@ -158,7 +158,7 @@
       "level": "checked"
     },
     "41": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n紫外線（Ultraviolet radiation）依波長分為紫外線A（Ultraviolet A）、紫外線B（Ultraviolet B）與紫外線C（Ultraviolet C）。波長越短者能量越高。平流層臭氧層（Stratospheric ozone layer）會完全吸收紫外線C。該波段無法穿透大氣抵達地表。地表生物實際受到的輻射傷害主要來自紫外線A與紫外線B。\n\n**選項解析**\n- (A) 紫外線C能量雖最高，但會被大氣層完全過濾。該輻射無法到達地表，故對地表生物傷害並非最大。此敘述與環境衛生事實不符。\n- (B) 紫外線A波長最長，介於三百一十五至四百奈米。該波段穿透力強，可深入真皮層（Dermis）。敘述正確。\n- (C) 紫外線B能量較高，能直接造成去氧核糖核酸（Deoxyribonucleic acid）斷裂。長期暴露會顯著提升皮膚癌（Skin cancer）發生率。敘述正確。\n- (D) 平流層臭氧稀薄會使更多紫外線B進入對流層。該輻射會促進光化學反應，進而增加對流層臭氧（Tropospheric ozone）濃度。敘述正確。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n紫外線（Ultraviolet radiation）依波長分為紫外線A（Ultraviolet A）、紫外線B（Ultraviolet B）與紫外線C（Ultraviolet C）。波長越短者能量越高。平流層臭氧層（Stratospheric ozone layer）會完全吸收紫外線C。該波段無法穿透大氣抵達地表。地表生物實際受到的輻射傷害主要來自紫外線A與紫外線B。\n\n**選項解析**\n- (A) 紫外線C能量雖最高，但會被大氣層完全過濾。該輻射無法到達地表，故對地表生物傷害並非最大。此敘述與環境衛生事實不符。\n- (B) 紫外線A波長最長，介於三百一十五至四百奈米。該波段穿透力強，可深入真皮層（Dermis）。敘述正確。\n- (C) 紫外線B能量較高，會讓去氧核糖核酸（Deoxyribonucleic acid）形成嘧啶二聚體（pyrimidine dimer）。長期暴露會顯著提升皮膚癌（Skin cancer）發生率。敘述正確。\n- (D) 平流層臭氧稀薄會使更多紫外線B進入對流層。該輻射會促進光化學反應，進而增加對流層臭氧（Tropospheric ozone）濃度。敘述正確。",
       "level": "checked"
     },
     "42": {
@@ -206,7 +206,7 @@
       "level": "checked"
     },
     "54": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n脂醣肽類（lipoglycopeptide）藥物抑制革蘭氏陽性菌（Gram-positive bacteria）細胞壁合成。vancomycin 結合D-丙胺酸-D-丙胺酸（D-Ala-D-Ala）以阻斷肽聚醣（peptidoglycan）交聯。細菌若將末端改為D-丙胺酸-D-乳酸（D-Ala-D-Lac），即可降低藥物親和力。新型衍生物對腸球菌（Enterococcus）的抗菌譜仍有明確限制。\n\n**選項解析**\n- (A) 正確。抗藥性因細菌改變細胞壁前驅物末端，導致藥物失去與肽聚醣結合的能力。\n- (B) 正確。vancomycin 合併 cefotaxime 具協同作用，可治療對盤尼西林（penicillin）抗藥的肺炎鏈球菌（Streptococcus pneumoniae）感染。\n- (C) 正確。telavancin 能穿透細胞膜並抑制細胞壁合成，可用於治療對 vancomycin 耐受的革蘭氏陽性菌感染。\n- (D) 錯誤。dalbavancin 僅用於急性細菌性皮膚及皮膚結構感染（acute bacterial skin and skin structure infections）。該藥對耐 vancomycin 腸球菌（vancomycin-resistant enterococci）無療效。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n脂醣肽類（lipoglycopeptide）藥物抑制革蘭氏陽性菌（Gram-positive bacteria）細胞壁合成。vancomycin 結合D-丙胺酸-D-丙胺酸（D-Ala-D-Ala）以阻斷肽聚醣（peptidoglycan）交聯。細菌若將末端改為D-丙胺酸-D-乳酸（D-Ala-D-Lac），即可降低藥物親和力。新型衍生物對腸球菌（Enterococcus）的抗菌譜仍有明確限制。\n\n**選項解析**\n- (A) 正確。抗藥性因細菌改變細胞壁前驅物末端，導致藥物失去與肽聚醣結合的能力。\n- (B) 正確。vancomycin 合併 cefotaxime 具協同作用，可治療對盤尼西林（penicillin）抗藥的肺炎鏈球菌（Streptococcus pneumoniae）感染。\n- (C) 正確。telavancin 除了抑制細胞壁合成，也會破壞細菌的細胞膜，可用於治療對 vancomycin 耐受的革蘭氏陽性菌感染。\n- (D) 錯誤。dalbavancin 僅用於急性細菌性皮膚及皮膚結構感染（acute bacterial skin and skin structure infections）。該藥對耐 vancomycin 腸球菌（vancomycin-resistant enterococci）無療效。",
       "level": "checked"
     },
     "55": {
@@ -222,7 +222,7 @@
       "level": "checked"
     },
     "58": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n血栓溶解藥物（thrombolytic drugs）主要透過活化血漿素原（plasminogen）來溶解血栓。臨床首選具纖維蛋白（fibrin）專一性的藥物。此類藥物能局部活化血栓內的血漿素原。全身性使用會大幅增加出血風險。\n\n**選項解析**\n- (A) 鏈激酶（streptokinase）為細菌蛋白，易引發過敏反應。組織型血漿素原活化劑（tissue plasminogen activator, t-PA）為人體同源蛋白，過敏率較低。此敘述正確。\n- (B) 鏈激酶需先與血漿素原結合。形成複合物後才能活化其他血漿素原。此敘述正確。\n- (C) 血漿素（plasmin）半衰期極短，僅約數分鐘。直接靜脈注射無法維持有效血中濃度。臨床必須注射前驅藥物於體內活化。此敘述錯誤。\n- (D) 組織型血漿素原活化劑對結合纖維蛋白的血漿素原親和力高。此特性可減少全身性出血併發症。此敘述正確。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n血栓溶解藥物（thrombolytic drugs）主要透過活化血漿素原（plasminogen）來溶解血栓。臨床首選具纖維蛋白（fibrin）專一性的藥物。此類藥物能局部活化血栓內的血漿素原。全身性使用會大幅增加出血風險。\n\n**選項解析**\n- (A) 鏈激酶（streptokinase）為細菌蛋白，易引發過敏反應。組織型血漿素原活化劑（tissue plasminogen activator, t-PA）為人體同源蛋白，過敏率較低。此敘述正確。\n- (B) 鏈激酶需先與血漿素原結合。形成複合物後才能活化其他血漿素原。此敘述正確。\n- (C) 血漿素（plasmin）半衰期極短，僅約數分鐘。直接靜脈注射無法維持有效血中濃度。臨床上給的是活化劑，讓體內的血漿素原轉成血漿素。此敘述錯誤。\n- (D) 組織型血漿素原活化劑對結合纖維蛋白的血漿素原親和力高。此特性可減少全身性出血併發症。此敘述正確。",
       "level": "checked"
     },
     "59": {
@@ -242,7 +242,7 @@
       "level": "checked"
     },
     "63": {
-      "text": "**答案：D**\n\n**關鍵觀念**\nthiazide 類利尿劑作用於腎臟遠曲小管（distal convoluted tubule）。此藥物會抑制鈉離子（sodium ion）與氯離子（chloride ion）共運送體。鈉離子再吸收會減少。腎臟排鉀量會因此增加。患者容易出現低血鉀（hypokalemia）。\n\n**選項解析**\n- (A) 正確。此藥物阻斷該共運送體。鈉離子與氯離子再吸收受到抑制。\n- (B) 正確。此藥物會促進鈣離子（calcium ion）再吸收。尿液鈣離子濃度會下降。可用於治療原發性高鈣尿（idiopathic hypercalciuria）。\n- (C) 正確。此藥物會干擾胰島素（insulin）分泌。細胞對葡萄糖（glucose）的利用會減少。患者可能出現高血糖（hyperglycemia）。\n- (D) 錯誤。此藥物會增加遠曲小管的鈉離子濃度。鈉鉀交換作用會增強。鉀離子（potassium ion）會大量排入尿液。患者會出現低血鉀。選項敘述與事實相反。",
+      "text": "**答案：D**\n\n**關鍵觀念**\nthiazide 類利尿劑作用於腎臟遠曲小管（distal convoluted tubule）。此藥物會抑制鈉離子（sodium ion）與氯離子（chloride ion）共運送體。鈉離子再吸收會減少。腎臟排鉀量會因此增加。患者容易出現低血鉀（hypokalemia）。\n\n**選項解析**\n- (A) 正確。此藥物阻斷該共運送體。鈉離子與氯離子再吸收受到抑制。\n- (B) 正確。此藥物會促進鈣離子（calcium ion）再吸收。尿液鈣離子濃度會下降。可用於治療原發性高鈣尿（idiopathic hypercalciuria）。\n- (C) 正確。此藥物會干擾胰島素（insulin）分泌。細胞對葡萄糖（glucose）的利用會減少。患者可能出現高血糖（hyperglycemia）。\n- (D) 錯誤。此藥物會增加送到集合管（collecting duct）的鈉離子。鈉鉀交換作用會增強。鉀離子（potassium ion）會大量排入尿液。患者會出現低血鉀。選項敘述與事實相反。",
       "level": "checked"
     },
     "64": {
@@ -274,7 +274,7 @@
       "level": "conflict"
     },
     "71": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n低血鈉症（hyponatremia）常伴隨血管加壓素（vasopressin）作用過強。治療需阻斷腎臟集合管（collecting duct）的血管加壓素第二型受體（vasopressin V₂ receptor）。此舉可促進自由水（free water）排出。血鈉濃度（serum sodium concentration）因而回升。\n\n**選項解析**\n- (A) selepressin 為血管加壓素第一型受體（vasopressin V₁ receptor）作用劑。主要用於肝腎症候群（hepatorenal syndrome）。不具抗利尿作用。\n- (B) terlipressin 同樣為血管加壓素第一型受體（vasopressin V₁ receptor）作用劑。臨床用於食道靜脈曲張出血（esophageal variceal bleeding）。無法改善低血鈉症。\n- (C) conivaptan 為非選擇性血管加壓素受體（vasopressin receptor）阻斷劑。同時阻斷第一型與第二型受體（V₁ and V₂ receptors）。因靜脈注射（intravenous injection）限制較多，非首選。\n- (D) tolvaptan 為口服選擇性血管加壓素第二型受體（vasopressin V₂ receptor）阻斷劑。專一阻斷腎臟抗利尿作用。能有效提升血鈉（serum sodium）且為正確答案。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n低血鈉症（hyponatremia）常伴隨血管加壓素（vasopressin）作用過強。治療需阻斷腎臟集合管（collecting duct）的血管加壓素第二型受體（vasopressin V₂ receptor）。此舉可促進自由水（free water）排出。血鈉濃度（serum sodium concentration）因而回升。\n\n**選項解析**\n- (A) selepressin 為血管加壓素第一型受體（vasopressin V₁ receptor）作用劑。曾研究用於敗血性休克（septic shock）。不具抗利尿作用。\n- (B) terlipressin 同樣為血管加壓素第一型受體（vasopressin V₁ receptor）作用劑。臨床用於食道靜脈曲張出血（esophageal variceal bleeding）。無法改善低血鈉症。\n- (C) conivaptan 為非選擇性血管加壓素受體（vasopressin receptor）阻斷劑。同時阻斷第一型與第二型受體（V₁ and V₂ receptors）。因靜脈注射（intravenous injection）限制較多，非首選。\n- (D) tolvaptan 為口服選擇性血管加壓素第二型受體（vasopressin V₂ receptor）阻斷劑。專一阻斷腎臟抗利尿作用。能有效提升血鈉（serum sodium）且為正確答案。",
       "level": "checked"
     },
     "72": {
@@ -294,7 +294,7 @@
       "level": "checked"
     },
     "76": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n介白素-17（interleukin-17）主要由T淋巴球（T lymphocyte）分泌。此細胞負責活化巨噬細胞（macrophage）並促進肉芽腫（granuloma）形成。缺乏時會削弱抗胞內菌防禦。患者易受結核分枝桿菌（Mycobacterium tuberculosis）感染並發展為冷膿瘍（cold abscess）。\n\n**選項解析**\n- (A) 介白素-17（interleukin-17）主要功能是招募嗜中性白血球（neutrophil）。缺乏時反而減少該細胞浸潤。此選項錯誤。\n- (B) 尋常型天皰瘡（pemphigus vulgaris）屬自體免疫疾病（autoimmune disease）。病因為抗體（antibody）攻擊表皮。與T淋巴球缺乏無關。此選項錯誤。\n- (C) 類天皰瘡（bullous pemphigoid）病因為抗體攻擊半橋粒（hemidesmosome）。主要引發嗜酸性球（eosinophil）浸潤。與T淋巴球缺乏無關。此選項錯誤。\n- (D) 冷膿瘍為結核病（tuberculosis）典型病變。介白素-17（interleukin-17）參與肉芽腫維持。缺乏時易導致病灶液化。此選項正確。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n介白素-17（interleukin-17）主要由T_H17細胞分泌，負責招募嗜中性白血球（neutrophil），對抗細菌和黴菌。缺乏時容易反覆感染，形成的膿瘍少了紅、熱等急性發炎表現，稱為冷膿瘍（cold abscess），典型的例子是高免疫球蛋白E症候群（hyper-IgE syndrome）。\n\n**選項解析**\n- (A) 介白素-17（interleukin-17）主要功能是招募嗜中性白血球（neutrophil）。缺乏時反而減少該細胞浸潤。此選項錯誤。\n- (B) 尋常型天皰瘡（pemphigus vulgaris）屬自體免疫疾病（autoimmune disease）。病因為抗體（antibody）攻擊表皮。與T淋巴球缺乏無關。此選項錯誤。\n- (C) 類天皰瘡（bullous pemphigoid）病因為抗體攻擊半橋粒（hemidesmosome）。主要引發嗜酸性球（eosinophil）浸潤。與T淋巴球缺乏無關。此選項錯誤。\n- (D) 缺乏介白素-17時，嗜中性白血球招募不足，膿瘍沒有明顯的紅、熱，就是冷膿瘍。此選項正確。",
       "level": "checked"
     },
     "77": {
@@ -322,7 +322,7 @@
       "level": "checked"
     },
     "83": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n遺傳性視網膜母細胞瘤（retinoblastoma）源於RB1基因（RB1 gene）的生殖細胞突變。RB1基因屬於腫瘤抑制基因（tumor suppressor gene），負責調控細胞週期（cell cycle）的G1期至S期轉換。患者全身細胞皆帶有單一突變等位基因，極易發生第二次打擊（second hit），病理學文獻明確指出骨肉瘤（osteosarcoma）為最常見繼發腫瘤。\n\n**選項解析**\n- (A) 白血病（leukemia）非典型繼發腫瘤。其發生率未顯著升高。\n- (B) 淋巴瘤（lymphoma）與RB1基因缺失無直接關聯。非首選答案。\n- (C) 骨肉瘤為正確答案。RB1基因功能喪失會促進成骨細胞（osteoblast）惡性轉化。此為最常見併發症。\n- (D) 肝母細胞瘤（hepatoblastoma）主要與TP53基因（TP53 gene）突變有關。非本病典型併發症。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n遺傳性視網膜母細胞瘤（retinoblastoma）源於RB1基因（RB1 gene）的生殖細胞突變。RB1基因屬於腫瘤抑制基因（tumor suppressor gene），負責調控細胞週期（cell cycle）的G1期至S期轉換。患者全身細胞皆帶有單一突變等位基因，極易發生第二次打擊（second hit），病理學文獻明確指出骨肉瘤（osteosarcoma）為最常見繼發腫瘤。\n\n**選項解析**\n- (A) 白血病（leukemia）非典型繼發腫瘤。其發生率未顯著升高。\n- (B) 淋巴瘤（lymphoma）與RB1基因缺失無直接關聯。非首選答案。\n- (C) 骨肉瘤為正確答案。RB1基因功能喪失會促進成骨細胞（osteoblast）惡性轉化。此為最常見併發症。\n- (D) 肝母細胞瘤（hepatoblastoma）主要與Wnt／β-catenin路徑活化有關，例如CTNNB1或APC基因突變。非本病典型併發症。",
       "level": "checked"
     },
     "84": {

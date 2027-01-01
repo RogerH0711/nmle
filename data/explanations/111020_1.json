@@ -2,7 +2,7 @@
   "model": "Qwen3.6-27B",
   "questions": {
     "1": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n滑車神經核（trochlear nucleus）位於中腦（midbrain）下部。其神經元發出的軸突（axon）會在腦幹（brainstem）內完全交叉至對側。交叉後的神經纖維會繞行中腦頂蓋（tectum）背側離開。此為所有腦神經（cranial nerve）中唯一背側出腦的構造。\n\n**選項解析**\n- (A) 錯誤。動眼神經核（oculomotor nucleus）位於大腦腳間窩（interpeduncular fossa）深部。其纖維不交叉。直接由中腦腹側離開。\n- (B) 正確。滑車神經核纖維出核後即在腦幹內交叉。交叉後繞至背側出腦。符合題幹描述。\n- (C) 錯誤。外旋神經核（abducens nucleus）位於橋腦（pons）下部。其纖維不交叉。由橋延溝（pontomedullary sulcus）腹側離開。\n- (D) 錯誤。舌下神經核（hypoglossal nucleus）位於延髓（medulla oblongata）錐體（pyramid）深部。其纖維不交叉。由延髓前外側離開。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n滑車神經核（trochlear nucleus）位於中腦（midbrain）下部。其神經元發出的軸突（axon）會在腦幹（brainstem）內完全交叉至對側。交叉後的神經纖維會繞行中腦頂蓋（tectum）背側離開。此為所有腦神經（cranial nerve）中唯一背側出腦的構造。\n\n**選項解析**\n- (A) 錯誤。動眼神經核（oculomotor nucleus）位於中腦上丘高度、導水管腹側。其纖維不交叉。直接由中腦腹側離開。\n- (B) 正確。滑車神經核纖維出核後即在腦幹內交叉。交叉後繞至背側出腦。符合題幹描述。\n- (C) 錯誤。外旋神經核（abducens nucleus）位於橋腦（pons）下部。其纖維不交叉。由橋延溝（pontomedullary sulcus）腹側離開。\n- (D) 錯誤。舌下神經核（hypoglossal nucleus）位於延髓（medulla oblongata）背側、第四腦室底的下方。其纖維不交叉。由延髓前外側離開。",
       "level": "checked"
     },
     "2": {
@@ -30,11 +30,11 @@
       "level": "checked"
     },
     "8": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n淚液由淚腺（lacrimal gland）分泌。液體經淚點（lacrimal punctum）流入淚小管（lacrimal canaliculus）。淚液隨後匯聚於淚囊（lacrimal sac）。淚囊向下延伸形成鼻淚管（nasolacrimal duct）。此管道穿過眼眶內側壁（medial wall of orbit）。鼻淚管最終開口於下鼻道（inferior nasal meatus）。此路徑負責將淚液引流至鼻腔（nasal cavity）。\n\n**選項解析**\n- (A) 最上鼻道（superior nasal meatus）位於上鼻甲（superior nasal concha）下方。此處主要負責蝶竇（sphenoid sinus）引流。與鼻淚管無關。\n- (B) 上鼻道位於上鼻甲下方。此處接收後篩竇（posterior ethmoidal sinus）分泌物。非淚液引流位置。\n- (C) 中鼻道（middle nasal meatus）位於中鼻甲（middle nasal concha）下方。此處為前篩竇（anterior ethmoidal sinus）、額竇（frontal sinus）及上頜竇（maxillary sinus）引流處。\n- (D) 下鼻道位於下鼻甲（inferior nasal concha）下方。鼻淚管末端確實開口於此。為正確答案。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n淚液由淚腺（lacrimal gland）分泌。液體經淚點（lacrimal punctum）流入淚小管（lacrimal canaliculus）。淚液隨後匯聚於淚囊（lacrimal sac）。淚囊向下延伸形成鼻淚管（nasolacrimal duct）。此管道穿過眼眶內側壁（medial wall of orbit）。鼻淚管最終開口於下鼻道（inferior nasal meatus）。此路徑負責將淚液引流至鼻腔（nasal cavity）。\n\n**選項解析**\n- (A) 最上鼻道（supreme nasal meatus）與蝶篩隱窩（sphenoethmoidal recess）位於上鼻甲（superior nasal concha）上方，蝶竇（sphenoid sinus）引流到蝶篩隱窩。與鼻淚管無關。\n- (B) 上鼻道位於上鼻甲下方。此處接收後篩竇（posterior ethmoidal sinus）分泌物。非淚液引流位置。\n- (C) 中鼻道（middle nasal meatus）位於中鼻甲（middle nasal concha）下方。此處為前篩竇（anterior ethmoidal sinus）、額竇（frontal sinus）及上頜竇（maxillary sinus）引流處。\n- (D) 下鼻道位於下鼻甲（inferior nasal concha）下方。鼻淚管末端確實開口於此。為正確答案。",
       "level": "checked"
     },
     "9": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n鼓索神經（chorda tympani nerve）是面神經（facial nerve）的分支。該神經在中耳（middle ear）內走行。它會穿過岩鼓裂（petrotympanic fissure）離開顳骨（temporal bone）。此裂縫位於顳骨鱗部（squamous part）與岩部（petrous part）之間。穿過後神經進入顳下窩（infratemporal fossa）。此路徑為臨床解剖學的重要考點。\n\n**選項解析**\n- (A) 正確。岩鼓裂是鼓索神經離開中耳的通道。\n- (B) 錯誤。莖乳突孔（stylomastoid foramen）是面神經離開顳骨的主通道。鼓索神經在此孔上方已分出。\n- (C) 錯誤。乳突孔（mastoid foramen）主要讓乳突靜脈（mastoid emissary vein）通過。與腦神經走行無關。\n- (D) 錯誤。咽鼓室管（pharyngotympanic tube）連接中耳與鼻咽部（nasopharynx）。主要功能是平衡中耳壓力。神經不會由此離開。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n鼓索神經（chorda tympani nerve）是面神經（facial nerve）的分支。該神經在中耳（middle ear）內走行。它會穿過岩鼓裂（petrotympanic fissure）離開顳骨（temporal bone）。此裂縫位於顳骨下頜窩的後方、鼓部（tympanic part）與岩部（petrous part）之間。穿過後神經進入顳下窩（infratemporal fossa）。此路徑為臨床解剖學的重要考點。\n\n**選項解析**\n- (A) 正確。岩鼓裂是鼓索神經離開中耳的通道。\n- (B) 錯誤。莖乳突孔（stylomastoid foramen）是面神經離開顳骨的主通道。鼓索神經在此孔上方已分出。\n- (C) 錯誤。乳突孔（mastoid foramen）主要讓乳突靜脈（mastoid emissary vein）通過。與腦神經走行無關。\n- (D) 錯誤。咽鼓室管（pharyngotympanic tube）連接中耳與鼻咽部（nasopharynx）。主要功能是平衡中耳壓力。神經不會由此離開。",
       "level": "checked"
     },
     "10": {
@@ -50,7 +50,7 @@
       "level": "checked"
     },
     "13": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n蝶骨棘（spine of sphenoid bone）位於顱中窩（middle cranial fossa）後外側。此骨性突起為蝶鱗韌帶（sphenosquamous ligament）附著點。棘孔（foramen spinosum）開口於該棘正後方。兩者同屬蝶骨（sphenoid bone）且解剖位置相鄰。\n\n**選項解析**\n- (A) 盲孔（foramen cecum）位於額骨（frontal bone）與篩骨（ethmoid bone）交界。此孔位於顱前窩（anterior cranial fossa）正中線。距離目標甚遠。\n- (B) 腭大孔（greater palatine foramen）位於硬顎（hard palate）後方。此孔由腭骨（palatine bone）與上頜骨（maxilla）構成。位置屬口腔頂部。\n- (C) 棘孔開口於蝶骨棘後方。中腦膜動脈（middle meningeal artery）由此進入顱腔。兩者緊密相鄰。\n- (D) 莖乳突孔（stylomastoid foramen）位於顳骨（temporal bone）莖突（styloid process）與乳突（mastoid process）之間。此孔屬顱後窩（posterior cranial fossa）外側。距離目標較遠。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n蝶骨棘（spine of sphenoid bone）位於蝶骨大翼後角的下面。此骨性突起為蝶下頜韌帶（sphenomandibular ligament）附著點。棘孔（foramen spinosum）開口於該棘前方。兩者同屬蝶骨（sphenoid bone）且解剖位置相鄰。\n\n**選項解析**\n- (A) 盲孔（foramen cecum）位於額骨（frontal bone）與篩骨（ethmoid bone）交界。此孔位於顱前窩（anterior cranial fossa）正中線。距離目標甚遠。\n- (B) 腭大孔（greater palatine foramen）位於硬顎（hard palate）後方。此孔由腭骨（palatine bone）與上頜骨（maxilla）構成。位置屬口腔頂部。\n- (C) 棘孔開口於蝶骨棘前方。中腦膜動脈（middle meningeal artery）由此進入顱腔。兩者緊密相鄰。\n- (D) 莖乳突孔（stylomastoid foramen）位於顳骨（temporal bone）莖突（styloid process）與乳突（mastoid process）之間。此孔屬顱後窩（posterior cranial fossa）外側。距離目標較遠。",
       "level": "checked"
     },
     "14": {
@@ -74,11 +74,11 @@
       "level": "checked"
     },
     "19": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n橫膈（diaphragm）有三個主要裂口。主動脈裂口（aortic hiatus）位於第十二胸椎水平。此裂口主要容納主動脈（aorta）與胸管（thoracic duct）通過。考生需熟記各裂口對應的解剖構造與脊椎節段。\n\n**選項解析**\n- (A) 胸管正確。此淋巴管沿主動脈前方上行，並穿過主動脈裂口進入胸腔。\n- (B) 食道（esophagus）錯誤。食道與迷走神經（vagus nerve）穿過食道裂口（esophageal hiatus）。該裂口位於第十胸椎水平。\n- (C) 內胸動脈（internal thoracic artery）錯誤。此動脈走行於前胸壁肋軟骨後方。它不會穿過橫膈的任何裂口。\n- (D) 下膈靜脈（inferior phrenic vein）錯誤。此靜脈主要引流橫膈下部血液。它通常匯入下腔靜脈（inferior vena cava）或腎靜脈（renal vein），不經主動脈裂口。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n橫膈（diaphragm）有三個主要裂口。主動脈裂口（aortic hiatus）位於第十二胸椎水平。此裂口主要容納主動脈（aorta）與胸管（thoracic duct）通過。考生需熟記各裂口對應的解剖構造與脊椎節段。\n\n**選項解析**\n- (A) 胸管正確。此淋巴管在主動脈右側上行，穿過主動脈裂口進入胸腔。\n- (B) 食道（esophagus）錯誤。食道與迷走神經（vagus nerve）穿過食道裂口（esophageal hiatus）。該裂口位於第十胸椎水平。\n- (C) 內胸動脈（internal thoracic artery）錯誤。此動脈走行於前胸壁肋軟骨後方。它不會穿過橫膈的任何裂口。\n- (D) 下膈靜脈（inferior phrenic vein）錯誤。此靜脈主要引流橫膈下部血液。它通常匯入下腔靜脈（inferior vena cava）或腎靜脈（renal vein），不經主動脈裂口。",
       "level": "checked"
     },
     "20": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n左右性腺靜脈的匯入位置不同。左性腺靜脈（left gonadal vein）直接注入左腎靜脈（left renal vein）。右性腺靜脈（right gonadal vein）直接匯入下腔靜脈（inferior vena cava）。此解剖差異為醫師國考重點。\n\n**選項解析**\n- (A) 錯誤。右性腺靜脈才直接匯入下腔靜脈。左側路徑不同。\n- (B) 正確。左性腺靜脈垂直下行後，直接注入左腎靜脈。此為標準解剖學事實。\n- (C) 錯誤。左總髂靜脈（left common iliac vein）主要收集下肢與骨盆的靜脈血。它不接收性腺靜脈。\n- (D) 錯誤。下腸繫膜靜脈（inferior mesenteric vein）主要引流降結腸（descending colon）與直腸（rectum）的血液。它與性腺靜脈無連接。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n左右性腺靜脈的匯入位置不同。左性腺靜脈（left gonadal vein）直接注入左腎靜脈（left renal vein）。右性腺靜脈（right gonadal vein）直接匯入下腔靜脈（inferior vena cava）。此解剖差異為醫師國考重點。\n\n**選項解析**\n- (A) 錯誤。右性腺靜脈才直接匯入下腔靜脈。左側路徑不同。\n- (B) 正確。左性腺靜脈向上走行，以接近直角注入左腎靜脈。此為標準解剖學事實。\n- (C) 錯誤。左總髂靜脈（left common iliac vein）主要收集下肢與骨盆的靜脈血。它不接收性腺靜脈。\n- (D) 錯誤。下腸繫膜靜脈（inferior mesenteric vein）主要引流降結腸（descending colon）與直腸（rectum）的血液。它與性腺靜脈無連接。",
       "level": "checked"
     },
     "21": {
@@ -90,7 +90,7 @@
       "level": "checked"
     },
     "23": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n直腸（rectum）位於骨盆腔（pelvic cavity）內。其解剖位置需依賴周圍支撐構造維持。提肛肌（levator ani）構成骨盆底（pelvic floor）的主要肌肉層。肛尾韌帶（anococcygeal ligament）連接肛管（anal canal）與尾骨（coccyx）。這兩者共同固定直腸並維持其正常空間關係。臨床檢查時需了解此支撐機制。\n\n**選項解析**\n- (A) 直腸黏膜內側具有三條直腸橫襞（transverse rectal folds）。此選項敘述錯誤。\n- (B) 提肛肌與肛尾韌帶確實提供結構支撐。此選項敘述正確。\n- (C) 腹膜（peritoneum）覆蓋直腸上段前面與兩側。中段僅覆蓋前面。下段完全位於腹膜外。此選項敘述錯誤。\n- (D) 肛管直腸彎曲（anorectal flexure）角度約為八十度。此彎曲主要由提肛肌收縮形成。尾骨肌（coccygeus）並非主要成因。此選項敘述錯誤。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n直腸（rectum）位於骨盆腔（pelvic cavity）內。其解剖位置需依賴周圍支撐構造維持。提肛肌（levator ani）構成骨盆底（pelvic floor）的主要肌肉層。肛尾韌帶（anococcygeal ligament）連接肛管（anal canal）與尾骨（coccyx）。這兩者共同固定直腸並維持其正常空間關係。臨床檢查時需了解此支撐機制。\n\n**選項解析**\n- (A) 直腸黏膜內側具有三條直腸橫襞（transverse rectal folds）。此選項敘述錯誤。\n- (B) 提肛肌與肛尾韌帶確實提供結構支撐。此選項敘述正確。\n- (C) 腹膜（peritoneum）覆蓋直腸上段前面與兩側。中段僅覆蓋前面。下段完全位於腹膜外。此選項敘述錯誤。\n- (D) 肛管直腸彎曲（anorectal flexure）角度約為八十度。此彎曲主要由提肛肌中的恥骨直腸肌（puborectalis）繞過直腸後方拉成。尾骨肌（coccygeus）並非主要成因。此選項敘述錯誤。",
       "level": "checked"
     },
     "24": {
@@ -98,11 +98,11 @@
       "level": "checked"
     },
     "25": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n骨盆內臟神經（pelvic splanchnic nerves）源自第二至第四薦髓（sacral spinal cord）。此神經主要傳導副交感神經（parasympathetic nerves）纖維。同時亦攜帶骨盆臟器（pelvic viscera）的內臟感覺（visceral sensation）傳導纖維。陰道（vagina）上部與子宮頸（cervix of uterus）的痛覺即由此路徑傳入中樞。臨床常以此解釋子宮收縮痛的神經傳導路徑。\n\n**選項解析**\n- (A) 陰部神經（pudendal nerves）主要傳導會陰部（perineum）與外生殖器（external genitalia）的體感覺（somatic sensation）。不負責骨盆臟器的痛覺傳導。\n- (B) 下腹神經（hypogastric nerves）主要傳導交感神經（sympathetic nerves）纖維。其感覺傳導功能非此題核心。\n- (C) 骨盆內臟神經確實攜帶陰道上部與子宮頸的痛覺傳導纖維。此為正確選項。\n- (D) 腰內臟神經（lumbar splanchnic nerves）主要傳導腹部臟器（abdominal viscera）的交感神經纖維。與骨盆臟器痛覺無關。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n骨盆內臟神經（pelvic splanchnic nerves）源自第二至第四薦髓（sacral spinal cord）。此神經主要傳導副交感神經（parasympathetic nerves）纖維。同時亦攜帶骨盆臟器（pelvic viscera）的內臟感覺（visceral sensation）傳導纖維。陰道（vagina）上部與子宮頸（cervix of uterus）的痛覺即由此路徑傳入中樞。子宮體與子宮底的痛覺則走交感神經的路徑，經下腹神經傳回下胸髓與上腰髓。\n\n**選項解析**\n- (A) 陰部神經（pudendal nerves）主要傳導會陰部（perineum）與外生殖器（external genitalia）的體感覺（somatic sensation）。不負責骨盆臟器的痛覺傳導。\n- (B) 下腹神經（hypogastric nerves）主要傳導交感神經（sympathetic nerves）纖維。其感覺傳導功能非此題核心。\n- (C) 骨盆內臟神經確實攜帶陰道上部與子宮頸的痛覺傳導纖維。此為正確選項。\n- (D) 腰內臟神經（lumbar splanchnic nerves）主要傳導腹部臟器（abdominal viscera）的交感神經纖維。與骨盆臟器痛覺無關。",
       "level": "checked"
     },
     "26": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n女性會陰深隙（deep perineal pouch）位於會陰淺隙（superficial perineal pouch）深層。此隙由會陰膜（perineal membrane）與尿生殖膈下筋膜（inferior fascia of urogenital diaphragm）圍成。內容物主要包含泌尿生殖道（urogenital tract）中段與相關橫紋肌（skeletal muscle）。前庭球（bulb of vestibule）實際位於會陰淺隙內。\n\n**選項解析**\n- (A) 前庭球位於會陰淺隙。此構造不屬於會陰深隙內容物。故為正確答案。\n- (B) 部分陰道（vagina）穿過會陰深隙。其下段周圍有環狀肌纖維（circular muscle fibers）包繞。此為正常解剖位置。\n- (C) 部分尿道（urethra）穿過會陰深隙。其周圍有橫紋肌環繞。此為正常解剖位置。\n- (D) 外尿道括約肌（external urethral sphincter muscle）位於會陰深隙內。它負責控制尿液排出。此為正常解剖位置。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n女性會陰深隙（deep perineal pouch）位於會陰淺隙（superficial perineal pouch）深層。此隙位於會陰膜（perineal membrane，也就是尿生殖膈下筋膜）與尿生殖膈上筋膜（superior fascia of urogenital diaphragm）之間。內容物主要包含泌尿生殖道（urogenital tract）中段與相關橫紋肌（skeletal muscle）。前庭球（bulb of vestibule）實際位於會陰淺隙內。\n\n**選項解析**\n- (A) 前庭球位於會陰淺隙。此構造不屬於會陰深隙內容物。故為正確答案。\n- (B) 部分陰道（vagina）穿過會陰深隙。其下段周圍有環狀肌纖維（circular muscle fibers）包繞。此為正常解剖位置。\n- (C) 部分尿道（urethra）穿過會陰深隙。其周圍有橫紋肌環繞。此為正常解剖位置。\n- (D) 外尿道括約肌（external urethral sphincter muscle）位於會陰深隙內。它負責控制尿液排出。此為正常解剖位置。",
       "level": "checked"
     },
     "27": {
@@ -278,7 +278,7 @@
       "level": "checked"
     },
     "71": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n身體遭遇發炎（inflammation）刺激時，會啟動下視丘（hypothalamus）腦下垂體（pituitary gland）腎上腺（adrenal gland）軸。此軸心促使腎上腺皮質（adrenal cortex）分泌皮質醇（cortisol）。皮質醇屬於糖皮質激素（glucocorticoid）。此激素能抑制多種發炎介質（inflammatory mediators），進而控制過度發炎。\n\n**選項解析**\n- (A) 腎臟（kidney）分泌腎素（renin）主要用於調節血壓（blood pressure）。此反應與對抗發炎無關。\n- (B) 皮膚（skin）無法合成維生素B（vitamin B）。此維生素需由飲食攝取。\n- (C) 胰臟（pancreas）分泌體抑素（somatostatin）主要用於抑制胃泌素（gastrin）。此功能與調節發炎無關。\n- (D) 腎上腺分泌皮質醇能抑制環氧化酶（cyclooxygenase）。此作用可減少前列腺素（prostaglandin）產生，進而發揮抗發炎（anti-inflammation）效果。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n身體遭遇發炎（inflammation）刺激時，會啟動下視丘（hypothalamus）腦下垂體（pituitary gland）腎上腺（adrenal gland）軸。此軸心促使腎上腺皮質（adrenal cortex）分泌皮質醇（cortisol）。皮質醇屬於糖皮質激素（glucocorticoid）。此激素能抑制多種發炎介質（inflammatory mediators），進而控制過度發炎。\n\n**選項解析**\n- (A) 腎臟（kidney）分泌腎素（renin）主要用於調節血壓（blood pressure）。此反應與對抗發炎無關。\n- (B) 皮膚（skin）無法合成維生素B（vitamin B）。此維生素需由飲食攝取。\n- (C) 胰臟（pancreas）分泌體抑素（somatostatin）主要用於抑制胰島素與升糖素的分泌。此功能與調節發炎無關。\n- (D) 腎上腺分泌皮質醇能抑制環氧化酶（cyclooxygenase）。此作用可減少前列腺素（prostaglandin）產生，進而發揮抗發炎（anti-inflammation）效果。",
       "level": "checked"
     },
     "72": {
@@ -354,7 +354,7 @@
       "level": "checked"
     },
     "90": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n轉譯釋放因子 1（translation release factor 1, RF1）屬於第一類釋放因子。其立體結構會模擬轉運核糖核酸（transfer RNA, tRNA）的 L 型摺疊。此結構特徵使其能順利進入核糖體（ribosome）的 A 位點（A site）。進入後會活化肽基轉移酶中心（peptidyl transferase center）的水解活性。最終促使新生多肽鏈（nascent polypeptide chain）從胺基醯轉運核糖核酸（aminoacyl-tRNA）上釋放。\n\n**選項解析**\n- (A) 轉譯起始因子 2（translation initiation factor 2, IF2）主要負責結合甲醯胺基酸轉運核糖核酸（formyl-methionyl-tRNA）。其功能為引導起始複合物（initiation complex）形成。結構並未模擬轉運核糖核酸。\n- (B) 轉譯延長因子 -Tu（translation elongation factor -Tu, EF-Tu）主要負責攜帶胺基醯轉運核糖核酸至核糖體。其結構主要與鳥苷三磷酸（guanosine triphosphate, GTP）結合。立體摺疊與轉運核糖核酸差異較大。\n- (C) 轉譯釋放因子 1（translation release factor 1, RF1）能辨識終止密碼子（stop codon）。其核心結構域高度模擬轉運核糖核酸的接受臂（acceptor stem）與 TΨC 臂（TΨC arm）。此設計確保其能精確佔據 A 位點並觸發轉譯終止（translation termination）。\n- (D) 伴護蛋白（chaperone）主要協助新生多肽鏈正確摺疊。其作用機制依賴熱休克蛋白家族（heat shock protein family）。結構與轉譯機器的底物模擬無關。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n轉譯釋放因子 1（translation release factor 1, RF1）屬於第一類釋放因子。其立體結構會模擬轉運核糖核酸（transfer RNA, tRNA）的 L 型摺疊。此結構特徵使其能順利進入核糖體（ribosome）的 A 位點（A site）。進入後會活化肽基轉移酶中心（peptidyl transferase center）的水解活性。最終促使新生多肽鏈（nascent polypeptide chain）從 P 位的胜肽基轉運核糖核酸（peptidyl-tRNA）上釋放。\n\n**選項解析**\n- (A) 轉譯起始因子 2（translation initiation factor 2, IF2）主要負責結合甲醯胺基酸轉運核糖核酸（formyl-methionyl-tRNA）。其功能為引導起始複合物（initiation complex）形成。結構並未模擬轉運核糖核酸。\n- (B) 轉譯延長因子 -Tu（translation elongation factor -Tu, EF-Tu）主要負責攜帶胺基醯轉運核糖核酸至核糖體。其結構主要與鳥苷三磷酸（guanosine triphosphate, GTP）結合。立體摺疊與轉運核糖核酸差異較大。\n- (C) 轉譯釋放因子 1（translation release factor 1, RF1）能辨識終止密碼子（stop codon）。其核心結構域高度模擬轉運核糖核酸的接受臂（acceptor stem）與 TΨC 臂（TΨC arm）。此設計確保其能精確佔據 A 位點並觸發轉譯終止（translation termination）。\n- (D) 伴護蛋白（chaperone）主要協助新生多肽鏈正確摺疊。其作用機制依賴熱休克蛋白家族（heat shock protein family）。結構與轉譯機器的底物模擬無關。",
       "level": "checked"
     },
     "91": {
@@ -366,11 +366,11 @@
       "level": "checked"
     },
     "93": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n糖解作用（glycolysis）共有三個不可逆步驟。第一個步驟由己糖激酶（hexokinase）催化。第二個步驟由磷酸果糖激酶一（phosphofructokinase-1）催化。第三個步驟由丙酮酸激酶（pyruvate kinase）催化。這些酵素負責調節生化反應（biochemical reaction）流量。它們催化的反應具有高度負自由能變化。細胞藉此控制代謝方向。\n\n**選項解析**\n- (A) 烯醇化酶（enolase）催化二磷酸甘油酸（2-phosphoglycerate）轉為磷酸烯醇式丙酮酸（phosphoenolpyruvate）。此反應為可逆反應。\n- (B) 磷酸甘油酸激酶（phosphoglycerate kinase）催化一三二磷酸甘油酸（1,3-bisphosphoglycerate）轉為三磷酸甘油酸（3-phosphoglycerate）。此反應為可逆反應。\n- (C) 丙酮酸激酶催化磷酸烯醇式丙酮酸轉為丙酮酸（pyruvate）。此反應釋放大量能量。該步驟在生理條件下為不可逆反應。\n- (D) 醛縮酶（aldolase）催化果糖一六二磷酸（fructose-1,6-bisphosphate）裂解為兩分子三碳糖。此反應為可逆反應。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n糖解作用（glycolysis）共有三個不可逆步驟。第一個步驟由己糖激酶（hexokinase）催化。第二個步驟由磷酸果糖激酶一（phosphofructokinase-1）催化。第三個步驟由丙酮酸激酶（pyruvate kinase）催化。這些酵素負責調節生化反應（biochemical reaction）流量。它們催化的反應具有高度負自由能變化。細胞藉此控制代謝方向。\n\n**選項解析**\n- (A) 烯醇化酶（enolase）催化 2-磷酸甘油酸（2-phosphoglycerate）轉為磷酸烯醇式丙酮酸（phosphoenolpyruvate）。此反應為可逆反應。\n- (B) 磷酸甘油酸激酶（phosphoglycerate kinase）催化 1,3-雙磷酸甘油酸（1,3-bisphosphoglycerate）轉為 3-磷酸甘油酸（3-phosphoglycerate）。此反應為可逆反應。\n- (C) 丙酮酸激酶催化磷酸烯醇式丙酮酸轉為丙酮酸（pyruvate）。此反應釋放大量能量。該步驟在生理條件下為不可逆反應。\n- (D) 醛縮酶（aldolase）催化果糖-1,6-雙磷酸（fructose-1,6-bisphosphate）裂解為兩分子三碳糖。此反應為可逆反應。",
       "level": "checked"
     },
     "94": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n雙醣分子（disaccharide）由兩個單醣分子（monosaccharide）透過糖苷鍵（glycosidic bond）連接而成。麥芽糖（maltose）的結構為兩分子葡萄糖（glucose）以α(1→4)糖苷鍵結合。此鍵結方式決定了麥芽糖的還原性。小腸黏膜細胞（cell）會分泌麥芽糖酶（maltase）將其水解。考生需熟記常見雙醣的鍵結編號。此為國考重點。\n\n**選項解析**\n- (A) 為蔗糖（sucrose）結構，由葡萄糖與果糖（fructose）以α(1→2)糖苷鍵連接。\n- (B) 為乳糖（lactose）結構，由半乳糖（galactose）與葡萄糖以β(1→4)糖苷鍵連接。\n- (C) 為麥芽糖正確結構，兩分子葡萄糖經α(1→4)糖苷鍵縮合而成。\n- (D) 為異麥芽糖（isomaltose）結構，兩分子葡萄糖以α(1→6)糖苷鍵連接，非α(1→1)。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n雙醣分子（disaccharide）由兩個單醣分子（monosaccharide）透過糖苷鍵（glycosidic bond）連接而成。麥芽糖（maltose）的結構為兩分子葡萄糖（glucose）以α(1→4)糖苷鍵結合。此鍵結方式決定了麥芽糖的還原性。小腸黏膜細胞（cell）會分泌麥芽糖酶（maltase）將其水解。考生需熟記常見雙醣的鍵結編號。此為國考重點。\n\n**選項解析**\n- (A) 為蔗糖（sucrose）結構，由葡萄糖與果糖（fructose）以α(1→2)糖苷鍵連接。\n- (B) 為乳糖（lactose）結構，由半乳糖（galactose）與葡萄糖以β(1→4)糖苷鍵連接。\n- (C) 為麥芽糖正確結構，兩分子葡萄糖經α(1→4)糖苷鍵縮合而成。\n- (D) 為海藻糖（trehalose）結構，兩分子葡萄糖以α(1→1)糖苷鍵連接；異麥芽糖（isomaltose）才是α(1→6)。",
       "level": "checked"
     },
     "95": {
@@ -378,7 +378,7 @@
       "level": "checked"
     },
     "96": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n代謝路徑具區室化分佈。粒線體（mitochondria）主司能量產生。胞質（cytosol）負責糖類轉化。掌握酵素定位為解題核心。\n\n**選項解析**\n- (A) 丙酮酸氧化脫羧作用（pyruvate oxidative decarboxylation）位於粒線體基質（mitochondrial matrix）。反應生成乙醯輔酶A（acetyl-CoA）。屬粒線體反應。\n- (B) 磷酸戊糖途徑（pentose phosphate pathway）位於胞質。路徑生成核糖五磷酸（ribose-5-phosphate）與還型輔酶二（NADPH）。不進粒線體。故為正解。\n- (C) 氧化磷酸化作用（oxidative phosphorylation）位於粒線體內膜（inner mitochondrial membrane）。電子傳遞鏈（electron transport chain）在此運作。屬粒線體反應。\n- (D) 脂肪酸β氧化作用（fatty acid β-oxidation）位於基質。底物需經肉鹼穿梭系統（carnitine shuttle）進入。屬粒線體反應。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n代謝路徑具區室化分佈。粒線體（mitochondria）主司能量產生。胞質（cytosol）負責糖類轉化。掌握酵素定位為解題核心。\n\n**選項解析**\n- (A) 丙酮酸氧化脫羧作用（pyruvate oxidative decarboxylation）位於粒線體基質（mitochondrial matrix）。反應生成乙醯輔酶A（acetyl-CoA）。屬粒線體反應。\n- (B) 磷酸戊糖途徑（pentose phosphate pathway）位於胞質。路徑生成核糖五磷酸（ribose-5-phosphate）與 NADPH。不進粒線體。故為正解。\n- (C) 氧化磷酸化作用（oxidative phosphorylation）位於粒線體內膜（inner mitochondrial membrane）。電子傳遞鏈（electron transport chain）在此運作。屬粒線體反應。\n- (D) 脂肪酸β氧化作用（fatty acid β-oxidation）位於基質。底物需經肉鹼穿梭系統（carnitine shuttle）進入。屬粒線體反應。",
       "level": "checked"
     },
     "97": {

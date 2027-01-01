@@ -2,7 +2,7 @@
   "model": "Qwen3.6-27B",
   "questions": {
     "1": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n本題考查腦幹（brainstem）感覺傳導路徑。內弓狀纖維（internal arcuate fibers）源自延髓（medulla oblongata）的薄束核（nucleus gracilis）與楔束核（nucleus cuneatus）。這些纖維在延髓腹側交叉至對側。交叉後的纖維向上匯聚。最終形成內側蹄系（medial lemniscus）。此路徑負責傳遞本體感覺與精細觸覺。\n\n**選項解析**\n- (A) 正確。內弓狀纖維交叉後確實匯聚成內側蹄系。\n- (B) 錯誤。脊髓蹄系（spinal lemniscus）並非標準解剖學術語。痛溫覺路徑稱為脊髓丘腦束（spinothalamic tract）。\n- (C) 錯誤。外側蹄系（lateral lemniscus）位於腦橋（pons）與中腦（midbrain）交界。它由耳蝸神經核（cochlear nuclei）的纖維組成。主要傳遞聽覺資訊。\n- (D) 錯誤。錐體交叉（pyramidal decussation）位於延髓與脊髓（spinal cord）交界處。它由皮質脊髓束（corticospinal tract）的運動纖維交叉形成。與感覺路徑無關。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n本題考查腦幹（brainstem）感覺傳導路徑。內弓狀纖維（internal arcuate fibers）源自延髓（medulla oblongata）的薄束核（nucleus gracilis）與楔束核（nucleus cuneatus）。這些纖維在延髓腹側交叉至對側。交叉後的纖維向上匯聚。最終形成內側蹄系（medial lemniscus）。此路徑負責傳遞本體感覺與精細觸覺。\n\n**選項解析**\n- (A) 正確。內弓狀纖維交叉後確實匯聚成內側蹄系。\n- (B) 錯誤。脊髓蹄系（spinal lemniscus）是脊髓丘腦束（spinothalamic tract）上行到腦幹後的名稱，纖維在脊髓就已經交叉。\n- (C) 錯誤。外側蹄系（lateral lemniscus）位於腦橋（pons）與中腦（midbrain）交界。它由耳蝸神經核（cochlear nuclei）的纖維組成。主要傳遞聽覺資訊。\n- (D) 錯誤。錐體交叉（pyramidal decussation）位於延髓與脊髓（spinal cord）交界處。它由皮質脊髓束（corticospinal tract）的運動纖維交叉形成。與感覺路徑無關。",
       "level": "checked"
     },
     "2": {
@@ -34,7 +34,7 @@
       "level": "checked"
     },
     "9": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n顏面神經（facial nerve）穿行顳骨（temporal bone）時會分出多條分支。分支負責副交感傳導與肌肉運動。岩小神經（lesser petrosal nerve）並非顏面神經的分支。它源自舌咽神經（glossopharyngeal nerve）鼓室神經叢（tympanic plexus）。\n\n**選項解析**\n- (A) 岩大神經（greater petrosal nerve）正確。自膝狀神經節（geniculate ganglion）分出，調節淚腺分泌。\n- (B) 岩小神經錯誤。屬舌咽神經分支，支配耳神經節（otic ganglion）。\n- (C) 鼓索神經（chorda tympani nerve）正確。於錐狀突（pyramidal eminence）分出，負責味覺與唾液分泌。\n- (D) 鐙骨肌神經（nerve to stapedius）正確。自垂直段分出，支配鐙骨肌（stapedius muscle）調節聽覺。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n顏面神經（facial nerve）穿行顳骨（temporal bone）時會分出多條分支。分支負責副交感傳導與肌肉運動。岩小神經（lesser petrosal nerve）並非顏面神經的分支。它源自舌咽神經（glossopharyngeal nerve）鼓室神經叢（tympanic plexus）。\n\n**選項解析**\n- (A) 岩大神經（greater petrosal nerve）正確。自膝狀神經節（geniculate ganglion）分出，調節淚腺分泌。\n- (B) 岩小神經錯誤。屬舌咽神經分支，支配耳神經節（otic ganglion）。\n- (C) 鼓索神經（chorda tympani nerve）正確。在莖乳突孔（stylomastoid foramen）上方分出，負責味覺與唾液分泌。\n- (D) 鐙骨肌神經（nerve to stapedius）正確。自垂直段分出，支配鐙骨肌（stapedius muscle）調節聽覺。",
       "level": "checked"
     },
     "10": {
@@ -66,15 +66,15 @@
       "level": "checked"
     },
     "18": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n下膈動脈（inferior phrenic artery）主要負責供應膈肌（diaphragm）下部血液。該動脈通常成對發源於腹主動脈（abdominal aorta）起始部。此分支位置大約位於第十二胸椎（T12）水平。掌握主動脈（aorta）分段與分支順序是解題關鍵。\n\n**選項解析**\n- (A) 正確。下膈動脈直接由腹主動脈上段發出。\n- (B) 錯誤。腎上腺動脈（suprarenal artery）分為上中下三支，主要供應腎上腺（adrenal gland）。\n- (C) 錯誤。內胸動脈（internal thoracic artery）源自頭臂動脈（brachiocephalic artery）或左鎖骨下動脈（left subclavian artery），主要供應胸壁（thoracic wall）。\n- (D) 錯誤。胸主動脈（thoracic aorta）位於胸腔（thoracic cavity），其分支包含肋間動脈（intercostal arteries）與食管支（esophageal branches）。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n下膈動脈（inferior phrenic artery）主要負責供應膈肌（diaphragm）下部血液。該動脈通常成對發源於腹主動脈（abdominal aorta）起始部。此分支位置大約位於第十二胸椎（T12）水平。掌握主動脈（aorta）分段與分支順序是解題關鍵。\n\n**選項解析**\n- (A) 正確。下膈動脈直接由腹主動脈上段發出。\n- (B) 錯誤。腎上腺動脈（suprarenal artery）分為上中下三支，主要供應腎上腺（adrenal gland）。\n- (C) 錯誤。內胸動脈（internal thoracic artery）兩側都源自鎖骨下動脈（subclavian artery），主要供應胸壁（thoracic wall）。\n- (D) 錯誤。胸主動脈（thoracic aorta）位於胸腔（thoracic cavity），其分支包含肋間動脈（intercostal arteries）與食管支（esophageal branches）。",
       "level": "checked"
     },
     "19": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n腹膜後器官（retroperitoneal organ）位於腹膜後隙（retroperitoneal space）。此類器官僅前方有腹膜（peritoneum）覆蓋。其餘三面緊貼腹後壁（posterior abdominal wall）。胚胎期具繫膜（mesentery）。發育時繫膜退化並與後腹壁融合。故屬次發性腹膜後器官（secondary retroperitoneal organ）。\n\n**選項解析**\n- (A) 肝臟（liver）為腹腔內器官（intraperitoneal organ）。表面幾乎全被腹膜包覆。僅肝門（porta hepatis）無腹膜。\n- (B) 胃（stomach）為腹腔內器官。胃大彎（greater curvature）連大網膜（greater omentum）。胃小彎（lesser curvature）連小網膜（lesser omentum）。\n- (C) 空腸（jejunum）為腹腔內器官。借腸繫膜懸掛於腹後壁。腸繫膜內走行動脈與靜脈。\n- (D) 胰臟（pancreas）為腹膜後器官。前方僅覆腹膜。後方緊鄰腹主動脈（abdominal aorta）與下腔靜脈（inferior vena cava）。符合題意。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n腹膜後器官（retroperitoneal organ）位於腹膜後隙（retroperitoneal space）。此類器官僅前方有腹膜（peritoneum）覆蓋。其餘三面緊貼腹後壁（posterior abdominal wall）。其中胰臟、大部分十二指腸、升結腸與降結腸在胚胎期具繫膜（mesentery），後來才與後腹壁融合，稱為次發性腹膜後器官（secondary retroperitoneal organ）。\n\n**選項解析**\n- (A) 肝臟（liver）為腹腔內器官（intraperitoneal organ）。除了裸區（bare area）、膽囊窩與肝門（porta hepatis），表面都有腹膜包覆。\n- (B) 胃（stomach）為腹腔內器官。胃大彎（greater curvature）連大網膜（greater omentum）。胃小彎（lesser curvature）連小網膜（lesser omentum）。\n- (C) 空腸（jejunum）為腹腔內器官。借腸繫膜懸掛於腹後壁。腸繫膜內走行動脈與靜脈。\n- (D) 胰臟（pancreas）為腹膜後器官。前方僅覆腹膜。後方緊鄰腹主動脈（abdominal aorta）與下腔靜脈（inferior vena cava）。符合題意。",
       "level": "checked"
     },
     "20": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n胎兒時期，臍靜脈（umbilical vein）負責將富含氧氣的血液從胎盤（placenta）輸送至胎兒肝臟（liver）。出生後臍帶（umbilical cord）剪斷，臍靜脈血流停止並閉合。該血管壁纖維化後即形成肝圓韌帶（round ligament of liver）。此結構位於肝臟葉間裂的肝圓韌帶裂內。\n\n**選項解析**\n- (A) 錯誤。靜脈導管（ductus venosus）閉合後形成靜脈導管韌帶（ligamentum venosum）。此結構位於肝臟葉間裂內，並非肝圓韌帶。\n- (B) 正確。臍靜脈閉合後即形成肝圓韌帶。此為正確答案。\n- (C) 錯誤。臍動脈（umbilical artery）閉合後形成臍側韌帶（medial umbilical ligament）。此結構位於腹前壁（anterior abdominal wall）內側，與肝臟無關。\n- (D) 錯誤。臍尿管（urachus）閉合後形成中臍韌帶（median umbilical ligament）。此結構位於腹前壁正中線，連接膀胱（bladder）與臍部。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n胎兒時期，臍靜脈（umbilical vein）負責將富含氧氣的血液從胎盤（placenta）輸送至胎兒肝臟（liver）。出生後臍帶（umbilical cord）剪斷，臍靜脈血流停止並閉合。該血管壁纖維化後即形成肝圓韌帶（round ligament of liver）。此結構位於肝臟葉間裂的肝圓韌帶裂內。\n\n**選項解析**\n- (A) 錯誤。靜脈導管（ductus venosus）閉合後形成靜脈導管韌帶（ligamentum venosum）。此結構位於肝臟葉間裂內，並非肝圓韌帶。\n- (B) 正確。臍靜脈閉合後即形成肝圓韌帶。此為正確答案。\n- (C) 錯誤。臍動脈（umbilical artery）閉合後形成內側臍韌帶（medial umbilical ligament）。此結構位於腹前壁（anterior abdominal wall）內側，與肝臟無關。\n- (D) 錯誤。臍尿管（urachus）閉合後形成正中臍韌帶（median umbilical ligament）。此結構位於腹前壁正中線，連接膀胱（bladder）與臍部。",
       "level": "checked"
     },
     "21": {
@@ -82,7 +82,7 @@
       "level": "conflict"
     },
     "22": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n女性外陰（vulva）包含多種腺體與勃起組織。前庭球（bulb of vestibule）為勃起組織（erectile tissue）的衍生物。其內部充滿血管竇（vascular sinusoids）。充血時會產生腫脹現象。此構造有助於性交時的陰道（vagina）緊縮。\n\n**選項解析**\n- (A) 尿道旁腺（paraurethral glands）又稱史金氏腺（Skene's glands）。巴多林氏腺（Bartholin's glands）即大前庭腺（greater vestibular glands）。兩者為不同構造。巴多林氏腺導管開口於陰道前庭（vestibule of vagina）後部。\n- (B) 大前庭腺（greater vestibular gland）位於前庭球的後方。腺體被球海綿體肌（bulbospongiosus muscle）覆蓋。並非位於前方。\n- (C) 女性陰蒂（clitoris）同樣具有懸韌帶（suspensory ligament）。此韌帶將陰蒂固定於恥骨聯合（pubic symphysis）前方。男女構造具同源性。\n- (D) 前庭球確實由勃起組織構成。其組織學特徵與男性球海綿體（corpus spongiosum）相似。選項敘述正確。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n女性外陰（vulva）包含多種腺體與勃起組織。前庭球（bulb of vestibule）為勃起組織（erectile tissue）的衍生物。其內部充滿血管竇（vascular sinusoids）。充血時會產生腫脹現象。此構造有助於性交時的陰道（vagina）緊縮。\n\n**選項解析**\n- (A) 尿道旁腺（paraurethral glands）又稱史金氏腺（Skene's glands）。巴多林氏腺（Bartholin's glands）即大前庭腺（greater vestibular glands）。兩者為不同構造。巴多林氏腺導管開口於陰道前庭（vestibule of vagina）後部。\n- (B) 大前庭腺（greater vestibular gland）位於前庭球的後方。腺體被球海綿體肌（bulbospongiosus muscle）覆蓋。並非位於前方。\n- (C) 女性陰蒂（clitoris）同樣具有懸韌帶（suspensory ligament）。此韌帶將陰蒂固定於恥骨聯合（pubic symphysis）前方。男女構造具同源性。\n- (D) 前庭球確實由勃起組織構成。其組織學特徵與男性尿道海綿體（corpus spongiosum）相似。選項敘述正確。",
       "level": "checked"
     },
     "23": {
@@ -94,7 +94,7 @@
       "level": "checked"
     },
     "25": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n肛管（anal canal）管壁肌肉包含平滑肌（smooth muscle）與骨骼肌（skeletal muscle）。骨盆內臟神經（pelvic splanchnic nerve）源自第二至第四薦髓節。此神經攜帶副交感神經（parasympathetic nerve）纖維至骨盆臟器。其主要功能為促進直腸（rectum）與肛管平滑肌收縮。此機轉為排便反射的核心神經路徑。\n\n**選項解析**\n- (A) 腰內臟神經（lumbar splanchnic nerve）屬交感神經（sympathetic nerve）系統。其功能為抑制腸道蠕動並使括約肌（sphincter）收縮。損傷不會直接導致肛管收縮無力。\n- (B) 骨盆內臟神經直接支配肛管平滑肌。受損會嚴重削弱排便時的平滑肌收縮能力。此為正確答案。\n- (C) 薦交感神經幹（sacral sympathetic trunk）傳遞交感訊號。其作用為抑制排便並維持括約肌基礎張力。非促進收縮之主因。\n- (D) 會陰神經（perineal nerve）為陰部神經（pudendal nerve）終末分支。其支配外肛門括約肌（external anal sphincter）等骨骼肌。與管壁平滑肌收縮無關。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n肛管（anal canal）管壁肌肉包含平滑肌（smooth muscle）與骨骼肌（skeletal muscle）。骨盆內臟神經（pelvic splanchnic nerve）源自第二至第四薦髓節。此神經攜帶副交感神經（parasympathetic nerve）纖維至骨盆臟器。其主要功能為促進直腸（rectum）與肛管平滑肌收縮。此機轉為排便反射的核心神經路徑。\n\n**選項解析**\n- (A) 腰內臟神經（lumbar splanchnic nerve）屬交感神經（sympathetic nerve）系統。其功能為抑制腸道蠕動並使括約肌（sphincter）收縮。損傷不會直接導致肛管收縮無力。\n- (B) 骨盆內臟神經直接支配肛管平滑肌。受損會嚴重削弱排便時的平滑肌收縮能力。此為正確答案。\n- (C) 薦交感神經幹（sacral sympathetic trunk）傳遞交感訊號。其作用為抑制排便並維持括約肌基礎張力。非促進收縮之主因。\n- (D) 會陰神經（perineal nerve）為陰部神經（pudendal nerve）終末分支。其支配會陰部的骨骼肌，外肛門括約肌（external anal sphincter）則由下直腸神經（inferior rectal nerve）支配。與管壁平滑肌收縮無關。",
       "level": "checked"
     },
     "26": {
@@ -118,11 +118,11 @@
       "level": "checked"
     },
     "32": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n胸心包膜（pleuropericardial membrane）源自側板中胚層（lateral plate mesoderm）。此膜向內生長以分隔心包腔（pericardial cavity）與胸膜腔（pleural cavity）。其最終發育為纖維心包膜（fibrous pericardium）與漿液心包膜壁層（parietal layer of serous pericardium）。漿液心包膜臟層（visceral layer of serous pericardium）則由心外膜（epicardium）衍生。\n\n**選項解析**\n- (A) 錯誤。胸心包膜僅形成漿液心包膜壁層與纖維心包膜。漿液心包膜臟層源自心外膜。\n- (B) 正確。胸心包膜發育時會包繞總主靜脈（common cardinal vein）。\n- (C) 正確。膈神經（phrenic nerve）會穿過胸心包膜向下走行。\n- (D) 正確。胸心包膜閉合後形成心包胸膜褶（pericardiopleural fold）。此構造確實分隔胸膜腔與心包腔。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n胸心包膜（pleuropericardial membrane）源自側板中胚層（lateral plate mesoderm）。此膜向內生長以分隔心包腔（pericardial cavity）與胸膜腔（pleural cavity）。其最終發育為纖維心包膜（fibrous pericardium）與漿液心包膜壁層（parietal layer of serous pericardium）。漿液心包膜臟層（visceral layer of serous pericardium）就是心外膜（epicardium），兩者是同一層。\n\n**選項解析**\n- (A) 錯誤。胸心包膜僅形成漿液心包膜壁層與纖維心包膜。漿液心包膜臟層源自心外膜。\n- (B) 正確。胸心包膜發育時會包繞總主靜脈（common cardinal vein）。\n- (C) 正確。膈神經（phrenic nerve）會穿過胸心包膜向下走行。\n- (D) 正確。胸心包膜由兩側的胸心包褶（pleuropericardial fold）向中線癒合而成，確實分隔胸膜腔與心包腔。",
       "level": "checked"
     },
     "33": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n咽弓（pharyngeal arch）的間充質會分化為特定的骨骼與軟骨構造。第三咽弓（third pharyngeal arch）主要發育為舌骨之大角（greater cornu of hyoid bone）下段。該咽弓亦會形成舌骨之體（body of hyoid bone）。考生需熟記各咽弓的骨骼衍生物。\n\n**選項解析**\n- (A) 莖突舌骨韌帶（stylohyoid ligament）源自第二咽弓（second pharyngeal arch）的 Reichert 軟骨。\n- (B) 舌骨之小角（lesser cornu of hyoid bone）同樣由第二咽弓發育而來。\n- (C) 舌骨之大角下段為第三咽弓的典型衍生物，符合題意。\n- (D) 甲狀軟骨（thyroid cartilage）由第四咽弓（fourth pharyngeal arch）的間充質形成，與第三咽弓無關。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n咽弓（pharyngeal arch）的間充質會分化為特定的骨骼與軟骨構造。第三咽弓（third pharyngeal arch）主要發育為舌骨之大角（greater cornu of hyoid bone）。該咽弓亦會形成舌骨之體（body of hyoid bone）的下部。考生需熟記各咽弓的骨骼衍生物。\n\n**選項解析**\n- (A) 莖突舌骨韌帶（stylohyoid ligament）源自第二咽弓（second pharyngeal arch）的 Reichert 軟骨。\n- (B) 舌骨之小角（lesser cornu of hyoid bone）同樣由第二咽弓發育而來。\n- (C) 舌骨之大角為第三咽弓的典型衍生物，符合題意。\n- (D) 甲狀軟骨（thyroid cartilage）由第四咽弓（fourth pharyngeal arch）的間充質形成，與第三咽弓無關。",
       "level": "checked"
     },
     "34": {
@@ -150,7 +150,7 @@
       "level": "checked"
     },
     "40": {
-      "text": "**答案：B、C**\n\n**關鍵觀念**\n膜性迷路（membranous labyrinth）負責平衡與聽覺。感覺受器（sensory receptor）分為角加速與直線加速兩種。內淋巴液（endolymph）與外淋巴液（perilymph）分佈不同。\n\n**選項解析**\n- (A) 壺腹嵴（crista ampullaris）位於半規管（semicircular canal）。頂帽（cupula）受毛細胞（hair cell）牽引。此構造感知角加速運動（angular acceleration）。敘述正確。\n- (B) 頂帽為膠狀結構，不含耳石（otolith）。耳石位於橢圓囊斑（utricle macula）與球囊斑（saccule macula）。直線加速運動（linear acceleration）由斑（macula）感知。此選項混淆構造，敘述錯誤。\n- (C) 前庭階（scala vestibuli）與鼓室階（scala tympani）充滿外淋巴液。兩階雖於蝸孔（helicotrema）相連，但依本題更正列為錯誤。敘述視為錯誤。\n- (D) 耳蝸導管（cochlear duct）屬膜性迷路。腔內流動內淋巴液。敘述正確。",
+      "text": "**答案：B、C**\n\n**關鍵觀念**\n膜性迷路（membranous labyrinth）負責平衡與聽覺。感覺受器（sensory receptor）分為角加速與直線加速兩種。內淋巴液（endolymph）與外淋巴液（perilymph）分佈不同。\n\n**選項解析**\n- (A) 壺腹嵴（crista ampullaris）位於半規管（semicircular canal）。內淋巴液流動會推動頂帽（cupula），使毛細胞（hair cell）的纖毛彎曲。此構造感知角加速運動（angular acceleration）。敘述正確。\n- (B) 頂帽為膠狀結構，不含耳石（otolith）。耳石位於橢圓囊斑（utricle macula）與球囊斑（saccule macula）。直線加速運動（linear acceleration）由斑（macula）感知。此選項混淆構造，敘述錯誤。\n- (C) 前庭階（scala vestibuli）與鼓室階（scala tympani）充滿外淋巴液。兩階於蝸孔（helicotrema）相通，這點沒有錯；但兩階屬於骨性迷路，不是膜性迷路。本題更正後選 B 或 C 都給分。\n- (D) 耳蝸導管（cochlear duct）屬膜性迷路。腔內流動內淋巴液。敘述正確。",
       "level": "checked"
     },
     "41": {
@@ -162,7 +162,7 @@
       "level": "checked"
     },
     "43": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n小腸（small intestine）各段黏膜下層（submucosa）與固有層（lamina propria）的腺體分佈不同。十二指腸（duodenum）黏膜下層特有布氏腺（Brunner's gland）。此腺體分泌鹼性黏液以中和胃酸。空腸（jejunum）與迴腸（ileum）則缺乏此構造。\n\n**選項解析**\n- (A) 錯誤。杯狀細胞（goblet cells）數量由十二指腸向迴腸逐漸增加。迴腸的杯狀細胞最多。\n- (B) 錯誤。絨毛（villi）長度由十二指腸向空腸逐漸變長。空腸的絨毛最長且最密集。\n- (C) 正確。布氏腺位於十二指腸黏膜下層。此為十二指腸的組織學特徵。\n- (D) 錯誤。派爾集合淋巴結（Peyer's patch）主要分佈於迴腸的固有層與黏膜肌層（muscularis mucosae）。十二指腸幾乎沒有此構造。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n小腸（small intestine）各段黏膜下層（submucosa）與固有層（lamina propria）的腺體分佈不同。十二指腸（duodenum）黏膜下層特有布氏腺（Brunner's gland）。此腺體分泌鹼性黏液以中和胃酸。空腸（jejunum）與迴腸（ileum）則缺乏此構造。\n\n**選項解析**\n- (A) 錯誤。杯狀細胞（goblet cells）數量由十二指腸向迴腸逐漸增加。迴腸的杯狀細胞最多。\n- (B) 錯誤。絨毛（villi）長度由十二指腸向空腸逐漸變長。空腸的絨毛最長且最密集。\n- (C) 正確。布氏腺位於十二指腸黏膜下層。此為十二指腸的組織學特徵。\n- (D) 錯誤。派爾集合淋巴結（Peyer's patch）主要分佈於迴腸的固有層與黏膜下層。十二指腸幾乎沒有此構造。",
       "level": "checked"
     },
     "44": {
@@ -174,7 +174,7 @@
       "level": "checked"
     },
     "46": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n細精管（seminiferous tubule）的管壁由內向外分為基底板（basal lamina）與生精上皮（germinal epithelium）。生精過程由外向內進行。最外層的細胞緊貼基底板。這些細胞負責進行有絲分裂。它們會不斷補充生精細胞的數量。\n\n**選項解析**\n- (A) 精母細胞（spermatocyte）位於生精上皮內側。它們主要進行減數分裂。它們不接觸基底板。\n- (B) 精原細胞（spermatogonium）位於生精上皮最外層。它們緊貼細精管的基底板。它們負責維持生精細胞的更新。\n- (C) 精細胞（spermatid）位於管腔側。它們主要進行形態轉變。它們遠離基底板。\n- (D) 精子（spermatozoa）位於細精管管腔內。它們已具備游動能力。它們完全不接觸基底板。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n細精管（seminiferous tubule）的管壁由外向內分為基底板（basal lamina）與生精上皮（germinal epithelium）。生精過程由外向內進行。最外層的細胞緊貼基底板。這些細胞負責進行有絲分裂。它們會不斷補充生精細胞的數量。\n\n**選項解析**\n- (A) 精母細胞（spermatocyte）位於生精上皮內側。它們主要進行減數分裂。它們不接觸基底板。\n- (B) 精原細胞（spermatogonium）位於生精上皮最外層。它們緊貼細精管的基底板。它們負責維持生精細胞的更新。\n- (C) 精細胞（spermatid）位於管腔側。它們主要進行形態轉變。它們遠離基底板。\n- (D) 精子（spermatozoa）位於細精管管腔內。它們已具備游動能力。它們完全不接觸基底板。",
       "level": "checked"
     },
     "47": {
@@ -214,7 +214,7 @@
       "level": "conflict"
     },
     "56": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n抗凝血治療旨在抑制血液凝固途徑。維生素K（Vitamin K）為合成凝血因子所必需的輔酶。補充該物質會促進凝血功能。此作用與抗凝血目標完全相反。\n\n**選項解析**\n- (A) 阿斯匹靈（Aspirin）可不可逆抑制血小板（Platelet）環氧酶（Cyclooxygenase）。它能減少血栓素A2（Thromboxane A2）生成。此藥具有抗血小板聚集作用。\n- (B) 維生素K（Vitamin K）參與肝臟合成凝血因子。補充此物質會加速血液凝固。它會抵消抗凝血藥物效果。故最不予考慮。\n- (C) 前列環素（Prostacyclin）由血管內皮細胞（Vascular endothelial cell）分泌。它能活化腺苷酸環化酶（Adenylate cyclase）。此分子可抑制血小板活化。\n- (D) 肝素（Heparin）能活化抗凝血酶三（Antithrombin III）。它可快速抑制凝血酶（Thrombin）與因子十a（Factor Xa）。此藥物是標準抗凝血選擇。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n抗凝血治療旨在抑制血液凝固途徑。維生素K（Vitamin K）為合成凝血因子所必需的輔酶。補充該物質會促進凝血功能。此作用與抗凝血目標完全相反。\n\n**選項解析**\n- (A) 阿斯匹靈（Aspirin）會不可逆地抑制血小板（Platelet）環氧酶（Cyclooxygenase）。它能減少血栓素A2（Thromboxane A2）生成。此藥具有抗血小板聚集作用。\n- (B) 維生素K（Vitamin K）參與肝臟合成凝血因子。補充此物質會加速血液凝固。它會抵消抗凝血藥物效果。故最不予考慮。\n- (C) 前列環素（Prostacyclin）由血管內皮細胞（Vascular endothelial cell）分泌。它能活化腺苷酸環化酶（Adenylate cyclase）。此分子可抑制血小板活化。\n- (D) 肝素（Heparin）能活化抗凝血酶三（Antithrombin III）。它可快速抑制凝血酶（Thrombin）與因子十a（Factor Xa）。此藥物是標準抗凝血選擇。",
       "level": "checked"
     },
     "57": {
@@ -238,7 +238,7 @@
       "level": "checked"
     },
     "62": {
-      "text": "**答案：B、C**\n\n**關鍵觀念**\n二氧化碳（carbon dioxide）運輸依賴紅血球（erythrocyte）內的碳酸酐酶（carbonic anhydrase）催化。周邊組織微血管（tissue capillary）中，二氧化碳進入細胞後生成碳酸氫根離子（bicarbonate ion）與氫離子（hydrogen ion）。為維持電中性，氯離子（chloride ion）會透過帶三蛋白（Band 3 protein）進入紅血球，此為氯離子轉移（chloride shift）。肺泡微血管（pulmonary capillary）發生逆向反應，碳酸氫根離子與氫離子結合生成二氧化碳並排出，氯離子隨之移出細胞。\n\n**選項解析**\n- (A) 紅血球細胞膜電位（cell membrane potential）主要受鉀離子通道（potassium channel）調節，氣體交換不引起顯著去極化（depolarization）。\n- (B) 依本題標準答案，肺泡微血管內紅血球之碳酸氫根離子濃度較高為正確敘述。\n- (C) 依本題標準答案，周邊組織微血管內紅血球之氯離子濃度較低為正確敘述。\n- (D) 周邊組織二氧化碳濃度高，氫離子累積使細胞內酸鹼值（pH value）下降，故該選項錯誤。",
+      "text": "**答案：B、C**\n\n**關鍵觀念**\n二氧化碳（carbon dioxide）運輸依賴紅血球（erythrocyte）內的碳酸酐酶（carbonic anhydrase）催化。周邊組織微血管（tissue capillary）中，二氧化碳進入細胞後生成碳酸氫根離子（bicarbonate ion）與氫離子（hydrogen ion）。為維持電中性，氯離子（chloride ion）會透過帶三蛋白（Band 3 protein）進入紅血球，此為氯離子轉移（chloride shift）。肺泡微血管（pulmonary capillary）發生逆向反應，碳酸氫根離子與氫離子結合生成二氧化碳並排出，氯離子隨之移出細胞。\n\n**選項解析**\n- (A) 紅血球細胞膜電位（cell membrane potential）主要受鉀離子通道（potassium channel）調節，氣體交換不引起顯著去極化（depolarization）。\n- (B) 考選部公布選 B 或 C 都給分。在肺泡微血管，碳酸氫根離子會由血漿進入紅血球。\n- (C) 考選部公布選 B 或 C 都給分。不過依氯離子轉移，周邊組織的氯離子會進入紅血球，細胞內濃度應該較高，複習時以觀念為準。\n- (D) 周邊組織二氧化碳濃度高，氫離子累積使細胞內酸鹼值（pH value）下降，故該選項錯誤。",
       "level": "checked"
     },
     "63": {
@@ -254,15 +254,15 @@
       "level": "checked"
     },
     "67": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n視交叉上核（suprachiasmatic nucleus, SCN）位於下視丘（hypothalamus）。該核團是二十四小時節律性（circadian rhythms）的主時鐘。視網膜（retina）感光後會將訊號傳入此核團。光訊號會啟動神經傳導路徑。該路徑最終抑制松果體（pineal gland）。松果體受抑制後會減少褪黑素（melatonin）分泌。褪黑素負責調節睡眠週期。\n\n**選項解析**\n- (A) 腦下腺前葉（anterior pituitary）主要分泌促激素。多巴胺（dopamine）主要調節運動與獎賞迴路。此選項與節律調節無關。\n- (B) 視交叉上核接收光線訊號。光刺激會抑制松果體活性。松果體隨之分泌褪黑素。此選項符合生理機轉。\n- (C) 腦下腺後葉（posterior pituitary）儲存抗利尿激素（antidiuretic hormone）。腎上腺促素釋素（corticotropin-releasing hormone, CRH）由下視丘分泌。此選項配對錯誤。\n- (D) 下視丘室旁核（paraventricular nucleus, PVN）主要調節壓力反應。生長激素釋素（growth hormone-releasing hormone, GHRH）促進生長激素分泌。此選項與光線節律無關。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n視交叉上核（suprachiasmatic nucleus, SCN）位於下視丘（hypothalamus）。該核團是二十四小時節律性（circadian rhythms）的主時鐘。視網膜（retina）感光後會將訊號傳入此核團。光訊號會啟動神經傳導路徑。該路徑最終抑制松果體（pineal gland）。松果體受抑制後會減少褪黑素（melatonin）分泌。褪黑素負責調節睡眠週期。\n\n**選項解析**\n- (A) 腦下腺前葉（anterior pituitary）主要分泌促激素。多巴胺（dopamine）主要調節運動與獎賞迴路。此選項與節律調節無關。\n- (B) 視交叉上核接收光線訊號。照光時松果體受抑制，褪黑素減少；天黑後抑制解除，松果體才分泌褪黑素。此選項符合生理機轉。\n- (C) 腦下腺後葉（posterior pituitary）儲存抗利尿激素（antidiuretic hormone）。腎上腺促素釋素（corticotropin-releasing hormone, CRH）由下視丘分泌。此選項配對錯誤。\n- (D) 下視丘室旁核（paraventricular nucleus, PVN）主要調節壓力反應。生長激素釋素（growth hormone-releasing hormone, GHRH）促進生長激素分泌。此選項與光線節律無關。",
       "level": "checked"
     },
     "68": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n醛固酮（aldosterone）屬於鹽類固醇（mineralocorticoid）。血管收縮素（angiotensin-II）促進其分泌。該激素作用於遠曲小管（distal convoluted tubule）與集合管（collecting duct）。其功能為促進鈉離子（sodium ion）再吸收並增加鉀離子（potassium ion）排放。\n\n**選項解析**\n- (A) 體抑素（somatostatin）抑制胃泌素（gastrin）與生長激素（growth hormone）。該激素不刺激醛固酮。腎臟不調節碘離子（iodide ion）。\n- (B) 腎上腺素（epinephrine）作用於交感神經系統（sympathetic nervous system）。該激素非醛固酮刺激因子。醛固酮不調節鈣離子（calcium ion）。\n- (C) 血管收縮素刺激醛固酮。醛固酮促進腎臟鈉離子再吸收。此機制減低鈉離子排放。\n- (D) 腎上腺促素（adrenocorticotropic hormone, ACTH）刺激皮質醇（cortisol）。該激素對醛固酮影響短暫。醛固酮實際增加而非減低鉀離子。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n醛固酮（aldosterone）屬於鹽類固醇（mineralocorticoid）。血管收縮素（angiotensin-II）促進其分泌。該激素作用於遠曲小管（distal convoluted tubule）與集合管（collecting duct）。其功能為促進鈉離子（sodium ion）再吸收並增加鉀離子（potassium ion）排放。\n\n**選項解析**\n- (A) 體抑素（somatostatin）抑制胃泌素（gastrin）與生長激素（growth hormone）。該激素不刺激醛固酮。腎臟不調節碘離子（iodide ion）。\n- (B) 腎上腺素（epinephrine）作用於交感神經系統（sympathetic nervous system）。該激素非醛固酮刺激因子。醛固酮不調節鈣離子（calcium ion）。\n- (C) 血管收縮素刺激醛固酮。醛固酮促進腎臟鈉離子再吸收。此機制減低鈉離子排放。\n- (D) 腎上腺促素（adrenocorticotropic hormone, ACTH）刺激皮質醇（cortisol）。該激素對醛固酮影響短暫。醛固酮實際上會增加鉀離子的排放。",
       "level": "checked"
     },
     "69": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n登高山會造成環境低氧（hypoxia）。身體會啟動交感神經（sympathetic nervous system）壓力反應。腎上腺髓質（adrenal medulla）會分泌腎上腺素（epinephrine）。此激素會促進肝臟（liver）進行肝糖分解（glycogenolysis）。分解產物會提升血糖（blood glucose）濃度。充足血糖可維持腦部（brain）能量代謝。\n\n**選項解析**\n- (A) 雌二醇（17β-estradiol）不參與急性壓力反應。骨骼肌（skeletal muscle）缺乏葡萄糖-6-磷酸酶（glucose-6-phosphatase）。肌肉無法進行肝醣生成（glycogenesis）來補充血糖。\n- (B) 腎上腺素分泌增加屬正確機轉。此激素會活化肝臟磷酸化酶（phosphorylase）。肝糖分解會快速釋放葡萄糖（glucose）。血糖上升可確保腦部能量供應。\n- (C) 多巴胺（dopamine）不主導高山壓力反應。脂肪組織（adipose tissue）釋出脂肪酸（fatty acids）主要受升糖素（glucagon）調節。\n- (D) 醛固酮（aldosterone）主要調節腎臟（kidney）鈉離子（sodium ion）再吸收。此激素不影響肝臟代謝。酮體（ketone bodies）由脂肪酸氧化產生。醛固酮無法促進酮體釋出。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n登高山會造成環境低氧（hypoxia）。身體會啟動交感神經（sympathetic nervous system）壓力反應。腎上腺髓質（adrenal medulla）會分泌腎上腺素（epinephrine）。此激素會促進肝臟（liver）進行肝糖分解（glycogenolysis）。分解產物會提升血糖（blood glucose）濃度。充足血糖可維持腦部（brain）能量代謝。\n\n**選項解析**\n- (A) 雌二醇（17β-estradiol）不參與急性壓力反應。骨骼肌（skeletal muscle）缺乏葡萄糖-6-磷酸酶（glucose-6-phosphatase）。肌肉的肝醣無法直接用來補充血糖，肝醣生成（glycogenesis）更是消耗葡萄糖。\n- (B) 腎上腺素分泌增加屬正確機轉。此激素會活化肝臟磷酸化酶（phosphorylase）。肝糖分解會快速釋放葡萄糖（glucose）。血糖上升可確保腦部能量供應。\n- (C) 多巴胺（dopamine）不主導高山壓力反應。脂肪組織（adipose tissue）釋出脂肪酸（fatty acids）主要受升糖素（glucagon）調節。\n- (D) 醛固酮（aldosterone）主要調節腎臟（kidney）鈉離子（sodium ion）再吸收。此激素不影響肝臟代謝。酮體（ketone bodies）由脂肪酸氧化產生。醛固酮無法促進酮體釋出。",
       "level": "checked"
     },
     "70": {
@@ -306,7 +306,7 @@
       "level": "checked"
     },
     "80": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n嘌呤核苷酸合成需磷酸核糖焦磷酸（phosphoribosyl pyrophosphate）為底物。磷酸核糖焦磷酸合成酶（5-phospho-α-D-ribosyl-1-pyrophosphate synthetase）活性過高會促進嘌呤新生。嘌呤分解終產物為尿酸（uric acid）。尿酸升高易引發痛風（gout）。\n\n**選項解析**\n- (A) 腺嘌呤磷酸核糖轉移酶（adenine phosphoribosyltransferase）屬嘌呤回收酵素。缺乏時尿酸雖會增加，但非本題所指之合成關鍵。\n- (B) 磷酸核糖焦磷酸合成酶（5-phospho-α-D-ribosyl-1-pyrophosphate synthetase）負責生成嘌呤前驅物。活性升高會直接增加嘌呤量。此機轉為痛風主因。\n- (C) 葡萄糖六磷酸酶（glucose 6-phosphatase）參與糖質新生。缺乏會引起第一型肝醣儲積症（glycogen storage disease type I）。該病不直接調節嘌呤合成。\n- (D) 乳清酸磷酸核糖轉移酶（orotate phosphoribosyltransferase）屬嘧啶合成酵素。缺陷會導致乳清酸尿症（orotic aciduria）。此病與尿酸代謝無關。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n嘌呤核苷酸合成需磷酸核糖焦磷酸（phosphoribosyl pyrophosphate）為底物。磷酸核糖焦磷酸合成酶（5-phospho-α-D-ribosyl-1-pyrophosphate synthetase）活性過高會促進嘌呤新生。嘌呤分解終產物為尿酸（uric acid）。尿酸升高易引發痛風（gout）。\n\n**選項解析**\n- (A) 腺嘌呤磷酸核糖轉移酶（adenine phosphoribosyltransferase）屬嘌呤回收酵素。缺乏時堆積的是 2,8-dihydroxyadenine，會造成腎結石，但尿酸不會上升。\n- (B) 磷酸核糖焦磷酸合成酶（5-phospho-α-D-ribosyl-1-pyrophosphate synthetase）負責生成嘌呤前驅物。活性升高會直接增加嘌呤量。此機轉為痛風主因。\n- (C) 葡萄糖六磷酸酶（glucose 6-phosphatase）參與糖質新生。缺乏會引起第一型肝醣儲積症（glycogen storage disease type I）。該病也常合併高尿酸血症，但屬於代謝異常帶來的次發影響，不是嘌呤合成的關鍵酵素。\n- (D) 乳清酸磷酸核糖轉移酶（orotate phosphoribosyltransferase）屬嘧啶合成酵素。缺陷會導致乳清酸尿症（orotic aciduria）。此病與尿酸代謝無關。",
       "level": "checked"
     },
     "81": {
@@ -322,7 +322,7 @@
       "level": "checked"
     },
     "84": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n真核細胞（eukaryotic cell）內含有三種主要的RNA聚合酶（RNA polymerase）。\nRNA聚合酶 II（RNA polymerase II）專門負責轉錄編碼基因。\n該酵素會合成前驅信使核糖核酸（precursor messenger RNA）。\n此產物經剪接與加帽後成為成熟信使核糖核酸（messenger RNA, mRNA）。\n\n**選項解析**\n- (A) RNA聚合酶 I（RNA polymerase I）主要負責轉錄核糖體核糖核酸（ribosomal RNA, rRNA）前驅體。\n- (B) RNA聚合酶 II（RNA polymerase II）負責合成所有蛋白質編碼基因的初級轉錄本。此選項正確。\n- (C) RNA聚合酶 III（RNA polymerase III）主要轉錄轉移核糖核酸（transfer RNA, tRNA）與小核仁核糖核酸（small nucleolar RNA, snoRNA）。\n- (D) RNA聚合酶 IV（RNA polymerase IV）僅存在於部分植物細胞（plant cell）中。動物（animal）與人類（human）細胞並不具備此酵素。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n真核細胞（eukaryotic cell）內含有三種主要的RNA聚合酶（RNA polymerase）。\nRNA聚合酶 II（RNA polymerase II）專門負責轉錄編碼基因。\n該酵素會合成前驅信使核糖核酸（precursor messenger RNA）。\n此產物經剪接與加帽後成為成熟信使核糖核酸（messenger RNA, mRNA）。\n\n**選項解析**\n- (A) RNA聚合酶 I（RNA polymerase I）主要負責轉錄核糖體核糖核酸（ribosomal RNA, rRNA）前驅體。\n- (B) RNA聚合酶 II（RNA polymerase II）負責合成所有蛋白質編碼基因的初級轉錄本。此選項正確。\n- (C) RNA聚合酶 III（RNA polymerase III）主要轉錄轉移核糖核酸（transfer RNA, tRNA）與 5S rRNA。\n- (D) RNA聚合酶 IV（RNA polymerase IV）僅存在於部分植物細胞（plant cell）中。動物（animal）與人類（human）細胞並不具備此酵素。",
       "level": "checked"
     },
     "85": {
@@ -358,7 +358,7 @@
       "level": "checked"
     },
     "94": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n同半胱胺酸（homocysteine）源自甲硫胺酸（methionine）代謝。它主要經轉甲基作用或轉硫作用分解。高濃度會損傷血管內皮細胞（vascular endothelial cell）。此題考查胺基酸代謝路徑與輔酶功能。\n\n**選項解析**\n- (A) 正確。高血中同半胱胺酸會促進血栓（thrombus）形成。此為心血管疾病（cardiovascular disease）的危險因子。\n- (B) 錯誤。同半胱胺酸並非由精胺酸（arginine）轉換而來。它是由甲硫胺酸去甲基生成。精胺酸主要參與尿素循環。\n- (C) 正確。胱胺酸-β-合成酶（cystathionine-β-synthase）缺乏會阻斷轉硫作用。同半胱胺酸無法轉為半胱胺酸（cysteine）。此缺陷會導致同半胱胺酸尿症（homocysteinuria）。\n- (D) 正確。葉酸（folate）提供甲基給維生素B₁₂（vitamin B₁₂）。維生素B₁₂（vitamin B₁₂）作為甲硫胺酸合成酶（methionine synthase）輔酶。兩者協助同半胱胺酸重新甲基化。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n同半胱胺酸（homocysteine）源自甲硫胺酸（methionine）代謝。它主要經轉甲基作用或轉硫作用分解。高濃度會損傷血管內皮細胞（vascular endothelial cell）。此題考查胺基酸代謝路徑與輔酶功能。\n\n**選項解析**\n- (A) 正確。高血中同半胱胺酸會促進血栓（thrombus）形成。此為心血管疾病（cardiovascular disease）的危險因子。\n- (B) 錯誤。同半胱胺酸並非由精胺酸（arginine）轉換而來。它是由甲硫胺酸去甲基生成。精胺酸主要參與尿素循環。\n- (C) 正確。胱硫醚-β-合成酶（cystathionine-β-synthase）缺乏會阻斷轉硫作用。同半胱胺酸無法轉為半胱胺酸（cysteine）。此缺陷會導致同半胱胺酸尿症（homocysteinuria）。\n- (D) 正確。葉酸（folate）提供甲基給維生素B₁₂（vitamin B₁₂）。維生素B₁₂（vitamin B₁₂）作為甲硫胺酸合成酶（methionine synthase）輔酶。兩者協助同半胱胺酸重新甲基化。",
       "level": "checked"
     },
     "95": {
@@ -370,7 +370,7 @@
       "level": "checked"
     },
     "97": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n細胞凋亡（apoptosis）依賴細胞凋亡蛋白酶（caspases）執行。此類酵素（enzyme）屬於半胱胺酸蛋白酶（cysteine protease）。其活性中心（active site）含有半胱胺酸（cysteine）殘基。該酵素專一性切割受質蛋白（substrate protein）。切割位點位於天門冬胺酸（aspartic acid）殘基的C端（C-terminus）。此特性為其命名由來。此機轉可不可逆活化下游效應蛋白。\n\n**選項解析**\n- (A) 絲胺酸（serine）為另一類蛋白酶之活性中心殘基。常見於胰蛋白酶（trypsin）。非本題酵素切割位點。\n- (B) 胱胺酸為酵素活性中心成分。並非受質蛋白的切割目標。\n- (C) 天門冬胺酸為正確切割位點。酵素全名即暗示此特性。符合細胞凋亡機轉。\n- (D) 酪胺酸（tyrosine）主要參與細胞訊號傳導（cell signaling）。非此類蛋白酶之切割目標。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n細胞凋亡（apoptosis）依賴細胞凋亡蛋白酶（caspases）執行。此類酵素（enzyme）屬於半胱胺酸蛋白酶（cysteine protease）。其活性中心（active site）含有半胱胺酸（cysteine）殘基。該酵素專一性切割受質蛋白（substrate protein）。切割位點位於天門冬胺酸（aspartic acid）殘基的C端（C-terminus）。此特性為其命名由來。這種切割會不可逆地活化下游效應蛋白。\n\n**選項解析**\n- (A) 絲胺酸（serine）為另一類蛋白酶之活性中心殘基。常見於胰蛋白酶（trypsin）。非本題酵素切割位點。\n- (B) 胱胺酸為酵素活性中心成分。並非受質蛋白的切割目標。\n- (C) 天門冬胺酸為正確切割位點。酵素全名即暗示此特性。符合細胞凋亡機轉。\n- (D) 酪胺酸（tyrosine）主要參與細胞訊號傳導（cell signaling）。非此類蛋白酶之切割目標。",
       "level": "checked"
     },
     "98": {
@@ -378,7 +378,7 @@
       "level": "checked"
     },
     "99": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n受體酪胺酸激酶（Receptor tyrosine kinases）具跨膜結構與內在酵素活性。配體（Ligand）結合會引發受體二聚化（Dimerization）。此過程活化胞內酪胺酸激酶（Tyrosine kinase）結構域。活化受體進行自身磷酸化（Autophosphorylation）以傳遞訊息。\n\n**選項解析**\n- (A) 表皮生長因子受體（Epidermal growth factor receptor）屬受體酪胺酸激酶家族。其調節細胞增殖。\n- (B) 纖維母細胞生長因子受體（Fibroblast growth factor receptor）屬受體酪胺酸激酶家族。其參與血管新生。\n- (C) 磷脂醯肌醇三磷酸激酶（Phosphoinositide 3-kinase）為胞內脂質激酶（Lipid kinase）。此酵素不具跨膜受體結構。其功能為磷酸化磷脂醯肌醇（Phosphoinositide）。\n- (D) 胰島素受體（Insulin receptor）屬受體酪胺酸激酶家族。其調節葡萄糖代謝。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n受體酪胺酸激酶（Receptor tyrosine kinases）具跨膜結構與內在酵素活性。配體（Ligand）結合會引發受體二聚化（Dimerization）。此過程活化胞內酪胺酸激酶（Tyrosine kinase）結構域。活化受體進行自身磷酸化（Autophosphorylation）以傳遞訊息。\n\n**選項解析**\n- (A) 表皮生長因子受體（Epidermal growth factor receptor）屬受體酪胺酸激酶家族。其調節細胞增殖。\n- (B) 纖維母細胞生長因子受體（Fibroblast growth factor receptor）屬受體酪胺酸激酶家族。其參與血管新生。\n- (C) 磷脂醯肌醇 3-激酶（Phosphoinositide 3-kinase）為胞內脂質激酶（Lipid kinase）。此酵素不具跨膜受體結構。其功能為磷酸化磷脂醯肌醇（Phosphoinositide）。\n- (D) 胰島素受體（Insulin receptor）屬受體酪胺酸激酶家族。其調節葡萄糖代謝。",
       "level": "checked"
     },
     "100": {

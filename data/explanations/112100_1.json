@@ -2,11 +2,11 @@
   "model": "Qwen3.6-27B",
   "questions": {
     "1": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n瞳孔對光反射（pupillary light reflex）路徑位於中腦（midbrain）。光訊號傳至同側頂蓋前區（pretectal area）。該區神經元發出纖維。纖維穿過後聯合神經束（posterior commissure）交叉至對側。纖維最終雙側投射至 E-W 神經核（Edinger-Westphal nucleus）。此交叉確保單側光照引發雙側瞳孔縮小。\n\n**選項解析**\n- (A) 前聯合神經束（anterior commissure）負責嗅覺與聽覺雙側聯絡。不參與瞳孔反射。\n- (B) 後聯合神經束為頂蓋前區纖維交叉至對側 E-W 神經核的正確結構。\n- (C) 視神經交叉（optic chiasma）位於視路起始段。負責鼻側視神經纖維交叉，與此反射無關。\n- (D) 上小腦腳交叉（superior cerebellar decussation）位於延髓（medulla oblongata）與中腦交界。主要傳遞小腦至紅核（red nucleus）訊號。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n瞳孔對光反射（pupillary light reflex）路徑位於中腦（midbrain）。光訊號傳至同側頂蓋前區（pretectal area）。該區神經元發出纖維。纖維穿過後聯合神經束（posterior commissure）交叉至對側。纖維最終雙側投射至 E-W 神經核（Edinger-Westphal nucleus）。此交叉確保單側光照引發雙側瞳孔縮小。\n\n**選項解析**\n- (A) 前聯合神經束（anterior commissure）連接兩側的嗅覺構造與顳葉。不參與瞳孔反射。\n- (B) 後聯合神經束為頂蓋前區纖維交叉至對側 E-W 神經核的正確結構。\n- (C) 視神經交叉（optic chiasma）位於視路起始段。負責鼻側視神經纖維交叉，不是頂蓋前區通到對側 E-W 神經核的路徑。\n- (D) 上小腦腳交叉（superior cerebellar decussation）位於中腦下部（下丘高度）。主要傳遞小腦至紅核（red nucleus）訊號。",
       "level": "checked"
     },
     "2": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n脊髓背核（nucleus dorsalis of Clarke）位於胸一至腰二節段。此構造接收下肢的本體感覺（proprioception）輸入。其軸突組成背側脊髓小腦徑（dorsal spinocerebellar tract）。該神經徑路同側上行至小腦（cerebellum）並傳遞下肢位置覺。\n\n**選項解析**\n- (A) 背側脊髓小腦徑起源於脊髓背核。負責傳遞下肢的本體感覺。此選項正確。\n- (B) 腹側脊髓小腦徑（ventral spinocerebellar tract）起源於脊髓中間外側核（lateral intermediomedial nucleus）。主要傳遞運動副本訊息。並非源自脊髓背核。\n- (C) 楔狀核小腦徑（cuneocerebellar tract）起源於楔狀副核（accessory cuneate nucleus）。負責傳遞上肢的本體感覺。與脊髓背核無關。\n- (D) 吻端脊髓小腦徑（rostral spinocerebellar tract）起源於頸髓前角運動神經元（anterior horn motor neurons）。主要傳遞上肢運動訊息。不負責下肢本體感覺。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n脊髓背核（nucleus dorsalis of Clarke）位於胸一至腰二節段。此構造接收下肢的本體感覺（proprioception）輸入。其軸突組成背側脊髓小腦徑（dorsal spinocerebellar tract）。該神經徑路同側上行至小腦（cerebellum）並傳遞下肢位置覺。\n\n**選項解析**\n- (A) 背側脊髓小腦徑起源於脊髓背核。負責傳遞下肢的本體感覺。此選項正確。\n- (B) 腹側脊髓小腦徑（ventral spinocerebellar tract）起源於腰薦髓腹角外側的脊髓邊緣細胞（spinal border cells）。主要傳遞運動副本訊息。並非源自脊髓背核。\n- (C) 楔狀核小腦徑（cuneocerebellar tract）起源於楔狀副核（accessory cuneate nucleus）。負責傳遞上肢的本體感覺。與脊髓背核無關。\n- (D) 吻端脊髓小腦徑（rostral spinocerebellar tract）起源於頸髓灰質的中間帶（lamina VII）。主要傳遞上肢運動訊息。不負責下肢本體感覺。",
       "level": "checked"
     },
     "3": {
@@ -14,7 +14,7 @@
       "level": "checked"
     },
     "4": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n海馬回（hippocampus）屬於邊緣系統（limbic system）。其輸出纖維會匯聚成穹窿（fornix）。穹窿向前延伸並終止於乳頭體（mamillary body）。此神經路徑主要負責記憶資訊的傳遞。\n\n**選項解析**\n- (A) 終紋（stria terminalis）起始於杏仁核（amygdala）。它主要投射至下視丘（hypothalamus）。此路徑參與情緒調節，並非海馬回的輸出纖維。\n- (B) 穹窿由海馬回纖維組成。它穿過間腦（diencephalon）腹側。纖維最終連接至乳頭體。此為正確答案。\n- (C) 內側前腦束（medial forebrain bundle）走行於下視丘內側。它連結中腦（midbrain）與前腦（forebrain）。此束主要參與獎賞迴路與自主神經調節。\n- (D) 內側縱束（medial longitudinal fasciculus）位於腦幹（brainstem）被蓋部。它協調眼球運動與頭部姿勢。此束與前腦記憶路徑無關。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n海馬回（hippocampus）屬於邊緣系統（limbic system）。其輸出纖維會匯聚成穹窿（fornix）。穹窿向前延伸並終止於乳頭體（mamillary body）。此神經路徑主要負責記憶資訊的傳遞。\n\n**選項解析**\n- (A) 終紋（stria terminalis）起始於杏仁核（amygdala）。它主要投射至下視丘（hypothalamus）。此路徑參與情緒調節，並非海馬回的輸出纖維。\n- (B) 穹窿由海馬回纖維組成。它穿過間腦（diencephalon）腹側。纖維最終連接至乳頭體。此為正確答案。\n- (C) 內側前腦束（medial forebrain bundle）走行於下視丘外側區（lateral hypothalamic area）。它連結中腦（midbrain）與前腦（forebrain）。此束主要參與獎賞迴路與自主神經調節。\n- (D) 內側縱束（medial longitudinal fasciculus）位於腦幹（brainstem）被蓋部。它協調眼球運動與頭部姿勢。此束與前腦記憶路徑無關。",
       "level": "checked"
     },
     "5": {
@@ -22,7 +22,7 @@
       "level": "checked"
     },
     "6": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n眼動脈（ophthalmic artery）為頸內動脈（internal carotid artery）的分支。該血管穿過視神經管（optic canal）進入眼眶（orbit）。此路徑與視神經（optic nerve）相伴行。掌握眼眶血管的進出通道與來源是解題重點。\n\n**選項解析**\n- (A) 正確。眼動脈確實經由視神經管進入眼眶。\n- (B) 錯誤。眼動脈源自頸內動脈。中腦膜動脈（middle meningeal artery）是上頜動脈（maxillary artery）的分支。\n- (C) 錯誤。眼下靜脈（inferior ophthalmic vein）主要匯入眼上靜脈（superior ophthalmic vein）或翼靜脈叢（pterygoid plexus）。共同腱環（common tendinous ring）為眼外肌（extraocular muscles）的附著點，非靜脈通道。\n- (D) 錯誤。淚動脈（lacrimal artery）為眼動脈的第一分支。該血管走向眼眶外側以供應淚腺（lacrimal gland）。因此位於視神經之外側而非內側。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n眼動脈（ophthalmic artery）為頸內動脈（internal carotid artery）的分支。該血管穿過視神經管（optic canal）進入眼眶（orbit）。此路徑與視神經（optic nerve）相伴行。掌握眼眶血管的進出通道與來源是解題重點。\n\n**選項解析**\n- (A) 正確。眼動脈確實經由視神經管進入眼眶。\n- (B) 錯誤。眼動脈源自頸內動脈。中腦膜動脈（middle meningeal artery）是上頜動脈（maxillary artery）的分支。\n- (C) 錯誤。眼下靜脈（inferior ophthalmic vein）主要匯入眼上靜脈（superior ophthalmic vein）或翼靜脈叢（pterygoid plexus）。共同腱環（common tendinous ring）為眼外肌（extraocular muscles）的附著點，非靜脈通道。\n- (D) 錯誤。淚動脈（lacrimal artery）是眼動脈較大的分支。該血管走向眼眶外側以供應淚腺（lacrimal gland）。因此位於視神經之外側而非內側。",
       "level": "checked"
     },
     "7": {
@@ -30,15 +30,15 @@
       "level": "checked"
     },
     "8": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n本題考查顱神經（Cranial nerves）穿過顱底（Skull base）孔裂的位置。舌咽神經（Glossopharyngeal nerve）傳導口咽部（Oropharynx）與舌後三分之一（Posterior third of tongue）感覺。迷走神經（Vagus nerve）支配喉部肌肉（Laryngeal muscles）控制發聲。兩者共同穿過頸靜脈孔（Jugular foramen）。腫瘤壓迫此孔會同時造成題述症狀。\n\n**選項解析**\n- (A) 盲孔（Foramen cecum）位於額骨（Frontal bone）與蝶骨（Sphenoid bone）交界。主要通過導血管（Emissary vein）。與本題神經無關。\n- (B) 圓孔（Foramen rotundum）位於顳骨（Temporal bone）岩部。主要通過上頜神經（Maxillary nerve）。病變僅引起中面部感覺異常。不會導致聲音嘶啞。\n- (C) 頸靜脈孔位於顳骨與枕骨（Occipital bone）之間。舌咽神經、迷走神經與副神經（Accessory nerve）由此穿出。壓迫此處會同時影響發聲與咽舌感覺。符合題幹。\n- (D) 枕骨大孔（Foramen magnum）位於枕骨中央。主要通過延髓（Medulla oblongata）與椎動脈（Vertebral artery）。病變多引起腦幹（Brainstem）或脊髓（Spinal cord）症狀。與本題不符。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n本題考查顱神經（Cranial nerves）穿過顱底（Skull base）孔裂的位置。舌咽神經（Glossopharyngeal nerve）傳導口咽部（Oropharynx）與舌後三分之一（Posterior third of tongue）感覺。迷走神經（Vagus nerve）支配喉部肌肉（Laryngeal muscles）控制發聲。兩者共同穿過頸靜脈孔（Jugular foramen）。腫瘤壓迫此孔會同時造成題述症狀。\n\n**選項解析**\n- (A) 盲孔（Foramen cecum）位於額骨（Frontal bone）與篩骨（Ethmoid bone）交界。主要通過導血管（Emissary vein）。與本題神經無關。\n- (B) 圓孔（Foramen rotundum）位於蝶骨（Sphenoid bone）大翼。主要通過上頜神經（Maxillary nerve）。病變僅引起中面部感覺異常。不會導致聲音嘶啞。\n- (C) 頸靜脈孔位於顳骨與枕骨（Occipital bone）之間。舌咽神經、迷走神經與副神經（Accessory nerve）由此穿出。壓迫此處會同時影響發聲與咽舌感覺。符合題幹。\n- (D) 枕骨大孔（Foramen magnum）位於枕骨中央。主要通過延髓（Medulla oblongata）與椎動脈（Vertebral artery）。病變多引起腦幹（Brainstem）或脊髓（Spinal cord）症狀。與本題不符。",
       "level": "checked"
     },
     "9": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n甲狀舌骨膜（thyrohyoid membrane）連接甲狀軟骨（thyroid cartilage）與舌骨（hyoid bone）。內喉神經（internal laryngeal nerve）源自迷走神經（vagus nerve）。該神經會與喉上動脈（superior laryngeal artery）共同穿過此膜。穿入後主要負責聲帶（vocal fold）上方黏膜的知覺傳導。\n\n**選項解析**\n- (A) 舌咽神經（glossopharyngeal nerve）主要支配咽部（pharynx）與舌後三分之一（posterior third of tongue）。該神經走行於頸部側面，不會穿過此膜。\n- (B) 內喉神經正確。此神經確實穿過甲狀舌骨膜進入喉部（larynx）。\n- (C) 外喉神經（external laryngeal nerve）主要支配環甲肌（cricothyroid muscle）。該神經行走於甲狀舌骨膜深面，但不會穿入喉腔。\n- (D) 喉返神經（recurrent laryngeal nerve）沿氣管食道溝（tracheoesophageal groove）上行。該神經由甲狀軟骨與環狀軟骨（cricoid cartilage）之間進入喉部。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n甲狀舌骨膜（thyrohyoid membrane）連接甲狀軟骨（thyroid cartilage）與舌骨（hyoid bone）。內喉神經（internal laryngeal nerve）源自迷走神經（vagus nerve）。該神經會與喉上動脈（superior laryngeal artery）共同穿過此膜。穿入後主要負責聲帶（vocal fold）上方黏膜的知覺傳導。\n\n**選項解析**\n- (A) 舌咽神經（glossopharyngeal nerve）主要支配咽部（pharynx）與舌後三分之一（posterior third of tongue）。該神經走行於頸部側面，不會穿過此膜。\n- (B) 內喉神經正確。此神經確實穿過甲狀舌骨膜進入喉部（larynx）。\n- (C) 外喉神經（external laryngeal nerve）主要支配環甲肌（cricothyroid muscle）。該神經沿咽下縮肌表面下行到環甲肌，不會穿入喉腔。\n- (D) 喉返神經（recurrent laryngeal nerve）沿氣管食道溝（tracheoesophageal groove）上行。該神經由甲狀軟骨與環狀軟骨（cricoid cartilage）之間進入喉部。",
       "level": "checked"
     },
     "10": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n共同腱環（common tendinous ring）位於眼窩（orbit）頂端。此結構由提上瞼肌（levator palpebrae superioris）與四條直肌（rectus muscles）肌腱融合而成。第三對腦神經（oculomotor nerve）與第六對腦神經（abducens nerve）穿過此環。第五對腦神經（trigeminal nerve）之鼻睫神經（nasociliary nerve）亦穿過此環。第四對腦神經（trochlear nerve）則走行於環外與眶骨膜（periorbita）之間。此位置差異為考試重點。\n\n**選項解析**\n- (A) 第三對腦神經穿過共同腱環。此選項錯誤。\n- (B) 第四對腦神經走行於共同腱環之外。此選項正確。\n- (C) 第五對腦神經之鼻睫神經穿過共同腱環。此選項錯誤。\n- (D) 第六對腦神經穿過共同腱環支配外直肌（lateral rectus muscle）。此選項錯誤。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n共同腱環（common tendinous ring）位於眼窩（orbit）頂端。此結構由四條直肌（rectus muscles）的起始肌腱形成，提上瞼肌（levator palpebrae superioris）則起自環的上方。第三對腦神經（oculomotor nerve）與第六對腦神經（abducens nerve）穿過此環。第五對腦神經（trigeminal nerve）之鼻睫神經（nasociliary nerve）亦穿過此環。第四對腦神經（trochlear nerve）則走行於環外與眶骨膜（periorbita）之間。此位置差異為考試重點。\n\n**選項解析**\n- (A) 第三對腦神經穿過共同腱環。此選項錯誤。\n- (B) 第四對腦神經走行於共同腱環之外。此選項正確。\n- (C) 第五對腦神經之鼻睫神經穿過共同腱環。此選項錯誤。\n- (D) 第六對腦神經穿過共同腱環支配外直肌（lateral rectus muscle）。此選項錯誤。",
       "level": "checked"
     },
     "11": {
@@ -46,11 +46,11 @@
       "level": "checked"
     },
     "12": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n喉部肌肉（laryngeal muscles）主要控制聲帶（vocal folds）開闔。後環杓肌（posterior cricoarytenoid muscle）是喉部唯一的外展肌。該肌肉收縮會拉動杓狀軟骨（arytenoid cartilage）外旋。此動作可直接擴大聲門裂（rima glottidis）以利通氣。\n\n**選項解析**\n- (A) 正確。此肌收縮可使杓狀軟骨外旋，進而拉開聲帶並打開聲門裂。\n- (B) 錯誤。外側環杓肌（lateral cricoarytenoid muscle）收縮會使杓狀軟骨內旋，導致聲帶內收與聲門裂關閉。\n- (C) 錯誤。橫杓肌（transverse arytenoid muscle）為內收肌。其收縮會拉近兩側杓狀軟骨，使聲門裂變窄。\n- (D) 錯誤。斜杓肌（oblique arytenoid muscle）主要協助關閉喉室（laryngeal ventricle）。其收縮無助於聲門裂打開。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n喉部肌肉（laryngeal muscles）主要控制聲帶（vocal folds）開闔。後環杓肌（posterior cricoarytenoid muscle）是喉部唯一的外展肌。該肌肉收縮會拉動杓狀軟骨（arytenoid cartilage）外旋。此動作可直接擴大聲門裂（rima glottidis）以利通氣。\n\n**選項解析**\n- (A) 正確。此肌收縮可使杓狀軟骨外旋，進而拉開聲帶並打開聲門裂。\n- (B) 錯誤。外側環杓肌（lateral cricoarytenoid muscle）收縮會使杓狀軟骨內旋，導致聲帶內收與聲門裂關閉。\n- (C) 錯誤。橫杓肌（transverse arytenoid muscle）為內收肌。其收縮會拉近兩側杓狀軟骨，使聲門裂變窄。\n- (D) 錯誤。斜杓肌（oblique arytenoid muscle）使杓狀軟骨靠攏，協助關閉喉口（laryngeal inlet）。其收縮無助於聲門裂打開。",
       "level": "checked"
     },
     "13": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n本題考查面部表情肌（facial expression muscles）的起點位置。翼下頷縫（pterygomandibular raphe）為口腔後側的纖維結締組織（fibrous connective tissue）索。頰肌（buccinator）的上部纖維起自該縫。此縫同時也是咬肌（masseter）的止點之一。掌握起點可區分表情肌與咀嚼肌（masticatory muscles）。\n\n**選項解析**\n- (A) 口輪匝肌（orbicularis oris）環繞口裂，起自口角周圍，不起自該縫。\n- (B) 笑肌（risorius）位於頰部淺層，起自淺筋膜（superficial fascia），不起自該縫。\n- (C) 顴大肌（zygomaticus major）起自顴骨（zygomatic bone），止於口角，不起自該縫。\n- (D) 頰肌起自翼下頷縫、上頜骨（maxilla）及下頜骨（mandible），符合題意。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n本題考查面部表情肌（facial expression muscles）的起點位置。翼下頷縫（pterygomandibular raphe）為口腔後側的纖維結締組織（fibrous connective tissue）索。頰肌（buccinator）的中段纖維起自該縫。此縫後側同時也是咽上縮肌（superior pharyngeal constrictor）的起點之一。掌握起點可區分表情肌與咀嚼肌（masticatory muscles）。\n\n**選項解析**\n- (A) 口輪匝肌（orbicularis oris）環繞口裂，起自口角周圍，不起自該縫。\n- (B) 笑肌（risorius）位於頰部淺層，起自淺筋膜（superficial fascia），不起自該縫。\n- (C) 顴大肌（zygomaticus major）起自顴骨（zygomatic bone），止於口角，不起自該縫。\n- (D) 頰肌起自翼下頷縫、上頜骨（maxilla）及下頜骨（mandible），符合題意。",
       "level": "checked"
     },
     "14": {
@@ -70,7 +70,7 @@
       "level": "checked"
     },
     "18": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n橫膈（diaphragm）有三個主要裂孔。下腔靜脈（inferior vena cava）穿過第八胸椎（T8）高度的中央肌腱（central tendon）。右膈神經（right phrenic nerve）亦由此通過。中央肌腱位於橫膈前上方。其餘裂孔皆位於肌肉部。\n\n**選項解析**\n- (A) 主動脈（aorta）穿過第十二胸椎（T12）高度的主動脈裂孔（aortic hiatus）。該處為肌肉。\n- (B) 食道（esophagus）穿過第十胸椎（T10）高度的食道裂孔（esophageal hiatus）。該處位於右膈腳（right crus）肌肉。\n- (C) 迷走神經幹（vagal trunk）伴隨食道穿過食道裂孔。其位置不在中央肌腱。\n- (D) 下腔靜脈穿過中央肌腱的腔靜脈裂孔（caval opening）。此為唯一穿過肌腱的結構。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n橫膈（diaphragm）有三個主要裂孔。下腔靜脈（inferior vena cava）穿過第八胸椎（T8）高度的中央肌腱（central tendon）。右膈神經（right phrenic nerve）亦由此通過。中央肌腱位於橫膈前上方。其餘裂孔皆位於肌肉部。\n\n**選項解析**\n- (A) 主動脈（aorta）穿過第十二胸椎（T12）高度的主動脈裂孔（aortic hiatus）。該處為肌肉。\n- (B) 食道（esophagus）穿過第十胸椎（T10）高度的食道裂孔（esophageal hiatus）。該處位於右膈腳（right crus）肌肉。\n- (C) 迷走神經幹（vagal trunk）伴隨食道穿過食道裂孔。其位置不在中央肌腱。\n- (D) 下腔靜脈穿過中央肌腱的腔靜脈裂孔（caval opening）。四個選項中只有它穿過肌腱。",
       "level": "checked"
     },
     "19": {
@@ -86,11 +86,11 @@
       "level": "checked"
     },
     "22": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n腹股溝管（inguinal canal）是腹前外側壁（anterior abdominal wall）的斜行通道。子宮圓韌帶（round ligament of uterus）會由此管穿過。此構造連接子宮（uterus）與大陰唇（labium majus）。它與精索（spermatic cord）同源。\n\n**選項解析**\n- (A) 正確。子宮圓韌帶自子宮角（cornu of uterus）發出。它向前下方行走並穿過腹股溝管。最終止於大陰唇深面。\n- (B) 錯誤。卵巢韌帶（ligament of ovary）連接卵巢（ovary）與子宮角。它位於骨盆腔（pelvic cavity）內。不經過腹股溝管。\n- (C) 錯誤。子宮薦骨韌帶（uterosacral ligament）自子宮頸（cervix）向後延伸。它附著於薦骨（sacrum）前方。主要功能為固定子宮。\n- (D) 錯誤。主韌帶（cardinal ligament）位於子宮頸旁側。它連接子宮與骨盆側壁（lateral pelvic wall）。屬於盆膈（pelvic diaphragm）支撐構造。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n腹股溝管（inguinal canal）是腹前外側壁（anterior abdominal wall）的斜行通道。子宮圓韌帶（round ligament of uterus）會由此管穿過。此構造連接子宮（uterus）與大陰唇（labium majus）。它是胚胎時期引帶（gubernaculum）的遺跡。\n\n**選項解析**\n- (A) 正確。子宮圓韌帶自子宮角（cornu of uterus）發出。它向前下方行走並穿過腹股溝管。最終止於大陰唇深面。\n- (B) 錯誤。卵巢韌帶（ligament of ovary）連接卵巢（ovary）與子宮角。它位於骨盆腔（pelvic cavity）內。不經過腹股溝管。\n- (C) 錯誤。子宮薦骨韌帶（uterosacral ligament）自子宮頸（cervix）向後延伸。它附著於薦骨（sacrum）前方。主要功能為固定子宮。\n- (D) 錯誤。主韌帶（cardinal ligament）位於子宮頸旁側。它連接子宮與骨盆側壁（lateral pelvic wall）。屬於骨盆內筋膜（endopelvic fascia）形成的支撐構造。",
       "level": "checked"
     },
     "23": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n陰莖（penis）背面集中分布血管與神經。巴克氏筋膜（Buck's fascia）緊密包覆內部海綿體結構。動脈與靜脈相對於此筋膜的位置不同。各結構的血液供應來源必須明確區分。\n\n**選項解析**\n- (A) 陰莖背動脈（dorsal artery of penis）實際位於巴克氏筋膜深層。選項描述為淺層屬錯誤。\n- (B) 陰莖海綿體（corpus cavernosum）的血液主要來自陰莖深動脈（deep artery of penis）。陰莖背動脈僅供應包皮與白膜。選項動脈名稱錯誤。\n- (C) 陰莖深背靜脈（deep dorsal vein of penis）行走於陰莖背面中線。其解剖位置確實位於巴克氏筋膜深層。此敘述正確。\n- (D) 陰莖具有豐富的淋巴管分布。龜頭與皮膚淋巴主要引流至腹股溝淺淋巴結（superficial inguinal lymph nodes）。選項稱無淋巴管屬錯誤。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n陰莖（penis）背面集中分布血管與神經。巴克氏筋膜（Buck's fascia）緊密包覆內部海綿體結構。動脈與靜脈相對於此筋膜的位置不同。各結構的血液供應來源必須明確區分。\n\n**選項解析**\n- (A) 陰莖背動脈（dorsal artery of penis）實際位於巴克氏筋膜深層。選項描述為淺層屬錯誤。\n- (B) 陰莖海綿體（corpus cavernosum）的血液主要來自陰莖深動脈（deep artery of penis）。陰莖背動脈主要供應龜頭、包皮與皮膚。選項動脈名稱錯誤。\n- (C) 陰莖深背靜脈（deep dorsal vein of penis）行走於陰莖背面中線。其解剖位置確實位於巴克氏筋膜深層。此敘述正確。\n- (D) 陰莖具有豐富的淋巴管分布。龜頭與皮膚淋巴主要引流至腹股溝淺淋巴結（superficial inguinal lymph nodes）。選項稱無淋巴管屬錯誤。",
       "level": "checked"
     },
     "24": {
@@ -98,7 +98,7 @@
       "level": "checked"
     },
     "25": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n直腸（Rectum）的一般內臟感覺（General visceral afferent）主要負責傳導腸管擴張與便意。這些感覺神經纖維會經由盆神經（Pelvic splanchnic nerves）傳導。初級感覺神經元（Primary sensory neuron）的細胞體位於背根神經節（Dorsal root ganglia）。其對應的脊髓節段為第二至第四薦神經（S2～S4）。此路徑與副交感神經（Parasympathetic nerves）節段重疊。感覺訊號會進入脊髓後角（Spinal cord dorsal horn）進行整合。解剖學教材明確記載盆腔內臟（Pelvic viscera）感覺由此節段傳入。\n\n**選項解析**\n- (A) 第四至第五腰椎（L4～5）之背根神經節主要支配下肢（Lower limbs）運動與感覺。此選項錯誤。\n- (B) 第一至第三腰椎（L1～3）之背根神經節主要傳導下腹部（Lower abdomen）與腹股溝區（Inguinal region）感覺。此選項錯誤。\n- (C) 第二至第四薦神經（S2～4）之背根神經節正確接收直腸內臟感覺訊號。此選項正確。\n- (D) 第十至第十二胸椎（T10～12）之背根神經節主要傳導臍周（Periumbilical region）與下腹部皮膚感覺。此選項錯誤。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n直腸（Rectum）的一般內臟感覺（General visceral afferent）主要負責傳導腸管擴張與便意。這些感覺神經纖維會經由盆神經（Pelvic splanchnic nerves）傳導。初級感覺神經元（Primary sensory neuron）的細胞體位於背根神經節（Dorsal root ganglia）。其對應的脊髓節段為第二至第四薦神經（S2～S4）。此路徑與副交感神經（Parasympathetic nerves）節段重疊。感覺訊號會進入脊髓後角（Spinal cord dorsal horn）進行整合。解剖學教材明確記載盆腔內臟（Pelvic viscera）感覺由此節段傳入。\n\n**選項解析**\n- (A) 第四至第五腰椎（L4～5）之背根神經節主要傳導下肢（Lower limbs）的感覺。此選項錯誤。\n- (B) 第一至第三腰椎（L1～3）之背根神經節主要傳導下腹部（Lower abdomen）與腹股溝區（Inguinal region）感覺。此選項錯誤。\n- (C) 第二至第四薦神經（S2～4）之背根神經節正確接收直腸內臟感覺訊號。此選項正確。\n- (D) 第十至第十二胸椎（T10～12）之背根神經節主要傳導臍周（Periumbilical region）與下腹部皮膚感覺。此選項錯誤。",
       "level": "checked"
     },
     "26": {
@@ -114,11 +114,11 @@
       "level": "checked"
     },
     "29": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n膝跳反射（knee jerk reflex）屬於單突觸（monosynaptic）深層腱反射（deep tendon reflex）。此反射弧的感受器位於股四頭肌（quadriceps femoris）內。叩擊膝蓋骨韌帶（patellar tendon）會牽拉肌肉梭（muscle spindle）。感覺神經元（sensory neuron）將訊號傳入脊髓前角（anterior horn of spinal cord）。運動神經元（motor neuron）經股神經（femoral nerve）支配股四頭肌收縮。此反射主要評估第二腰椎至第四腰椎（L2～L4）脊髓節段（spinal segment）的功能完整性。\n\n**選項解析**\n- (A) 第九至第十二胸髓（T9～T12）節段主要支配腹部肌肉。此區段與腹壁反射（abdominal reflex）相關。與膝跳反射無關。\n- (B) 第十一胸髓至第一腰椎（T11～L1）節段主要參與提睪反射（cremasteric reflex）。此反射檢測生殖股神經（genitofemoral nerve）功能。與膝跳反射無關。\n- (C) 第二至第四腰椎（L2～L4）節段為膝跳反射的正確對應區段。臨床叩擊膝蓋骨韌帶可評估此區段神經傳導路徑。答案正確。\n- (D) 第五腰椎至第二薦椎（L5～S2）節段主要支配下肢後側肌群。此區段負責踝反射（ankle jerk reflex）與足底反射（plantar reflex）。與膝跳反射無關。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n膝跳反射（knee jerk reflex）屬於單突觸（monosynaptic）深層腱反射（deep tendon reflex）。此反射弧的感受器位於股四頭肌（quadriceps femoris）內。叩擊膝蓋骨韌帶（patellar tendon）會牽拉肌肉梭（muscle spindle）。感覺神經元（sensory neuron）將訊號傳入脊髓前角（anterior horn of spinal cord）。運動神經元（motor neuron）經股神經（femoral nerve）支配股四頭肌收縮。此反射主要評估第二腰椎至第四腰椎（L2～L4）脊髓節段（spinal segment）的功能完整性。\n\n**選項解析**\n- (A) 第九至第十二胸髓（T9～T12）節段主要支配腹部肌肉。此區段與腹壁反射（abdominal reflex）相關。與膝跳反射無關。\n- (B) 第十一胸髓至第一腰椎（T11～L1）節段和下腹壁反射有關；提睪反射（cremasteric reflex）在第一至第二腰髓，檢測生殖股神經（genitofemoral nerve）功能。與膝跳反射無關。\n- (C) 第二至第四腰椎（L2～L4）節段為膝跳反射的正確對應區段。臨床叩擊膝蓋骨韌帶可評估此區段神經傳導路徑。答案正確。\n- (D) 第五腰椎至第二薦椎（L5～S2）節段主要支配下肢後側肌群。此區段負責踝反射（ankle jerk reflex）與足底反射（plantar reflex）。與膝跳反射無關。",
       "level": "checked"
     },
     "30": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n腓骨長肌（fibularis longus）的肌腱會繞過外踝（lateral malleolus）後方。該肌腱沿足底（plantar surface）外側橫向走行。最終附著於第一蹠骨（first metatarsal）與內側楔狀骨（medial cuneiform）。此特殊走行路徑可協助維持縱向足弓（longitudinal arch）穩定。\n\n**選項解析**\n- (A) 腓骨短肌（fibularis brevis）肌腱附著於第五蹠骨（fifth metatarsal）基底部。不會橫跨至足底內側。主要功能為外翻足部。此肌群位於小腿外側。\n- (B) 腓骨長肌肌腱確實由外側橫跨足底。其止點位於第一蹠骨與內側楔狀骨。完全符合題幹描述。此肌群位於小腿外側。\n- (C) 屈拇長肌（flexor hallucis longus）肌腱位於足底內側深層。主要負責屈曲拇趾（hallux）。不具橫跨足底之特性。此肌群位於小腿後側深層。\n- (D) 屈趾長肌（flexor digitorum longus）肌腱走行於足底中線附近。主要負責屈曲第二至第五趾。止點不在第一蹠骨。此肌群位於小腿後側淺層。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n腓骨長肌（fibularis longus）的肌腱會繞過外踝（lateral malleolus）後方。該肌腱沿足底（plantar surface）外側橫向走行。最終附著於第一蹠骨（first metatarsal）與內側楔狀骨（medial cuneiform）。此特殊走行路徑可協助維持縱向足弓（longitudinal arch）穩定。\n\n**選項解析**\n- (A) 腓骨短肌（fibularis brevis）肌腱附著於第五蹠骨（fifth metatarsal）基底部。不會橫跨至足底內側。主要功能為外翻足部。此肌群位於小腿外側。\n- (B) 腓骨長肌肌腱確實由外側橫跨足底。其止點位於第一蹠骨與內側楔狀骨。完全符合題幹描述。此肌群位於小腿外側。\n- (C) 屈拇長肌（flexor hallucis longus）肌腱位於足底內側深層。主要負責屈曲拇趾（hallux）。不具橫跨足底之特性。此肌群位於小腿後側深層。\n- (D) 屈趾長肌（flexor digitorum longus）肌腱走行於足底中線附近。主要負責屈曲第二至第五趾。止點不在第一蹠骨。此肌群位於小腿後側深層。",
       "level": "checked"
     },
     "31": {
@@ -126,7 +126,7 @@
       "level": "checked"
     },
     "32": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n胚胎（embryo）發育第三週主要進行原腸作用（gastrulation）。此過程會分化出三胚層（three germ layers）。原條（primitive streak）與脊索（notochord）皆在此週形成。中胚層（mesoderm）亦於此週建立。咽弓（pharyngeal arch）的出現時間較晚。\n\n**選項解析**\n- (A) 原條於第三週初出現。它標示胚胎的軸向。此結構已出現。\n- (B) 脊索由原節（primitive node）的細胞（cell）遷移形成。它位於中胚層頭端。此結構已出現。\n- (C) 中胚層由原條細胞內捲產生。它屬於三胚層之一。此結構已出現。\n- (D) 咽弓於第四週初開始發育。它由中胚層與內胚層（endoderm）構成。第三週結束時尚未出現。此選項正確。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n胚胎（embryo）發育第三週主要進行原腸作用（gastrulation）。此過程會分化出三胚層（three germ layers）。原條（primitive streak）與脊索（notochord）皆在此週形成。中胚層（mesoderm）亦於此週建立。咽弓（pharyngeal arch）的出現時間較晚。\n\n**選項解析**\n- (A) 原條於第三週初出現。它標示胚胎的軸向。此結構已出現。\n- (B) 脊索由原節（primitive node）的細胞（cell）遷移形成。它位於中胚層頭端。此結構已出現。\n- (C) 中胚層由原條細胞內捲產生。它屬於三胚層之一。此結構已出現。\n- (D) 咽弓於第四週初開始發育。它的核心是中胚層與神經嵴細胞，外覆外胚層、內襯內胚層（endoderm）。第三週結束時尚未出現。此選項正確。",
       "level": "checked"
     },
     "33": {
@@ -138,7 +138,7 @@
       "level": "conflict"
     },
     "35": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n胚胎第四週時，胎兒心臟（fetal heart）接收三對靜脈血液。這三對系統分別回收胚胎本體、卵黃囊（yolk sac）與絨毛膜（chorion）的血液。子宮內膜靜脈（endometrial vein）屬於母體循環。母胎血管系統彼此獨立。\n\n**選項解析**\n- (A) 卵黃囊靜脈（vitelline vein）：正確。此靜脈回收卵黃囊血液。該靜脈直接注入靜脈竇（sinus venosus）。\n- (B) 臍靜脈（umbilical vein）：正確。此靜脈將含氧血從胎盤（placenta）運回。血液最終流入胎兒心臟。\n- (C) 總主靜脈（common cardinal vein）：正確。此靜脈回收頭部與上肢血液。該靜脈直接注入靜脈竇。\n- (D) 子宮內膜靜脈：錯誤。此靜脈屬母體子宮（uterus）回流系統。母胎血液在胎盤交換物質。兩者血管不相通。故不注入胎兒心臟。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n胚胎第四週時，胎兒心臟（fetal heart）接收三對靜脈血液。這三對系統分別回收胚胎本體、卵黃囊（yolk sac）與絨毛膜（chorion）的血液。子宮內膜靜脈（endometrial vein）屬於母體循環。母胎血管系統彼此獨立。\n\n**選項解析**\n- (A) 卵黃囊靜脈（vitelline vein）：正確。此靜脈回收卵黃囊血液。該靜脈直接注入靜脈竇（sinus venosus）。\n- (B) 臍靜脈（umbilical vein）：正確。此靜脈將含氧血從胎盤（placenta）運回。血液最終流入胎兒心臟。\n- (C) 總主靜脈（common cardinal vein）：正確。此靜脈匯集前、後主靜脈，回收胚胎本體的血液。該靜脈直接注入靜脈竇。\n- (D) 子宮內膜靜脈：錯誤。此靜脈屬母體子宮（uterus）回流系統。母胎血液在胎盤交換物質。兩者血管不相通。故不注入胎兒心臟。",
       "level": "checked"
     },
     "36": {
@@ -150,7 +150,7 @@
       "level": "conflict"
     },
     "38": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n細胞骨架（cytoskeleton）維持細胞結構與功能。微小管（microtubules）為中空圓柱狀構造。其平均直徑約為二十至二十五奈米。此規格利於驅動蛋白（kinesin）與動力蛋白（dynein）行走。\n\n**選項解析**\n- (A) 二至二點五奈米過小。此數值不符合任何細胞骨架成分。\n- (B) 正確。微小管由微管蛋白（tubulin）二聚體聚合而成。標準組織學教材明確記載其直徑約為二十至二十五奈米。\n- (C) 兩百至兩百五十奈米過大。此範圍已接近粒線體（mitochondria）等胞器（organelles）的尺度。\n- (D) 兩千至兩千五百奈米過大。此數值等同一般動物細胞（animal cell）的直徑。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n細胞骨架（cytoskeleton）維持細胞結構與功能。微小管（microtubules）為中空圓柱狀構造。其平均直徑約為二十至二十五奈米。此規格利於驅動蛋白（kinesin）與動力蛋白（dynein）行走。\n\n**選項解析**\n- (A) 二至二點五奈米過小。此數值不符合任何細胞骨架成分。\n- (B) 正確。微小管由微管蛋白（tubulin）二聚體聚合而成。標準組織學教材明確記載其直徑約為二十至二十五奈米。\n- (C) 兩百至兩百五十奈米過大。此範圍已接近粒線體（mitochondria）等胞器（organelles）的尺度。\n- (D) 兩千至兩千五百奈米過大。此數值已是細菌的大小；一般動物細胞（animal cell）的直徑約十至三十微米。",
       "level": "checked"
     },
     "39": {
@@ -278,7 +278,7 @@
       "level": "checked"
     },
     "70": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n酪胺酸衍生物類荷爾蒙（tyrosine-derived hormones）包含兒茶酚胺類（catecholamines）與甲狀腺荷爾蒙（thyroid hormones）。這些分子主要調節壓力反應（stress response）、新陳代謝（metabolism）與生長發育（growth and development）。生理時鐘（circadian rhythm）則由視交叉上核（suprachiasmatic nucleus）分泌的褪黑激素（melatonin）主導，其前驅物為色胺酸（tryptophan），與酪胺酸（tyrosine）路徑無關。\n\n**選項解析**\n- (A) 壓力反應主要依賴腎上腺髓質（adrenal medulla）分泌的兒茶酚胺類啟動。此選項關聯性高。\n- (B) 生理時鐘由視交叉上核與褪黑激素主導。此選項與題幹關聯性最小。\n- (C) 新陳代謝受甲狀腺荷爾蒙與兒茶酚胺類共同促進。此選項關聯性高。\n- (D) 生長發育高度依賴甲狀腺荷爾蒙對中樞神經系統（central nervous system）與骨骼（bone）的成熟作用。此選項關聯性高。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n酪胺酸衍生物類荷爾蒙（tyrosine-derived hormones）包含兒茶酚胺類（catecholamines）與甲狀腺荷爾蒙（thyroid hormones）。這些分子主要調節壓力反應（stress response）、新陳代謝（metabolism）與生長發育（growth and development）。生理時鐘（circadian rhythm）則由視交叉上核（suprachiasmatic nucleus）調控，再由松果體分泌的褪黑激素（melatonin）傳達，其前驅物為色胺酸（tryptophan），與酪胺酸（tyrosine）路徑無關。\n\n**選項解析**\n- (A) 壓力反應主要依賴腎上腺髓質（adrenal medulla）分泌的兒茶酚胺類啟動。此選項關聯性高。\n- (B) 生理時鐘由視交叉上核與褪黑激素主導。此選項與題幹關聯性最小。\n- (C) 新陳代謝受甲狀腺荷爾蒙與兒茶酚胺類共同促進。此選項關聯性高。\n- (D) 生長發育高度依賴甲狀腺荷爾蒙對中樞神經系統（central nervous system）與骨骼（bone）的成熟作用。此選項關聯性高。",
       "level": "checked"
     },
     "71": {
@@ -298,7 +298,7 @@
       "level": "checked"
     },
     "75": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n非競爭性抑制劑（uncompetitive inhibitor）僅能與酵素-基質複合體（enzyme-substrate complex）結合。此結合會阻斷複合體轉化為產物（product）。因此最大反應速率（V_max）必然下降。此作用會提高酵素（enzyme）對基質（substrate）的表觀親和力。故米氏常數（K_M）亦會下降。\n\n**選項解析**\n- (A) 正確。抑制劑結合後阻斷反應路徑。最大反應速率（V_max）因此降低。酵素對基質的表觀親和力增加。米氏常數（K_M）隨之下降。\n- (B) 錯誤。此為純非競爭性抑制（pure noncompetitive inhibition）特徵。其最大反應速率（V_max）會下降。米氏常數（K_M）維持不變。\n- (C) 錯誤。此為競爭性抑制（competitive inhibition）特徵。抑制劑與基質競爭活性部位。最大反應速率（V_max）不變。米氏常數（K_M）上升。\n- (D) 錯誤。此組合無對應機轉。混合型抑制（mixed inhibition）會使最大反應速率（V_max）下降。米氏常數（K_M）可能上升或下降。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n非競爭性抑制劑（uncompetitive inhibitor）僅能與酵素-基質複合體（enzyme-substrate complex）結合。此結合會阻斷複合體轉化為產物（product）。因此最大反應速率（V_max）必然下降。此作用會提高酵素（enzyme）對基質（substrate）的表觀親和力。故米氏常數（K_M）亦會下降。\n\n**選項解析**\n- (A) 正確。抑制劑結合後阻斷反應路徑。最大反應速率（V_max）因此降低。酵素對基質的表觀親和力增加。米氏常數（K_M）隨之下降。\n- (B) 錯誤。抑制劑與酵素-基質複合體結合後，最大反應速率（V_max）一定會下降。只有最大反應速率下降、米氏常數（K_M）不變的，是純非競爭性抑制（pure noncompetitive inhibition）。\n- (C) 錯誤。最大反應速率（V_max）下降、米氏常數（K_M）上升，是混合型抑制（mixed inhibition）可能出現的變化。\n- (D) 錯誤。此為競爭性抑制（competitive inhibition）特徵。抑制劑與基質競爭活性部位，最大反應速率（V_max）不變，米氏常數（K_M）上升。",
       "level": "checked"
     },
     "76": {
@@ -314,7 +314,7 @@
       "level": "checked"
     },
     "79": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n藥物 azaserine為麩胺酸（glutamine）結構類似物。此藥物會競爭性結合相關酵素（enzyme）活性位點。它主要阻斷麩胺酸提供氮原子的生化反應。嘌呤（purine）環合成途徑需兩次利用麩胺酸。抑制該原料即可有效阻斷嘌呤核苷酸（purine nucleotide）生成。此機制符合標準生化教材記載。\n\n**選項解析**\n- (A) 錯誤。抑制 N¹⁰-formyl tetrahydrofolate（N¹⁰-formyl tetrahydrofolate）合成並非此藥物機制。該輔酶（coenzyme）途徑主要受葉酸類似物干擾。\n- (B) 錯誤。此藥物不抑制 5-phospho-α-D-ribosyl-pyrophosphate合成。該分子由磷酸核糖焦磷酸合成酶（PRPP synthetase）催化生成。\n- (C) 錯誤。此藥物不影響 ribose 5-phosphate合成。該物質主要來自磷酸戊糖途徑（pentose phosphate pathway）。\n- (D) 正確。藥物直接模擬麩胺酸結構。它阻斷麩胺酸作為嘌呤核苷酸合成原料。此為臨床與生化教材標準機制。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n藥物 azaserine 為麩醯胺酸（glutamine）結構類似物。此藥物會競爭性結合相關酵素（enzyme）活性位點。它主要阻斷麩醯胺酸提供氮原子的生化反應。嘌呤（purine）環合成途徑需兩次利用麩醯胺酸。抑制該原料即可有效阻斷嘌呤核苷酸（purine nucleotide）生成。此機制符合標準生化教材記載。\n\n**選項解析**\n- (A) 錯誤。抑制 N¹⁰-formyl tetrahydrofolate（N¹⁰-formyl tetrahydrofolate）合成並非此藥物機制。該輔酶（coenzyme）途徑主要受葉酸類似物干擾。\n- (B) 錯誤。此藥物不抑制 5-phospho-α-D-ribosyl-pyrophosphate合成。該分子由磷酸核糖焦磷酸合成酶（PRPP synthetase）催化生成。\n- (C) 錯誤。此藥物不影響 ribose 5-phosphate合成。該物質主要來自磷酸戊糖途徑（pentose phosphate pathway）。\n- (D) 正確。藥物直接模擬麩醯胺酸結構。它阻斷麩醯胺酸作為嘌呤核苷酸合成原料。此為臨床與生化教材標準機制。",
       "level": "checked"
     },
     "80": {
@@ -338,7 +338,7 @@
       "level": "checked"
     },
     "85": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n真核細胞（eukaryotic cell）信使核糖核酸（messenger RNA）轉錄後會進行加帽作用（capping）。此機轉會將鳥苷三磷酸（guanosine triphosphate）反接至新生鏈第五碳端。兩者之間會形成第五碳至第五碳的三磷酸鍵（triphosphate linkage）。隨後鳥嘌呤（guanine）第七氮原子會加上甲基（methyl）。最終形成七甲基鳥苷（7-methylguanosine）結構。此結構能保護分子不被降解並協助核糖體（ribosome）結合。\n\n**選項解析**\n- (A) 錯誤。加帽結構並非使用第五碳至第三碳的雙磷酸鍵（diphosphate linkage）。正常核酸鏈才使用此連接方式。\n- (B) 正確。七甲基鳥苷（7-methylguanosine）確實以第五碳至第五碳的三磷酸鍵結合至信使核糖核酸。此為標準機轉。\n- (C) 錯誤。加帽作用使用的鹼基為鳥嘌呤衍生物。腺嘌呤（adenine）甲基化常見於內部修飾。\n- (D) 錯誤。加帽作用不會在第六氧原子進行甲基化。連接方式亦非雙磷酸鍵。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n真核細胞（eukaryotic cell）信使核糖核酸（messenger RNA）轉錄後會進行加帽作用（capping）。此機轉會將鳥苷三磷酸（guanosine triphosphate）反接至新生鏈第五碳端。兩者之間會形成第五碳至第五碳的三磷酸鍵（triphosphate linkage）。隨後鳥嘌呤（guanine）第七氮原子會加上甲基（methyl）。最終形成七甲基鳥苷（7-methylguanosine）結構。此結構能保護分子不被降解並協助核糖體（ribosome）結合。\n\n**選項解析**\n- (A) 錯誤。加帽結構並非使用第五碳至第三碳的雙磷酸鍵（diphosphate linkage）。正常核酸鏈用的則是第五碳至第三碳的磷酸二酯鍵（phosphodiester bond）。\n- (B) 正確。七甲基鳥苷（7-methylguanosine）確實以第五碳至第五碳的三磷酸鍵結合至信使核糖核酸。此為標準機轉。\n- (C) 錯誤。加帽作用使用的鹼基為鳥嘌呤衍生物。腺嘌呤（adenine）甲基化常見於內部修飾。\n- (D) 錯誤。加帽作用不會在第六氧原子進行甲基化。連接方式亦非雙磷酸鍵。",
       "level": "checked"
     },
     "86": {
@@ -350,7 +350,7 @@
       "level": "checked"
     },
     "88": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n葡萄糖新生（gluconeogenesis）將非糖前驅物轉為葡萄糖（glucose）。此過程需繞過糖解作用（glycolysis）的三個不可逆反應。整體需消耗六分子三磷酸腺苷（ATP）與兩分子三磷酸鳥苷（GTP）。\n\n**選項解析**\n- (A) 錯誤。反應並非全在細胞質（cytoplasm）進行。丙酮酸（pyruvate）轉化需進入粒線體（mitochondria）。\n- (B) 正確。丙酮酸轉為葡萄糖需耗能。此過程共需六分子三磷酸腺苷與兩分子三磷酸鳥苷。\n- (C) 錯誤。參與酵素與糖解作用並非完全相同。三個不可逆步驟需由專屬酵素催化。\n- (D) 錯誤。磷酸烯醇式丙酮酸羧激酶（phosphoenolpyruvate carboxykinase）催化草醯乙酸（oxaloacetate）轉為磷酸烯醇式丙酮酸（phosphoenolpyruvate）。選項方向相反。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n葡萄糖新生（gluconeogenesis）將非糖前驅物轉為葡萄糖（glucose）。此過程需繞過糖解作用（glycolysis）的三個不可逆反應。整體需消耗四分子三磷酸腺苷（ATP）與兩分子三磷酸鳥苷（GTP），合計六個高能磷酸鍵。\n\n**選項解析**\n- (A) 錯誤。反應並非全在細胞質（cytoplasm）進行。丙酮酸（pyruvate）轉化需進入粒線體（mitochondria）。\n- (B) 正確。丙酮酸轉為葡萄糖需耗能。此過程共需四分子三磷酸腺苷與兩分子三磷酸鳥苷。\n- (C) 錯誤。參與酵素與糖解作用並非完全相同。三個不可逆步驟需由專屬酵素催化。\n- (D) 錯誤。磷酸烯醇式丙酮酸羧激酶（phosphoenolpyruvate carboxykinase）催化草醯乙酸（oxaloacetate）轉為磷酸烯醇式丙酮酸（phosphoenolpyruvate）。選項方向相反。",
       "level": "checked"
     },
     "89": {

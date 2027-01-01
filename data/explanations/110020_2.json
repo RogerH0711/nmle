@@ -2,7 +2,7 @@
   "model": "Qwen3.6-27B",
   "questions": {
     "1": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n金黃色葡萄球菌（Staphylococcus aureus）具備多種毒力因子。這些因子可協助細菌逃避免疫系統或造成組織損傷。考生需熟悉各因子的作用機轉與臨床表現。\n\n**選項解析**\n- (A) 蛋白質 A（protein A）位於細菌莢膜（capsule）表面。它能結合免疫球蛋白 G（immunoglobulin G）的 Fc 片段。此結合會遮蔽抗體（antibody）並抑制調理作用（opsonization）與吞噬作用（phagocytosis）。敘述正確。\n- (B) 腸毒素（enterotoxins）與中毒休克症候群毒素-1（toxic shock syndrome toxin-1）皆屬超級抗原（superantigens）。它們能非特異性活化大量 T 細胞（T cells）。此機制會引發強烈細胞激素（cytokines）風暴。敘述正確。\n- (C) 脫皮毒素（exfoliative toxin）會水解表皮層間的橋粒（desmosomes）。此作用導致皮膚出現廣泛性脫屑。臨床表現為表皮燙傷症候群（scalded skin syndrome）。敘述正確。\n- (D) 葡萄球菌激酶（staphylokinase）是一種纖維蛋白溶解酶（fibrinolytic enzyme）。它能分解纖維蛋白質（fibrin）而非促進其形成。此作用有助於細菌在組織間擴散。選項敘述與機轉相反，故為錯誤答案。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n金黃色葡萄球菌（Staphylococcus aureus）具備多種毒力因子。這些因子可協助細菌逃避免疫系統或造成組織損傷。考生需熟悉各因子的作用機轉與臨床表現。\n\n**選項解析**\n- (A) 蛋白質 A（protein A）固定在細菌的細胞壁（cell wall）上。它能結合免疫球蛋白 G（immunoglobulin G）的 Fc 片段。此結合會遮蔽抗體（antibody）並抑制調理作用（opsonization）與吞噬作用（phagocytosis）。敘述正確。\n- (B) 腸毒素（enterotoxins）與中毒休克症候群毒素-1（toxic shock syndrome toxin-1）皆屬超級抗原（superantigens）。它們能非特異性活化大量 T 細胞（T cells）。此機制會引發強烈細胞激素（cytokines）風暴。敘述正確。\n- (C) 脫皮毒素（exfoliative toxin）會水解表皮層間的橋粒（desmosomes）。此作用導致皮膚出現廣泛性脫屑。臨床表現為表皮燙傷症候群（scalded skin syndrome）。敘述正確。\n- (D) 葡萄球菌激酶（staphylokinase）是一種纖維蛋白溶解酶（fibrinolytic enzyme）。它能分解纖維蛋白質（fibrin）而非促進其形成。此作用有助於細菌在組織間擴散。選項敘述與機轉相反，故為錯誤答案。",
       "level": "checked"
     },
     "2": {
@@ -26,11 +26,11 @@
       "level": "checked"
     },
     "7": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n副溶血弧菌（Vibrio parahaemolyticus）的神奈川現象（Kanagawa phenomenon）用於篩選具毒力菌株。該試驗以兔紅血球（rabbit red blood cells）為底物。陽性結果代表細菌分泌熱安定性溶血素（thermo-stable direct hemolysin）。此毒素能破壞細胞膜並引發腸道炎症反應。臨床分離株若呈陽性，通常與嚴重食物中毒相關。\n\n**選項解析**\n- (A) 莢膜多醣體（capsular polysaccharides）主要提供抗吞噬作用。它與神奈川試驗結果無關。\n- (B) 熱不安定性腸毒素（heat-labile enterotoxin）常見於大腸桿菌（Escherichia coli）。副溶血弧菌不以此為主要毒力因子。\n- (C) 熱安定性溶血素即為神奈川試驗的檢測標的。該酵素在高溫加熱後仍保留活性。\n- (D) 脂多醣體（lipopolysaccharides）是革蘭氏陰性菌（Gram-negative bacteria）的外膜成分。它主要引發敗血症休克，而非神奈川反應。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n副溶血弧菌（Vibrio parahaemolyticus）的神奈川現象（Kanagawa phenomenon）用於篩選具毒力菌株。該試驗看細菌能不能溶解培養基裡的紅血球（通常用人類或兔的紅血球）。陽性結果代表細菌分泌熱安定性溶血素（thermo-stable direct hemolysin）。此毒素能破壞細胞膜並引發腸道炎症反應。臨床分離株若呈陽性，通常與嚴重食物中毒相關。\n\n**選項解析**\n- (A) 莢膜多醣體（capsular polysaccharides）主要提供抗吞噬作用。它與神奈川試驗結果無關。\n- (B) 熱不安定性腸毒素（heat-labile enterotoxin）常見於大腸桿菌（Escherichia coli）。副溶血弧菌不以此為主要毒力因子。\n- (C) 熱安定性溶血素即為神奈川試驗的檢測標的。這個毒素加熱後仍保留活性。\n- (D) 脂多醣體（lipopolysaccharides）是革蘭氏陰性菌（Gram-negative bacteria）的外膜成分。它主要引發敗血症休克，而非神奈川反應。",
       "level": "checked"
     },
     "8": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n第一型人類嗜T淋巴球病毒（Human T-cell lymphotropic virus type 1, HTLV-1）屬嗜淋巴球性慢病毒（retrovirus）。此病毒主要感染CD4陽性T細胞（CD4-positive T cells）。感染者多數為無症狀帶原者。僅少數感染者會於潛伏期後發展為人類急性T細胞白血病（adult acute T-cell lymphocytic leukemia, ATLL）。\n\n**選項解析**\n- (A) 正確。病毒可經輸血、性行為與哺乳途徑傳播。\n- (B) 錯誤。僅約百分之五的感染者會發展為人類急性T細胞白血病。絕大多數感染者終生維持帶原狀態。\n- (C) 正確。臨床治療常合併使用疊氮胸苷（azidothymidine, AZT）與甲型干擾素（interferon-α）。此組合可抑制病毒複製並調節免疫反應。\n- (D) 正確。此病之預後（prognosis）通常很差。急性型患者中位存活期僅數月至一年。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n第一型人類嗜T淋巴球病毒（Human T-cell lymphotropic virus type 1, HTLV-1）屬於反轉錄病毒（retrovirus），但不是慢病毒（lentivirus）。此病毒主要感染CD4陽性T細胞（CD4-positive T cells）。感染者多數為無症狀帶原者。僅少數感染者會於潛伏期後發展為人類急性T細胞白血病（adult acute T-cell lymphocytic leukemia, ATLL）。\n\n**選項解析**\n- (A) 正確。病毒可經輸血、性行為與哺乳途徑傳播。\n- (B) 錯誤。僅約百分之五的感染者會發展為人類急性T細胞白血病。絕大多數感染者終生維持帶原狀態。\n- (C) 正確。臨床治療常合併使用疊氮胸苷（azidothymidine, AZT）與甲型干擾素（interferon-α）。此組合可抑制病毒複製並調節免疫反應。\n- (D) 正確。此病之預後（prognosis）通常很差。急性型患者中位存活期僅數月至一年。",
       "level": "checked"
     },
     "9": {
@@ -38,7 +38,7 @@
       "level": "checked"
     },
     "10": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n傳染性蛋白質（prion）缺乏核酸（nucleic acid）。其致病機轉依賴錯誤摺疊的蛋白質（misfolded protein）誘導正常蛋白質變性。傳統針對核酸的消毒法對此無效。去除感染能力需依賴強鹼水解或高濃度氧化劑破壞蛋白質（protein）結構。\n\n**選項解析**\n- (A) 高壓滅菌（autoclaving）可破壞氫鍵與疏水作用力。長時間高溫能部分降解錯誤摺疊的蛋白質。此法具一定去活化效果。\n- (B) 次氯酸（hypochlorite）具強氧化性。氧化作用能斷裂肽鍵並破壞二硫鍵。此法可有效降低感染性。\n- (C) 氫氧化鈉（sodium hydroxide）為強鹼溶液。鹼性環境能促進蛋白質去摺疊與水解。此法為標準去活化程序之一。\n- (D) 紫外線（ultraviolet radiation）主要作用於核酸的嘧啶二聚體。傳染性蛋白質不含核酸。紫外線無法破壞其空間構造。此法最無效。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n傳染性蛋白質（prion）缺乏核酸（nucleic acid）。其致病機轉依賴錯誤摺疊的蛋白質（misfolded protein）誘導正常蛋白質變性。傳統針對核酸的消毒法對此無效。去除感染能力需依賴強鹼水解或高濃度氧化劑破壞蛋白質（protein）結構。\n\n**選項解析**\n- (A) 高壓滅菌（autoclaving）可破壞氫鍵與疏水作用力。長時間高溫能部分降解錯誤摺疊的蛋白質。此法具一定去活化效果。\n- (B) 次氯酸（hypochlorite）具強氧化性。氧化作用能斷裂肽鍵並破壞二硫鍵。此法可有效降低感染性。\n- (C) 氫氧化鈉（sodium hydroxide）為強鹼溶液。鹼性環境能促進蛋白質去摺疊與水解。此法為標準去活化程序之一。\n- (D) 紫外線（ultraviolet radiation）主要是讓核酸形成嘧啶二聚體而失去作用。傳染性蛋白質不含核酸。紫外線無法破壞其空間構造。此法最無效。",
       "level": "checked"
     },
     "11": {
@@ -50,7 +50,7 @@
       "level": "checked"
     },
     "13": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n人類免疫缺陷病毒（Human immunodeficiency virus, HIV）屬於反轉錄病毒科（Retroviridae）。病毒顆粒表面具有套膜蛋白質（envelope protein）。此蛋白質負責與宿主細胞表面受體結合。結合後可啟動病毒融合與入侵過程。\n\n**選項解析**\n- (A) 正確。gp120 為 HIV 套膜糖蛋白（envelope glycoprotein）的外側次單位。它主要負責辨識並結合 CD4 受體（CD4 receptor）與共受體（co-receptor）。\n- (B) 錯誤。gp21 並非 HIV 的結構蛋白。此分子量標示在病毒學中無對應構造。\n- (C) 錯誤。p66 為 HIV 的反轉錄酶（reverse transcriptase）次單位。它位於病毒核心內部，不屬於套膜構造。\n- (D) 錯誤。p55 為 HIV 的結構前體蛋白（structural precursor protein）。它同樣位於病毒核心，非套膜成分。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n人類免疫缺陷病毒（Human immunodeficiency virus, HIV）屬於反轉錄病毒科（Retroviridae）。病毒顆粒表面具有套膜蛋白質（envelope protein）。此蛋白質負責與宿主細胞表面受體結合。結合後可啟動病毒融合與入侵過程。\n\n**選項解析**\n- (A) 正確。gp120 為 HIV 套膜糖蛋白（envelope glycoprotein）的外側次單位。它主要負責辨識並結合 CD4 受體（CD4 receptor）與共受體（co-receptor）。\n- (B) 錯誤。gp21 是 HTLV-1 的套膜蛋白，HIV 對應的是 gp41。\n- (C) 錯誤。p66 為 HIV 的反轉錄酶（reverse transcriptase）次單位。它位於病毒核心內部，不屬於套膜構造。\n- (D) 錯誤。p55 為 HIV 的結構前體蛋白（structural precursor protein）。它同樣位於病毒核心，非套膜成分。",
       "level": "checked"
     },
     "14": {
@@ -66,7 +66,7 @@
       "level": "checked"
     },
     "17": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n目前臨床使用的百日咳疫苗（pertussis vaccine）已全面改用無細胞疫苗（acellular vaccines）。此類疫苗僅萃取病原菌的特定抗原成分。全細胞疫苗（whole-cell vaccines）因副作用較多，已逐漸淘汰。無細胞疫苗的免疫原性足夠，且安全性顯著提升。\n\n**選項解析**\n- (A) 正確。現代百日咳疫苗屬於無細胞疫苗。其主要成分包含百日咳毒素（pertussis toxin）與絲狀血凝素（filamentous hemagglutinin）等純化抗原。\n- (B) 錯誤。脂多醣體（lipopolysaccharides）為革蘭氏陰性菌（Gram-negative bacteria）外膜成分。該菌缺乏此結構，且非疫苗成分。\n- (C) 錯誤。減毒疫苗（attenuated vaccines）需使用活菌培養。該菌在體外極難維持毒力，故無法製成減毒疫苗。\n- (D) 錯誤。莢膜多醣體（capsular polysaccharides）常見於肺炎鏈球菌（Streptococcus pneumoniae）。該菌無莢膜結構，因此不以此類多醣體作為疫苗設計基礎。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n台灣目前使用的百日咳疫苗（pertussis vaccine）是無細胞疫苗（acellular vaccines）。此類疫苗僅萃取病原菌的特定抗原成分。全細胞疫苗（whole-cell vaccines）副作用較多，但仍有國家使用。無細胞疫苗的免疫原性足夠，且安全性顯著提升。\n\n**選項解析**\n- (A) 正確。現代百日咳疫苗屬於無細胞疫苗。其主要成分包含百日咳毒素（pertussis toxin）與絲狀血凝素（filamentous hemagglutinin）等純化抗原。\n- (B) 錯誤。脂多醣體（lipopolysaccharides）為革蘭氏陰性菌（Gram-negative bacteria）外膜成分。該菌也有這類成分（脂寡醣，lipooligosaccharide），但現行疫苗沒有用它當抗原。\n- (C) 錯誤。目前使用中的百日咳疫苗都不是減毒疫苗（attenuated vaccines）。\n- (D) 錯誤。莢膜多醣體（capsular polysaccharides）常見於肺炎鏈球菌（Streptococcus pneumoniae）。該菌無莢膜結構，因此不以此類多醣體作為疫苗設計基礎。",
       "level": "checked"
     },
     "18": {
@@ -94,15 +94,15 @@
       "level": "checked"
     },
     "24": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n黏膜（mucosa）免疫系統（immune system）的局部防禦主要依賴分泌型免疫球蛋白A（secretory IgA）。此抗體（antibody）由漿細胞（plasma cell）合成後，會與上皮細胞（epithelial cell）分泌的分泌片（secretory piece）結合。該複合體可抵抗腸道（intestinal tract）酵素（enzyme）降解，並中和食物抗原。\n\n**選項解析**\n- (A) 免疫球蛋白G（IgG）主要分布於血液（blood）與組織液（tissue fluid），負責次發性免疫反應，非黏膜主要抗體。\n- (B) 免疫球蛋白A（IgA）為黏膜表面最主要的抗體種類，能特異性結合麩質蛋白（gluten）等食物抗原。\n- (C) 免疫球蛋白M（IgM）屬初次免疫反應早期產物，主要循環於體液中，不易大量分泌至腸腔（intestinal lumen）。\n- (D) 免疫球蛋白D（IgD）主要作為未成熟B細胞（B cell）表面的抗原受器（antigen receptor），幾乎不分泌至黏膜組織。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n黏膜（mucosa）免疫系統（immune system）的局部防禦主要依賴分泌型免疫球蛋白A（secretory IgA）。此抗體（antibody）由漿細胞（plasma cell）合成後，會與上皮細胞（epithelial cell）分泌的分泌片（secretory piece）結合。該複合體可抵抗腸道（intestinal tract）酵素（enzyme）降解，並中和食物抗原。\n\n**選項解析**\n- (A) 免疫球蛋白G（IgG）主要分布於血液（blood）與組織液（tissue fluid），負責次發性免疫反應，非黏膜主要抗體。\n- (B) 免疫球蛋白A（IgA）為黏膜表面最主要的抗體種類，能特異性結合麩質蛋白（gluten）等食物抗原。\n- (C) 免疫球蛋白M（IgM）屬初次免疫反應早期產物，主要循環於體液中，不易大量分泌至腸腔（intestinal lumen）。\n- (D) 免疫球蛋白D（IgD）主要作為成熟、還沒遇過抗原的B細胞（naive B cell）表面的抗原受器（antigen receptor），幾乎不分泌至黏膜組織。",
       "level": "checked"
     },
     "25": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n結核桿菌（Mycobacterium tuberculosis）屬於專性胞內寄生菌。該菌主要感染巨噬細胞（macrophage）。細菌會分泌特殊蛋白來干擾細胞內囊泡運輸。此作用可阻止吞噬體（phagosome）與溶酶體（lysosome）結合。細菌因此得以避開水解酵素（hydrolytic enzymes）的破壞。此機制為該菌免疫逃脫（immune evasion）的核心策略。\n\n**選項解析**\n- (A) 錯誤。抗原漂移（antigenic drift）依賴基因突變（gene mutation）。此現象常見於流感病毒（Influenza virus）。結核桿菌不以此方式改變表面抗原。\n- (B) 錯誤。基因轉換（gene conversion）屬於基因重組（gene rearrangement）過程。此機制用於產生抗原多樣性。結核桿菌不依賴此途徑逃脫免疫。\n- (C) 錯誤。阻斷MHC第一類分子（MHC class I）路徑會干擾細胞毒性T細胞（cytotoxic T cell）辨識。此現象常見於單純皰疹病毒（Herpes simplex virus）。結核桿菌主要干擾吞噬作用。\n- (D) 正確。結核桿菌會抑制吞噬體與溶酶體融合。此作用可維持酸性環境與酵素隔離。細菌得以在巨噬細胞內長期存活。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n結核桿菌（Mycobacterium tuberculosis）屬於兼性胞內寄生菌（facultative intracellular bacteria）。該菌主要感染巨噬細胞（macrophage）。細菌會分泌特殊蛋白來干擾細胞內囊泡運輸。此作用可阻止吞噬體（phagosome）與溶酶體（lysosome）結合。細菌因此得以避開水解酵素（hydrolytic enzymes）的破壞。此機制為該菌免疫逃脫（immune evasion）的核心策略。\n\n**選項解析**\n- (A) 錯誤。抗原漂移（antigenic drift）依賴基因突變（gene mutation）。此現象常見於流感病毒（Influenza virus）。結核桿菌不以此方式改變表面抗原。\n- (B) 錯誤。基因轉換（gene conversion）屬於基因重組（gene rearrangement）過程。此機制用於產生抗原多樣性。結核桿菌不依賴此途徑逃脫免疫。\n- (C) 錯誤。阻斷MHC第一類分子（MHC class I）路徑會干擾細胞毒性T細胞（cytotoxic T cell）辨識。此現象常見於單純皰疹病毒（Herpes simplex virus）。結核桿菌主要干擾吞噬作用。\n- (D) 正確。結核桿菌會抑制吞噬體與溶酶體融合。細菌因此避開酸性環境與水解酵素。細菌得以在巨噬細胞內長期存活。",
       "level": "checked"
     },
     "26": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n腫瘤免疫編輯（Tumor immunoediting）描述免疫系統（Immune system）與腫瘤細胞（Tumor cells）的互動。過程分消除期、平衡期與逃逸期。免疫監測系統（Immune surveillance system）會施加選擇壓力。壓力會篩選出抗藥性腫瘤細胞。細胞會發生突變（Mutation）或改變抗原表現（Antigen expression）。最終導致腫瘤細胞逃逸。\n\n**選項解析**\n- (A) 敘述正確。免疫監測系統的壓力會促使腫瘤細胞產生突變。\n- (B) 敘述正確。免疫壓力會篩選出抗原表現消失的腫瘤細胞。\n- (C) 敘述正確。腫瘤細胞會改變細胞特性（Cellular characteristics）以逃避免疫辨識。\n- (D) 敘述錯誤。腫瘤免疫編輯的核心在於篩選逃逸株。此機制不會促進T細胞（T cells）的毒殺能力（Cytotoxicity）。該選項描述的是免疫治療（Immunotherapy）效應。因此本題選D。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n腫瘤免疫編輯（Tumor immunoediting）描述免疫系統（Immune system）與腫瘤細胞（Tumor cells）的互動。過程分消除期、平衡期與逃逸期。免疫監測系統（Immune surveillance system）會施加選擇壓力。壓力會篩選出能躲過免疫攻擊的腫瘤細胞。細胞會發生突變（Mutation）或改變抗原表現（Antigen expression）。最終導致腫瘤細胞逃逸。\n\n**選項解析**\n- (A) 敘述正確。免疫監測系統的壓力會促使腫瘤細胞產生突變。\n- (B) 敘述正確。免疫壓力會篩選出抗原表現消失的腫瘤細胞。\n- (C) 敘述正確。腫瘤細胞會改變細胞特性（Cellular characteristics）以逃避免疫辨識。\n- (D) 敘述錯誤。腫瘤免疫編輯的核心在於篩選逃逸株。此機制不會促進T細胞（T cells）的毒殺能力（Cytotoxicity）。該選項描述的是免疫治療（Immunotherapy）效應。因此本題選D。",
       "level": "checked"
     },
     "27": {
@@ -122,7 +122,7 @@
       "level": "checked"
     },
     "31": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n顆粒性包生絛蟲（Echinococcus granulosus）的生活史包含終端宿主（definitive host）與中間宿主（intermediate host）。犬科動物（canine）為終端宿主。羊隻為主要中間宿主。人類因誤食蟲卵（egg）而成為異常中間宿主。幼蟲（larva）主要在肝臟（liver）發育成包生囊（hydatid cyst）。\n\n**選項解析**\n- (A) 人類感染途徑為誤食被犬糞便污染的蔬菜或水源。食入未煮熟羊肉會感染旋毛蟲（Trichinella spiralis）。此選項錯誤。\n- (B) 幼蟲隨血流抵達肝臟後會緩慢增生。病灶會形成單房性的包生囊。此為本病最典型的臨床表現。此選項正確。\n- (C) 肺泡狀囊（alveolar cyst）為肺泡狀包生絛蟲（Echinococcus multilocularis）所致。該蟲病灶呈多房性且具侵襲性。此選項錯誤。\n- (D) 人類為異常中間宿主。體內僅有幼蟲階段。患者糞便中不會排出蟲卵或六鉤幼蟲（oncosphere）。此選項錯誤。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n顆粒性包生絛蟲（Echinococcus granulosus）的生活史包含終端宿主（definitive host）與中間宿主（intermediate host）。犬科動物（canine）為終端宿主。羊隻為主要中間宿主。人類因誤食蟲卵（egg）而成為異常中間宿主。幼蟲（larva）主要在肝臟（liver）發育成包生囊（hydatid cyst）。\n\n**選項解析**\n- (A) 人類感染途徑為誤食被犬糞便污染的蔬菜或水源。食入未煮熟的肉類感染的是旋毛蟲（Trichinella spiralis）等其他寄生蟲，來源多為豬肉或野味。此選項錯誤。\n- (B) 幼蟲隨血流抵達肝臟後會緩慢增生。病灶會形成單房性的包生囊。此為本病最典型的臨床表現。此選項正確。\n- (C) 肺泡狀囊（alveolar cyst）為肺泡狀包生絛蟲（Echinococcus multilocularis）所致。該蟲病灶呈多房性且具侵襲性。此選項錯誤。\n- (D) 人類為異常中間宿主。體內僅有幼蟲階段。患者糞便中不會排出蟲卵或六鉤幼蟲（oncosphere）。此選項錯誤。",
       "level": "checked"
     },
     "32": {
@@ -146,11 +146,11 @@
       "level": "checked"
     },
     "37": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n此題考查流行病學（Epidemiology）的抽樣原則。比較不同族群的流感（Influenza）罹患率（Incidence rate）時，必須維持分層抽樣（Stratified sampling）的獨立性。合併不同風險族群會掩蓋真實的年齡差異。正確估計需符合獨立同分配（Independent and identically distributed）假設。\n\n**選項解析**\n- (A) 隨機抽樣（Random sampling）排除互相傳染個體，可避免資料相關性。此做法符合獨立性要求。\n- (B) 估計值成立需假設同質性與獨立性。此為二項分配（Binomial distribution）的基本前提。\n- (C) 安養中心居民易受環境影響。群聚效應（Clustering effect）會破壞獨立假設。此敘述正確。\n- (D) 年輕人與老年人感染風險不同。直接合併樣本（Pooled sample）會產生辛普森悖論（Simpson's paradox）。此做法忽略族群差異，最不恰當。此為統計學常見錯誤。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n此題考查流行病學（Epidemiology）的抽樣原則。比較不同族群的流感（Influenza）罹患率（Incidence rate）時，必須維持分層抽樣（Stratified sampling）的獨立性。合併不同風險族群會掩蓋真實的年齡差異。正確估計需符合獨立同分配（Independent and identically distributed）假設。\n\n**選項解析**\n- (A) 隨機抽樣（Random sampling）排除互相傳染個體，可避免資料相關性。此做法符合獨立性要求。\n- (B) 估計值成立需假設同質性與獨立性。此為二項分配（Binomial distribution）的基本前提。\n- (C) 安養中心居民易受環境影響。群聚效應（Clustering effect）會破壞獨立假設。此敘述正確。\n- (D) 年輕人與老年人感染風險不同。兩組各抽100人，不符合兩個年齡層在人口中的比例，直接合併樣本（Pooled sample）估出來的全體機率會有偏差，要先依人口比例加權。此做法忽略族群差異，最不恰當。此為統計學常見錯誤。",
       "level": "checked"
     },
     "38": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n此題考查信賴區間（Confidence Interval）的統計解讀原則。當兩組資料的百分之九十五信賴區間（Ninety-five percent Confidence Interval）完全不相重疊時，可推斷兩組平均值具有統計顯著差異（Statistical Significance）。若區間有重疊或僅端點相接，則差異未達顯著水準（Significance Level）。此為國考生物統計學（Biostatistics）常見的快速判斷技巧。\n\n**選項解析**\n- (A) A校區間為九十四至九十八分，B校為九十八至一百零六分。兩區間於九十八分相接，視為有重疊，故無顯著差異。\n- (B) A校區間上限為九十八分，C校區間下限為一百分。兩區間完全分離且無重疊，符合顯著差異條件，為正確選項。\n- (C) B校區間為九十八至一百零六分，D校為一百零四至一百零八分。兩區間在一百零四至一百零六分之間重疊，故無顯著差異。\n- (D) C校區間為一百至一百零六分，D校為一百零四至一百零八分。兩區間同樣存在重疊範圍，故無顯著差異。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n此題考查信賴區間（Confidence Interval）的統計解讀原則。當兩組資料的百分之九十五信賴區間（Ninety-five percent Confidence Interval）完全不相重疊時，可推斷兩組平均值具有統計顯著差異（Statistical Significance）。這題把重疊或端點相接都當作未達顯著水準（Significance Level）。這只是粗略判斷，區間稍有重疊時差異仍可能顯著，要直接檢定兩組的差才準。此為國考生物統計學（Biostatistics）常見的快速判斷技巧。\n\n**選項解析**\n- (A) A校區間為九十四至九十八分，B校為九十八至一百零六分。兩區間於九十八分相接，視為有重疊，故無顯著差異。\n- (B) A校區間上限為九十八分，C校區間下限為一百分。兩區間完全分離且無重疊，符合顯著差異條件，為正確選項。\n- (C) B校區間為九十八至一百零六分，D校為一百零四至一百零八分。兩區間在一百零四至一百零六分之間重疊，故無顯著差異。\n- (D) C校區間為一百至一百零六分，D校為一百零四至一百零八分。兩區間同樣存在重疊範圍，故無顯著差異。",
       "level": "checked"
     },
     "39": {
@@ -174,7 +174,7 @@
       "level": "checked"
     },
     "45": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n毒品防制強調醫療處遇優先於刑事處罰。我國毒品危害防制條例（Drug Hazard Prevention Act）對施用毒品者採取觀察勒戒（Observation and Detoxification）制度。檢察官（Prosecutor）會依成癮（Addiction）評估結果裁量處分。此題考查毒品施用者的司法處置原則。\n\n**選項解析**\n- (A) 正確。K他命（Ketamine）目前列為第三級毒品（Class III Drug）。\n- (B) 正確。外向且追求新奇刺激（Sensation Seeking）的人格特質，確實較易嘗試非法藥物（Illicit Drugs）。\n- (C) 錯誤。施用毒品者查獲後，應先送觀察勒戒。經評估無成癮傾向者，將為不起訴處分。有傾向者則進入強制戒治（Compulsory Rehabilitation）程序。並非一律起訴。\n- (D) 正確。美沙冬（Methadone）屬於鴉片類替代療法（Opioid Substitution Therapy）。此法可有效降低非法藥物使用頻率。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n毒品防制強調醫療處遇優先於刑事處罰。我國毒品危害防制條例（Drug Hazard Prevention Act）對施用毒品者採取觀察勒戒（Observation and Detoxification）制度。檢察官（Prosecutor）會依成癮（Addiction）評估結果裁量處分。此題考查毒品施用者的司法處置原則。\n\n**選項解析**\n- (A) 正確。K他命（Ketamine）目前列為第三級毒品（Class III Drug）。\n- (B) 正確。外向且追求新奇刺激（Sensation Seeking）的人格特質，確實較易嘗試非法藥物（Illicit Drugs）。\n- (C) 錯誤。施用第一、二級毒品者查獲後，應先送觀察勒戒；施用第三級毒品則是罰鍰和講習，不是刑罰。經評估無成癮傾向者，將為不起訴處分。有傾向者則進入強制戒治（Compulsory Rehabilitation）程序。並非一律起訴。\n- (D) 正確。美沙冬（Methadone）屬於鴉片類替代療法（Opioid Substitution Therapy）。此法可有效降低非法藥物使用頻率。",
       "level": "checked"
     },
     "46": {
@@ -238,7 +238,7 @@
       "level": "checked"
     },
     "61": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n第一型糖尿病（Type 1 diabetes）病因為胰臟β細胞（pancreatic β cells）遭破壞。患者完全缺乏胰島素（insulin）。治療必須依賴胰島素補充。其餘藥物皆需依賴殘存細胞功能。\n\n**選項解析**\n- (A) 錯誤。dapagliflozin 為鈉葡萄糖共運蛋白抑制劑（SGLT2 inhibitor）。此藥作用於腎小管（renal tubules）促進葡萄糖（glucose）排泄。無法替代內分泌缺失。\n- (B) 錯誤。sitagliptin 為二肽基肽酶抑制劑（DPP-4 inhibitor）。此藥延長腸促胰島素（incretin）作用。機制仍需殘存β細胞（residual β cells）分泌。\n- (C) 正確。胰島素可直接促進細胞攝取葡萄糖。此藥能完全彌補內分泌缺失。為第一型糖尿病唯一必要藥物。\n- (D) 錯誤。glipizide 為 sulfonylurea 類藥物。此藥刺激β細胞（β cells）釋放胰島素。患者缺乏作用標靶。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n第一型糖尿病（Type 1 diabetes）病因為胰臟β細胞（pancreatic β cells）遭破壞。患者完全缺乏胰島素（insulin）。治療必須依賴胰島素補充。其餘藥物都無法取代胰島素。\n\n**選項解析**\n- (A) 錯誤。dapagliflozin 為鈉葡萄糖共運蛋白抑制劑（SGLT2 inhibitor）。此藥作用於腎小管（renal tubules）促進葡萄糖（glucose）排泄。無法替代內分泌缺失。\n- (B) 錯誤。sitagliptin 為二肽基肽酶抑制劑（DPP-4 inhibitor）。此藥延長腸促胰島素（incretin）作用。機制仍需殘存β細胞（residual β cells）分泌。\n- (C) 正確。胰島素可直接促進細胞攝取葡萄糖。此藥能完全彌補內分泌缺失。為第一型糖尿病唯一必要藥物。\n- (D) 錯誤。glipizide 為 sulfonylurea 類藥物。此藥刺激β細胞（β cells）釋放胰島素。患者缺乏作用標靶。",
       "level": "checked"
     },
     "62": {
@@ -246,7 +246,7 @@
       "level": "checked"
     },
     "63": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n本題考查降血壓藥物的作用機轉。fenoldopam 為選擇性D₁-多巴胺受體（D₁-dopamine receptor）作用劑。該藥物可活化腎臟與血管平滑肌（vascular smooth muscle）的D₁受體。活化後會促進鈉離子排泄。此機制同時能擴張血管。此作用能有效降低血壓。臨床上常用於高血壓急症（hypertensive emergency）。\n\n**選項解析**\n- (A) clonidine 為α₂-腎上腺素受體（α₂-adrenergic receptor）作用劑。它主要作用於延髓（medulla oblongata）中樞。此選項不符合題意。\n- (B) diazoxide 為鉀離子通道（potassium channel）開放劑。它主要用於治療低血糖症（hypoglycemia）。此選項不符合題意。\n- (C) fenoldopam 為D₁-多巴胺受體（D₁-dopamine receptor）作用劑。它能擴張腎臟與周邊血管。此選項符合題意。\n- (D) ketanserin 為血清素受體（serotonin receptor）拮抗劑。它主要用於治療偏頭痛（migraine）。此選項不符合題意。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n本題考查降血壓藥物的作用機轉。fenoldopam 為選擇性D₁-多巴胺受體（D₁-dopamine receptor）作用劑。該藥物可活化腎臟與血管平滑肌（vascular smooth muscle）的D₁受體。活化後會促進鈉離子排泄。此機制同時能擴張血管。此作用能有效降低血壓。臨床上常用於高血壓急症（hypertensive emergency）。\n\n**選項解析**\n- (A) clonidine 為α₂-腎上腺素受體（α₂-adrenergic receptor）作用劑。它主要作用於延髓（medulla oblongata）中樞。此選項不符合題意。\n- (B) diazoxide 為鉀離子通道（potassium channel）開放劑。它主要用於治療低血糖症（hypoglycemia）。此選項不符合題意。\n- (C) fenoldopam 為D₁-多巴胺受體（D₁-dopamine receptor）作用劑。它能擴張腎臟與周邊血管。此選項符合題意。\n- (D) ketanserin 為血清素受體（serotonin receptor）拮抗劑。它也會阻斷α₁受體，部分國家用來治療高血壓。此選項不符合題意。",
       "level": "checked"
     },
     "64": {
@@ -278,7 +278,7 @@
       "level": "checked"
     },
     "71": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n痛風（gout）的長期管理需控制血中尿酸（uric acid）濃度。慢性高尿酸血症（chronic hyperuricemia）的治療目標是降低尿酸生成或促進尿酸排泄。抑制黃嘌呤氧化酶（xanthine oxidase）可阻斷嘌呤（purine）轉化為尿酸的路徑。此類藥物能有效維持血中尿酸在目標範圍內。\n\n**選項解析**\n- (A) tramadol 為中樞性鎮痛藥（central analgesic）。此藥主要用於中重度疼痛緩解。它無法降低血中尿酸濃度。\n- (B) rilonacept 為介白素一受體拮抗劑（interleukin-1 receptor antagonist）。此藥用於治療自體發炎疾病（autoinflammatory disease）。它不具降尿酸作用。\n- (C) ketorolac 為非類固醇抗發炎藥（nonsteroidal anti-inflammatory drug）。此藥常用於急性痛風發作（acute gout flare）的消炎止痛。它無法改善慢性高尿酸血症。\n- (D) febuxostat 為黃嘌呤氧化酶抑制劑（xanthine oxidase inhibitor）。此藥可減少尿酸合成。它是治療慢性高尿酸血症的標準用藥。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n痛風（gout）的長期管理需控制血中尿酸（uric acid）濃度。慢性高尿酸血症（chronic hyperuricemia）的治療目標是降低尿酸生成或促進尿酸排泄。抑制黃嘌呤氧化酶（xanthine oxidase）可阻斷嘌呤（purine）轉化為尿酸的路徑。此類藥物能有效維持血中尿酸在目標範圍內。\n\n**選項解析**\n- (A) tramadol 為中樞性鎮痛藥（central analgesic）。此藥主要用於中重度疼痛緩解。它無法降低血中尿酸濃度。\n- (B) rilonacept 為介白素一的誘捕蛋白（interleukin-1 trap），會抓住游離的介白素一。此藥用於治療自體發炎疾病（autoinflammatory disease）。它不具降尿酸作用。\n- (C) ketorolac 為非類固醇抗發炎藥（nonsteroidal anti-inflammatory drug）。此藥常用於急性痛風發作（acute gout flare）的消炎止痛。它無法改善慢性高尿酸血症。\n- (D) febuxostat 為黃嘌呤氧化酶抑制劑（xanthine oxidase inhibitor）。此藥可減少尿酸合成。它是治療慢性高尿酸血症的標準用藥。",
       "level": "checked"
     },
     "72": {
@@ -294,7 +294,7 @@
       "level": "checked"
     },
     "75": {
-      "text": "**答案：A**\n\n**關鍵觀念**\npropranolol 為β受體阻斷劑（beta-blocker）。過量會抑制心肌收縮力。升糖素（glucagon）可直接活化腺苷酸環化酶（adenylyl cyclase）。此機轉能繞過受體增加環磷酸腺苷（cyclic AMP）。心肌功能因此恢復。\n\n**選項解析**\n- (A) 升糖素能直接活化腺苷酸環化酶。此作用可繞過被阻斷的β受體（beta receptor）。它能有效提升心輸出量。故為首選。\n- (B) atropine 為乙醯膽鹼受體阻斷劑（acetylcholine receptor antagonist）。它僅能拮抗迷走神經（vagus nerve）張力。效果有限。\n- (C) digoxin 為鈉鉀離子泵抑制劑（sodium-potassium pump inhibitor）。它會抑制房室結（atrioventricular node）傳導。會加重心跳過慢。\n- (D) pralidoxime 為膽鹼酯酶再生劑（cholinesterase regenerator）。它專用於有機磷（organophosphate）中毒。無關。",
+      "text": "**答案：A**\n\n**關鍵觀念**\npropranolol 為β受體阻斷劑（beta-blocker）。過量會抑制心肌收縮力。升糖素（glucagon）可經由自己的受體活化腺苷酸環化酶（adenylyl cyclase）。此機轉能繞過β受體增加環磷酸腺苷（cyclic AMP）。心肌功能因此恢復。\n\n**選項解析**\n- (A) 升糖素經由自己的受體活化腺苷酸環化酶。此作用可繞過被阻斷的β受體（beta receptor）。它能有效提升心輸出量。故為首選。\n- (B) atropine 為乙醯膽鹼受體阻斷劑（acetylcholine receptor antagonist）。它僅能拮抗迷走神經（vagus nerve）張力。效果有限。\n- (C) digoxin 為鈉鉀離子泵抑制劑（sodium-potassium pump inhibitor）。它會抑制房室結（atrioventricular node）傳導。會加重心跳過慢。\n- (D) pralidoxime 為膽鹼酯酶再生劑（cholinesterase regenerator）。它專用於有機磷（organophosphate）中毒。無關。",
       "level": "checked"
     },
     "76": {
@@ -310,7 +310,7 @@
       "level": "checked"
     },
     "79": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n鏈球菌（Streptococcus）感染主要分為甲型鏈球菌（Group A Streptococcus）與肺炎鏈球菌（Streptococcus pneumoniae）。甲型鏈球菌可引發化膿性病灶與過敏性併發症。肺炎鏈球菌是社區型肺炎（Community-acquired pneumonia）的常見病原。壞死性腸炎（Necrotizing enteritis）多由梭狀桿菌（Clostridium）引起，鏈球菌感染較少直接導致此病變。\n\n**選項解析**\n- (A) 肺炎鏈球菌是引起大葉性肺炎（Lobar pneumonia）的最主要細菌。\n- (B) 壞死性腸炎通常由產氣莢膜梭菌（Clostridium perfringens）造成。鏈球菌極少引起此病變。\n- (C) 甲型鏈球菌分泌紅疹毒素（Erythrogenic toxin）會導致猩紅熱（Scarlet fever）。\n- (D) 甲型鏈球菌感染後可引發免疫複合物（Immune complex）沉積，造成急性腎小球腎炎（Acute glomerulonephritis）。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n這題要考慮的鏈球菌（Streptococcus）主要有A群鏈球菌（Group A Streptococcus）與肺炎鏈球菌（Streptococcus pneumoniae）。A群鏈球菌可引發化膿性病灶與免疫性併發症。肺炎鏈球菌是社區型肺炎（Community-acquired pneumonia）的常見病原。壞死性腸炎（Necrotizing enteritis）多由梭狀桿菌（Clostridium）引起，鏈球菌感染較少直接導致此病變。\n\n**選項解析**\n- (A) 肺炎鏈球菌是引起大葉性肺炎（Lobar pneumonia）的最主要細菌。\n- (B) 壞死性腸炎通常由產氣莢膜梭菌（Clostridium perfringens）造成。鏈球菌極少引起此病變。\n- (C) A群鏈球菌分泌紅疹毒素（Erythrogenic toxin）會導致猩紅熱（Scarlet fever）。\n- (D) A群鏈球菌感染後可引發免疫複合物（Immune complex）沉積，造成急性腎小球腎炎（Acute glomerulonephritis）。",
       "level": "checked"
     },
     "80": {
@@ -318,7 +318,7 @@
       "level": "checked"
     },
     "81": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n造血系統惡性腫瘤（hematologic malignancies）活化原癌基因（proto-oncogene）之最常見機制為染色體易位（translocation）。此核型改變會將強效啟動子（promoter）移至原癌基因上游。進而產生具持續性酪胺酸激酶（tyrosine kinase）活性之融合基因（fusion gene）。\n\n**選項解析**\n- (A) 染色體易位為正確選項。此改變最常直接活化原癌基因。例如慢性骨髓性白血病（chronic myeloid leukemia）之BCR-ABL融合基因（BCR-ABL fusion gene）。\n- (B) 染色體缺失（deletion）多導致腫瘤抑制基因（tumor suppressor gene）功能喪失。較少直接活化致癌基因。\n- (C) 基因擴增（gene amplification）常見於實體腫瘤（solid tumors）。例如乳癌（breast cancer）之HER2基因（HER2 gene）擴增。在造血系統腫瘤中較不典型。\n- (D) 非整倍體（aneuploidy）代表染色體數目異常。主要造成基因體不穩定性（genomic instability）。非活化致癌基因之最常見核型改變。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n造血系統惡性腫瘤（hematologic malignancies）活化原癌基因（proto-oncogene）之最常見機制為染色體易位（translocation）。此核型改變可能把原癌基因移到活躍的啟動子或增強子旁邊，使它過度表現（如MYC、BCL2）；也可能形成融合基因（fusion gene），產生持續活化的酪胺酸激酶（tyrosine kinase）。\n\n**選項解析**\n- (A) 染色體易位為正確選項。此改變最常直接活化原癌基因。例如慢性骨髓性白血病（chronic myeloid leukemia）之BCR-ABL融合基因（BCR-ABL fusion gene）。\n- (B) 染色體缺失（deletion）多導致腫瘤抑制基因（tumor suppressor gene）功能喪失。較少直接活化致癌基因。\n- (C) 基因擴增（gene amplification）常見於實體腫瘤（solid tumors）。例如乳癌（breast cancer）之HER2基因（HER2 gene）擴增。在造血系統腫瘤中較不典型。\n- (D) 非整倍體（aneuploidy）代表染色體數目異常。主要造成基因體不穩定性（genomic instability）。非活化致癌基因之最常見核型改變。",
       "level": "checked"
     },
     "82": {
@@ -330,7 +330,7 @@
       "level": "checked"
     },
     "84": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n慢性免疫性血小板減少性紫斑症（chronic immune thrombocytopenic purpura）屬於自體免疫疾病（autoimmune disease）。患者體內會產生針對血小板（platelets）膜抗原的自體抗體（autoantibodies）。這些抗體會標記血小板，導致其在脾臟（spleen）被巨噬細胞（macrophages）過度吞噬破壞。骨髓（bone marrow）的巨核細胞（megakaryocytes）會代償性增生。\n\n**選項解析**\n- (A) 錯誤。本病好發於兒童與青壯年女性，並非六十歲以上老年族群。\n- (B) 正確。患者血漿（plasma）中確實存在抗血小板自體抗體，此為疾病核心機轉。\n- (C) 錯誤。骨髓切片（bone marrow biopsy）顯示巨核細胞數量正常或增加，而非減少。\n- (D) 錯誤。多數患者對醣皮質類固醇（glucocorticoid）治療具良好反應，此為第一線用藥。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n慢性免疫性血小板減少性紫斑症（chronic immune thrombocytopenic purpura）屬於自體免疫疾病（autoimmune disease）。患者體內會產生針對血小板（platelets）膜抗原的自體抗體（autoantibodies）。這些抗體會標記血小板，導致其在脾臟（spleen）被巨噬細胞（macrophages）過度吞噬破壞。骨髓（bone marrow）的巨核細胞（megakaryocytes）會代償性增生。\n\n**選項解析**\n- (A) 錯誤。慢性型好發於40歲以下的成年女性；兒童多半是急性型。\n- (B) 正確。患者血漿（plasma）中確實存在抗血小板自體抗體，此為疾病核心機轉。\n- (C) 錯誤。骨髓切片（bone marrow biopsy）顯示巨核細胞數量正常或增加，而非減少。\n- (D) 錯誤。多數患者對醣皮質類固醇（glucocorticoid）治療具良好反應，此為第一線用藥。",
       "level": "checked"
     },
     "85": {
@@ -338,7 +338,7 @@
       "level": "checked"
     },
     "86": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n鼻咽上皮細胞癌（Nasopharyngeal carcinoma）的治療反應與組織形態直接相關。角化型腫瘤對放射治療（Radiotherapy）敏感度低。非角化型腫瘤對放射治療反應佳。預後隨分型改變。\n\n**選項解析**\n- (A) 世界衛生組織（World Health Organization）分類不含腺癌（Adenocarcinoma）。應為角化型鱗狀上皮細胞癌（Keratinizing squamous cell carcinoma）與非角化型上皮細胞癌（Non-keratinizing carcinoma）。故錯誤。\n- (B) EBER-1原位雜交法（EBER-1 in situ hybridization）用於偵測Epstein-Barr病毒（Epstein-Barr virus）DNA。此法僅為未分化型腫瘤（Undifferentiated tumor）輔助工具。非主要診斷工具。故錯誤。\n- (C) 預後與組織形態型別有關。非角化型預後較佳。角化型預後較差。故錯誤。\n- (D) 角化型鱗狀上皮細胞癌對放射治療反應較差。非角化型腫瘤對放射治療較敏感。符合教科書原則。故正確。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n鼻咽上皮細胞癌（Nasopharyngeal carcinoma）的治療反應與組織形態直接相關。角化型腫瘤對放射治療（Radiotherapy）敏感度低。非角化型腫瘤對放射治療反應佳。預後隨分型改變。\n\n**選項解析**\n- (A) 世界衛生組織（World Health Organization）分類不含腺癌（Adenocarcinoma）。應為角化型鱗狀上皮細胞癌（Keratinizing squamous cell carcinoma）與非角化型上皮細胞癌（Non-keratinizing carcinoma）。故錯誤。\n- (B) EBER-1原位雜交法（EBER-1 in situ hybridization）偵測的是Epstein-Barr病毒（Epstein-Barr virus）的小RNA，不是DNA。它確實是診斷非角化型腫瘤的重要工具，選項錯在寫成DNA。故錯誤。\n- (C) 預後與組織形態型別有關。非角化型預後較佳。角化型預後較差。故錯誤。\n- (D) 角化型鱗狀上皮細胞癌對放射治療反應較差。非角化型腫瘤對放射治療較敏感。符合教科書原則。故正確。",
       "level": "checked"
     },
     "87": {
@@ -386,7 +386,7 @@
       "level": "checked"
     },
     "98": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n骨肉瘤（osteosarcoma）診斷需確認惡性細胞分泌類骨組織（osteoid）。MYC基因（MYC gene）放大代表高階級腫瘤。基因變異（gene alteration）直接影響臨床預後。\n\n**選項解析**\n- (A) 敘述錯誤。第12對染色體（chromosome 12）區段放大與MYC蛋白（MYC protein）過表現，實際見於高階級骨肉瘤（high-grade osteosarcoma）。低階級骨肉瘤（low-grade osteosarcoma）缺乏此特徵。\n- (B) 敘述正確。原發性骨肉瘤（primary osteosarcoma）好發於骨骼快速生長期。患者多為十至二十歲青少年。\n- (C) 敘述正確。李–佛美尼症候群（Li-Fraumeni syndrome）患者帶有胚系TP53基因（germ-line TP53 gene）突變。細胞凋亡（apoptosis）機制受損。罹癌風險升高。\n- (D) 敘述正確。病理診斷（pathological diagnosis）核心為顯微鏡觀察。必須確認惡性間葉細胞（malignant mesenchymal cells）直接產生類骨組織。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n骨肉瘤（osteosarcoma）診斷需確認惡性細胞分泌類骨組織（osteoid）。MYC基因（MYC gene）放大代表高階級腫瘤。基因變異（gene alteration）直接影響臨床預後。\n\n**選項解析**\n- (A) 敘述錯誤。低階級骨肉瘤（low-grade osteosarcoma）確實常有12q13-q15放大，但過度表現的是MDM2與CDK4，不是MYC。MYC基因在第8對染色體，放大多見於高階級骨肉瘤（high-grade osteosarcoma）。\n- (B) 敘述正確。原發性骨肉瘤（primary osteosarcoma）好發於骨骼快速生長期。患者多為十至二十歲青少年。\n- (C) 敘述正確。李–佛美尼症候群（Li-Fraumeni syndrome）患者帶有胚系TP53基因（germ-line TP53 gene）突變。細胞凋亡（apoptosis）機制受損。罹癌風險升高。\n- (D) 敘述正確。病理診斷（pathological diagnosis）核心為顯微鏡觀察。必須確認惡性間葉細胞（malignant mesenchymal cells）直接產生類骨組織。",
       "level": "checked"
     },
     "99": {

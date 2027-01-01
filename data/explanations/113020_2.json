@@ -14,7 +14,7 @@
       "level": "checked"
     },
     "4": {
-      "text": "**答案：C**\n\n**關鍵觀念**\nβ-內醯胺酶抑制劑（β-lactamase inhibitor）本身抗菌活性極低。其主要機轉為競爭性結合細菌（bacteria）分泌的β-內醯胺酶（β-lactamase）。此結合可保護β-內醯胺類抗生素（β-lactam antibiotic）不被水解。兩者合併使用能恢復抗菌療效。此現象屬於藥物協同作用（synergistic effect）。\n\n**選項解析**\n- (A) 錯誤。該藥物本身缺乏顯著殺菌活性（bactericidal activity）。\n- (B) 錯誤。它並非抗生素（antibiotic）。亦不直接抑制細胞壁生合成（cell wall synthesis）。\n- (C) 正確。與青黴素（penicillin）合併使用可達到藥物協同作用。\n- (D) 錯誤。耐甲氧西林金黃色葡萄球菌（methicillin-resistant Staphylococcus aureus）的抗藥機轉（resistance mechanism）為改變青黴素結合蛋白（penicillin-binding protein）。此抑制劑對此機轉無效。",
+      "text": "**答案：C**\n\n**關鍵觀念**\nβ-內醯胺酶抑制劑（β-lactamase inhibitor）本身抗菌活性極低。其主要機轉為結合細菌（bacteria）分泌的β-內醯胺酶（β-lactamase），使酵素失去活性。此結合可保護β-內醯胺類抗生素（β-lactam antibiotic）不被水解。兩者合併使用能恢復抗菌療效。此現象屬於藥物協同作用（synergistic effect）。\n\n**選項解析**\n- (A) 錯誤。該藥物本身缺乏顯著殺菌活性（bactericidal activity）。\n- (B) 錯誤。它並非抗生素（antibiotic）。亦不直接抑制細胞壁生合成（cell wall synthesis）。\n- (C) 正確。與青黴素（penicillin）合併使用可達到藥物協同作用。\n- (D) 錯誤。耐甲氧西林金黃色葡萄球菌（methicillin-resistant Staphylococcus aureus）的抗藥機轉（resistance mechanism）為改變青黴素結合蛋白（penicillin-binding protein）。此抑制劑對此機轉無效。",
       "level": "checked"
     },
     "5": {
@@ -22,15 +22,15 @@
       "level": "checked"
     },
     "6": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n細菌（bacteria）為原核生物（prokaryote）。其缺乏膜包被胞器（organelle）。細胞壁（cell wall）主要成分為胜肽聚醣（peptidoglycan）。革蘭氏陰性菌（Gram-negative bacteria）具有外膜（outer membrane）。外膜與細胞膜之間為壁膜間隙（periplasmic space）。鞭毛（flagellum）為部分細菌的運動構造。\n\n**選項解析**\n- (A) 錯誤。壁膜間隙主要存在於革蘭氏陰性菌。革蘭氏陽性菌（Gram-positive bacteria）此構造極不發達。\n- (B) 錯誤。胜肽聚醣為所有細菌共有。革蘭氏陽性菌的胜肽聚醣層較厚。\n- (C) 錯誤。細菌無粒線體（mitochondria）。細菌利用細胞膜（cell membrane）進行呼吸作用產生三磷酸腺苷（ATP）。\n- (D) 正確。部分細菌具鞭毛。此構造由鞭毛素（flagellin）構成，可協助細菌游動。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n細菌（bacteria）為原核生物（prokaryote）。其缺乏膜包被胞器（organelle）。細胞壁（cell wall）主要成分為胜肽聚醣（peptidoglycan）。革蘭氏陰性菌（Gram-negative bacteria）具有外膜（outer membrane）。外膜與細胞膜之間為壁膜間隙（periplasmic space）。鞭毛（flagellum）為部分細菌的運動構造。\n\n**選項解析**\n- (A) 錯誤。壁膜間隙主要存在於革蘭氏陰性菌。革蘭氏陽性菌（Gram-positive bacteria）此構造極不發達。\n- (B) 錯誤。除了黴漿菌等少數例外，細菌都有胜肽聚醣。革蘭氏陽性菌的胜肽聚醣層較厚。\n- (C) 錯誤。細菌無粒線體（mitochondria）。細菌利用細胞膜（cell membrane）進行呼吸作用產生三磷酸腺苷（ATP）。\n- (D) 正確。部分細菌具鞭毛。此構造由鞭毛素（flagellin）構成，可協助細菌游動。",
       "level": "checked"
     },
     "7": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n流行性嗜血桿菌（Haemophilus influenzae）屬苛養性細菌（fastidious bacteria）。該菌生長需X因子（hematin）與V因子（NAD）。巧克力瓊脂（chocolate agar）經加熱會破壞紅血球（erythrocyte）。此處理能釋放細胞內的X因子與V因子。培養基遂可提供該菌生長所需物質。\n\n**選項解析**\n- (A) 甘露醇鹽瓊脂（mannitol salt agar）屬高滲透壓培養基。此培養基用於分離金黃色葡萄球菌（Staphylococcus aureus）。該菌無法耐受高鹽環境。\n- (B) 巧克力瓊脂為加熱過的血液培養基（blood agar）。紅血球破裂後釋出X因子與V因子。此選項符合流行性嗜血桿菌需求。\n- (C) 馬康機瓊脂（MacConkey agar）含膽鹽與結晶紫。此培養基用於篩選腸道革蘭氏陰性桿菌（enteric Gram-negative bacilli）。該菌無法在此生長。\n- (D) 血液培養基含完整紅血球。完整紅血球會結合V因子並釋放過氧化氫酶（catalase）。該菌於未加熱血液培養基上無法生長。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n流行性嗜血桿菌（Haemophilus influenzae）屬苛養性細菌（fastidious bacteria）。該菌生長需X因子（hematin）與V因子（NAD）。巧克力瓊脂（chocolate agar）經加熱會破壞紅血球（erythrocyte）。此處理能釋放細胞內的X因子與V因子。培養基遂可提供該菌生長所需物質。\n\n**選項解析**\n- (A) 甘露醇鹽瓊脂（mannitol salt agar）屬高滲透壓培養基。此培養基用於分離金黃色葡萄球菌（Staphylococcus aureus）。該菌無法耐受高鹽環境。\n- (B) 巧克力瓊脂為加熱過的血液培養基（blood agar）。紅血球破裂後釋出X因子與V因子。此選項符合流行性嗜血桿菌需求。\n- (C) 馬康機瓊脂（MacConkey agar）含膽鹽與結晶紫。此培養基用於篩選腸道革蘭氏陰性桿菌（enteric Gram-negative bacilli）。該菌無法在此生長。\n- (D) 血液培養基含完整紅血球。V因子留在完整的紅血球裡，血液中的酵素（NADase）也會把它分解。該菌於未加熱血液培養基上無法生長。",
       "level": "checked"
     },
     "8": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n產氣莢膜桿菌（Clostridium perfringens）依毒素表現型分為五型。C型菌株會分泌β毒素（beta toxin）。此毒素可破壞腸道黏膜（intestinal mucosa）與血管內皮細胞（vascular endothelial cells）。患者因此發生壞疽性腸炎（necrotizing enteritis）。\n\n**選項解析**\n- (A) 錯誤。A型主要分泌α毒素（alpha toxin）。該毒素會引起氣性壞疽（gas gangrene）與食物中毒（food poisoning）。\n- (B) 錯誤。B型同時分泌α、β與ε毒素（epsilon toxin）。此型主要造成動物腸毒血症（enterotoxemia）。\n- (C) 正確。C型分泌α與β毒素。β毒素是導致人類壞疽性腸炎的主要致病因子。\n- (D) 錯誤。D型主要分泌α與ε毒素。此型常見於羊隻與山羊的腸毒血症。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n產氣莢膜桿菌（Clostridium perfringens）依毒素分為A到G型（舊分類為A到E五型）。C型菌株會分泌β毒素（beta toxin）。此毒素可破壞腸道黏膜（intestinal mucosa）與血管內皮細胞（vascular endothelial cells）。患者因此發生壞疽性腸炎（necrotizing enteritis）。\n\n**選項解析**\n- (A) 錯誤。A型主要分泌α毒素（alpha toxin）。該毒素會引起氣性壞疽（gas gangrene）與食物中毒（food poisoning）。\n- (B) 錯誤。B型同時分泌α、β與ε毒素（epsilon toxin）。此型主要造成動物腸毒血症（enterotoxemia）。\n- (C) 正確。C型分泌α與β毒素。β毒素是導致人類壞疽性腸炎的主要致病因子。\n- (D) 錯誤。D型主要分泌α與ε毒素。此型常見於羊隻與山羊的腸毒血症。",
       "level": "checked"
     },
     "9": {
@@ -74,7 +74,7 @@
       "level": "checked"
     },
     "19": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n第一型干擾素（Type I interferon）屬於細胞激素（cytokine）。它本身不具酵素（enzyme）活性。其主要功能是透過自分泌與旁分泌途徑傳遞訊號。受質細胞（cell）會啟動干擾素刺激基因（interferon-stimulated gene）以建立抗病毒狀態。此機轉屬於間接防禦。\n\n**選項解析**\n- (A) 病毒（virus）感染有核細胞（nucleated cell）後會誘導第一型干擾素合成。此敘述正確。\n- (B) 第一型干擾素為訊號分子而非分解酵素。它無法直接接觸並分解病毒。此敘述最不適當。\n- (C) 該分子會活化細胞內基因。誘導蛋白激酶R（protein kinase R）與寡腺苷酸合成酶（2'-5' oligoadenylate synthetase）等產物。這些產物可降解病毒信使核糖核酸（viral mRNA）並阻斷轉譯。此敘述正確。\n- (D) 第一型干擾素能上調第一型主要組織相容性複合體（MHC class I）表現。此機制促進受感染細胞呈獻抗原給CD8 毒殺 T 細胞（CD8 cytotoxic T cell）。此敘述正確。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n第一型干擾素（Type I interferon）屬於細胞激素（cytokine）。它本身不具酵素（enzyme）活性。其主要功能是透過自分泌與旁分泌途徑傳遞訊號。接收訊號的細胞（cell）會啟動干擾素刺激基因（interferon-stimulated gene）以建立抗病毒狀態。此機轉屬於間接防禦。\n\n**選項解析**\n- (A) 病毒（virus）感染有核細胞（nucleated cell）後會誘導第一型干擾素合成。此敘述正確。\n- (B) 第一型干擾素為訊號分子而非分解酵素。它無法直接接觸並分解病毒。此敘述最不適當。\n- (C) 該分子會活化細胞內基因。誘導蛋白激酶R（protein kinase R）與寡腺苷酸合成酶（2'-5' oligoadenylate synthetase）等產物。這些產物可降解病毒信使核糖核酸（viral mRNA）並阻斷轉譯。此敘述正確。\n- (D) 第一型干擾素能上調第一型主要組織相容性複合體（MHC class I）表現。此機制促進受感染細胞呈獻抗原給CD8 毒殺 T 細胞（CD8 cytotoxic T cell）。此敘述正確。",
       "level": "checked"
     },
     "20": {
@@ -198,7 +198,7 @@
       "level": "checked"
     },
     "50": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n病人自主權利法規範預立醫療決定（Advance medical decision）之適用範圍。該法明定五種末期疾病條件。醫療團隊須確認病人符合法定條件後，方可執行決定。失智症（Dementia）僅限重度階段適用。輕中度患者仍須接受常規照護。\n\n**選項解析**\n- (A) 癌症末期（Terminal cancer）符合法定五種末期疾病之一。醫師得依法執行預立醫療決定。\n- (B) 不可逆轉之昏迷狀況（Irreversible coma）屬法定適用條件。醫療機構得撤除維持生命治療（Life-sustaining treatment）。\n- (C) 永久植物人狀態（Permanent vegetative state）亦列於法定條件。醫師得依決定不施行人工營養及流體餵養（Artificial nutrition and hydration）。\n- (D) 病人自主權利法僅規範重度失智症（Severe dementia）。輕度或中度失智症不適用預立醫療決定。故所有程度之失智症患者不得終止治療。此選項範圍過廣，故為正確答案。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n病人自主權利法規範預立醫療決定（Advance medical decision）之適用範圍。該法明定五種臨床條件：末期病人、不可逆轉之昏迷、永久植物人、極重度失智，以及其他經公告的情形。醫療團隊須確認病人符合法定條件後，方可執行決定。失智症（Dementia）僅限極重度適用。輕中度患者仍須接受常規照護。\n\n**選項解析**\n- (A) 癌症末期（Terminal cancer）屬於五種臨床條件中的「末期病人」。醫師得依法執行預立醫療決定。\n- (B) 不可逆轉之昏迷狀況（Irreversible coma）屬法定適用條件。醫療機構得撤除維持生命治療（Life-sustaining treatment）。\n- (C) 永久植物人狀態（Permanent vegetative state）亦列於法定條件。醫師得依決定不施行人工營養及流體餵養（Artificial nutrition and hydration）。\n- (D) 病人自主權利法規定的是極重度失智。輕度或中度失智症不適用預立醫療決定。故所有程度之失智症患者不得終止治療。此選項範圍過廣，故為正確答案。",
       "level": "checked"
     },
     "51": {
@@ -218,7 +218,7 @@
       "level": "checked"
     },
     "55": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n血清素（serotonin）受體依訊號傳導機轉分為G蛋白偶聯受體（G protein-coupled receptor）與配體門控離子通道（ligand-gated ion channel）。5-HT₁與5-HT₃受體主要調節神經傳導與平滑肌（smooth muscle）收縮。5-HT₂受體主要參與血管收縮與血小板（platelet）聚集。化學感受器反射（chemoreceptor reflex）主要由頸動脈體（carotid body）感知血氧與二氧化碳變化所引發。\n\n**選項解析**\n- (A) 5-HT₁B受體（5-HT1B receptor）與5-HT₁D受體（5-HT1D receptor）偶聯Gi蛋白（Gi protein）。活化後會抑制腺苷酸環化酶（adenylyl cyclase）。細胞內cAMP（cyclic adenosine monophosphate）生成確實減少。\n- (B) 腸道神經系統（enteric nervous system）的5-HT₄受體（5-HT4 receptor）偶聯Gs蛋白（Gs protein）。活化後促進乙醯膽鹼（acetylcholine）釋放。腸道蠕動（intestinal peristalsis）因此增加。\n- (C) 5-HT₂受體（5-HT2 receptor）偶聯Gq蛋白（Gq protein）。活化後主要引起血管平滑肌（vascular smooth muscle）收縮與血小板活化。化學感受器反射與此受體無關。此敘述錯誤。\n- (D) 5-HT₃受體（5-HT3 receptor）屬於配體門控鈉鉀通道（ligand-gated Na⁺/K⁺ channel）。活化後允許陽離子（cation）內流。主要介導噁心與嘔吐反應。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n血清素（serotonin）受體依訊號傳導機轉分為G蛋白偶聯受體（G protein-coupled receptor）與配體門控離子通道（ligand-gated ion channel）。5-HT₁與5-HT₃受體主要調節神經傳導與平滑肌（smooth muscle）收縮。5-HT₂受體主要參與血管收縮與血小板（platelet）聚集。化學感受器反射（chemoreceptor reflex，又稱Bezold-Jarisch reflex）則和5-HT₃受體有關：血清素刺激迷走神經的感覺末梢，使心跳變慢、血壓下降。\n\n**選項解析**\n- (A) 5-HT₁B受體（5-HT1B receptor）與5-HT₁D受體（5-HT1D receptor）偶聯Gi蛋白（Gi protein）。活化後會抑制腺苷酸環化酶（adenylyl cyclase）。細胞內cAMP（cyclic adenosine monophosphate）生成確實減少。\n- (B) 腸道神經系統（enteric nervous system）的5-HT₄受體（5-HT4 receptor）偶聯Gs蛋白（Gs protein）。活化後促進乙醯膽鹼（acetylcholine）釋放。腸道蠕動（intestinal peristalsis）因此增加。\n- (C) 5-HT₂受體（5-HT2 receptor）偶聯Gq蛋白（Gq protein）。活化後主要引起血管平滑肌（vascular smooth muscle）收縮與血小板活化。化學感受器反射是由5-HT₃受體引起，與此受體無關。此敘述錯誤。\n- (D) 5-HT₃受體（5-HT3 receptor）屬於配體門控鈉鉀通道（ligand-gated Na⁺/K⁺ channel）。活化後允許陽離子（cation）內流。主要介導噁心與嘔吐反應。",
       "level": "checked"
     },
     "56": {
@@ -230,7 +230,7 @@
       "level": "checked"
     },
     "58": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n直接性凝血酶抑制劑（direct thrombin inhibitors）可阻斷凝血酶（thrombin）活性。部分藥物因分子特性僅能注射給藥。新型口服抗凝血劑已獲核准用於非瓣膜性心房顫動（non-valvular atrial fibrillation）患者。此類藥物能有效降低腦中風（cerebral stroke）與系統性栓塞（systemic embolism）風險。\n\n**選項解析**\n- (A) lepirudin 為重組 hirudin。此藥物僅能靜脈或皮下注射。不具口服生物利用度。\n- (B) bivalirudin 為合成胜肽類藥物。此藥物僅能靜脈注射。不具口服給藥特性。\n- (C) dabigatran 為前驅藥物。口服後經腸胃道吸收。此藥物可口服給藥。臨床用於非瓣膜性心房顫動之抗凝血治療。\n- (D) argatroban 為苯丙胺酸衍生物。此藥物僅能靜脈注射。主要用於肝素誘導性血小板減少症（heparin-induced thrombocytopenia）患者。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n直接性凝血酶抑制劑（direct thrombin inhibitors）可阻斷凝血酶（thrombin）活性。部分藥物因分子特性僅能注射給藥。新型口服抗凝血劑已獲核准用於非瓣膜性心房顫動（non-valvular atrial fibrillation）患者。此類藥物能有效降低腦中風（cerebral stroke）與系統性栓塞（systemic embolism）風險。\n\n**選項解析**\n- (A) lepirudin 為重組 hirudin。此藥物僅能靜脈或皮下注射。不具口服生物利用度。\n- (B) bivalirudin 為合成胜肽類藥物。此藥物僅能靜脈注射。不具口服給藥特性。\n- (C) dabigatran 為前驅藥物。口服後經腸胃道吸收。此藥物可口服給藥。臨床用於非瓣膜性心房顫動之抗凝血治療。\n- (D) argatroban 為精胺酸（arginine）衍生物。此藥物僅能靜脈注射。主要用於肝素誘導性血小板減少症（heparin-induced thrombocytopenia）患者。",
       "level": "checked"
     },
     "59": {
@@ -298,11 +298,11 @@
       "level": "checked"
     },
     "75": {
-      "text": "**答案：D**\n\n**關鍵觀念**\nβ-阻斷劑（β-blockers）過量會阻斷心臟（heart）的 β1-受體（β1-adrenergic receptor）。此作用會引發心搏過緩（bradycardia）與低血壓（hypotension）。升糖素（glucagon）能直接活化腺苷酸環化酶（adenylyl cyclase）。該酵素可繞過受體來提升細胞（cell）內環磷酸腺苷（cyclic adenosine monophosphate）。因此能有效恢復心臟收縮力與傳導速度。\n\n**選項解析**\n- (A) theophylline 主要抑制磷酸二酯酶（phosphodiesterase）。它對嚴重 β-阻斷劑（β-blockers）中毒的急救效果不佳。\n- (B) 咖啡因（caffeine）機轉與 theophylline 相似。它無法直接逆轉心臟節律點（pacemaker）抑制。\n- (C) metaproterenol 主要作用於 β2-受體（β2-adrenergic receptor）。它對心臟節律點的活化作用較弱。\n- (D) 升糖素為首選解毒劑。它能透過 Gs 蛋白（Gs protein）活化腺苷酸環化酶。此路徑獨立於 β-受體（β-receptor）運作。因此能迅速提升心率與血壓。",
+      "text": "**答案：D**\n\n**關鍵觀念**\nβ-阻斷劑（β-blockers）過量會阻斷心臟（heart）的 β1-受體（β1-adrenergic receptor）。此作用會引發心搏過緩（bradycardia）與低血壓（hypotension）。升糖素（glucagon）能經由自己的受體活化腺苷酸環化酶（adenylyl cyclase）。這條路徑不經過β受體，仍可提升細胞（cell）內環磷酸腺苷（cyclic adenosine monophosphate）。因此能有效恢復心臟收縮力與傳導速度。\n\n**選項解析**\n- (A) theophylline 主要抑制磷酸二酯酶（phosphodiesterase）。它對嚴重 β-阻斷劑（β-blockers）中毒的急救效果不佳。\n- (B) 咖啡因（caffeine）機轉與 theophylline 相似。它無法直接逆轉心臟節律點（pacemaker）抑制。\n- (C) metaproterenol 主要作用於 β2-受體（β2-adrenergic receptor）。它對心臟節律點的活化作用較弱。\n- (D) 升糖素為首選解毒劑。它能透過 Gs 蛋白（Gs protein）活化腺苷酸環化酶。此路徑獨立於 β-受體（β-receptor）運作。因此能迅速提升心率與血壓。",
       "level": "checked"
     },
     "76": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n心肌梗塞（Myocardial infarction）接受溶栓治療（Thrombolytic therapy）後，冠狀動脈（Coronary artery）血流恢復。此過程會引發再灌流傷害（Reperfusion injury）。再灌流時大量氧氣進入缺血組織。氧氣會轉化為活性氧（Reactive oxygen species）。活性氧會攻擊細胞膜與胞器。此機制會使心肌（Myocardium）受損程度更加嚴重。\n\n**選項解析**\n- (A) 細胞內中間絲（Intermediate filament）減少並非再灌流傷害的主要機轉。缺血期細胞骨架（Cytoskeleton）確實會崩解。但此變化不會因血流恢復而惡化損傷。\n- (B) 增加自由基（Free radical）的形成正確。再灌流時氧氣與黃嘌呤氧化酶（Xanthine oxidase）作用產生大量自由基。自由基會引發脂質過氧化反應（Lipid peroxidation）。此反應會破壞細胞膜完整性並加重細胞死亡。\n- (C) 粒線體（Mitochondria）腫脹屬於不可逆性細胞傷害的形態學特徵。此變化主要發生於嚴重缺血階段。並非血流恢復後加劇損傷的主因。\n- (D) 蛋白質合成（Protein synthesis）減少是細胞適應或輕微傷害的表現。此現象與再灌流傷害的急性惡化無關。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n心肌梗塞（Myocardial infarction）接受溶栓治療（Thrombolytic therapy）後，冠狀動脈（Coronary artery）血流恢復。此過程會引發再灌流傷害（Reperfusion injury）。再灌流時大量氧氣進入缺血組織。氧氣會轉化為活性氧（Reactive oxygen species）。活性氧會攻擊細胞膜與胞器。此機制會使心肌（Myocardium）受損程度更加嚴重。\n\n**選項解析**\n- (A) 細胞內中間絲（Intermediate filament）減少並非再灌流傷害的主要機轉。缺血期細胞骨架（Cytoskeleton）確實會崩解。但此變化不會因血流恢復而惡化損傷。\n- (B) 增加自由基（Free radical）的形成正確。再灌流時氧氣與黃嘌呤氧化酶（Xanthine oxidase）作用產生大量自由基。自由基會引發脂質過氧化反應（Lipid peroxidation）。此反應會破壞細胞膜完整性並加重細胞死亡。\n- (C) 粒線體（Mitochondria）腫脹在缺血時就會出現，輕度腫脹仍可恢復，嚴重腫脹才代表不可逆。此變化主要發生於嚴重缺血階段。並非血流恢復後加劇損傷的主因。\n- (D) 蛋白質合成（Protein synthesis）減少是細胞適應或輕微傷害的表現。此現象與再灌流傷害的急性惡化無關。",
       "level": "checked"
     },
     "77": {

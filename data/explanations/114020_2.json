@@ -2,7 +2,7 @@
   "model": "Qwen3.6-27B",
   "questions": {
     "1": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n甲氧苄啶（trimethoprim）抑制細菌的二氫葉酸還原酶（dihydrofolate reductase）。此酵素參與葉酸（folate）代謝。葉酸為合成胸腺嘧啶（thymidine）之必要前驅物。細菌若具攝取外源性胸腺嘧啶（exogenous thymidine）能力，即可啟動補救途徑（salvage pathway）。此機制可繞過藥物阻斷之自合成路徑。細菌因而對此藥產生抗藥性。\n\n**選項解析**\n- (A) 正確。該藥阻斷葉酸代謝。細菌利用外源性胸腺嘧啶可補償缺陷。故具抗藥性。\n- (B) 錯誤。立汎黴素（rifampin）抑制依賴DNA之RNA聚合酶（DNA-dependent RNA polymerase）。抗藥性來自酵素突變。與核酸前驅物無關。\n- (C) 錯誤。克林黴素（clindamycin）結合核糖體（ribosome）五零S次單元（50S subunit）。機轉為抑制蛋白質合成。與胸腺嘧啶代謝無關。\n- (D) 錯誤。安比西林（ampicillin）屬β內醯胺類（beta-lactam）藥物。機轉為抑制細胞壁（cell wall）合成。抗藥性來自酵素降解或靶點改變。與胸腺嘧啶利用無關。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n甲氧苄啶（trimethoprim）抑制細菌的二氫葉酸還原酶（dihydrofolate reductase）。此酵素參與葉酸（folate）代謝。葉酸提供合成胸腺嘧啶（thymidine）所需的一碳基團。細菌若具攝取外源性胸腺嘧啶（exogenous thymidine）能力，即可啟動補救途徑（salvage pathway）。此機制可繞過藥物阻斷之自合成路徑。細菌因而對此藥產生抗藥性。\n\n**選項解析**\n- (A) 正確。該藥阻斷葉酸代謝。細菌利用外源性胸腺嘧啶可補償缺陷。故具抗藥性。\n- (B) 錯誤。立汎黴素（rifampin）抑制依賴DNA之RNA聚合酶（DNA-dependent RNA polymerase）。抗藥性來自酵素突變。與核酸前驅物無關。\n- (C) 錯誤。克林黴素（clindamycin）結合核糖體（ribosome）五零S次單元（50S subunit）。機轉為抑制蛋白質合成。與胸腺嘧啶代謝無關。\n- (D) 錯誤。安比西林（ampicillin）屬β內醯胺類（beta-lactam）藥物。機轉為抑制細胞壁（cell wall）合成。抗藥性來自酵素降解或靶點改變。與胸腺嘧啶利用無關。",
       "level": "checked"
     },
     "2": {
@@ -82,7 +82,7 @@
       "level": "checked"
     },
     "21": {
-      "text": "**答案：D**\n\n**關鍵觀念**\nB 細胞（B cell）發育始於骨髓（bone marrow）。\n細胞需依序重組重鏈（heavy chain）與輕鏈（light chain）基因。\n表現完整免疫球蛋白（immunoglobulin）後，即進入未成熟 B 細胞（immature B cell）階段。\n此階段會進行中央耐受性（central tolerance）篩選。\n\n**選項解析**\n- (A) 骨髓為 B 細胞發育起始部位。敘述正確。\n- (B) 結合自體抗原（self-antigen）的 B 細胞會在骨髓發生克隆刪除（clonal deletion）。敘述正確。\n- (C) 逃過篩選的自體反應性（autoreactive）B 細胞，可在脾臟（spleen）接受周邊耐受性（peripheral tolerance）清除。敘述正確。\n- (D) 替代輕鏈（surrogate light chain）為預 B 細胞受體（pre-B cell receptor）組成。無法表現者會停滯於前 B 細胞（pre-B cell）時期。題目誤植為未成熟 B 細胞時期。敘述最不適當。",
+      "text": "**答案：D**\n\n**關鍵觀念**\nB 細胞（B cell）發育始於骨髓（bone marrow）。\n細胞需依序重組重鏈（heavy chain）與輕鏈（light chain）基因。\n表現完整免疫球蛋白（immunoglobulin）後，即進入未成熟 B 細胞（immature B cell）階段。\n此階段會進行中央耐受性（central tolerance）篩選。\n\n**選項解析**\n- (A) 骨髓為 B 細胞發育起始部位。敘述正確。\n- (B) 結合自體抗原（self-antigen）的 B 細胞會在骨髓發生克隆刪除（clonal deletion）。敘述正確。\n- (C) 逃過篩選的自體反應性（autoreactive）B 細胞，可在脾臟（spleen）接受周邊耐受性（peripheral tolerance）清除。敘述正確。\n- (D) 替代輕鏈（surrogate light chain）為預 B 細胞受體（pre-B cell receptor）組成。無法表現者會停滯在 pro-B 細胞進入 pre-B 細胞的階段。題目誤植為未成熟 B 細胞時期。敘述最不適當。",
       "level": "checked"
     },
     "22": {
@@ -182,7 +182,7 @@
       "level": "checked"
     },
     "47": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n第三級預防（Tertiary prevention）著重於疾病（Disease）發生後的處置。其目標為減少併發症（Complications）與促進康復（Rehabilitation）。新生兒篩檢（Newborn screening）政策包含後續的追蹤治療。此舉旨在防止殘障發生並恢復生理功能。\n\n**選項解析**\n- (A) 第一級預防（Primary prevention）著重病因控制與健康促進。此選項不符合篩檢後介入的特性。\n- (B) 第二級預防（Secondary prevention）強調早期發現與早期治療。此選項未涵蓋後續的復健目標。\n- (C) 第三級預防針對已確診個案進行功能重建。新生兒篩檢的完整流程包含此階段。\n- (D) 第四級預防（Quaternary prevention）旨在避免過度醫療與不必要的介入。此選項與篩檢政策無關。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n三段五級預防的第一段是第一級「促進健康」和第二級「特殊保護」；第二段是第三級「早期診斷、早期治療」；第三段是第四級「限制殘障」和第五級「復健」。新生兒篩檢（Newborn screening）在症狀出現前找出先天代謝疾病等問題，及早治療，所以是第三級，也就是次段預防（Secondary prevention）。\n\n**選項解析**\n- (A) 第一級是促進健康，例如衛生教育和均衡營養。\n- (B) 第二級是特殊保護，例如預防接種。不要和次段預防（Secondary prevention）弄混。\n- (C) 第三級是早期診斷、早期治療，篩檢就屬於這一級。\n- (D) 第四級是限制殘障，針對已經發病的人，防止惡化和併發症。",
       "level": "checked"
     },
     "48": {
@@ -206,7 +206,7 @@
       "level": "checked"
     },
     "53": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n人類免疫缺乏病毒（Human Immunodeficiency Virus）主要感染輔助性T細胞（Helper T cells）。治療愛滋病（Acquired Immunodeficiency Syndrome）需使用抗反轉錄病毒藥物（Antiretroviral drugs）。核苷類反轉錄酶抑制劑（Nucleoside Reverse Transcriptase Inhibitors）可阻斷病毒基因複製。此類藥物需經細胞內磷酸化活化。它們會競爭性抑制病毒反轉錄酶（Reverse Transcriptase）。\n\n**選項解析**\n- (A) amantadine 主要抑制甲型流感病毒（Influenza A virus）的M2離子通道（M2 ion channel）。它不具抗人類免疫缺乏病毒活性。\n- (B) ganciclovir 為鳥嘌呤類似物（Guanosine analog）。它主要抑制巨細胞病毒（Cytomegalovirus）的DNA聚合酶（DNA polymerase）。它不用於治療愛滋病。\n- (C) acyclovir 為鳥嘌呤類似物。它主要抑制單純皰疹病毒（Herpes Simplex Virus）的DNA聚合酶。它對人類免疫缺乏病毒無效。\n- (D) zidovudine 為胸腺嘧啶核苷類似物（Thymidine analog）。它是第一代核苷類反轉錄酶抑制劑。它可競爭性抑制病毒反轉錄酶。它能有效降低病毒載量並延緩疾病進展。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n人類免疫缺乏病毒（Human Immunodeficiency Virus）主要感染輔助性T細胞（Helper T cells）。治療愛滋病（Acquired Immunodeficiency Syndrome）需使用抗反轉錄病毒藥物（Antiretroviral drugs）。核苷類反轉錄酶抑制劑（Nucleoside Reverse Transcriptase Inhibitors）可阻斷病毒基因複製。此類藥物需經細胞內磷酸化活化。它們會競爭性抑制病毒反轉錄酶（Reverse Transcriptase）。\n\n**選項解析**\n- (A) amantadine 主要抑制甲型流感病毒（Influenza A virus）的M2離子通道（M2 ion channel）。它不具抗人類免疫缺乏病毒活性。\n- (B) ganciclovir 為鳥苷類似物（Guanosine analog）。它主要抑制巨細胞病毒（Cytomegalovirus）的DNA聚合酶（DNA polymerase）。它不用於治療愛滋病。\n- (C) acyclovir 也是鳥苷類似物。它主要抑制單純皰疹病毒（Herpes Simplex Virus）的DNA聚合酶。它對人類免疫缺乏病毒無效。\n- (D) zidovudine 為胸腺嘧啶核苷類似物（Thymidine analog）。它是第一代核苷類反轉錄酶抑制劑。它可競爭性抑制病毒反轉錄酶。它能有效降低病毒載量並延緩疾病進展。",
       "level": "checked"
     },
     "54": {
@@ -222,7 +222,7 @@
       "level": "conflict"
     },
     "57": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n慢性免疫性血小板低下症（chronic immune thrombocytopenia）的病因為自體抗體破壞血小板（platelet）。治療需促進骨髓造血功能。促血小板生成素受體致效劑（thrombopoietin receptor agonist）可模擬促血小板生成素（thrombopoietin）作用。此藥物能刺激巨核細胞（megakaryocyte）增殖與分化。最終提升周邊血液中的血小板數量。\n\n**選項解析**\n- (A) plerixafor 為 CXCR4 拮抗劑（CXCR4 antagonist）。主要用於動員造血幹細胞（hematopoietic stem cell）。不具提升血小板數量的作用。\n- (B) 葉酸（pteroylglutamic acid）為維生素B9（vitamin B9）。主要用於治療巨幼貧血（megaloblastic anemia）。無法改善免疫性血小板低下症（immune thrombocytopenia）。\n- (C) romiplostim 為促血小板生成素受體致效劑。可結合巨核細胞表面受體。進而促進血小板生成。為慢性免疫性血小板低下症的標準用藥。\n- (D) 羥鈷胺（hydroxocobalamin）為維生素B12（vitamin B12）的活性形式。主要用於治療惡性貧血（pernicious anemia）。對血小板生成無直接助益。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n慢性免疫性血小板低下症（chronic immune thrombocytopenia）的病因為自體抗體破壞血小板（platelet）。治療需促進骨髓造血功能。促血小板生成素受體致效劑（thrombopoietin receptor agonist）可模擬促血小板生成素（thrombopoietin）作用。此藥物能刺激巨核細胞（megakaryocyte）增殖與分化。最終提升周邊血液中的血小板數量。\n\n**選項解析**\n- (A) plerixafor 為 CXCR4 拮抗劑（CXCR4 antagonist）。主要用於動員造血幹細胞（hematopoietic stem cell）。不具提升血小板數量的作用。\n- (B) 葉酸（pteroylglutamic acid）為維生素B9（vitamin B9）。主要用於治療巨幼貧血（megaloblastic anemia）。無法改善免疫性血小板低下症（immune thrombocytopenia）。\n- (C) romiplostim 為促血小板生成素受體致效劑。可結合巨核細胞表面受體。進而促進血小板生成。為慢性免疫性血小板低下症的標準用藥。\n- (D) 羥鈷胺（hydroxocobalamin）是維生素B12（vitamin B12）的注射製劑。主要用於治療惡性貧血（pernicious anemia）。對血小板生成無直接助益。",
       "level": "checked"
     },
     "58": {
@@ -246,15 +246,15 @@
       "level": "unchecked"
     },
     "63": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n硝酸鹽類（nitrates）在平滑肌細胞（smooth muscle cell）內轉化為一氧化氮（nitric oxide）。此分子活化鳥苷酸環化酶（guanylate cyclase）。環磷酸鳥苷（cyclic GMP）濃度上升使血管擴張。連續投藥會耗竭硫氫基（sulfhydryl groups）。此機轉會直接引發耐藥性（tolerance）。\n\n**選項解析**\n- (A) 正確。硝酸鹽類會擴張腦部血管。此作用可能升高腦內壓（intracranial pressure）。閉鎖型青光眼（closed-angle glaucoma）患者屬禁忌。\n- (B) 正確。長效型 nitroglycerin 連續使用易產生耐藥性。每日需保留八小時以上無藥間隔。此做法可恢復組織硫氫基濃度。\n- (C) 錯誤。nitroprusside 用於高血壓急症（hypertensive emergency）。其代謝會釋放氰化物（cyanide）。長期使用的風險為代謝性中毒。該藥物不會產生耐藥性。\n- (D) 正確。工人平日接觸硝酸鹽類會建立耐藥性。週末停止暴露使耐藥性消退。週一重返工作會引發頭痛。此現象稱為週一症候群（Monday disease）。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n硝酸鹽類（nitrates）在平滑肌細胞（smooth muscle cell）內轉化為一氧化氮（nitric oxide）。此分子活化鳥苷酸環化酶（guanylate cyclase）。環磷酸鳥苷（cyclic GMP）濃度上升使血管擴張。連續投藥會耗竭硫氫基（sulfhydryl groups）。此機轉會直接引發耐藥性（tolerance）。\n\n**選項解析**\n- (A) 正確。硝酸鹽類會擴張腦部血管。此作用可能升高腦內壓（intracranial pressure）。青光眼本身不算禁忌，重點在腦內壓是否升高。\n- (B) 正確。長效型 nitroglycerin 連續使用易產生耐藥性。每日需保留八小時以上無藥間隔。此做法可恢復組織硫氫基濃度。\n- (C) 錯誤。nitroprusside 用於高血壓急症（hypertensive emergency）。其代謝會釋放氰化物（cyanide）。長期使用的風險為代謝性中毒。該藥物不會產生耐藥性。\n- (D) 正確。工人平日接觸硝酸鹽類會建立耐藥性。週末停止暴露使耐藥性消退。週一重返工作會引發頭痛。此現象稱為週一症候群（Monday disease）。",
       "level": "checked"
     },
     "64": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n多巴胺受體（dopamine receptor）分為 D₁ 與 D₂ 亞型。D₁ 受體（D₁ receptor）分布於腎臟（kidney）與周邊血管平滑肌（vascular smooth muscle）。激動此受體可活化腺苷酸環化酶（adenylate cyclase）。細胞內環磷酸腺苷（cyclic AMP）上升會引發血管舒張。靜脈注射此類藥物可快速降低血壓（blood pressure）。\n\n**選項解析**\n- (A) candesartan 為血管收縮素受體阻斷劑（angiotensin receptor blocker）。它阻斷血管收縮素第二型受體（angiotensin II type 2 receptor）。此藥不作用於多巴胺受體。\n- (B) fenoldopam 為選擇性 D₁ 受體（D₁ receptor）致效劑。它能舒張腎臟與周邊血管。靜脈注射適用於嚴重性高血壓（severe hypertension）之緊急降壓。\n- (C) clonidine 為中樞性降壓藥。它激動腦幹（brainstem）的 α₂ 受體（alpha-2 receptor）。此藥主要減少交感神經（sympathetic nerve）輸出。\n- (D) minoxidil 為直接血管平滑肌鬆弛劑。它開啟細胞膜上的鉀離子通道（potassium channel）。此藥不具多巴胺受體作用。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n多巴胺受體（dopamine receptor）分為 D₁ 與 D₂ 亞型。D₁ 受體（D₁ receptor）分布於腎臟（kidney）與周邊血管平滑肌（vascular smooth muscle）。激動此受體可活化腺苷酸環化酶（adenylate cyclase）。細胞內環磷酸腺苷（cyclic AMP）上升會引發血管舒張。靜脈注射此類藥物可快速降低血壓（blood pressure）。\n\n**選項解析**\n- (A) candesartan 為血管收縮素受體阻斷劑（angiotensin receptor blocker）。它阻斷血管收縮素第一型受體（AT₁ receptor）。此藥不作用於多巴胺受體。\n- (B) fenoldopam 為選擇性 D₁ 受體（D₁ receptor）致效劑。它能舒張腎臟與周邊血管。靜脈注射適用於嚴重性高血壓（severe hypertension）之緊急降壓。\n- (C) clonidine 為中樞性降壓藥。它激動腦幹（brainstem）的 α₂ 受體（alpha-2 receptor）。此藥主要減少交感神經（sympathetic nerve）輸出。\n- (D) minoxidil 為直接血管平滑肌鬆弛劑。它開啟細胞膜上的鉀離子通道（potassium channel）。此藥不具多巴胺受體作用。",
       "level": "checked"
     },
     "65": {
-      "text": "**答案：C**\n\n**關鍵觀念**\npralidoxime 屬於肟類（oxime）解毒劑。此藥主要用於有機磷化合物（organophosphate）中毒。它能與被磷酸化的乙醯膽鹼酯酶（acetylcholinesterase）結合。結合後可移除磷酸基團並恢復酵素（enzyme）活性。此藥為四級銨鹽（quaternary ammonium）結構。因此難以穿透血腦屏障（blood-brain barrier）。\n\n**選項解析**\n- (A) 敘述正確。此藥能結合磷酸化酵素並移除磷酸基。此作用可恢復乙醯膽鹼酯酶活性。\n- (B) 敘述正確。胺基甲酸酯類（carbamate）抑制劑與酵素結合後會自行水解。此藥對此類中毒無效且可能加重症狀。\n- (C) 敘述錯誤。pralidoxime 帶正電且極性高。diacetylmonoxime 為三級胺（tertiary amine）結構。後者穿透中樞神經系統（central nervous system）的能力較強。\n- (D) 敘述正確。此藥過量時會直接抑制乙醯膽鹼酯酶。此作用會導致肌肉無力（muscle weakness）與呼吸抑制。",
+      "text": "**答案：C**\n\n**關鍵觀念**\npralidoxime 屬於肟類（oxime）解毒劑。此藥主要用於有機磷化合物（organophosphate）中毒。它能與被磷酸化的乙醯膽鹼酯酶（acetylcholinesterase）結合。結合後可移除磷酸基團並恢復酵素（enzyme）活性。此藥為四級銨鹽（quaternary ammonium）結構。因此難以穿透血腦屏障（blood-brain barrier）。\n\n**選項解析**\n- (A) 敘述正確。此藥能結合磷酸化酵素並移除磷酸基。此作用可恢復乙醯膽鹼酯酶活性。\n- (B) 敘述正確。胺基甲酸酯類（carbamate）抑制劑與酵素結合後會自行水解。此藥對此類中毒無效且可能加重症狀。\n- (C) 敘述錯誤。pralidoxime 帶正電且極性高。diacetylmonoxime 不帶電荷。後者穿透中樞神經系統（central nervous system）的能力較強。\n- (D) 敘述正確。此藥過量時會直接抑制乙醯膽鹼酯酶。此作用會導致肌肉無力（muscle weakness）與呼吸抑制。",
       "level": "checked"
     },
     "66": {
@@ -270,7 +270,7 @@
       "level": "conflict"
     },
     "69": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n本題考查瀉劑與止吐劑的藥理差異。便秘（Constipation）治療需促進腸道（Intestine）水分滯留或增強腸道蠕動。血清素第三型受體（Serotonin 3 receptor）阻斷劑主要用於抑制嘔吐反射。此類藥物會降低腸道蠕動，反而加重排便困難。\n\n**選項解析**\n- (A) 氧化鎂（Magnesium oxide）屬於滲透性瀉劑（Osmotic laxative）。它能在腸道內形成高滲透壓。此作用可吸引水分進入腸腔（Intestinal lumen）。水分增加能軟化糞便並促進排便。\n- (B) lactulose 同樣為滲透性瀉劑。它無法被小腸（Small intestine）吸收。大腸（Large intestine）細菌會將其分解為有機酸（Organic acid）。此過程會增加腸腔滲透壓並刺激排便。\n- (C) prucalopride 為血清素第四型受體（Serotonin 4 receptor）作用劑。它能直接刺激腸道平滑肌（Intestinal smooth muscle）。此機轉可顯著增強大腸蠕動（Colonic motility）。臨床上常用於慢性便秘（Chronic constipation）。\n- (D) palonosetron 為血清素第三型受體阻斷劑。它主要作為止吐劑（Antiemetic）使用。此藥會抑制腸道神經傳導。服用後常見便秘副作用。因此最不適用於便秘治療。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n本題考查瀉劑與止吐劑的藥理差異。便秘（Constipation）治療需促進腸道（Intestine）水分滯留或增強腸道蠕動。血清素第三型受體（Serotonin 3 receptor）阻斷劑主要用於抑制嘔吐反射。此類藥物會降低腸道蠕動，反而加重排便困難。\n\n**選項解析**\n- (A) 氧化鎂（Magnesium oxide）屬於滲透性瀉劑（Osmotic laxative）。它能在腸道內形成高滲透壓。此作用可吸引水分進入腸腔（Intestinal lumen）。水分增加能軟化糞便並促進排便。\n- (B) lactulose 同樣為滲透性瀉劑。它無法被小腸（Small intestine）吸收。大腸（Large intestine）細菌會將其分解為有機酸（Organic acid）。此過程會增加腸腔滲透壓並刺激排便。\n- (C) prucalopride 為血清素第四型受體（Serotonin 4 receptor）作用劑。它能促使腸道神經釋放乙醯膽鹼，增強平滑肌收縮。此機轉可顯著增強大腸蠕動（Colonic motility）。臨床上常用於慢性便秘（Chronic constipation）。\n- (D) palonosetron 為血清素第三型受體阻斷劑。它主要作為止吐劑（Antiemetic）使用。此藥會抑制腸道神經傳導。服用後常見便秘副作用。因此最不適用於便秘治療。",
       "level": "checked"
     },
     "70": {
@@ -278,7 +278,7 @@
       "level": "checked"
     },
     "71": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n早期懷孕人工流產常合併使用抗黃體素（antiprogestin）與前列腺素（prostaglandin）製劑。mifepristone 為黃體素受體拮抗劑（progesterone receptor antagonist）。此藥可阻斷黃體酮（progesterone）對子宮的維持作用。misoprostol 為前列腺素E1（prostaglandin E1）類似物。此藥能促進子宮收縮與子宮頸軟化。兩者合併可顯著提高流產成功率。\n\n**選項解析**\n- (A) latanoprost 為前列腺素F2α（prostaglandin F2α）類似物。此藥主要用於降低青光眼（glaucoma）患者的眼內壓。\n- (B) treprostinil 為前列環素（prostacyclin）類似物。此藥臨床用於治療肺動脈高壓症（pulmonary arterial hypertension）。\n- (C) misoprostol 為前列腺素E1（prostaglandin E1）類似物。此藥可刺激子宮平滑肌（uterine smooth muscle）收縮。此藥為早期流產標準用藥。\n- (D) alprostadil 為前列腺素E1（prostaglandin E1）製劑。此藥主要用於治療勃起功能障礙（erectile dysfunction）。此藥亦用於新生兒持續性肺動脈高壓。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n早期懷孕人工流產常合併使用抗黃體素（antiprogestin）與前列腺素（prostaglandin）製劑。mifepristone 為黃體素受體拮抗劑（progesterone receptor antagonist）。此藥可阻斷黃體酮（progesterone）對子宮的維持作用。misoprostol 為前列腺素E1（prostaglandin E1）類似物。此藥能促進子宮收縮與子宮頸軟化。兩者合併可顯著提高流產成功率。\n\n**選項解析**\n- (A) latanoprost 為前列腺素F2α（prostaglandin F2α）類似物。此藥主要用於降低青光眼（glaucoma）患者的眼內壓。\n- (B) treprostinil 為前列環素（prostacyclin）類似物。此藥臨床用於治療肺動脈高壓症（pulmonary arterial hypertension）。\n- (C) misoprostol 為前列腺素E1（prostaglandin E1）類似物。此藥可刺激子宮平滑肌（uterine smooth muscle）收縮。此藥為早期流產標準用藥。\n- (D) alprostadil 為前列腺素E1（prostaglandin E1）製劑。此藥主要用於治療勃起功能障礙（erectile dysfunction）。此藥亦用於某些先天性心臟病的新生兒，維持動脈導管（ductus arteriosus）暢通。",
       "level": "checked"
     },
     "72": {

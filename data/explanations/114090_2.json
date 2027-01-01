@@ -2,7 +2,7 @@
   "model": "Qwen3.6-27B",
   "questions": {
     "1": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n兼性厭氧菌（facultative anaerobes）能在有氧與無氧環境生長。有氧時進行有氧呼吸（aerobic respiration）。無氧時轉為發酵作用（fermentation）。它們具備電子傳遞鏈（electron transport chain）。代謝彈性極高。\n\n**選項解析**\n- (A) 大腸桿菌（Escherichia coli）為典型兼性厭氧菌。廣泛存在於人體腸道。培養無需特殊厭氧條件。\n- (B) 結核桿菌（Mycobacterium tuberculosis）屬專性需氧菌（obligate aerobes）。必須依賴氧氣繁殖。好發於肺部。\n- (C) 破傷風桿菌（Clostridium tetani）屬專性厭氧菌（obligate anaerobes）。缺乏過氧化氫酶（catalase）。氧氣抑制其生長。\n- (D) 肉毒桿菌（Clostridium botulinum）同為專性厭氧菌。僅在缺氧環境形成芽孢（spore）。並分泌神經毒素（neurotoxin）。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n兼性厭氧菌（facultative anaerobes）能在有氧與無氧環境生長。有氧時進行有氧呼吸（aerobic respiration）。無氧時轉為發酵作用（fermentation）。它們具備電子傳遞鏈（electron transport chain）。代謝彈性極高。\n\n**選項解析**\n- (A) 大腸桿菌（Escherichia coli）為典型兼性厭氧菌。廣泛存在於人體腸道。培養無需特殊厭氧條件。\n- (B) 結核桿菌（Mycobacterium tuberculosis）屬專性需氧菌（obligate aerobes）。必須依賴氧氣繁殖。好發於肺部。\n- (C) 破傷風桿菌（Clostridium tetani）屬專性厭氧菌（obligate anaerobes）。缺乏過氧化氫酶（catalase）。氧氣抑制其生長。\n- (D) 肉毒桿菌（Clostridium botulinum）同為專性厭氧菌。芽孢（spore）可在有氧環境存活，遇到缺氧環境才萌發並分泌神經毒素（neurotoxin）。",
       "level": "checked"
     },
     "2": {
@@ -18,7 +18,7 @@
       "level": "checked"
     },
     "5": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n產氣莢膜梭狀芽孢桿菌（Clostridium perfringens）是引起氣狀壞疽（gas gangrene）的主要病原菌（pathogen）。該菌分泌的 alpha 毒素（alpha toxin）屬於磷脂醯膽鹼特異性磷脂酶（phosphatidylcholine-specific phospholipase C）。此酵素（enzyme）會分解細胞膜（cell membrane）上的磷脂質（phospholipid）。細胞膜完整性因此遭到破壞。血管內皮細胞（vascular endothelial cell）受損後會引發微血管血栓（microvascular thrombosis）。局部組織缺血（tissue ischemia）與壞死（necrosis）隨之發生。\n\n**選項解析**\n- (A) 正確。alpha 毒素是造成氣狀壞疽的主要毒力因子（virulence factor）。\n- (B) 錯誤。beta 毒素（beta toxin）主要由 C 型產氣莢膜梭狀芽孢桿菌產生。它主要引起腸毒性壞死（necrotizing enteritis）。\n- (C) 錯誤。epsilon 毒素（epsilon toxin）主要存在於 B 型與 D 型菌株（strain）。它主要引起動物腸毒血症（enterotoxemia）。\n- (D) 錯誤。iota 毒素（iota toxin）由敗血梭狀芽孢桿菌（Clostridium septicum）產生。它主要引起肌肉壞死（myonecrosis），但非典型氣狀壞疽的主因。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n產氣莢膜梭狀芽孢桿菌（Clostridium perfringens）是引起氣狀壞疽（gas gangrene）的主要病原菌（pathogen）。該菌分泌的 alpha 毒素（alpha toxin）屬於磷脂醯膽鹼特異性磷脂酶（phosphatidylcholine-specific phospholipase C）。此酵素（enzyme）會分解細胞膜（cell membrane）上的磷脂質（phospholipid）。細胞膜完整性因此遭到破壞。血管內皮細胞（vascular endothelial cell）受損後會引發微血管血栓（microvascular thrombosis）。局部組織缺血（tissue ischemia）與壞死（necrosis）隨之發生。\n\n**選項解析**\n- (A) 正確。alpha 毒素是造成氣狀壞疽的主要毒力因子（virulence factor）。\n- (B) 錯誤。beta 毒素（beta toxin）主要由 C 型產氣莢膜梭狀芽孢桿菌產生。它主要引起壞死性腸炎（necrotizing enteritis）。\n- (C) 錯誤。epsilon 毒素（epsilon toxin）主要存在於 B 型與 D 型菌株（strain）。它主要引起動物腸毒血症（enterotoxemia）。\n- (D) 錯誤。iota 毒素（iota toxin）由 E 型產氣莢膜梭狀芽孢桿菌產生，主要和動物的腸道疾病有關，不是氣狀壞疽的主因。",
       "level": "checked"
     },
     "6": {
@@ -38,11 +38,11 @@
       "level": "checked"
     },
     "10": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n病毒（virus）複製循環包含吸附、侵入、脫殼、複製與組裝等階段。病毒基因體（genome）複製通常發生於結構蛋白（structural protein）合成之前。早期基因先轉譯出複製所需酵素（enzyme）。晚期基因才轉譯出衣殼蛋白（capsid protein）。此順序確保核酸能順利包裝。\n\n**選項解析**\n- (A) 病毒基因體複製多在結構蛋白合成前完成。此敘述與標準順序相反。故最不適當。\n- (B) 所有病毒複製均需合成核糖核酸（RNA）。去氧核糖核酸（DNA）病毒需轉錄出信使核糖核酸（mRNA）。RNA病毒需複製其基因體。\n- (C) B型肝炎病毒（Hepatitis B virus）屬披膜病毒（enveloped virus）。其外套膜（envelope）確實來自寄主細胞膜（host cell membrane）。\n- (D) 隱蝕期（eclipse period）指病毒脫殼後至新病毒組裝完成前。此時細胞內無完整感染性病毒粒子（infectious virion）。僅可測到極微量。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n病毒（virus）複製循環包含吸附、侵入、脫殼、複製與組裝等階段。病毒基因體（genome）複製通常發生於結構蛋白（structural protein）合成之前。早期基因先轉譯出複製所需酵素（enzyme）。晚期基因才轉譯出衣殼蛋白（capsid protein）。此順序確保核酸能順利包裝。\n\n**選項解析**\n- (A) 病毒基因體複製多在結構蛋白合成前完成。此敘述與標準順序相反。故最不適當。\n- (B) 所有病毒複製均需合成核糖核酸（RNA）。去氧核糖核酸（DNA）病毒需轉錄出信使核糖核酸（mRNA）。RNA病毒需複製其基因體。\n- (C) B型肝炎病毒（Hepatitis B virus）屬披膜病毒（enveloped virus）。其外套膜（envelope）來自寄主細胞的膜，主要在內質網一帶取得。\n- (D) 隱蝕期（eclipse period）指病毒脫殼後至新病毒組裝完成前。此時細胞內無完整感染性病毒粒子（infectious virion）。僅可測到極微量。",
       "level": "checked"
     },
     "11": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n致癌性病毒（oncogenic virus）會分泌特定蛋白干擾細胞週期（cell cycle）。這些病毒蛋白主要針對腫瘤抑制蛋白（tumor suppressor protein）發揮作用。結合後會使該類蛋白失去功能。細胞（cell）因此失去增殖控制而發生惡性轉變（malignant transformation）。\n\n**選項解析**\n- (A) 正確。多瘤病毒（polyomavirus）的 T 抗原（T antigen）可與 p53 蛋白（p53 protein）及 p105RB 蛋白（p105RB protein）結合。此機制會阻斷細胞週期檢查點。\n- (B) 錯誤。SV40 主要感染倉鼠（hamster）等實驗動物。該病毒在人類體內並未證實具有致癌性。\n- (C) 錯誤。乳突瘤病毒（papillomavirus）的 E7 蛋白（E7 protein）主要結合 p105RB 蛋白。該病毒的 E6 蛋白（E6 protein）才會結合 p53 蛋白。\n- (D) 錯誤。腺病毒（adenovirus）的 E1B 蛋白（E1B protein）主要結合 p53 蛋白。該病毒的 E1A 蛋白（E1A protein）才會結合 p105RB 蛋白。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n致癌性病毒（oncogenic virus）會在感染的細胞內製造特定蛋白，干擾細胞週期（cell cycle）。這些病毒蛋白主要針對腫瘤抑制蛋白（tumor suppressor protein）發揮作用。結合後會使該類蛋白失去功能。細胞（cell）因此失去增殖控制而發生惡性轉變（malignant transformation）。\n\n**選項解析**\n- (A) 正確。多瘤病毒（polyomavirus）的 T 抗原（T antigen）可與 p53 蛋白（p53 protein）及 p105RB 蛋白（p105RB protein）結合。此機制會阻斷細胞週期檢查點。\n- (B) 錯誤。SV40 的天然宿主是猴子，可以在倉鼠（hamster）等實驗動物造成腫瘤。該病毒在人類體內並未證實具有致癌性。\n- (C) 錯誤。乳突瘤病毒（papillomavirus）的 E7 蛋白（E7 protein）主要結合 p105RB 蛋白。該病毒的 E6 蛋白（E6 protein）才會結合 p53 蛋白。\n- (D) 錯誤。腺病毒（adenovirus）的 E1B 蛋白（E1B protein）主要結合 p53 蛋白。該病毒的 E1A 蛋白（E1A protein）才會結合 p105RB 蛋白。",
       "level": "checked"
     },
     "12": {
@@ -50,7 +50,7 @@
       "level": "checked"
     },
     "13": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n神經胺酸酶（neuraminidase）是流行性感冒病毒（Influenza virus）表面的糖蛋白。此酵素（enzyme）可切割宿主細胞（host cell）表面的唾液酸（sialic acid）。此作用能防止新生病毒顆粒凝集。病毒因此得以脫離細胞並擴散。\n\n**選項解析**\n- (A) 敘述正確。神經胺酸酶屬於酵素。它能幫助病毒離開宿主細胞。\n- (B) 敘述正確。A 型流感病毒（Influenza A virus）的神經胺酸酶抗原變異性高。目前已確認九種亞型。\n- (C) 敘述錯誤。金剛烷胺類（amantadine）的作用標的為 M2 離子通道（M2 ion channel）。此藥物會阻斷病毒基因體（genome）進入細胞質（cytoplasm）。神經胺酸酶的抑制劑為 oseltamivir。\n- (D) 敘述正確。神經胺酸酶在病毒外套膜（viral envelope）上會聚合成四聚體（tetramer）。此結構具酵素活性。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n神經胺酸酶（neuraminidase）是流行性感冒病毒（Influenza virus）表面的糖蛋白。此酵素（enzyme）可切割宿主細胞（host cell）表面的唾液酸（sialic acid）。此作用能防止新生病毒顆粒凝集。病毒因此得以脫離細胞並擴散。\n\n**選項解析**\n- (A) 敘述正確。神經胺酸酶屬於酵素。它能幫助病毒離開宿主細胞。\n- (B) 敘述正確。A 型流感病毒（Influenza A virus）的神經胺酸酶抗原變異性高。目前已知有N1到N11共十一種亞型。\n- (C) 敘述錯誤。金剛烷胺類（amantadine）的作用標的為 M2 離子通道（M2 ion channel）。此藥物會阻斷病毒基因體（genome）進入細胞質（cytoplasm）。神經胺酸酶的抑制劑為 oseltamivir。\n- (D) 敘述正確。神經胺酸酶在病毒外套膜（viral envelope）上會聚合成四聚體（tetramer）。此結構具酵素活性。",
       "level": "checked"
     },
     "14": {
@@ -66,7 +66,7 @@
       "level": "checked"
     },
     "17": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n馬拉色菌（Malassezia）屬大多為嗜脂性酵母菌（yeast）。這些菌種缺乏合成長鏈脂肪酸（long-chain fatty acid）的酵素（enzyme）。因此它們必須依賴培養基（culture medium）外源添加的脂質（lipid）才能生長。唯有馬拉色犬皮菌（Malassezia pachydermatis）具備合成脂肪酸（fatty acid）的能力。該菌種可在不含脂質的標準培養基上獨立生長。\n\n**選項解析**\n- (A) 正確。馬拉色犬皮菌能自行合成脂肪酸。它可在不含脂質的培養基上生長。\n- (B) 錯誤。馬拉色糠秕菌（Malassezia furfur）為嚴格嗜脂性。它必須依賴外源脂質才能繁殖。\n- (C) 錯誤。馬拉色圓形菌（Malassezia globosa）缺乏脂肪酸合成途徑。它無法在無脂質環境中存活。\n- (D) 錯誤。馬拉色日本菌（Malassezia japonica）同樣屬於嗜脂性菌種。它需要添加油脂或吐溫（Tween）作為碳源。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n馬拉色菌（Malassezia）屬大多為嗜脂性酵母菌（yeast）。這些菌種缺乏合成長鏈脂肪酸（long-chain fatty acid）的酵素（enzyme）。因此它們必須依賴培養基（culture medium）外源添加的脂質（lipid）才能生長。唯有馬拉色犬皮菌（Malassezia pachydermatis）不需要額外添加脂質，可在標準培養基上生長。\n\n**選項解析**\n- (A) 正確。馬拉色犬皮菌嗜脂，但不依賴外加的脂質，可在不含脂質的培養基上生長。\n- (B) 錯誤。馬拉色糠秕菌（Malassezia furfur）為嚴格嗜脂性。它必須依賴外源脂質才能繁殖。\n- (C) 錯誤。馬拉色圓形菌（Malassezia globosa）缺乏脂肪酸合成途徑。它無法在無脂質環境中存活。\n- (D) 錯誤。馬拉色日本菌（Malassezia japonica）同樣屬於嗜脂性菌種。它需要添加油脂或吐溫（Tween）作為碳源。",
       "level": "checked"
     },
     "18": {
@@ -82,7 +82,7 @@
       "level": "checked"
     },
     "21": {
-      "text": "**答案：A**\n\n**關鍵觀念**\npre-B 細胞受體（pre-B cell receptor）由μ重鏈（μ heavy chain）與替代輕鏈（surrogate light chain）組成。該複合體不含常規免疫球蛋白輕鏈（immunoglobulin light chain）。其核心功能是傳遞存活訊號（survival signal）並停止重鏈基因重組（heavy chain gene rearrangement）。此機制確保 B 細胞（B cell）發育的單等位基因表現。\n\n**選項解析**\n- (A) 錯誤。pre-B 細胞受體結合的是替代輕鏈，而非κ鏈（κ chain）或λ鏈（λ chain）。常規輕鏈基因重組（light chain gene rearrangement）發生於後續的未成熟 B 細胞（immature B cell）階段。\n- (B) 正確。該受體活化後會啟動細胞內訊號傳導路徑（intracellular signaling pathway）。此機制可促進 pre-B 細胞（pre-B cell）增殖與存活。\n- (C) 正確。複合體包含 Igα與 Igβ兩種跨膜蛋白（transmembrane protein）。這兩種分子負責將細胞外訊號傳入細胞內。\n- (D) 正確。受體成功組裝後會發出負回饋訊號（negative feedback signal）。此訊號會終止免疫球蛋白重鏈（immunoglobulin heavy chain）的進一步基因重組（gene rearrangement）。",
+      "text": "**答案：A**\n\n**關鍵觀念**\npre-B 細胞受體（pre-B cell receptor）由μ重鏈（μ heavy chain）與替代輕鏈（surrogate light chain）組成。該複合體不含常規免疫球蛋白輕鏈（immunoglobulin light chain）。其核心功能是傳遞存活訊號（survival signal）並停止重鏈基因重組（heavy chain gene rearrangement）。此機制確保 B 細胞（B cell）發育的單等位基因表現。\n\n**選項解析**\n- (A) 錯誤。pre-B 細胞受體結合的是替代輕鏈，而非κ鏈（κ chain）或λ鏈（λ chain）。常規輕鏈基因重組（light chain gene rearrangement）發生於後續的小型 pre-B 細胞（small pre-B cell）階段，完成後才成為未成熟 B 細胞（immature B cell）。\n- (B) 正確。該受體活化後會啟動細胞內訊號傳導路徑（intracellular signaling pathway）。此機制可促進 pre-B 細胞（pre-B cell）增殖與存活。\n- (C) 正確。複合體包含 Igα與 Igβ兩種跨膜蛋白（transmembrane protein）。這兩種分子負責將細胞外訊號傳入細胞內。\n- (D) 正確。受體成功組裝後會發出負回饋訊號（negative feedback signal）。此訊號會終止免疫球蛋白重鏈（immunoglobulin heavy chain）的進一步基因重組（gene rearrangement）。",
       "level": "checked"
     },
     "22": {
@@ -150,7 +150,7 @@
       "level": "checked"
     },
     "39": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n干擾因子（Confounder）會使合併後的粗相對危險性（Crude relative risk）與各層別數值產生顯著差異。修飾因子（Effect modifier）會使不同層別的相對危險性（Relative risk）數值不相等。本題粗相對危險性為一，與層別數值不同，顯示存在干擾效應。各層別數值分別為四與二，數值不等，顯示存在修飾效應。\n\n**選項解析**\n- (A) 錯誤。該變數使粗相對危險性與層別數值不同，符合干擾因子定義。\n- (B) 錯誤。該變數使不同層別的相對危險性數值不等，符合修飾因子定義。\n- (C) 正確。粗相對危險性與層別數值不同代表具干擾作用。各層別數值不等代表具修飾作用。因此同時具備兩種特性。\n- (D) 錯誤。該變數同時符合干擾因子與修飾因子的判斷標準。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n干擾因子（Confounder）會使合併後的粗相對危險性（Crude relative risk）與各層別數值產生顯著差異。修飾因子（Effect modifier）會使不同層別的相對危險性（Relative risk）數值不相等。本題粗相對危險性為一，與層別數值不同，顯示存在干擾效應。各層別數值分別為四與二，數值不等，顯示存在修飾效應。\n\n**選項解析**\n- (A) 錯誤。兩個層別的相對危險性分別是4和2，並不相等，所以它也是修飾因子。\n- (B) 錯誤。合併後的相對危險性是1，和兩個層別都不同，所以它也是干擾因子。\n- (C) 正確。粗相對危險性與層別數值不同代表具干擾作用。各層別數值不等代表具修飾作用。因此同時具備兩種特性。\n- (D) 錯誤。該變數同時符合干擾因子與修飾因子的判斷標準。",
       "level": "checked"
     },
     "40": {
@@ -166,7 +166,7 @@
       "level": "checked"
     },
     "43": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n疫苗（Vaccine）接種策略需考量疾病流行力學（Epidemiology）與成本效益（Cost-effectiveness）。並非所有疫苗都適合全民接種。部分疫苗僅針對高風險族群或特定年齡層施打。此舉可最大化醫療資源效益。\n\n**選項解析**\n- (A) 正確。部分疫苗完成基礎劑量後可提供長期保護。\n- (B) 正確。B型肝炎（Hepatitis B）疫苗可預防該病毒感染。此病毒是肝細胞癌（Hepatocellular carcinoma）的主要致病因子。預防感染即可降低肝癌發生率。\n- (C) 最不適當。疫苗接種需依據疾病傳播模式與族群風險評估。例如人類乳突病毒（Human papillomavirus）疫苗主要針對青少年與高風險族群。全民接種可能浪費資源且不符合成本效益原則。\n- (D) 正確。經核准上市的疫苗需通過嚴格臨床試驗（Clinical trial）。其安全性與過敏反應（Allergic reaction）發生率已獲充分評估。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n疫苗（Vaccine）接種策略需考量流行病學（Epidemiology）與成本效益（Cost-effectiveness）。並非所有疫苗都適合全民接種。部分疫苗僅針對高風險族群或特定年齡層施打。此舉可最大化醫療資源效益。\n\n**選項解析**\n- (A) 正確。部分疫苗完成基礎劑量後可提供長期保護。\n- (B) 正確。B型肝炎（Hepatitis B）疫苗可預防該病毒感染。此病毒是肝細胞癌（Hepatocellular carcinoma）的主要致病因子。預防感染即可降低肝癌發生率。\n- (C) 最不適當。疫苗接種需依據疾病傳播模式與族群風險評估。例如人類乳突病毒（Human papillomavirus）疫苗主要針對青少年與高風險族群。全民接種可能浪費資源且不符合成本效益原則。\n- (D) 正確。經核准上市的疫苗需通過嚴格臨床試驗（Clinical trial）。其安全性與過敏反應（Allergic reaction）發生率已獲充分評估。",
       "level": "checked"
     },
     "44": {
@@ -198,7 +198,7 @@
       "level": "checked"
     },
     "51": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n臨床試驗（Clinical trial）依目的分為四個階段。第二階段（Phase 2）主要針對目標患者進行測試。此階段的核心目標是評估治療效能（Therapeutic efficacy）。研究人員會同步探索治療劑量範圍（Therapeutic dose range）。樣本數通常介於數十至數百人之間。\n\n**選項解析**\n- (A) 錯誤。第一階段（Phase 1）主要評估安全性（Safety）與藥代動力學（Pharmacokinetics）。受試者多為健康志願者。重點在於觀察藥物（Drug）代謝與人體耐受性。\n- (B) 正確。第二階段著重確認初步療效與劑量反應關係。此階段能篩選出最佳給藥劑量。完全符合題幹所述之評估重點。\n- (C) 錯誤。第三階段（Phase 3）屬於大規模確認性試驗。主要驗證療效並監測罕見不良反應（Adverse reaction）。樣本數通常達數千人。\n- (D) 錯誤。第四階段（Phase 4）為上市後監測（Post-marketing surveillance）。目的在於追蹤長期安全性與真實世界使用情形。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n臨床試驗（Clinical trial）依目的分為四個階段。第二階段（Phase 2）主要針對目標患者進行測試。此階段的核心目標是評估治療效能（Therapeutic efficacy）。研究人員會同步探索治療劑量範圍（Therapeutic dose range）。樣本數通常介於數十至數百人之間。\n\n**選項解析**\n- (A) 錯誤。第一階段（Phase 1）主要評估安全性（Safety）與藥代動力學（Pharmacokinetics）。受試者多為健康志願者。重點在於觀察藥物（Drug）代謝與人體耐受性。\n- (B) 正確。第二階段著重確認初步療效與劑量反應關係。此階段能篩選出最佳給藥劑量。完全符合題幹所述之評估重點。\n- (C) 錯誤。第三階段（Phase 3）屬於大規模確認性試驗。主要驗證療效並持續評估安全性；罕見的不良反應（Adverse reaction）多半要到上市後才看得出來。樣本數通常達數千人。\n- (D) 錯誤。第四階段（Phase 4）為上市後監測（Post-marketing surveillance）。目的在於追蹤長期安全性與真實世界使用情形。",
       "level": "checked"
     },
     "52": {
@@ -234,7 +234,7 @@
       "level": "checked"
     },
     "60": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n硫醯胺類藥物（thioamides）治療甲狀腺機能亢進症（hyperthyroidism）。核心機轉為抑制甲狀腺過氧化酶（thyroid peroxidase）。此酵素負責碘的有機化過程（iodine organification）與碘酪胺酸（iodotyrosines）偶合。抑制該酵素可阻斷甲狀腺素（thyroid hormone）合成。\n\n**選項解析**\n- (A) 正確。此類藥物確實抑制甲狀腺過氧化酶。該作用會阻斷碘的有機化過程。\n- (B) 正確。propylthiouracil 具額外機轉。它能抑制周邊第五型去碘酶（type 5 deiodinase）。此作用減少四甲狀腺素（thyroxine）轉為三碘甲狀腺素（triiodothyronine）。\n- (C) 錯誤。硫醯胺類藥物僅抑制甲狀腺素合成。它們不阻斷已合成甲狀腺素釋放。阻斷釋放屬碘劑（iodides）作用。\n- (D) 正確。甲狀腺過氧化酶亦催化碘酪胺酸偶合。抑制此酵素後，偶合反應隨之降低。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n硫醯胺類藥物（thioamides）治療甲狀腺機能亢進症（hyperthyroidism）。核心機轉為抑制甲狀腺過氧化酶（thyroid peroxidase）。此酵素負責碘的有機化過程（iodine organification）與碘酪胺酸（iodotyrosines）偶合。抑制該酵素可阻斷甲狀腺素（thyroid hormone）合成。\n\n**選項解析**\n- (A) 正確。此類藥物確實抑制甲狀腺過氧化酶。該作用會阻斷碘的有機化過程。\n- (B) 正確。propylthiouracil 具額外機轉。它能抑制周邊的第一型去碘酶（type 1 5′-deiodinase）。此作用減少四甲狀腺素（thyroxine）轉為三碘甲狀腺素（triiodothyronine）。\n- (C) 錯誤。硫醯胺類藥物僅抑制甲狀腺素合成。它們不阻斷已合成甲狀腺素釋放。阻斷釋放屬碘劑（iodides）作用。\n- (D) 正確。甲狀腺過氧化酶亦催化碘酪胺酸偶合。抑制此酵素後，偶合反應隨之降低。",
       "level": "checked"
     },
     "61": {
@@ -278,7 +278,7 @@
       "level": "checked"
     },
     "71": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n化療會損傷腸道嗜鉻細胞（Enterochromaffin cell）。受損細胞會釋放血清素（Serotonin）。血清素會活化迷走神經（Vagus nerve）上的第五型血清素受體三亞型（5-HT3 receptor）。ondansetron 可阻斷此受體。此機制能有效預防化療引起的噁心嘔吐。\n\n**選項解析**\n- (A) ketanserin 阻斷第五型血清素受體二亞型（5-HT2 receptor）與第一型腎上腺素受體（α1-adrenergic receptor）。用於降血壓，無止吐效果。\n- (B) cyproheptadine 阻斷第一型組織胺受體（H1 receptor）與第五型血清素受體二亞型。用於過敏，非化療止吐藥。\n- (C) ritanserin 阻斷第五型血清素受體二亞型。曾用於精神科，對化療嘔吐無效。\n- (D) ondansetron 阻斷第五型血清素受體三亞型。可有效預防化療引起的噁心嘔吐。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n化療會損傷腸道嗜鉻細胞（Enterochromaffin cell）。受損細胞會釋放血清素（Serotonin）。血清素會活化迷走神經（Vagus nerve）上的血清素第三型受體（5-HT3 receptor）。ondansetron 可阻斷此受體。此機制能有效預防化療引起的噁心嘔吐。\n\n**選項解析**\n- (A) ketanserin 阻斷血清素第二型受體（5-HT2 receptor）與α1腎上腺素受體（α1-adrenergic receptor）。用於降血壓，無止吐效果。\n- (B) cyproheptadine 阻斷第一型組織胺受體（H1 receptor）與血清素第二型受體。用於過敏，非化療止吐藥。\n- (C) ritanserin 阻斷血清素第二型受體。曾用於精神科，對化療嘔吐無效。\n- (D) ondansetron 阻斷血清素第三型受體。可有效預防化療引起的噁心嘔吐。",
       "level": "checked"
     },
     "72": {
@@ -294,7 +294,7 @@
       "level": "checked"
     },
     "75": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n對 acetaminophen 過量會產生毒性代謝物。此代謝物會與肝臟（liver）內的穀胱甘肽（glutathione）結合。當穀胱甘肽耗竭時，會引發肝細胞（hepatocyte）壞死。acetylcysteine 能作為前驅物。此藥物可直接補充肝臟內的穀胱甘肽。補充後可加速毒性代謝物的解毒過程。\n\n**選項解析**\n- (A) 錯誤。acetylcysteine 不會抑制轉胺酵素（aminotransferase）活性。該酵素上升僅反映肝細胞損傷程度。\n- (B) 錯誤。增加細胞色素 P450（cytochrome P450）酵素活性會促進毒性代謝物生成。此舉會加重中毒症狀。\n- (C) 正確。acetylcysteine 提供游離半胱胺酸（cysteine）。此胺基酸是合成穀胱甘肽的限速前驅物。補充後可恢復肝臟解毒能力。\n- (D) 錯誤。acetylcysteine 不具抑制環氧合酶-2（cyclooxygenase-2）表現的作用。此酵素主要參與前列腺素（prostaglandin）合成。",
+      "text": "**答案：C**\n\n**關鍵觀念**\nacetaminophen 過量會產生毒性代謝物。此代謝物會與肝臟（liver）內的穀胱甘肽（glutathione）結合。當穀胱甘肽耗竭時，會引發肝細胞（hepatocyte）壞死。acetylcysteine 能作為前驅物。此藥物可直接補充肝臟內的穀胱甘肽。補充後可加速毒性代謝物的解毒過程。\n\n**選項解析**\n- (A) 錯誤。acetylcysteine 不會抑制轉胺酵素（aminotransferase）活性。該酵素上升僅反映肝細胞損傷程度。\n- (B) 錯誤。增加細胞色素 P450（cytochrome P450）酵素活性會促進毒性代謝物生成。此舉會加重中毒症狀。\n- (C) 正確。acetylcysteine 提供游離半胱胺酸（cysteine）。此胺基酸是合成穀胱甘肽的限速前驅物。補充後可恢復肝臟解毒能力。\n- (D) 錯誤。acetylcysteine 不具抑制環氧合酶-2（cyclooxygenase-2）表現的作用。此酵素主要參與前列腺素（prostaglandin）合成。",
       "level": "checked"
     },
     "76": {
@@ -306,7 +306,7 @@
       "level": "checked"
     },
     "78": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n馬凡氏症候群（Marfan syndrome）為體染色體顯性遺傳疾病。致病機轉為小纖維蛋白（fibrillin）基因（gene）突變。此缺陷會導致結締組織（connective tissue）結構異常。患者常見心血管系統（cardiovascular system）與骨骼系統（skeletal system）病變。\n\n**選項解析**\n- (A) 錯誤。本病非膠原蛋白（collagen）異常所致。主要缺陷為纖維蛋白合成障礙。\n- (B) 錯誤。遺傳方式為體染色體顯性遺傳。非隱性遺傳模式。\n- (C) 錯誤。患者典型表現為身材高瘦。肢體比例呈現蜘蛛指（arachnodactyly）。非身材矮小。\n- (D) 正確。主動脈根部擴大（aortic root dilation）為最嚴重併發症。易引發主動脈剝離（aortic dissection）。為臨床監測重點。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n馬凡氏症候群（Marfan syndrome）為體染色體顯性遺傳疾病。致病機轉為小纖維蛋白（fibrillin）基因（gene）突變。此缺陷會導致結締組織（connective tissue）結構異常。患者常見心血管系統（cardiovascular system）與骨骼系統（skeletal system）病變。\n\n**選項解析**\n- (A) 錯誤。本病非膠原蛋白（collagen）異常所致。主要缺陷是小纖維蛋白（fibrillin）異常。\n- (B) 錯誤。遺傳方式為體染色體顯性遺傳。非隱性遺傳模式。\n- (C) 錯誤。患者典型表現為身材高瘦。肢體比例呈現蜘蛛指（arachnodactyly）。非身材矮小。\n- (D) 正確。主動脈根部擴大（aortic root dilation）為最嚴重併發症。易引發主動脈剝離（aortic dissection）。為臨床監測重點。",
       "level": "checked"
     },
     "79": {
@@ -326,11 +326,11 @@
       "level": "checked"
     },
     "83": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n凝血功能異常（coagulation dysfunction）可分為血小板（platelet）異常與凝血因子（coagulation factor）缺乏兩大類。血小板主要負責初期止血栓（hemostatic plug）的形成。凝血因子則負責後續的纖維蛋白網（fibrin mesh）生成。血友病（hemophilia）屬於凝血因子缺乏症。其病理機轉與血小板功能無關。\n\n**選項解析**\n- (A) 馮維勒布蘭氏病（von Willebrand disease）會導致馮維勒布蘭氏因子（von Willebrand factor）不足。該因子能協助血小板黏附於血管內皮（vascular endothelium）。因此會造成血小板功能異常。\n- (B) 尿毒症（uremia）患者體內積蓄的尿毒症毒素（uremic toxins）會抑制血小板活化。這會導致血小板功能缺失。\n- (C) 血友病是第八凝血因子（factor VIII）或第九凝血因子（factor IX）遺傳性缺乏。此病主要影響內源性凝血途徑（intrinsic coagulation pathway）。並非血小板功能缺失所致。\n- (D) 阿斯匹靈（aspirin）會不可逆地抑制環氧合酶（cyclooxygenase）。這會減少血栓素A2（thromboxane A2）的生成。進而阻礙血小板聚集與活化。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n凝血功能異常（coagulation dysfunction）可分為血小板（platelet）異常與凝血因子（coagulation factor）缺乏兩大類。血小板主要負責初期止血栓（hemostatic plug）的形成。凝血因子則負責後續的纖維蛋白網（fibrin mesh）生成。血友病（hemophilia）屬於凝血因子缺乏症。其病理機轉與血小板功能無關。\n\n**選項解析**\n- (A) 馮維勒布蘭氏病（von Willebrand disease）會導致馮維勒布蘭氏因子（von Willebrand factor）不足。該因子能協助血小板黏附於內皮下方露出的膠原蛋白（collagen）。因此會造成血小板功能異常。\n- (B) 尿毒症（uremia）患者體內積蓄的尿毒症毒素（uremic toxins）會抑制血小板活化。這會導致血小板功能缺失。\n- (C) 血友病是第八凝血因子（factor VIII）或第九凝血因子（factor IX）遺傳性缺乏。此病主要影響內源性凝血途徑（intrinsic coagulation pathway）。並非血小板功能缺失所致。\n- (D) 阿斯匹靈（aspirin）會不可逆地抑制環氧合酶（cyclooxygenase）。這會減少血栓素A2（thromboxane A2）的生成。進而阻礙血小板聚集與活化。",
       "level": "checked"
     },
     "84": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n何杰金氏淋巴瘤（Hodgkin lymphoma）的腫瘤細胞為里德－史特恩貝格氏細胞（Reed-Sternberg cell）。這些腫瘤細胞在組織切片中佔比極低。周圍充滿大量反應性發炎細胞。此特徵是鑑別非何杰金氏淋巴瘤（non-Hodgkin lymphoma）的重要依據。\n\n**選項解析**\n- (A) 瀰漫性大 B 細胞淋巴瘤（diffuse large B-cell lymphoma）的腫瘤細胞佔比高。切片呈現單一型態的大細胞密集排列。\n- (B) 退行性大細胞淋巴瘤（anaplastic large cell lymphoma）的腫瘤細胞亦佔多數。細胞常呈環狀排列。\n- (C) 何杰金氏淋巴瘤的腫瘤細胞僅佔總細胞數的百分之五以下。背景可見大量淋巴球（lymphocyte）、嗜酸性球（eosinophil）與組織球（histiocyte）。\n- (D) Burkitt 氏淋巴瘤（Burkitt lymphoma）的腫瘤細胞佔比極高。切片呈現腫瘤細胞密集生長。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n何杰金氏淋巴瘤（Hodgkin lymphoma）的腫瘤細胞為里德－史特恩貝格氏細胞（Reed-Sternberg cell）。這些腫瘤細胞在組織切片中佔比極低。周圍充滿大量反應性發炎細胞。此特徵是鑑別非何杰金氏淋巴瘤（non-Hodgkin lymphoma）的重要依據。\n\n**選項解析**\n- (A) 瀰漫性大 B 細胞淋巴瘤（diffuse large B-cell lymphoma）的腫瘤細胞佔比高。切片呈現單一型態的大細胞密集排列。\n- (B) 退行性大細胞淋巴瘤（anaplastic large cell lymphoma）的腫瘤細胞亦佔多數。典型可見細胞核呈馬蹄形的大細胞（hallmark cell）。\n- (C) 何杰金氏淋巴瘤的腫瘤細胞僅佔總細胞數的百分之五以下。背景可見大量淋巴球（lymphocyte）、嗜酸性球（eosinophil）與組織球（histiocyte）。\n- (D) Burkitt 氏淋巴瘤（Burkitt lymphoma）的腫瘤細胞佔比極高。切片呈現腫瘤細胞密集生長。",
       "level": "checked"
     },
     "85": {
@@ -354,7 +354,7 @@
       "level": "checked"
     },
     "91": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n急性膽囊炎（acute cholecystitis）的主要病因為膽囊管（cystic duct）阻塞。阻塞會導致膽汁（bile）滯留與膽囊內壓上升。膽囊黏膜（mucosa）會分泌大量黏液（mucus）與前列腺素（prostaglandin）。前列腺素增加會引發血管（blood vessel）擴張與疼痛。此過程會進一步導致膽囊壁（gallbladder wall）缺血與發炎。\n\n**選項解析**\n- (A) 敘述正確。多數急性膽囊炎由膽結石（gallstone）阻塞膽囊頸（cystic neck）或膽囊管引起。\n- (B) 敘述錯誤。阻塞會刺激黏膜釋放大量前列腺素。前列腺素增加而非減少，才會引發發炎與疼痛。\n- (C) 敘述正確。急性非結石性膽囊炎（acute acalculous cholecystitis）常見於重症患者。膽囊壁缺血是其主要致病機轉之一。\n- (D) 敘述正確。敗血症（sepsis）、嚴重創傷與長期靜脈營養是急性非結石性膽囊炎的已知危險因子。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n急性膽囊炎（acute cholecystitis）的主要病因為膽囊管（cystic duct）阻塞。阻塞會導致膽汁（bile）滯留與膽囊內壓上升。膽囊黏膜（mucosa）會分泌大量黏液（mucus）與前列腺素（prostaglandin）。前列腺素增加會引發血管（blood vessel）擴張與疼痛。此過程會進一步導致膽囊壁（gallbladder wall）缺血與發炎。\n\n**選項解析**\n- (A) 敘述正確。多數急性膽囊炎由膽結石（gallstone）阻塞膽囊頸（gallbladder neck）或膽囊管引起。\n- (B) 敘述錯誤。阻塞會刺激黏膜釋放大量前列腺素。前列腺素增加而非減少，才會引發發炎與疼痛。\n- (C) 敘述正確。急性非結石性膽囊炎（acute acalculous cholecystitis）常見於重症患者。膽囊壁缺血是其主要致病機轉之一。\n- (D) 敘述正確。敗血症（sepsis）、嚴重創傷與長期靜脈營養是急性非結石性膽囊炎的已知危險因子。",
       "level": "checked"
     },
     "92": {
@@ -366,7 +366,7 @@
       "level": "checked"
     },
     "94": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n腎細胞癌（Renal cell carcinoma）的發生與環境暴露密切相關。抽菸（Smoking）是教科書公認最顯著的危險因子。菸草中的化學物質會直接作用於腎臟組織（Renal tissue）。長期累積會導致細胞去氧核糖核酸（Deoxyribonucleic acid）損傷。\n\n**選項解析**\n- (A) 抽菸會直接提升患病風險。此為正確選項。\n- (B) 高血壓（Hypertension）確實會增加發生機率。但其相對危險性明顯低於抽菸。\n- (C) 石綿（Asbestos）暴露主要與間皮瘤（Mesothelioma）相關。此物質不會直接誘發腎臟腫瘤。\n- (D) 肥胖（Obesity）會透過代謝異常促進腫瘤生長。其危險因子地位仍不及抽菸顯著。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n腎細胞癌（Renal cell carcinoma）的發生與環境暴露密切相關。抽菸（Smoking）是教科書公認最顯著的危險因子。菸草中的化學物質會直接作用於腎臟組織（Renal tissue）。長期累積會導致細胞去氧核糖核酸（Deoxyribonucleic acid）損傷。\n\n**選項解析**\n- (A) 抽菸會直接提升患病風險。此為正確選項。\n- (B) 高血壓（Hypertension）確實會增加發生機率。但其相對危險性明顯低於抽菸。\n- (C) 石綿（Asbestos）暴露主要與間皮瘤（Mesothelioma）相關。教科書也把它列為腎細胞癌的危險因子，但證據不如抽菸明確。\n- (D) 肥胖（Obesity）會透過代謝異常促進腫瘤生長。其危險因子地位仍不及抽菸顯著。",
       "level": "checked"
     },
     "95": {
@@ -386,7 +386,7 @@
       "level": "conflict"
     },
     "100": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n感染性關節炎（infectious arthritis）的病原體分佈與患者年齡密切相關。金黃色葡萄球菌（Staphylococcus aureus）是各年齡層最常見的致病菌。特殊病原體感染通常伴隨特定基礎疾病或免疫缺陷。臨床診斷需依據流行病學與實驗室檢查綜合判斷。\n\n**選項解析**\n- (A) 兩歲以下幼兒最常見的化膿性關節炎（pyogenic arthritis）病原體是金黃色葡萄球菌。沙門氏桿菌（Salmonella）主要與鐮刀型貧血（sickle cell disease）患者的骨髓炎（osteomyelitis）相關。此選項敘述錯誤。\n- (B) 成年人發生化膿性關節炎時，金黃色葡萄球菌確實為最常見病原體。此選項敘述正確。\n- (C) 結核病關節炎（mycobacterial arthritis）好發於承重關節。髖關節（hip joint）與膝關節（knee joint）是最常受累的解剖部位。此選項敘述正確。\n- (D) 淋病關節炎（gonococcal arthritis）好發於補體（complement）C5-C9 功能缺損的患者。末端補體缺損會顯著增加奈瑟氏菌（Neisseria）感染風險。此選項敘述正確。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n感染性關節炎（infectious arthritis）的病原體分佈與患者年齡密切相關。金黃色葡萄球菌（Staphylococcus aureus）是各年齡層最常見的致病菌。特殊病原體感染通常伴隨特定基礎疾病或免疫缺陷。臨床診斷需依據流行病學與實驗室檢查綜合判斷。\n\n**選項解析**\n- (A) 兩歲以下幼兒的化膿性關節炎（pyogenic arthritis），早年以嗜血桿菌（Haemophilus influenzae）為主，疫苗普及後則以金黃色葡萄球菌與 Kingella kingae 較常見。沙門氏桿菌（Salmonella）主要與鐮刀型貧血（sickle cell disease）患者的骨髓炎（osteomyelitis）相關。此選項敘述錯誤。\n- (B) 成年人發生化膿性關節炎時，金黃色葡萄球菌確實為最常見病原體。此選項敘述正確。\n- (C) 結核病關節炎（mycobacterial arthritis）好發於承重關節。髖關節（hip joint）與膝關節（knee joint）是最常受累的解剖部位。此選項敘述正確。\n- (D) 淋病關節炎（gonococcal arthritis）好發於補體（complement）C5-C9 功能缺損的患者。末端補體缺損會顯著增加奈瑟氏菌（Neisseria）感染風險。此選項敘述正確。",
       "level": "checked"
     }
   }

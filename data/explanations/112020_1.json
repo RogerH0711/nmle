@@ -2,7 +2,7 @@
   "model": "Qwen3.6-27B",
   "questions": {
     "1": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n蓋膜中央徑（central tegmental tract）位於腦幹被蓋部。此徑路傳遞運動協調訊號。核心成分為紅核下橄欖徑（rubro-olivary tract）。纖維連結中腦與延髓核團。\n\n**選項解析**\n- (A) 正確。蓋膜中央徑主要包含紅核下橄欖徑纖維。此徑路直接連結紅核（red nucleus）與下橄欖核（inferior olivary nucleus）。\n- (B) 錯誤。紅核與齒狀核（dentate nucleus）無直接連結。訊號需經小腦上腳（superior cerebellar peduncle）中繼。\n- (C) 錯誤。前庭神經核（vestibular nucleus）與動眼神經核（oculomotor nucleus）由前庭動眼徑（vestibulo-oculomotor tract）連結。不屬本徑路。\n- (D) 錯誤。前庭神經核與外旋神經核（abducens nucleus）由前庭外旋徑（vestibulabducens tract）連結。負責眼球水平運動。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n蓋膜中央徑（central tegmental tract）位於腦幹被蓋部。此徑路傳遞運動協調訊號。核心成分為紅核下橄欖徑（rubro-olivary tract）。纖維連結中腦與延髓核團。\n\n**選項解析**\n- (A) 正確。蓋膜中央徑主要包含紅核下橄欖徑纖維。此徑路直接連結紅核（red nucleus）與下橄欖核（inferior olivary nucleus）。\n- (B) 錯誤。齒狀核（dentate nucleus）的纖維經小腦上腳（superior cerebellar peduncle）投射到對側紅核，走的不是蓋膜中央徑。\n- (C) 錯誤。前庭神經核（vestibular nucleus）與動眼神經核（oculomotor nucleus）由內側縱束（medial longitudinal fasciculus）連結。不屬本徑路。\n- (D) 錯誤。前庭神經核與外旋神經核（abducens nucleus）也由內側縱束連結。負責眼球水平運動。",
       "level": "checked"
     },
     "2": {
@@ -22,7 +22,7 @@
       "level": "checked"
     },
     "6": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n內耳膜迷路（membranous labyrinth）的血液供應來自迷路動脈（labyrinthine artery）。此動脈通常發自小腦前下動脈（anterior inferior cerebellar artery）。它穿過內耳道（internal acoustic meatus）進入顳骨（temporal bone）。主要負責供應耳蝸（cochlea）與前庭器官（vestibular organs）的代謝需求。\n\n**選項解析**\n- (A) 枕動脈（occipital artery）主要供應頭皮（scalp）與頸部肌肉（neck muscles）。它不進入顱骨（skull）內部供應內耳結構。\n- (B) 中腦膜動脈（middle meningeal artery）主要供應硬腦膜（dura mater）與顱骨外板（outer table）。它與內耳膜迷路的血液供應無關。\n- (C) 後大腦動脈（posterior cerebral artery）主要供應大腦枕葉（occipital lobe）與顳葉底部（inferior temporal lobe）。它不負責內耳的血管分布。\n- (D) 迷路動脈直接進入內耳道並分支供應膜迷路。此為正確答案。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n內耳膜迷路（membranous labyrinth）的血液供應來自迷路動脈（labyrinthine artery）。此動脈通常發自小腦前下動脈（anterior inferior cerebellar artery）。它穿過內耳道（internal acoustic meatus）進入顳骨（temporal bone）。主要負責供應耳蝸（cochlea）與前庭器官（vestibular organs）的代謝需求。\n\n**選項解析**\n- (A) 枕動脈（occipital artery）主要供應頭皮（scalp）與頸部肌肉（neck muscles）。它不進入顱骨（skull）內部供應內耳結構。\n- (B) 中腦膜動脈（middle meningeal artery）主要供應硬腦膜（dura mater）與顱骨。它與內耳膜迷路的血液供應無關。\n- (C) 後大腦動脈（posterior cerebral artery）主要供應大腦枕葉（occipital lobe）與顳葉底部（inferior temporal lobe）。它不負責內耳的血管分布。\n- (D) 迷路動脈直接進入內耳道並分支供應膜迷路。此為正確答案。",
       "level": "checked"
     },
     "7": {
@@ -34,7 +34,7 @@
       "level": "checked"
     },
     "9": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n肩胛舌骨肌（Omohyoid muscle）屬於舌骨下肌群（infrahyoid muscles）。此肌肉起於肩胛骨（scapula）上緣，並受頸襻（ansa cervicalis）支配。其主要功能為降舌骨（hyoid bone）。\n\n**選項解析**\n- (A) 正確。肩胛舌骨肌的起點確實位於肩胛骨上緣。該位置靠近肩胛切跡（scapular notch）。\n- (B) 錯誤。第一肋骨（first rib）為前斜角肌（anterior scalene muscle）的起點。此處並非本題肌肉的附著點。\n- (C) 錯誤。胸骨柄（sternal manubrium）為胸骨舌骨肌（sternohyoid muscle）的起點。此處並非本題肌肉的附著點。\n- (D) 錯誤。鎖骨（clavicle）為胸鎖乳突肌（sternocleidomastoid muscle）的起點之一。此處並非本題肌肉的附著點。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n肩胛舌骨肌（Omohyoid muscle）屬於舌骨下肌群（infrahyoid muscles）。此肌肉起於肩胛骨（scapula）上緣，並受頸襻（ansa cervicalis）支配。其主要功能為降舌骨（hyoid bone）。\n\n**選項解析**\n- (A) 正確。肩胛舌骨肌的起點確實位於肩胛骨上緣。該位置靠近肩胛切跡（scapular notch）。\n- (B) 錯誤。第一肋骨（first rib）為前斜角肌（anterior scalene muscle）的止點。此處並非本題肌肉的附著點。\n- (C) 錯誤。胸骨柄（sternal manubrium）為胸骨舌骨肌（sternohyoid muscle）的起點。此處並非本題肌肉的附著點。\n- (D) 錯誤。鎖骨（clavicle）為胸鎖乳突肌（sternocleidomastoid muscle）的起點之一。此處並非本題肌肉的附著點。",
       "level": "checked"
     },
     "10": {
@@ -70,7 +70,7 @@
       "level": "conflict"
     },
     "18": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n腎上腺靜脈（suprarenal vein）的引流路徑左右側不對稱。右側直接注入下腔靜脈（inferior vena cava）。左側因解剖位置關係，會先匯入左腎靜脈（left renal vein）。此為臨床手術與影像學的重要解剖基礎。\n\n**選項解析**\n- (A) 正確。該靜脈短而粗，直接注入左腎靜脈。\n- (B) 錯誤。右腎上腺靜脈（right suprarenal vein）才直接匯入下腔靜脈。\n- (C) 錯誤。左性腺靜脈（left gonadal vein）同樣注入左腎靜脈，但並非腎上腺靜脈的引流目標。\n- (D) 錯誤。腰靜脈（lumbar vein）主要引流腹後壁（posterior abdominal wall），不接收腎上腺靜脈血液。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n腎上腺靜脈（suprarenal vein）的引流路徑左右側不對稱。右側直接注入下腔靜脈（inferior vena cava）。左側因解剖位置關係，會先匯入左腎靜脈（left renal vein）。此為臨床手術與影像學的重要解剖基礎。\n\n**選項解析**\n- (A) 正確。該靜脈較長，常先與左下膈靜脈匯合，再注入左腎靜脈。短而直接注入下腔靜脈的是右側。\n- (B) 錯誤。右腎上腺靜脈（right suprarenal vein）才直接匯入下腔靜脈。\n- (C) 錯誤。左性腺靜脈（left gonadal vein）同樣注入左腎靜脈，但並非腎上腺靜脈的引流目標。\n- (D) 錯誤。腰靜脈（lumbar vein）主要引流腹後壁（posterior abdominal wall），不接收腎上腺靜脈血液。",
       "level": "checked"
     },
     "19": {
@@ -82,7 +82,7 @@
       "level": "checked"
     },
     "21": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n闌尾（Appendix）的位置取決於闌尾繫膜（Appendiceal mesentery）長度。繫膜較短會限制其活動範圍。解剖學統計顯示，闌尾最常見於盲腸後（Retrocecal）與骨盆（Pelvic）位置。盲腸前（Prececal）位置因受周圍構造限制，出現機率極低。\n\n**選項解析**\n- (A) 盲腸前位置受迴盲瓣（Ileocecal valve）限制。該區域空間狹窄。故最不可能出現。\n- (B) 迴腸後（Postileal）位置屬於常見變異。闌尾可越過迴腸末端（Terminal ileum）。其附著點位於迴腸後方。\n- (C) 骨盆緣（Pelvic brim）位置極為常見。闌尾常向下垂入小骨盆（Lesser pelvis）。臨床上易與泌尿道感染（Urinary tract infection）混淆。\n- (D) 盲腸後位置佔所有病例多數。闌尾隱藏於盲腸（Cecum）後方。腹膜後位（Retroperitoneal）結構可提供保護。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n闌尾（Appendix）的位置取決於闌尾繫膜（Appendiceal mesentery）長度。繫膜較短會限制其活動範圍。解剖學統計顯示，闌尾最常見於盲腸後（Retrocecal）與骨盆（Pelvic）位置。盲腸前（Prececal）位置因受周圍構造限制，出現機率極低。\n\n**選項解析**\n- (A) 闌尾起自盲腸的後內側壁，多半往盲腸後方或骨盆延伸，很少翻到盲腸前面。故最不可能出現。\n- (B) 迴腸後（Postileal）位置屬於常見變異。闌尾可越過迴腸末端（Terminal ileum）。根部仍然接在盲腸上。\n- (C) 骨盆緣（Pelvic brim）位置極為常見。闌尾常向下垂入小骨盆（Lesser pelvis）。臨床上易與泌尿道感染（Urinary tract infection）混淆。\n- (D) 盲腸後位置佔所有病例多數。闌尾隱藏於盲腸（Cecum）後方。這個位置的闌尾發炎時，前腹壁的壓痛可能較不明顯。",
       "level": "checked"
     },
     "22": {
@@ -106,7 +106,7 @@
       "level": "checked"
     },
     "27": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n橈神經（radial nerve）主要支配上肢後側肌群（posterior compartment muscles）。這些肌肉負責伸展肘關節（elbow joint）與腕關節（wrist joint）。橈神經深支（deep branch of radial nerve）會穿過旋後肌（supinator）。該神經分支負責支配前臂後側的伸肌與外展肌。\n\n**選項解析**\n- (A) 旋前圓肌（pronator teres）由正中神經（median nerve）支配。此肌肉負責前臂旋前動作。\n- (B) 掌側骨間肌（palmar interossei）由尺神經（ulnar nerve）支配。此肌肉負責手指內收動作。\n- (C) 第二條蚓狀肌（2nd lumbrical）由正中神經支配。此肌肉負責屈曲近端指間關節（proximal interphalangeal joint）。\n- (D) 外展拇長肌（abductor pollicis longus）由橈神經深支支配。此肌肉位於前臂後側淺層。此肌肉負責拇指外展與伸展動作。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n橈神經（radial nerve）主要支配上肢後側肌群（posterior compartment muscles）。這些肌肉負責伸展肘關節（elbow joint）與腕關節（wrist joint）。橈神經深支（deep branch of radial nerve）會穿過旋後肌（supinator）。該神經分支負責支配前臂後側的伸肌與外展肌。\n\n**選項解析**\n- (A) 旋前圓肌（pronator teres）由正中神經（median nerve）支配。此肌肉負責前臂旋前動作。\n- (B) 掌側骨間肌（palmar interossei）由尺神經（ulnar nerve）支配。此肌肉負責手指內收動作。\n- (C) 第二條蚓狀肌（2nd lumbrical）由正中神經支配。此肌肉負責屈曲掌指關節（metacarpophalangeal joint），並伸直指間關節。\n- (D) 外展拇長肌（abductor pollicis longus）由橈神經深支支配。此肌肉位於前臂後側深層。此肌肉負責拇指外展與伸展動作。",
       "level": "checked"
     },
     "28": {
@@ -158,7 +158,7 @@
       "level": "checked"
     },
     "40": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n許旺細胞（Schwann cell）屬於周邊神經系統（peripheral nervous system）的支援細胞。單一許旺細胞僅包覆單一軸突（axon）區段。有髓鞘神經纖維（myelinated nerve fiber）會捲繞形成多層髓鞘（myelin sheath）。無髓鞘神經纖維（non-myelinated nerve fiber）僅被細胞膜輕微包覆。\n\n**選項解析**\n- (A) 錯誤。許旺細胞分佈於周邊神經系統。中樞神經系統（central nervous system）的對應細胞為寡突膠質細胞（oligodendrocyte）。\n- (B) 正確。無髓鞘神經纖維會嵌入許旺細胞的凹槽內。細胞膜僅輕微包覆軸突。此結構不會捲繞形成多層髓鞘。\n- (C) 錯誤。蘭氏結（node of Ranvier）位於兩個相鄰許旺細胞之間。該處軸突裸露且無髓鞘包覆。\n- (D) 錯誤。Schmidt-Lanterman 切跡（Schmidt-Lanterman incisure）位於髓鞘內部。該處保留許旺細胞的細胞質（cytoplasm）與胞器（organelle）。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n許旺細胞（Schwann cell）屬於周邊神經系統（peripheral nervous system）的支援細胞。形成髓鞘時，一個許旺細胞只包覆一條軸突（axon）的一個區段；不形成髓鞘時，一個許旺細胞可以包住多條軸突。有髓鞘神經纖維（myelinated nerve fiber）會捲繞形成多層髓鞘（myelin sheath）。無髓鞘神經纖維（non-myelinated nerve fiber）僅被細胞膜輕微包覆。\n\n**選項解析**\n- (A) 錯誤。許旺細胞分佈於周邊神經系統。中樞神經系統（central nervous system）的對應細胞為寡突膠質細胞（oligodendrocyte）。\n- (B) 正確。無髓鞘神經纖維會嵌入許旺細胞的凹槽內。細胞膜僅輕微包覆軸突。此結構不會捲繞形成多層髓鞘。\n- (C) 錯誤。蘭氏結（node of Ranvier）位於兩個相鄰許旺細胞之間。該處軸突裸露且無髓鞘包覆。\n- (D) 錯誤。Schmidt-Lanterman 切跡（Schmidt-Lanterman incisure）位於髓鞘內部。該處保留許旺細胞的細胞質（cytoplasm）與胞器（organelle）。",
       "level": "checked"
     },
     "41": {
@@ -186,15 +186,15 @@
       "level": "checked"
     },
     "47": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n細胞進入分裂期時會形成紡綞絲（spindle fiber）。紡綞絲負責牽引染色體（chromosome）移動至細胞兩極。這些纖維主要由微管（microtubule）聚合而成。微管具備動態不穩定性以協助分裂進行。細胞支架（cytoskeleton）包含三種主要纖維結構。\n\n**選項解析**\n- (A) 肌動蛋白絲（actin filament）主要參與細胞收縮與形態改變。此選項錯誤。\n- (B) 肌凝蛋白絲（myosin filament）主要作為分子機轉蛋白運作。此選項錯誤。\n- (C) 中間絲（intermediate filament）主要負責維持細胞結構的機械強度。此選項錯誤。\n- (D) 微管由中心體（centrosome）發射並組成紡綞絲。此選項正確。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n細胞進入分裂期時會形成紡綞絲（spindle fiber）。紡綞絲負責牽引染色體（chromosome）移動至細胞兩極。這些纖維主要由微管（microtubule）聚合而成。微管具備動態不穩定性以協助分裂進行。細胞支架（cytoskeleton）包含三種主要纖維結構。\n\n**選項解析**\n- (A) 肌動蛋白絲（actin filament）主要參與細胞收縮與形態改變。此選項錯誤。\n- (B) 肌凝蛋白絲（myosin filament）主要作為分子馬達運作。此選項錯誤。\n- (C) 中間絲（intermediate filament）主要負責維持細胞結構的機械強度。此選項錯誤。\n- (D) 微管由中心體（centrosome）發射並組成紡綞絲。此選項正確。",
       "level": "checked"
     },
     "48": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n此題考查冷熱水試驗（caloric test）的前庭眼反射（vestibulo-ocular reflex）機轉。頭部前傾三十度可使水平半規管（horizontal semicircular canal）處於垂直平面，冷水注入左耳會使淋巴液（endolymph）變重並朝離壺腹（ampulla）方向流動。此流動會降低左側前庭神經（vestibular nerve）放電頻率，大腦誤判頭部向右轉，進而產生向右的快相（fast phase）。眼震（nystagmus）方向以快相為準，因此臨床觀察到的眼震向右。\n\n**選項解析**\n- (A) 錯誤。冷水刺激左耳會引發對側的快相，不會向左。\n- (B) 正確。冷水使左側淋巴液離壺腹流動，降低左側訊號，快相補償性向右。\n- (C) 錯誤。單一冷刺激只會產生單一方向的持續眼震，不會改變方向。\n- (D) 錯誤。快相方向固定向右，不會先向右再向左。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n此題考查冷熱水試驗（caloric test）的前庭眼反射（vestibulo-ocular reflex）機轉。冷熱水試驗主要刺激水平半規管（horizontal semicircular canal），冷水注入左耳會使淋巴液（endolymph）變重並朝離壺腹（ampulla）方向流動。此流動會降低左側前庭神經（vestibular nerve）放電頻率，大腦誤判頭部向右轉，進而產生向右的快相（fast phase）。眼震（nystagmus）方向以快相為準，因此臨床觀察到的眼震向右。\n\n**選項解析**\n- (A) 錯誤。冷水刺激左耳會引發對側的快相，不會向左。\n- (B) 正確。冷水使左側淋巴液離壺腹流動，降低左側訊號，快相補償性向右。\n- (C) 錯誤。單一冷刺激只會產生單一方向的持續眼震，不會改變方向。\n- (D) 錯誤。快相方向固定向右，不會先向右再向左。",
       "level": "checked"
     },
     "49": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n單側忽略症候群（unilateral neglect syndrome）屬於高階皮質空間注意力障礙。右側大腦半球負責監控雙側空間資訊。左側大腦半球主要監控右側空間資訊。右側頂葉（right parietal lobe）受損會導致左側空間忽略。此症狀與初級視覺路徑損傷不同。患者感覺路徑完整，但大腦無法將注意力導向患側。\n\n**選項解析**\n- (A) 正確。右側頂葉病變會破壞空間注意力網絡。患者視網膜（retina）與視神經（optic nerve）功能正常。大腦無法整合左側感覺輸入，故會無視左側環境與身體。臨床表現完全符合題目描述。\n- (B) 錯誤。左側頂葉（left parietal lobe）受損通常引起右側忽略。此症狀較輕微且易代償。患者不會出現左側畫紙留白的現象。\n- (C) 錯誤。右側枕葉（right occipital lobe）病變主要導致左側同向性偏盲（left homonymous hemianopia）。患者會主動調整視線以避開缺損區。此為視覺傳導路徑中斷，非注意力障礙。\n- (D) 錯誤。左側枕葉（left occipital lobe）病變會造成右側同向性偏盲（right homonymous hemianopia）。此病變影響初級視覺皮質（primary visual cortex）。與空間注意力網絡無關，不會造成忽略症狀。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n單側忽略症候群（unilateral neglect syndrome）屬於高階皮質空間注意力障礙。右側大腦半球負責監控雙側空間資訊。左側大腦半球主要監控右側空間資訊。右側頂葉（right parietal lobe）受損會導致左側空間忽略。此症狀與初級視覺路徑損傷不同。患者感覺路徑完整，但大腦無法將注意力導向病灶的對側，也就是左側。\n\n**選項解析**\n- (A) 正確。右側頂葉病變會破壞空間注意力網絡。患者視網膜（retina）與視神經（optic nerve）功能正常。大腦無法整合左側感覺輸入，故會無視左側環境與身體。臨床表現完全符合題目描述。\n- (B) 錯誤。左側頂葉（left parietal lobe）受損通常引起右側忽略。此症狀較輕微且易代償。患者不會出現左側畫紙留白的現象。\n- (C) 錯誤。右側枕葉（right occipital lobe）病變主要導致左側同向性偏盲（left homonymous hemianopia）。患者會主動調整視線以避開缺損區。此為視覺傳導路徑中斷，非注意力障礙。\n- (D) 錯誤。左側枕葉（left occipital lobe）病變會造成右側同向性偏盲（right homonymous hemianopia）。此病變影響初級視覺皮質（primary visual cortex）。與空間注意力網絡無關，不會造成忽略症狀。",
       "level": "checked"
     },
     "50": {
@@ -230,7 +230,7 @@
       "level": "checked"
     },
     "58": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n壓力感受器（baroreceptor）位於頸動脈竇（carotid sinus）與主動脈弓（aortic arch）。血壓上升會使血管壁伸展。此機械刺激會增加壓力感受器放電頻率。訊號傳至延髓（medulla）心血管中樞。中樞會降低心臟交感神經（cardiac sympathetic nerve）活性。同時會增強心臟副交感神經（cardiac parasympathetic nerve）活性。最終使心跳速率減緩（bradycardia）。\n\n**選項解析**\n- (A) 正確。壓力感受器放電增加代表血壓升高。反射性增強迷走神經（vagus nerve）活性會抑制房室結（atrioventricular node）自律性。此機轉會使心跳速率減緩。\n- (B) 錯誤。交感神經（sympathetic nerve）活性受抑制會降低心肌收縮力。心搏量（stroke volume）通常會減少而非增加。\n- (C) 錯誤。此反射會同時抑制心臟交感神經活性。並會增強而非不影響心臟副交感神經活性。\n- (D) 錯誤。此反射會增強心臟副交感神經活性。並會抑制而非不影響心臟交感神經活性。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n壓力感受器（baroreceptor）位於頸動脈竇（carotid sinus）與主動脈弓（aortic arch）。血壓上升會使血管壁伸展。此機械刺激會增加壓力感受器放電頻率。訊號傳至延髓（medulla）心血管中樞。中樞會降低心臟交感神經（cardiac sympathetic nerve）活性。同時會增強心臟副交感神經（cardiac parasympathetic nerve）活性。最終使心跳速率減緩（bradycardia）。\n\n**選項解析**\n- (A) 正確。壓力感受器放電增加代表血壓升高。反射性增強迷走神經（vagus nerve）活性會抑制竇房結（sinoatrial node）自律性。此機轉會使心跳速率減緩。\n- (B) 錯誤。交感神經（sympathetic nerve）活性受抑制會降低心肌收縮力。心搏量（stroke volume）通常會減少而非增加。\n- (C) 錯誤。此反射會同時抑制心臟交感神經活性。並會增強而非不影響心臟副交感神經活性。\n- (D) 錯誤。此反射會增強心臟副交感神經活性。並會抑制而非不影響心臟交感神經活性。",
       "level": "checked"
     },
     "59": {
@@ -242,7 +242,7 @@
       "level": "checked"
     },
     "61": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n血液容積（Blood volume）大量增加會提升靜脈回流量（Venous return）。靜脈回流量增加會提高心室前負荷（Preload）。根據法蘭克－史達林定律（Frank-Starling law），心肌纖維（Myocardial fiber）初長度增加會增強收縮力（Contractility）。因此心室舒張末期容積（End-diastolic volume）與心搏量（Stroke volume）皆會上升。\n\n**選項解析**\n- (A) 正確。血液容積增加使靜脈回流增多，心室舒張末期容積上升。依法蘭克－史達林定律，心搏量隨前負荷增加而上升。\n- (B) 錯誤。心室舒張末期容積上升時，心肌初長度增加會強化收縮，心搏量不會減少。\n- (C) 錯誤。血液容積增加會使靜脈回流增多，心室舒張末期容積應上升而非降低。\n- (D) 錯誤。血液容積增加不會導致心室舒張末期容積降低，心搏量亦不會減少。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n血液容積（Blood volume）大量增加會提升靜脈回流量（Venous return）。靜脈回流量增加會提高心室前負荷（Preload）。根據法蘭克－史達林定律（Frank-Starling law），心肌纖維（Myocardial fiber）初長度增加會讓收縮的力量變大。因此心室舒張末期容積（End-diastolic volume）與心搏量（Stroke volume）皆會上升。\n\n**選項解析**\n- (A) 正確。血液容積增加使靜脈回流增多，心室舒張末期容積上升。依法蘭克－史達林定律，心搏量隨前負荷增加而上升。\n- (B) 錯誤。心室舒張末期容積上升時，心肌初長度增加會強化收縮，心搏量不會減少。\n- (C) 錯誤。血液容積增加會使靜脈回流增多，心室舒張末期容積應上升而非降低。\n- (D) 錯誤。血液容積增加不會導致心室舒張末期容積降低，心搏量亦不會減少。",
       "level": "checked"
     },
     "62": {
@@ -294,7 +294,7 @@
       "level": "checked"
     },
     "74": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n膠體過濾層析法（gel filtration chromatography）使用多孔凝膠（gel）作為固定相（stationary phase）。蛋白質（protein）樣品注入層析管（chromatography column）後會依分子大小（molecular size）分離。大分子無法進入凝膠孔隙，會直接流經管壁並先被沖出（elute）。小分子會滲入孔隙內部，移動路徑較長而後被沖出。此技術完全依賴體積排阻效應（size exclusion effect）運作。\n\n**選項解析**\n- (A) 錯誤。依據電性高低（charge）差異進行分離的方法為離子交換層析法（ion exchange chromatography）。\n- (B) 正確。膠體過濾層析法專依分子大小與流體力學半徑差異達成純化。\n- (C) 錯誤。質荷比高低（mass-to-charge ratio）主要應用於質譜儀（mass spectrometer）或電泳技術（electrophoresis）。\n- (D) 錯誤。穩定程度（stability）並非層析分離的直接依據，通常需透過熱變性實驗或酵素活性檢測來評估。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n膠體過濾層析法（gel filtration chromatography）使用多孔凝膠（gel）作為固定相（stationary phase）。蛋白質（protein）樣品注入層析管（chromatography column）後會依分子大小（molecular size）分離。大分子無法進入凝膠孔隙，會直接從凝膠顆粒之間流過，先被沖出（elute）。小分子會滲入孔隙內部，移動路徑較長而後被沖出。此技術完全依賴體積排阻效應（size exclusion effect）運作。\n\n**選項解析**\n- (A) 錯誤。依據電性高低（charge）差異進行分離的方法為離子交換層析法（ion exchange chromatography）。\n- (B) 正確。膠體過濾層析法專依分子大小與流體力學半徑差異達成純化。\n- (C) 錯誤。質荷比高低（mass-to-charge ratio）主要應用於質譜儀（mass spectrometer）或電泳技術（electrophoresis）。\n- (D) 錯誤。穩定程度（stability）並非層析分離的直接依據，通常需透過熱變性實驗或酵素活性檢測來評估。",
       "level": "checked"
     },
     "75": {
@@ -350,7 +350,7 @@
       "level": "checked"
     },
     "88": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n糖解作用（glycolysis）途徑包含十步酵素反應。其中僅有一步屬於氧化還原反應（redox reaction）。該步驟會將氫電子轉移給輔酶 NAD⁺（nicotinamide adenine dinucleotide）。此反應同時生成高能磷酸化合物。\n\n**選項解析**\n- (A) 錯誤。烯醇酶（enolase）催化磷酸烯醇式丙酮酸（phosphoenolpyruvate）生成。此反應屬於脫水反應。不涉及電子轉移。\n- (B) 正確。甘油醛三磷酸脫氫酶（glyceraldehyde-3-phosphate dehydrogenase）催化甘油醛三磷酸（glyceraldehyde-3-phosphate）氧化。反應將電子轉移給 NAD⁺。此為糖解作用唯一氧化還原步驟。\n- (C) 錯誤。丙酮酸脫氫酶（pyruvate dehydrogenase）參與丙酮酸（pyruvate）轉化為乙醯輔酶A（acetyl-CoA）。此反應發生於粒線體基質。不屬於糖解作用途徑。\n- (D) 錯誤。丙酮酸激酶（pyruvate kinase）催化磷酸烯醇式丙酮酸生成丙酮酸。此反應屬於基團轉移反應。不產生還原型輔酶 NADH（nicotinamide adenine dinucleotide reduced form）。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n糖解作用（glycolysis）途徑包含十步酵素反應。其中僅有一步屬於氧化還原反應（redox reaction）。該步驟會將氫電子轉移給輔酶 NAD⁺（nicotinamide adenine dinucleotide）。此反應同時生成高能磷酸化合物。\n\n**選項解析**\n- (A) 錯誤。烯醇酶（enolase）催化磷酸烯醇式丙酮酸（phosphoenolpyruvate）生成。此反應屬於脫水反應。不涉及電子轉移。\n- (B) 正確。甘油醛-3-磷酸去氫酶（glyceraldehyde-3-phosphate dehydrogenase）催化甘油醛-3-磷酸（glyceraldehyde-3-phosphate）氧化。反應將電子轉移給 NAD⁺。此為糖解作用唯一氧化還原步驟。\n- (C) 錯誤。丙酮酸脫氫酶（pyruvate dehydrogenase）參與丙酮酸（pyruvate）轉化為乙醯輔酶A（acetyl-CoA）。此反應發生於粒線體基質。不屬於糖解作用途徑。\n- (D) 錯誤。丙酮酸激酶（pyruvate kinase）催化磷酸烯醇式丙酮酸生成丙酮酸。此反應屬於基團轉移反應。不產生還原型輔酶 NADH（nicotinamide adenine dinucleotide reduced form）。",
       "level": "checked"
     },
     "89": {
@@ -362,7 +362,7 @@
       "level": "checked"
     },
     "91": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n腦苷脂（Cerebroside）合成屬於鞘醣脂（Glycosphingolipid）代謝路徑。神經醯胺（Ceramide）需與活化的單醣結合才能生成產物。葡萄糖（Glucose）必須先與核苷二磷酸（Nucleotide diphosphate）結合形成活化態。此反應由尿苷二磷酸葡萄糖神經醯胺葡萄糖基轉移酵素（UDP-glucose ceramide glucosyltransferase）催化完成。\n\n**選項解析**\n- (A) 胞苷二磷酸（CDP）主要活化脂肪酸（Fatty acid）或磷脂質（Phospholipid）前驅物。此載體不參與葡萄糖轉移反應。\n- (B) 尿苷二磷酸（UDP）能與葡萄糖結合形成活化態。此分子直接將糖基轉移至神經醯胺。故為正確答案。\n- (C) 鳥苷二磷酸（GDP）主要活化半乳糖（Galactose）或岩藻糖（Fucose）。此載體不參與此步驟。\n- (D) 腺苷二磷酸（ADP）主要參與能量代謝（Energy metabolism）與核酸（Nucleic acid）合成。此分子不作為糖基載體。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n腦苷脂（Cerebroside）合成屬於鞘醣脂（Glycosphingolipid）代謝路徑。神經醯胺（Ceramide）需與活化的單醣結合才能生成產物。葡萄糖（Glucose）必須先與核苷二磷酸（Nucleotide diphosphate）結合形成活化態。此反應由尿苷二磷酸葡萄糖神經醯胺葡萄糖基轉移酵素（UDP-glucose ceramide glucosyltransferase）催化完成。\n\n**選項解析**\n- (A) 胞苷二磷酸（CDP）主要活化磷脂質（Phospholipid）的前驅物，例如 CDP-膽鹼與 CDP-二醯甘油。此載體不參與葡萄糖轉移反應。\n- (B) 尿苷二磷酸（UDP）能與葡萄糖結合形成活化態。此分子直接將糖基轉移至神經醯胺。故為正確答案。\n- (C) 鳥苷二磷酸（GDP）主要活化甘露糖（mannose）或岩藻糖（fucose）；半乳糖（galactose）和葡萄糖一樣由 UDP 攜帶。此載體不參與此步驟。\n- (D) 腺苷二磷酸（ADP）主要參與能量代謝（Energy metabolism）與核酸（Nucleic acid）合成。此分子不作為糖基載體。",
       "level": "checked"
     },
     "92": {
@@ -378,7 +378,7 @@
       "level": "checked"
     },
     "95": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n肌肉組織（muscle tissue）分解胺基酸（amino acid）會產生氨（ammonia）。細胞（cell）利用轉胺酶（transaminase）將氨轉移至丙酮酸（pyruvate）。此反應生成丙胺酸（alanine）。該分子（molecule）能安全進入血液。它會運輸至肝臟（liver）進行尿素循環（urea cycle）解毒。此機制稱為葡萄糖丙胺酸循環（glucose alanine cycle）。\n\n**選項解析**\n- (A) 離胺酸（lysine）屬必需胺基酸（essential amino acid）。不參與氨的血液運輸。\n- (B) 瓜胺酸（citrulline）為尿素循環中間產物。主要於肝臟與腎臟（kidney）合成。\n- (C) 精胺酸（arginine）屬尿素循環關鍵分子。不由肌肉直接運氨至肝臟。\n- (D) 丙胺酸為肌肉運輸氨的主要載體。進入肝臟後轉回丙酮酸並釋放氨。此選項正確。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n肌肉組織（muscle tissue）分解胺基酸（amino acid）會產生氨（ammonia）。細胞（cell）利用轉胺酶（transaminase）將氨轉移至丙酮酸（pyruvate）。此反應生成丙胺酸（alanine）。該分子（molecule）能安全進入血液。它會運輸至肝臟（liver）進行尿素循環（urea cycle）解毒。此機制稱為葡萄糖丙胺酸循環（glucose alanine cycle）。\n\n**選項解析**\n- (A) 離胺酸（lysine）屬必需胺基酸（essential amino acid）。不參與氨的血液運輸。\n- (B) 瓜胺酸（citrulline）為尿素循環中間產物。在肝臟與小腸合成，腎臟（kidney）則把它轉成精胺酸。\n- (C) 精胺酸（arginine）屬尿素循環關鍵分子。不由肌肉直接運氨至肝臟。\n- (D) 丙胺酸為肌肉運輸氨的主要載體。進入肝臟後轉回丙酮酸並釋放氨。此選項正確。",
       "level": "checked"
     },
     "96": {

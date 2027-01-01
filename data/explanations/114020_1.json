@@ -186,7 +186,7 @@
       "level": "checked"
     },
     "47": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n嗅覺傳導路徑具有高度空間組織性。表達相同受體基因的嗅覺感受神經元（olfactory sensory neurons）會將軸突（axons）匯集至特定區域。此機制確保單一氣味分子（odorant molecules）能精準活化特定神經迴路（neural circuits）。嗅覺資訊隨後直接投射至邊緣系統（limbic system）與大腦皮質（cerebral cortex）。\n\n**選項解析**\n- (A) 正確。嗅球（olfactory bulbs）內含數百個嗅覺小球（olfactory glomeruli）。表達相同嗅覺受器（olfactory receptors）的軸突會精準投射至同一個嗅覺小球。此匯集機制能放大微弱訊號並維持氣味特異性。\n- (B) 錯誤。嗅覺與情緒連結主要依賴投射至杏仁核（amygdala）的路徑。海馬迴（hippocampus）主要參與長期記憶（long-term memory）形成。嗅覺路徑並非以上行至海馬迴作為情緒反應的主因。\n- (C) 錯誤。嗅球內的訊號傳遞方向與傳導物描述相反。僧帽細胞（mitral cells）會釋放麩胺酸（glutamate）興奮顆粒細胞（granule cells）。顆粒細胞則釋放γ-胺基丁酸（GABA）進行側向抑制（lateral inhibition）。\n- (D) 錯誤。嗅覺轉導機制主要依賴環磷酸腺苷（cAMP）作為第二信使（second messenger）。氣味分子結合受器後會活化腺苷酸環化酶（adenylyl cyclase）。環磷酸鳥苷（cGMP）主要參與視網膜（retina）的視覺轉導（visual transduction）過程。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n嗅覺傳導路徑具有高度空間組織性。表達相同受體基因的嗅覺感受神經元（olfactory sensory neurons）會將軸突（axons）匯集至特定區域。此機制確保單一氣味分子（odorant molecules）能精準活化特定神經迴路（neural circuits）。嗅覺資訊隨後直接投射至邊緣系統（limbic system）與大腦皮質（cerebral cortex）。\n\n**選項解析**\n- (A) 正確。嗅球（olfactory bulbs）內含數千個嗅覺小球（olfactory glomeruli）。表達相同嗅覺受器（olfactory receptors）的軸突會精準投射至同一個嗅覺小球。此匯集機制能放大微弱訊號並維持氣味特異性。\n- (B) 錯誤。嗅覺與情緒連結主要依賴投射至杏仁核（amygdala）的路徑。海馬迴（hippocampus）主要參與長期記憶（long-term memory）形成。嗅覺路徑並非以上行至海馬迴作為情緒反應的主因。\n- (C) 錯誤。嗅球內的訊號傳遞方向與傳導物描述相反。僧帽細胞（mitral cells）會釋放麩胺酸（glutamate）興奮顆粒細胞（granule cells）。顆粒細胞則釋放γ-胺基丁酸（GABA）進行側向抑制（lateral inhibition）。\n- (D) 錯誤。嗅覺轉導機制主要依賴環磷酸腺苷（cAMP）作為第二信使（second messenger）。氣味分子結合受器後會活化腺苷酸環化酶（adenylyl cyclase）。環磷酸鳥苷（cGMP）主要參與視網膜（retina）的視覺轉導（visual transduction）過程。",
       "level": "checked"
     },
     "48": {
@@ -370,7 +370,7 @@
       "level": "checked"
     },
     "94": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n電子傳遞鏈（Electron transport chain）驅動質子（Proton）跨膜。質子梯度（Proton gradient）驅動腺苷三磷酸合成酶（ATP synthase）生成腺苷三磷酸（ATP）。複合體一（Complex I）將質子泵出至粒線體（Mitochondrion）內外膜間隙。複合體二（Complex II）僅傳遞電子，無質子泵功能。故經此路徑產能較少。\n\n**選項解析**\n- (A) 錯誤。菸醯胺腺嘌呤二核苷酸（NADH）與菸醯胺腺嘌呤二核苷酸磷酸（FADH₂）皆攜帶兩個電子。\n- (B) 錯誤。複合體二與複合體一數量比例不影響產能。\n- (C) 正確。複合體二僅傳遞電子至輔酶Ｑ（Coenzyme Q）。該複合體無法將質子泵入粒線體內外膜間隙。故質子梯度較小。\n- (D) 錯誤。細胞內菸醯胺腺嘌呤二核苷酸與菸醯胺腺嘌呤二核苷酸磷酸（FADH₂）濃度差異，不影響單一分子產能。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n電子傳遞鏈（Electron transport chain）驅動質子（Proton）跨膜。質子梯度（Proton gradient）驅動腺苷三磷酸合成酶（ATP synthase）生成腺苷三磷酸（ATP）。複合體一（Complex I）將質子泵出至粒線體（Mitochondrion）內外膜間隙。複合體二（Complex II）僅傳遞電子，無質子泵功能。故經此路徑產能較少。\n\n**選項解析**\n- (A) 錯誤。菸醯胺腺嘌呤二核苷酸（NADH）與還原型黃素腺嘌呤二核苷酸（FADH₂）皆攜帶兩個電子。\n- (B) 錯誤。複合體二與複合體一數量比例不影響產能。\n- (C) 正確。複合體二僅傳遞電子至輔酶Ｑ（Coenzyme Q）。該複合體無法將質子泵入粒線體內外膜間隙。故質子梯度較小。\n- (D) 錯誤。細胞內菸醯胺腺嘌呤二核苷酸與還原型黃素腺嘌呤二核苷酸（FADH₂）濃度差異，不影響單一分子產能。",
       "level": "checked"
     },
     "95": {

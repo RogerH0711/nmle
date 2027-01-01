@@ -198,7 +198,7 @@
       "level": "checked"
     },
     "51": {
-      "text": "**答案：C**\n\n**關鍵觀念**\n上行網狀活化系統（ascending reticular activating system）負責維持大腦皮質（cerebral cortex）的意識喚起（arousal）狀態。該系統主要整合多種神經傳導物質路徑。這些路徑包含膽鹼能系統（cholinergic system）、正腎上腺素能系統（noradrenergic system）與血清素能系統（serotonergic system）。它們共同投射至丘腦（thalamus）以促進清醒。\n\n**選項解析**\n- (A) 腦橋網狀結構（pontine reticular formation）的膽鹼能神經元（cholinergic neuron）會釋放乙醯膽鹼（acetylcholine）。此路徑直接參與睡眠與清醒的切換。\n- (B) 藍斑核（locus coeruleus）的正腎上腺素能神經元（noradrenergic neuron）廣泛投射至皮質。此系統在警戒與喚起狀態中活性最高。\n- (C) 中隔區（medial septal area）的多巴胺能神經元（dopaminergic neuron）主要調節海馬迴（hippocampus）功能。此區域不屬於核心喚起路徑。\n- (D) 背側中縫核（dorsal raphé nucleus）的血清素能神經元（serotoninergic neuron）參與調節睡眠週期。此系統亦為喚起網絡的重要組成。",
+      "text": "**答案：C**\n\n**關鍵觀念**\n上行網狀活化系統（ascending reticular activating system）負責維持大腦皮質（cerebral cortex）的意識喚起（arousal）狀態。該系統主要整合多種神經傳導物質路徑。這些路徑包含膽鹼能系統（cholinergic system）、正腎上腺素能系統（noradrenergic system）與血清素能系統（serotonergic system）。它們共同投射至丘腦（thalamus）以促進清醒。\n\n**選項解析**\n- (A) 腦橋網狀結構（pontine reticular formation）的膽鹼能神經元（cholinergic neuron）會釋放乙醯膽鹼（acetylcholine）。此路徑直接參與睡眠與清醒的切換。\n- (B) 藍斑核（locus coeruleus）的正腎上腺素能神經元（noradrenergic neuron）廣泛投射至皮質。此系統在警戒與喚起狀態中活性最高。\n- (C) 內側中隔區（medial septal area）的神經元主要是膽鹼能與 GABA 能，投射到海馬迴（hippocampus），這裡並不是多巴胺能神經元（dopaminergic neuron）的所在；和喚起有關的多巴胺能神經元在中腦。\n- (D) 背側中縫核（dorsal raphé nucleus）的血清素能神經元（serotoninergic neuron）參與調節睡眠週期。此系統亦為喚起網絡的重要組成。",
       "level": "checked"
     },
     "52": {
@@ -238,7 +238,7 @@
       "level": "checked"
     },
     "61": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n此題考查菲克原理（Fick principle）的應用。組織耗氧量（oxygen consumption）等於心輸出量（cardiac output）乘以動靜脈氧差（arteriovenous oxygen difference）。計算前必須將體積單位統一為毫升。\n\n**選項解析**\n- (A) 錯誤。此為計算過程未正確換算單位所致。\n- (B) 正確。動脈血氧含量（arterial oxygen content）減靜脈血氧含量（venous oxygen content）為五十四毫升每升。耗氧量一點九升每分鐘換算為一千九百毫升每分鐘。將數值代入公式計算，結果約為三十五點二升每分鐘。\n- (C) 錯誤。此為誤將動脈與靜脈氧含量相加所致。\n- (D) 錯誤。此為誤將耗氧量直接除以氧含量總和所致。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n此題考查菲克原理（Fick principle）的應用。組織耗氧量（oxygen consumption）等於心輸出量（cardiac output）乘以動靜脈氧差（arteriovenous oxygen difference）。計算前必須將體積單位統一為毫升。\n\n**選項解析**\n- (A) 錯誤。這是正確值的一半，和公式算出來的不符。\n- (B) 正確。動脈血氧含量（arterial oxygen content）減靜脈血氧含量（venous oxygen content）為五十四毫升每升。耗氧量一點九升每分鐘換算為一千九百毫升每分鐘。將數值代入公式計算，結果約為三十五點二升每分鐘。\n- (C) 錯誤。這是正確值的兩倍，和公式算出來的不符。\n- (D) 錯誤。這是把耗氧量直接除以靜脈血氧含量（1,900÷134）的結果，沒有用動靜脈氧差。",
       "level": "checked"
     },
     "62": {

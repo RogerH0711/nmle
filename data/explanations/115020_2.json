@@ -130,7 +130,7 @@
       "level": "checked"
     },
     "33": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n人巴貝氏原蟲症（human babesiosis）由巴貝氏原蟲（Babesia）感染引起。該寄生蟲寄生於紅血球（erythrocyte）內。標準治療需使用克林達黴素（clindamycin）合併奎寧（quinine）。此藥物組合能穿透細胞膜並抑制寄生蟲代謝。\n\n**選項解析**\n- (A) 錯誤。青黴素（penicillin）主要針對細菌細胞壁。對細胞內寄生蟲無效。\n- (B) 錯誤。四環素（tetracycline）雖具抗立克次體活性。但非本病首選藥物。\n- (C) 錯誤。四環素療效不足。奎寧單用療效較差。\n- (D) 正確。克林達黴素與奎寧為經典標準療法。兩者合併使用可達最佳療效。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n人巴貝氏原蟲症（human babesiosis）由巴貝氏原蟲（Babesia）感染引起。該寄生蟲寄生於紅血球（erythrocyte）內。標準治療需使用克林達黴素（clindamycin）合併奎寧（quinine）。此藥物組合能穿透細胞膜並抑制寄生蟲代謝。\n\n**選項解析**\n- (A) 錯誤。青黴素（penicillin）主要針對細菌細胞壁。對細胞內寄生蟲無效。\n- (B) 錯誤。四環素（tetracycline）雖具抗立克次體活性。但非本病首選藥物。\n- (C) 錯誤。四環素療效不足。奎寧單用療效較差。\n- (D) 正確。克林達黴素與奎寧為經典標準療法。現在的指引多以 atovaquone 加 azithromycin 為首選，這一組是替代選擇。",
       "level": "checked"
     },
     "34": {
@@ -142,7 +142,7 @@
       "level": "checked"
     },
     "36": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n世代研究（Cohort study）屬於觀察性研究。研究者先根據暴露（Exposure）狀態將受試者分組。接著進行長期追蹤（Follow-up）並比較疾病發病率（Incidence）。\n\n**選項解析**\n- (A) 隨機對照試驗（Randomized controlled trial）需由研究者主動分配介入措施。本題僅觀察員工自然接觸油漆的情形。不符合隨機分配與主動介入原則。\n- (B) 世代研究從暴露群與非暴露群開始追蹤。題目員工自一九八零年起定期健檢並追蹤肝癌（Liver cancer）發生情形。此為典型的前瞻性世代研究設計。\n- (C) 病例對照研究（Case-control study）先選出已患病與未患病者。再回溯比較過去的暴露史。本題是先有暴露資料再追蹤疾病。因果推論方向相反。\n- (D) 橫斷性研究（Cross-sectional study）僅在單一時間點收集資料。無法建立時間先後順序。本題跨越多年定期追蹤。不符合此設計。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n世代研究（Cohort study）屬於觀察性研究。研究者先根據暴露（Exposure）狀態將受試者分組。接著進行長期追蹤（Follow-up）並比較疾病發病率（Incidence）。\n\n**選項解析**\n- (A) 隨機對照試驗（Randomized controlled trial）需由研究者主動分配介入措施。本題僅觀察員工自然接觸油漆的情形。不符合隨機分配與主動介入原則。\n- (B) 世代研究從暴露群與非暴露群開始追蹤。題目員工自一九八零年起定期健檢並追蹤肝癌（Liver cancer）發生情形。研究者用的是公司已經累積的資料，屬於回溯性世代研究（retrospective cohort study）。\n- (C) 病例對照研究（Case-control study）先選出已患病與未患病者。再回溯比較過去的暴露史。本題是先有暴露資料再追蹤疾病。因果推論方向相反。\n- (D) 橫斷性研究（Cross-sectional study）僅在單一時間點收集資料。無法建立時間先後順序。本題跨越多年定期追蹤。不符合此設計。",
       "level": "checked"
     },
     "37": {
@@ -306,7 +306,7 @@
       "level": "checked"
     },
     "77": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n生理性肥大（physiologic hypertrophy）主要依賴細胞（cell）內蛋白質（protein）合成增加。此過程由磷酸肌醇三磷酸激酶／蛋白激酶B（PI3K/AKT）路徑主導。該路徑會活化哺乳類 rapamycin 靶蛋白（mTOR）複合體。活化後的複合體會促進核糖體（ribosome）轉譯起始。細胞因此增大但數量不變。\n\n**選項解析**\n- (A) 正確。此路徑接收生長激素（growth hormone）訊號。訊號傳導後直接驅動蛋白質合成。為心肌（cardiac muscle）與骨骼肌（skeletal muscle）肥大的核心機轉。\n- (B) 錯誤。巴克斯／細胞凋亡抑制蛋白（Bax/Bcl-2）路徑主要調節細胞凋亡（apoptosis）。它控制粒線體（mitochondria）膜通透性。與細胞增大無關。\n- (C) 錯誤。表皮生長因子受體／RAS／RAF（EGFR/RAS/RAF）路徑主要促進細胞增殖（cell proliferation）。常見於腫瘤（tumor）發生。不主導生理性肥大。\n- (D) 錯誤。溫特／貓細尼蛋白（Wnt/β-catenin）路徑主要參與胚胎發育（embryonic development）。它調節細胞分化與增殖。非肥大主要機制。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n生理性肥大（physiologic hypertrophy）主要依賴細胞（cell）內蛋白質（protein）合成增加。此過程由 PI3K/AKT 路徑主導。該路徑會活化哺乳類 rapamycin 靶蛋白（mTOR）複合體。活化後的複合體會促進核糖體（ribosome）轉譯起始。細胞因此增大但數量不變。\n\n**選項解析**\n- (A) 正確。此路徑接收生長激素（growth hormone）訊號。訊號傳導後直接驅動蛋白質合成。為心肌（cardiac muscle）與骨骼肌（skeletal muscle）肥大的核心機轉。\n- (B) 錯誤。Bax/Bcl-2 路徑主要調節細胞凋亡（apoptosis）。它控制粒線體（mitochondria）膜通透性。與細胞增大無關。\n- (C) 錯誤。表皮生長因子受體／RAS／RAF（EGFR/RAS/RAF）路徑主要促進細胞增殖（cell proliferation）。常見於腫瘤（tumor）發生。不主導生理性肥大。\n- (D) 錯誤。Wnt/β-catenin 路徑主要參與胚胎發育（embryonic development）。它調節細胞分化與增殖。非肥大主要機制。",
       "level": "checked"
     },
     "78": {

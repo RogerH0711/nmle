@@ -142,7 +142,7 @@
       "level": "checked"
     },
     "36": {
-      "text": "**答案：A**\n\n**關鍵觀念**\n角膜（cornea）發育依賴胚層間的誘導作用。視杯（optic cup）主要誘導體表外胚層（surface ectoderm）形成水晶體（lens）。角膜各層結構源自不同胚層，需明確區分其胚胎來源。\n\n**選項解析**\n- (A) 錯誤。角膜發育主要受水晶體誘導。視網膜（retina）不直接參與角膜誘導。\n- (B) 正確。角膜間葉（mesenchyme）衍生自中胚層（mesoderm）。此層組織參與角膜基質構建。\n- (C) 正確。角膜內皮細胞（endothelium）衍生自神經嵴細胞（neural crest cells）。此為標準胚胎學共識。\n- (D) 正確。角膜外層上皮（external corneal epithelium）衍生自體表外胚層。此層負責維持角膜表面完整性。",
+      "text": "**答案：A**\n\n**關鍵觀念**\n角膜（cornea）發育依賴胚層間的誘導作用。視泡（optic vesicle）先誘導體表外胚層（surface ectoderm）形成水晶體（lens），水晶體再誘導角膜形成。角膜各層結構源自不同胚層，需明確區分其胚胎來源。\n\n**選項解析**\n- (A) 錯誤。角膜發育主要受水晶體誘導。視網膜（retina）不直接參與角膜誘導。\n- (B) 正確。角膜間葉（mesenchyme）衍生自中胚層（mesoderm）。此層組織參與角膜基質構建。\n- (C) 正確。角膜內皮細胞（endothelium）衍生自神經嵴細胞（neural crest cells）。此為標準胚胎學共識。\n- (D) 正確。角膜外層上皮（external corneal epithelium）衍生自體表外胚層。此層負責維持角膜表面完整性。",
       "level": "checked"
     },
     "37": {
@@ -318,7 +318,7 @@
       "level": "checked"
     },
     "80": {
-      "text": "**答案：D**\n\n**關鍵觀念**\n核苷酸（nucleotide）的重新合成路徑（de novo synthesis）與補救合成路徑（salvage pathway）皆需活化核糖供體。5-磷酸核糖-1-焦磷酸（5-phospho-α-D-ribosyl-1-pyrophosphate, PRPP）是兩條路徑共同的關鍵代謝物。重新合成路徑利用PRPP啟動嘌呤（purine）或嘧啶（pyrimidine）環的建構。補救合成路徑則利用PRPP直接結合游離鹼基（free base）。此代謝物為細胞內核苷酸合成的限速前驅物。\n\n**選項解析**\n- (A) 甘胺醯胺基核糖核苷酸（glycinamide ribonucleotide, GAR）僅存在於嘌呤重新合成路徑。此中間物不參與補救合成路徑。\n- (B) 5-磷酸核糖胺（5-phosphoribosylamine, PRA）為嘌呤重新合成路徑的早期產物。此中間物不參與補救合成路徑。\n- (C) 甲醯甘胺醯胺基核糖核苷酸（formylglycinamide ribonucleotide, FGAR）僅存在於嘌呤重新合成路徑。此中間物不參與補救合成路徑。\n- (D) 5-磷酸核糖-1-焦磷酸（5-phospho-α-D-ribosyl-1-pyrophosphate, PRPP）為兩條路徑皆會使用的重要代謝物。此分子提供活化核糖骨架供後續生化反應。",
+      "text": "**答案：D**\n\n**關鍵觀念**\n核苷酸（nucleotide）的重新合成路徑（de novo synthesis）與補救合成路徑（salvage pathway）皆需活化核糖供體。5-磷酸核糖-1-焦磷酸（5-phospho-α-D-ribosyl-1-pyrophosphate, PRPP）是兩條路徑共同的關鍵代謝物。重新合成路徑中，嘌呤（purine）環直接在 PRPP 的核糖上逐步建構；嘧啶（pyrimidine）環則是先合成 orotate，再接上 PRPP。補救合成路徑則利用PRPP直接結合游離鹼基（free base）。此代謝物為細胞內核苷酸合成的限速前驅物。\n\n**選項解析**\n- (A) 甘胺醯胺基核糖核苷酸（glycinamide ribonucleotide, GAR）僅存在於嘌呤重新合成路徑。此中間物不參與補救合成路徑。\n- (B) 5-磷酸核糖胺（5-phosphoribosylamine, PRA）為嘌呤重新合成路徑的早期產物。此中間物不參與補救合成路徑。\n- (C) 甲醯甘胺醯胺基核糖核苷酸（formylglycinamide ribonucleotide, FGAR）僅存在於嘌呤重新合成路徑。此中間物不參與補救合成路徑。\n- (D) 5-磷酸核糖-1-焦磷酸（5-phospho-α-D-ribosyl-1-pyrophosphate, PRPP）為兩條路徑皆會使用的重要代謝物。此分子提供活化核糖骨架供後續生化反應。",
       "level": "checked"
     },
     "81": {
@@ -330,7 +330,7 @@
       "level": "checked"
     },
     "83": {
-      "text": "**答案：B**\n\n**關鍵觀念**\n核苷酸去除修復（nucleotide excision repair）主要修復紫外線（ultraviolet radiation）引起的鹼基二聚體（pyrimidine dimer）。原核生物（prokaryote）依賴 Uvr 蛋白複合體（Uvr protein complex）執行此機轉。Uvr A（UvrA）與 Uvr B（UvrB）負責辨識損傷部位。Uvr C（UvrC）負責切斷受損去氧核糖核酸（DNA）鏈。此過程確保基因體（genome）穩定性。\n\n**選項解析**\n- (A) Ruv 蛋白（Ruv protein）參與同源重組（homologous recombination）的分支遷移（branch migration）。與核苷酸去除修復無關。\n- (B) Uvr A（UvrA）、Uvr B（UvrB）與 Uvr C（UvrC）共同組成切除修復酵素系統。為原核生物核苷酸去除修復的核心蛋白。此選項正確。\n- (C) Rec A 蛋白（RecA protein）主導同源重組修復。Lex A（LexA）為阻遏蛋白（repressor protein）。Rec BCD（RecBCD）為解旋酶（helicase）。不參與此修復路徑。\n- (D) 去氧核糖核酸聚合酶（DNA polymerase）參與去氧核糖核酸複製與填補缺口。選項所列為真核生物（eukaryote）聚合酶。原核生物不使用此群酵素。",
+      "text": "**答案：B**\n\n**關鍵觀念**\n核苷酸去除修復（nucleotide excision repair）主要修復紫外線（ultraviolet radiation）引起的嘧啶二聚體（pyrimidine dimer）。原核生物（prokaryote）依賴 Uvr 蛋白複合體（Uvr protein complex）執行此機轉。Uvr A（UvrA）與 Uvr B（UvrB）負責辨識損傷部位。Uvr C（UvrC）負責切斷受損去氧核糖核酸（DNA）鏈。此過程確保基因體（genome）穩定性。\n\n**選項解析**\n- (A) Ruv 蛋白（Ruv protein）參與同源重組（homologous recombination）的分支遷移（branch migration）。與核苷酸去除修復無關。\n- (B) Uvr A（UvrA）、Uvr B（UvrB）與 Uvr C（UvrC）共同組成切除修復酵素系統。為原核生物核苷酸去除修復的核心蛋白。此選項正確。\n- (C) Rec A 蛋白（RecA protein）主導同源重組修復。Lex A（LexA）為阻遏蛋白（repressor protein）。Rec BCD（RecBCD）為解旋酶（helicase）。不參與此修復路徑。\n- (D) 去氧核糖核酸聚合酶（DNA polymerase）參與去氧核糖核酸複製與填補缺口。選項所列為真核生物（eukaryote）聚合酶。原核生物不使用此群酵素。",
       "level": "checked"
     },
     "84": {

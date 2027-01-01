@@ -3,7 +3,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import {
   addTime, bestCharacter, drawRandom, fillRandom, firstAttempts, formatClock, mockQueue, randomLabel, randomPlan, scoreMock, submitTime,
-  timeStats, tooQuick,
+  timeStats, tooFew, tooQuick,
   type MockRecord, type MockSession,
 } from './mock.ts'
 import type { Letter, Question } from './types.ts'
@@ -93,6 +93,13 @@ test('倒數顯示', () => {
 test('作答不到 10 分鐘就交卷不列入排行榜', () => {
   assert.equal(tooQuick({ started_at: '2026-10-25T00:00:00Z', submitted_at: '2026-10-25T00:09:59Z' }), true)
   assert.equal(tooQuick({ started_at: '2026-10-25T00:00:00Z', submitted_at: '2026-10-25T00:10:00Z' }), false)
+})
+
+test('寫不到 50 題不列入排行榜', () => {
+  const picks = (n: number) => Object.fromEntries(Array.from({ length: n }, (_, i) => [`115090_1_${String(i + 1).padStart(3, '0')}`, 'A' as const]))
+  assert.equal(tooFew({ picks: {} }), true)
+  assert.equal(tooFew({ picks: picks(49) }), true)
+  assert.equal(tooFew({ picks: picks(50) }), false)
 })
 
 test('每份考卷只有第一次模擬考列入排行榜', () => {

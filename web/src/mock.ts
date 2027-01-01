@@ -9,6 +9,7 @@ export const MOCK_MINUTES = 120
 export const PASS_SCORE = 60 // 正式考試是兩科平均 60 分及格，單科只當參考
 export const MOCK_HIGH = 70 // 達到這個分數，角色說 mock_high 台詞
 export const MIN_RANKED_MINUTES = 10 // 作答不到這麼久就交卷的不列入排行榜（資料庫的 prepare_mock_exam 同一個數字）
+export const MIN_RANKED_ANSWERS = 50 // 寫不到這麼多題的也不列入（同上）
 
 /** 作答中的模擬考（只存在這台裝置） */
 export interface MockSession {
@@ -112,6 +113,11 @@ export function formatClock(ms: number) {
 /** 作答不到 MIN_RANKED_MINUTES 分鐘就交卷：不列入排行榜 */
 export function tooQuick(r: { started_at: string; submitted_at: string }) {
   return new Date(r.submitted_at).getTime() - new Date(r.started_at).getTime() < MIN_RANKED_MINUTES * 60_000
+}
+
+/** 寫不到 MIN_RANKED_ANSWERS 題：不列入排行榜，例如點進去就離開、時間到自動交卷的 */
+export function tooFew(r: Pick<MockRecord, 'picks'>) {
+  return Object.keys(r.picks).length < MIN_RANKED_ANSWERS
 }
 
 /** 每份考卷第一次模擬考的紀錄 id（排行榜只採計這些） */

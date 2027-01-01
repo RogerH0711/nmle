@@ -8,7 +8,7 @@ import type { Index } from './types'
 import { paperLabel } from './bank'
 import { reportError } from './errorReport'
 import { LoadError } from './LoadError'
-import { formatClock, MIN_RANKED_MINUTES } from './mock'
+import { formatClock, MIN_RANKED_ANSWERS, MIN_RANKED_MINUTES } from './mock'
 
 type Tab = 'weekly' | 'streak' | 'mock'
 
@@ -182,7 +182,7 @@ function MockTable(props: { rows: MockRow[] | null; index: Index; paper: string 
           ))}
         </select>
       </div>
-      <p className="board-note">每份考卷只採計第一次模擬考，作答不到 {MIN_RANKED_MINUTES} 分鐘就交卷的不算；同分時用時短的排前面。</p>
+      <p className="board-note">每份考卷只採計第一次模擬考，作答不到 {MIN_RANKED_MINUTES} 分鐘就交卷、寫不到 {MIN_RANKED_ANSWERS} 題的不算；同分時用時短的排前面。</p>
       {!rows ? (
         <p className="board-empty">載入中…</p>
       ) : rows.length === 0 ? (

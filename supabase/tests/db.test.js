@@ -344,6 +344,14 @@ describe('模擬考', () => {
     return { picks, score }
   }
 
+  // 這份考卷寫 n 題，全部答錯
+  const wrongPicks = async (paperId, n) =>
+    Object.fromEntries(
+      (
+        await db.query(`select question_id, answers from public.question_keys where paper_id = $1 and not free_point order by 1 limit $2`, [paperId, n])
+      ).rows.map((k) => [k.question_id, ['A', 'B', 'C', 'D'].find((l) => !k.answers.includes(l))]),
+    )
+
   const board = async (userId, paper = null) =>
     (await as(db, userId, `select * from public.leaderboard_mock($1)`, [paper])).rows
 
@@ -361,8 +369,8 @@ describe('模擬考', () => {
     assert.equal(score, 65)
   })
 
-  test('沒出題的送分題也算分：114020_1 交白卷得 1 分', async () => {
-    assert.equal((await submit(B, '114020_1', {})).ok, true)
+  test('沒出題的送分題也算分：114020_1 其他全錯得 1 分', async () => {
+    assert.equal((await submit(B, '114020_1', await wrongPicks('114020_1', 50))).ok, true)
     const me = (await board(B, '114020_1')).find((r) => r.is_me)
     assert.deepEqual([me.score, me.total], [1, 100])
   })
@@ -373,7 +381,7 @@ describe('模擬考', () => {
   })
 
   test('不指定考卷：取各考卷第一次中最好的一次，並列出考過幾份', async () => {
-    assert.equal((await submit(A, '114020_1', {})).ok, true)
+    assert.equal((await submit(A, '114020_1', await wrongPicks('114020_1', 50))).ok, true)
     const me = (await board(A)).find((r) => r.is_me)
     assert.deepEqual([me.paper_id, me.score, me.papers], [P, 65, 2])
   })
@@ -413,6 +421,29 @@ describe('模擬考', () => {
     assert.equal((await submit(H, P, attempt(95).picks, '1 hour', 30)).ok, true)
     assert.equal((await submit(H, '113020_1', {}, '1 hour', 5)).ok, true) // 5 分鐘就交卷
     assert.ok(!(await board(H)).some((r) => r.is_me))
+  })
+
+  test('寫不到 50 題就沒有成績，也不會改採第二次；剛好 50 題的有', async () => {
+    const I = '88888888-8888-4888-8888-000000000003'
+    await createUser(db, I, '真名壬')
+    assert.equal((await submit(I, P, {}, '3 hours', 120)).ok, true) // 點進去就離開，時間到自動交白卷
+    assert.equal((await submit(I, P, attempt(95).picks, '1 hour', 30)).ok, true)
+    assert.equal((await submit(I, '113020_1', await wrongPicks('113020_1', 49))).ok, true)
+    assert.ok(!(await board(I)).some((r) => r.is_me))
+    assert.equal((await submit(I, '114020_1', await wrongPicks('114020_1', 50))).ok, true)
+    assert.equal((await board(I)).find((r) => r.is_me).paper_id, '114020_1')
+  })
+
+  test('migration 之前就在榜上、寫不到 50 題的也拿掉', async () => {
+    const J = '88888888-8888-4888-8888-000000000004'
+    await createUser(db, J, '真名癸')
+    assert.equal((await submit(J, P, {})).ok, true)
+    assert.equal((await submit(J, '114020_1', await wrongPicks('114020_1', 50))).ok, true)
+    await db.query(`update public.mock_exams set ranked = true where user_id = $1`, [J]) // 舊的紀錄一律是 true
+    assert.equal((await board(J)).find((r) => r.is_me).papers, 2)
+    await applyMigration(db, migrations.find((m) => m.includes('mock_min_answers')))
+    const me = (await board(J)).find((r) => r.is_me)
+    assert.deepEqual([me.paper_id, me.papers], ['114020_1', 1])
   })
 
   test('超過 2 小時交卷會被拒絕', async () => {

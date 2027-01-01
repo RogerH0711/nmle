@@ -41,7 +41,12 @@ text = json.dumps(conf, ensure_ascii=False, indent=2)
 f.write_text(re.sub(r'\[\s+(\d+),\s+(\d+)\s+\]', r'[\1, \2]', text) + '\n', 'utf-8', newline='\n')  # 座標一行一個
 
 c = a.root / 'web/src/comicText.ts'
-s = c.read_text('utf-8')
-for k, v in conf['tall']['spots'].items():
-    s = re.sub(rf'(?m)^  {k}: \[\d+, \d+\],', f'  {k}: [{v[0]}, {v[1]}],', s)
-c.write_text(s, 'utf-8', newline='\n')
+pins = conf['tall']['spots']
+
+
+def pin(m):
+    """漫畫說明的一行座標：地圖上有的地點換成新的，其他照舊"""
+    return f'  {m[1]}: [{pins[m[1]][0]}, {pins[m[1]][1]}],' if m[1] in pins else m[0]
+
+
+c.write_text(re.sub(r'(?m)^  (\w+): \[\d+, \d+\],', pin, c.read_text('utf-8')), 'utf-8', newline='\n')

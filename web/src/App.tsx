@@ -36,6 +36,7 @@ import { PlayerChoice } from './PlayerChoice'
 import { useMessages } from './useMessages'
 import { MessageCenter, MessageToast } from './MessageCenter'
 import { reportUsage } from './usage'
+import { stepOf } from './usageStep'
 import { balance as balanceOf, earnings as earningsOf, giftPoints, isLiked, pickGiftLine, type Gift, type GiftCatalog } from './shop'
 import { addGift, loadGifts, switchGiftUser, useGifts } from './giftStore'
 import { fillGiftLine, GiftShop } from './GiftShop'
@@ -384,17 +385,31 @@ export default function App() {
     return { expression: line?.expression ?? 'happy', text: line ? fillPlayer(line.text, PLAYER) : null }
   }
 
-  // 匿名使用統計（usage.ts）：打開網站、切換角色模式或登入時送一次
-  useEffect(() => {
-    reportUsage({ characterMode, signedIn: !!user })
-  }, [characterMode, user])
-
   const { messages, toast, dismissToast, readThread } = useMessages({
     characterMode, characters, lines, stories, seen, affections, subjects, answers, dueIds: review.due, player: PLAYER,
   })
   const done = run ? run.pos >= run.queue.length : false
   const current = run && !done ? questions.get(run.queue[run.pos]) : undefined
   const picked = current && run ? run.picks[current.id] : undefined
+
+  // 角色模式的首頁：校園地圖
+  // 看排行榜、模擬考、題庫時不算在地圖上（稱呼對話框和訊息通知只在地圖上跳出）
+  const showMap = characterMode && characters.length > 0 && onMap && view === 'quiz'
+
+  // 匿名使用統計（usage.ts）：打開網站、走到新的一步、切換角色模式或登入時送一次
+  const step = stepOf({
+    title: titleOpen,
+    ready: !!index && !!run,
+    mock: !!session,
+    story: !!story,
+    guide: !!guideOpen,
+    bank: view === 'bank',
+    map: showMap,
+    named: !!player,
+    question: view === 'quiz' && !(characterMode && onMap) && !!current, // 角色還沒載入時，地圖的位置會先閃過題目，不算
+  })
+  useEffect(() => reportUsage({ characterMode, signedIn: !!user, step }), [characterMode, user, step])
+
   // 這題畫面上的選項順序：關掉打亂、或回合裡沒有這題的順序（檢討模擬考）就是原順序
   const optionOrder = (current && shuffleOptions && run?.orders?.[current.id]) || IDENTITY
 
@@ -750,9 +765,6 @@ export default function App() {
   const studyWith = (c: Character) =>
     run.kind === 'character' && run.subject === c.id && !done && run.pos > 0 ? setOnMap(false) : startCharacterRun(c)
 
-  // 角色模式的首頁：校園地圖
-  // 看排行榜、模擬考、題庫時不算在地圖上（稱呼對話框和訊息通知只在地圖上跳出）
-  const showMap = characterMode && characters.length > 0 && onMap && view === 'quiz'
   // 地圖下方的「繼續」：上次寫到一半的回合
   const runPaper = index.papers.find((p) => p.id === run.paperId)
   const runLabel =

@@ -7,7 +7,7 @@ export function Disclaimer() {
         解析，可能有誤，發現問題請按題目下方的「回報疑義」。
       </p>
       <p>
-        角色立繪、背景音樂與配音為 AI 生成（立繪 Animagine XL 4.0，去背使用 BRIA RMBG-2.0，CC BY-NC 4.0；音樂 ACE-Step 1.5；配音 Breeze TTS 2）。網站會記錄匿名的使用統計（隨機的裝置代碼和每天作答題數）和程式出錯的訊息，不含個人資料。
+        角色立繪、背景音樂與配音為 AI 生成（立繪 Animagine XL 4.0，去背使用 BRIA RMBG-2.0，CC BY-NC 4.0；音樂 ACE-Step 1.5；配音 Breeze TTS 2）。網站會記錄匿名的使用統計（隨機的裝置代碼、每天作答題數、走到哪個畫面）和程式出錯的訊息，不含個人資料。
       </p>
       <p>
         {/* 介紹頁、歷屆試題頁是 build 時產生的靜態頁（scripts/static-pages.ts），開發伺服器沒有 */}

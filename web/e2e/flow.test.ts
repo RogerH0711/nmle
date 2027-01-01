@@ -50,6 +50,47 @@ test('第一次打開：封面只有「開始」，接著是學姊們的漫畫�
   await ctx.close()
 })
 
+/** 收下使用統計，不送出去。回傳每次送的「最遠走到哪一步」（src/usageStep.ts） */
+async function collectSteps(ctx: BrowserContext) {
+  const steps: number[] = []
+  await ctx.route(/\/rpc\/ping_usage/, async (r) => {
+    if (r.request().method() === 'POST') steps.push((r.request().postDataJSON() as { step: number }).step)
+    await r.fulfill({ status: 204, headers: { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*' } })
+  })
+  return steps
+}
+
+test('使用統計記最遠走到哪一步：走到新的一步才送，往回走和當天再打開不算；從題庫連結進來的是題庫', async () => {
+  const ctx = await firstVisit({ serviceWorkers: 'block' }) // WebKit 的網頁歸 service worker 管之後，攔不到請求
+  const steps = await collectSteps(ctx)
+  const page = await open(ctx)
+  await page.getByRole('button', { name: '開始' }).click()
+  await page.getByRole('button', { name: '去找學姊' }).click()
+  const player = page.getByRole('dialog', { name: '選擇稱呼' })
+  await player.getByRole('button', { name: '學妹' }).click()
+  await player.getByRole('button', { name: '開始' }).click()
+  await map(page).click()
+  await page.locator('.story').getByRole('button', { name: '跳過' }).click()
+  await question(page).waitFor()
+  await page.goBack()
+  await map(page).waitFor()
+  await page.getByRole('button', { name: '題庫', exact: true }).click()
+  await page.locator('.bank').waitFor()
+  assert.deepEqual(steps, [1, 2, 3, 4, 5, 7])
+  await page.reload()
+  await page.locator('.bank').waitFor()
+  assert.deepEqual(steps, [1, 2, 3, 4, 5, 7, 7])
+  await ctx.close()
+
+  const shared = await firstVisit({ serviceWorkers: 'block' })
+  const fromLink = await collectSteps(shared)
+  const bank = await open(shared, '#/bank/all?q=vancomycin')
+  await bank.getByRole('button', { name: /^刷這/ }).click()
+  await question(bank).waitFor()
+  assert.deepEqual(fromLink, [0, 6, 7]) // 載入好之前還沒看到東西，先記「有打開」
+  await shared.close()
+})
+
 test('只用鍵盤：從封面、說明、選稱呼、地圖、劇情一路走到作答', { skip: WEBKIT && 'Safari 預設要按 Option＋Tab 才會選到按鈕' }, async () => {
   const ctx = await firstVisit({ viewport: { width: 1280, height: 800 } })
   const page = await open(ctx)

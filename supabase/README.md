@@ -152,6 +152,38 @@ order by day desc;
 - 打開網站、第一次來、有作答、角色模式、有登入都是幾台裝置；作答題數包含沒登入的人。
 - 「回報題目」不是 0：看上面「處理回報疑義」。「出錯種類」不是 0：執行上面「查線上錯誤」那段。
 
+第一次來的人停在哪裡（`step`，當天最遠走到哪一步，說明在 `20270101160000_usage_step.sql`）：
+
+```sql
+-- 最近 14 天，每天第一次來的裝置最遠走到哪一步，每天一列
+with first_day as (
+  select distinct on (device_id) *
+  from usage_daily
+  where build is distinct from 'dev'
+  order by device_id, day
+)
+select to_char(day, 'MM/DD') as 日期,
+       count(*) as 第一次來,
+       count(*) filter (where answered = 0 and step = 0) as 還沒載入好,
+       count(*) filter (where answered = 0 and step = 1) as 封面,
+       count(*) filter (where answered = 0 and step = 2) as 說明,
+       count(*) filter (where answered = 0 and step = 3) as 選稱呼,
+       count(*) filter (where answered = 0 and step = 4) as 地圖,
+       count(*) filter (where answered = 0 and step = 5) as 劇情,
+       count(*) filter (where answered = 0 and step = 6) as 題庫,
+       count(*) filter (where answered = 0 and step = 7) as 看到題目,
+       count(*) filter (where answered > 0) as 有作答
+from first_day
+where step is not null and day > (now() at time zone 'Asia/Taipei')::date - 14
+group by day
+order by day desc;
+```
+
+- 每台裝置只算一次，算在最遠的那一步，後面九格加起來就是「第一次來」：「說明」是看到說明就離開，「看到題目」是題目在眼前但沒有作答。
+- 「封面」包含 App 預覽連結時自動打開的，不一定是人；也包含按了「開始」、還在載入就離開的。
+- 「題庫」包含從搜尋結果或別人分享的連結直接進題庫的人，他們看不到封面和說明；還沒載入好就離開的算在「還沒載入好」。
+- 選稱呼、地圖、劇情只有角色模式才有；關掉的人看完說明就是題目。
+
 ```sql
 -- 最近 7 天有作答的裝置數，以及每台裝置作答幾天、幾題
 select count(*) as 裝置數, round(avg(days), 1) as 平均天數, round(avg(total)) as 平均題數

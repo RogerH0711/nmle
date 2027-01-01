@@ -647,6 +647,22 @@ describe('匿名使用統計', () => {
     assert.equal(r.day.toISOString(), today.toISOString())
   })
 
+  test('最遠走到哪一步只往前不往回；舊版前端不帶這個參數，照樣能記，也不會清掉', async () => {
+    const device = 'abababab-0000-4000-8000-000000000002'
+    const old = { device, answered: 0, character_mode: true, signed_in: false, build: 'abc1234' }
+    // PostgREST 用參數名稱呼叫，沒給的用預設值
+    const call = (args) =>
+      tryAs(db, null, `select public.ping_usage(${Object.keys(args).map((n, i) => `${n} => $${i + 1}`).join(', ')})`, Object.values(args))
+    for (const [sent, kept] of [[null, null], [0, 0], [4, 4], [2, 4], [null, 4], [7, 7]]) {
+      const r = await call(sent === null ? old : { ...old, step: sent })
+      assert.equal(r.ok, true, r.error)
+      assert.equal((await row(device))[0].step, kept, `送 ${sent ?? '舊版'}`)
+    }
+    for (const step of [-1, 8]) assert.equal((await call({ ...old, step })).ok, false)
+    // 兩個同名函式並存的話，舊版前端的呼叫會對不上是哪一個
+    assert.equal((await db.query(`select 1 from pg_proc where proname = 'ping_usage'`)).rows.length, 1)
+  })
+
   test('不記錄 user id：登入時呼叫也連不回是誰', async () => {
     const cols = (await db.query(`select column_name from information_schema.columns where table_name = 'usage_daily'`)).rows.map((c) => c.column_name)
     assert.ok(!cols.includes('user_id'), cols.join(','))
@@ -1347,6 +1363,30 @@ describe('supabase/README.md 裡貼到 Dashboard 執行的查詢', () => {
     assert.deepEqual(rows[1], [1, 1, 1, 3, 1, 0, 0, 0, 1])
     assert.equal(rows.length, 14)
     assert.ok(rows.slice(2).flat().every((n) => n === 0))
+    await own.close()
+  })
+
+  test('停在哪一步：只看第一次來的那一天，有作答的另外算，舊版前端和測試用的 dev 不算', async () => {
+    const own = await createDb()
+    for (const m of migrations) await applyMigration(own, m)
+    const put = (n, daysAgo, answered, step, build = 'aaaaaaa') =>
+      own.query(
+        `insert into public.usage_daily (device_id, day, answered, character_mode, signed_in, build, step)
+         values ($1, (now() at time zone 'Asia/Taipei')::date - $2::int, $3, true, false, $4, $5)`,
+        [`abababab-0000-4000-8000-${String(n).padStart(12, '0')}`, daysAgo, answered, build, step],
+      )
+    await put(1, 1, 0, 2) // 昨天看了說明就走，今天回來有作答：算停在說明
+    await put(1, 0, 5, 7)
+    await put(2, 0, 0, 2)
+    await put(3, 0, 0, 7) // 看到題目沒有作答
+    await put(4, 0, 9, 7)
+    await put(5, 0, 0, null) // 舊版前端
+    await put(6, 0, 0, 1, 'dev')
+    await put(7, 14, 0, 4) // 14 天前
+    const r = await own.query(queries.find((q) => q.includes('最遠走到')))
+    const rows = r.rows.map(({ 日期, ...x }) => (assert.match(日期, /^\d\d\/\d\d$/), x))
+    const nobody = { 還沒載入好: 0, 封面: 0, 說明: 0, 選稱呼: 0, 地圖: 0, 劇情: 0, 題庫: 0, 看到題目: 0, 有作答: 0 }
+    assert.deepEqual(rows, [{ 第一次來: 3, ...nobody, 說明: 1, 看到題目: 1, 有作答: 1 }, { 第一次來: 1, ...nobody, 說明: 1 }])
     await own.close()
   })
 })

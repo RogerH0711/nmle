@@ -43,10 +43,10 @@ class Handler(SimpleHTTPRequestHandler):
         self.send_header('Content-Type', 'application/json; charset=utf-8')
         self.send_header('Content-Length', str(len(data)))
         self.end_headers()
-        self.wfile.write(data)
+        self.wfile.write(data)  # NOSONAR(S5131) 回的是 JSON（上面的 Content-Type），瀏覽器不會當成網頁執行
 
 
 if __name__ == '__main__':
     port = int(sys.argv[1]) if len(sys.argv) > 1 else 8765
     print(f'http://localhost:{port}/  （{ROOT}）', flush=True)
-    ThreadingHTTPServer(('127.0.0.1', port), partial(Handler, directory=str(ROOT))).serve_forever()
+    ThreadingHTTPServer(('127.0.0.1', port), partial(Handler, directory=str(ROOT))).serve_forever()  # NOSONAR(S5332) 只聽 127.0.0.1，不經過網路

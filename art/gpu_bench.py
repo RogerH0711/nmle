@@ -77,12 +77,12 @@ def bench_matmul(note):
             a = torch.randn(n, n, device="cuda", dtype=dtype)
             b = torch.randn(n, n, device="cuda", dtype=dtype)
             for _ in range(3):
-                a @ b
+                torch.matmul(a, b)
             torch.cuda.synchronize()
             iters = 20 if dtype != torch.float32 else 6
             t = time.perf_counter()
             for _ in range(iters):
-                a @ b
+                torch.matmul(a, b)
             torch.cuda.synchronize()
             dt = (time.perf_counter() - t) / iters
             lines.append(f"矩陣乘法 {n}×{n} {name}：{2 * n ** 3 / dt / 1e12:.1f} TFLOPS")

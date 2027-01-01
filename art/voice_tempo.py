@@ -30,7 +30,7 @@ def quicken(y, sr, spans, rate, ramp=0.04):
         out[k * hop:k * hop + win] += fade * x[pos:pos + win]
         want += hop * at((pos - win + hop) / sr)
         flow = pos + hop  # 不加速的話就是接著往下
-        if abs(flow - want) <= reach / 2 and at((pos - win + hop) / sr) == 1.0:
+        if abs(flow - want) <= reach / 2 and at((pos - win + hop) / sr) == 1:  # 完全沒加速的段落：內插的兩端都是 1，算出來剛好是 1
             nxt, want = flow, float(flow)
         else:
             c = int(round(want))

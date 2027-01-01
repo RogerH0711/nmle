@@ -25,7 +25,7 @@ const duration = (r: MockRecord) => formatClock(new Date(r.submitted_at).getTime
 /** 載入這些考卷（模擬考紀錄算分數用） */
 function usePapers(index: Index, paperIds: string[]) {
   const [files, setFiles] = useState<Map<string, ExamFile>>(new Map())
-  const key = [...new Set(paperIds)].sort().join(',')
+  const key = [...new Set(paperIds)].sort((a, b) => a.localeCompare(b)).join(',')
   useEffect(() => {
     if (!key) return
     let alive = true

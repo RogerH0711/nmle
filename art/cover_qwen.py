@@ -1218,7 +1218,7 @@ def figure_mask(image, session):
     """去背的遮罩，依圖的內容存在 layout2/masks/（同一張圖不用再跑一次 bria-rmbg）。"""
     import hashlib
     from rembg import remove
-    path = OUT / "layout2" / "masks" / f"{hashlib.md5(image.tobytes()).hexdigest()}.png"
+    path = OUT / "layout2" / "masks" / f"{hashlib.md5(image.tobytes(), usedforsecurity=False).hexdigest()}.png"
     if not path.exists():
         path.parent.mkdir(parents=True, exist_ok=True)
         remove(image, session=session(), only_mask=True).convert("L").save(path)

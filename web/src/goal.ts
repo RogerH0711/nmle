@@ -78,7 +78,7 @@ export function loadGoal(): Goal {
 
 export function saveGoal(goal: Goal) {
   try {
-    localStorage.setItem(KEY, JSON.stringify(goal))
+    localStorage.setItem(KEY, JSON.stringify(goal)) // NOSONAR 存的是自己裝置上的設定，讀的時候 parseGoal 會檢查
   } catch {
     // 存不了就只在這次瀏覽有效
   }

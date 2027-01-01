@@ -130,7 +130,7 @@ class Speaker:
                 return graph.generate_with_cfg(input_ids, backbone_last_hidden_state, backbone_last_hidden_state, 1.0)
 
             slow = model.depth_decoder.generate
-            if cfg == 1.0:
+            if cfg == 1:
                 model.depth_decoder.generate = fast
             set_all_seeds(seed)  # 錄計算圖會用掉亂數
             try:

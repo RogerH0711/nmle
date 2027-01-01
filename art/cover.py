@@ -353,22 +353,22 @@ def recolor(char, rgb, mask, face_bottom):
     blue = (h > 160) & (h < 230) & (s > 0.15)
     if char == "fei":  # 藍綠色的刷手服 → 紅色
         sel = inside & blue
-        hsv[..., 0][sel] = 356 * 255 / 360
-        hsv[..., 1][sel] = np.minimum(1, s[sel] * 1.2) * 255
+        hsv[sel, 0] = 356 * 255 / 360
+        hsv[sel, 1] = np.minimum(1, s[sel] * 1.2) * 255
     elif char == "yiqing":  # 白袍 → 橘色運動外套、淺藍上衣 → 白 T 恤、深藍褲子 → 橘色運動褲
         coat = inside & (s < 0.18) & (v > 0.45)
         shirt = inside & blue & (v > 0.7)
         pants = inside & blue & (v <= 0.7)
         for sel, hue, sat, val in [(coat, 24, 0.85, 0.97), (pants, 20, 0.8, 0.85)]:
-            hsv[..., 0][sel] = hue * 255 / 360
-            hsv[..., 1][sel] = sat * 255
-            hsv[..., 2][sel] = v[sel] * val * 255
-        hsv[..., 1][shirt] = 0.03 * 255
-        hsv[..., 2][shirt] = np.maximum(v[shirt], 0.93) * 255
+            hsv[sel, 0] = hue * 255 / 360
+            hsv[sel, 1] = sat * 255
+            hsv[sel, 2] = v[sel] * val * 255
+        hsv[shirt, 1] = 0.03 * 255
+        hsv[shirt, 2] = np.maximum(v[shirt], 0.93) * 255
     elif char == "zhixun":  # 太飽和的紫髮、紫毛衣 → 定稿的淡紫灰、薰衣草色；眼睛會一起變淡，修臉時補回來
         sel = (mask > 128) & (h > 245) & (h < 320) & (s > 0.2)
-        hsv[..., 1][sel] = s[sel] * 0.45 * 255
-        hsv[..., 2][sel] = np.minimum(1, v[sel] * 1.18) * 255
+        hsv[sel, 1] = s[sel] * 0.45 * 255
+        hsv[sel, 2] = np.minimum(1, v[sel] * 1.18) * 255
     else:
         raise SystemExit(f"{char} 沒有上色規則")
     return np.array(Image.fromarray(hsv.astype("uint8"), "HSV").convert("RGB"))

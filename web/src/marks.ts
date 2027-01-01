@@ -66,7 +66,7 @@ export function mergeMarks(current: Marks, incoming: Marks): Marks | null {
 export function listOf(marks: Marks, kind: 'favorite' | 'unsure'): string[] {
   return Object.keys(marks)
     .filter((id) => marks[id][kind])
-    .sort()
+    .sort((a, b) => a.localeCompare(b))
 }
 
 /** 有筆記的題目數（使用說明、題庫篩選用） */

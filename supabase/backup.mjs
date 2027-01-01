@@ -59,7 +59,7 @@ function main() {
   const dest = path.join(path.resolve(parent), timestamp())
   if (insideRepo(dest)) fail(`${dest} 在 repo 裡面。備份有個資，請放在 repo 以外的資料夾。`)
 
-  const docker = spawnSync('docker', ['info'], { stdio: 'ignore' })
+  const docker = spawnSync('docker', ['info'], { stdio: 'ignore' }) // NOSONAR 每台電腦裝的位置不同，本來就要從 PATH 找
   if (docker.error || docker.status !== 0) fail('Docker 沒有在執行。先打開 Docker Desktop（db dump 在 Docker 容器裡跑 pg_dump），等它啟動完再重跑。')
 
   mkdirSync(dest, { recursive: true })
@@ -72,7 +72,7 @@ function main() {
 
   const counts = countRows(readFileSync(path.join(dest, 'data.sql'), 'utf-8'))
   console.log('\n各表筆數：')
-  for (const [table, n] of [...counts].filter(([t]) => t.startsWith('public.') || t === 'auth.users').sort()) {
+  for (const [table, n] of [...counts].filter(([t]) => t.startsWith('public.') || t === 'auth.users').sort(([a], [b]) => a.localeCompare(b))) {
     console.log(`  ${table.padEnd(32)} ${n}`)
   }
   for (const file of DUMPS.map(([f]) => f)) console.log(`${file.padEnd(11)} ${(statSync(path.join(dest, file)).size / 1024).toFixed(0)} KB`)

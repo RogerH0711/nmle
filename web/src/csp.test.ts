@@ -21,3 +21,11 @@ test('靜態頁的 CSP 不允許任何 script', () => {
   assert.ok(STATIC_PAGE_CSP.startsWith("default-src 'none'"))
   assert.ok(!STATIC_PAGE_CSP.includes('script-src'))
 })
+
+test('隱私權頁的 CSP 和靜態頁一樣，頁面裡也沒有會被它擋掉的內嵌樣式、script', () => {
+  const html = src('../../data/privacy.html').replace(/<!--[\s\S]*?-->/g, '')
+  assert.equal(/<meta http-equiv="Content-Security-Policy" content="([^"]+)">/.exec(html)?.[1], STATIC_PAGE_CSP)
+  assert.deepEqual(html.match(/<style|<script|\sstyle=|\son\w+=/g), null)
+  const css = /<link rel="stylesheet" href="([^"]+)">/.exec(html)?.[1]
+  assert.match(src(`../../data/${css}`), /^body \{/m) // 樣式在 data/privacy.css
+})

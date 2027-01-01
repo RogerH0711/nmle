@@ -20,7 +20,7 @@ export const APP_CSP = [
   "form-action 'self'",
 ].join('; ')
 
-// SEO 靜態頁（staticPages.ts）：沒有 script，只有自己網站的 CSS 和圖片。
+// SEO 靜態頁（staticPages.ts）和隱私權頁（data/privacy.html，直接寫在檔案裡）：沒有 script，只有自己網站的 CSS 和圖片。
 // <script type="application/ld+json"> 是資料，不會執行，不受 script-src 限制。
 export const STATIC_PAGE_CSP = [
   "default-src 'none'",

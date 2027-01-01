@@ -26,11 +26,12 @@ jobs:
             package-lock.json
             web/package-lock.json
 
-      # 根目錄只需要 PGlite；--ignore-scripts 跳過 Supabase CLI 下載執行檔（測試用不到）
+      # --ignore-scripts：不執行套件自己的安裝腳本，哪個套件被動了手腳也不會在安裝時就跑起來。
+      # 這裡都用不到：根目錄只需要 PGlite（跳過 Supabase CLI 下載執行檔），web/ 只有 macOS 才裝的 fsevents 有
       - name: 安裝套件
         run: |
           npm ci --ignore-scripts
-          npm ci --prefix web
+          npm ci --ignore-scripts --prefix web
 
       - name: 資料庫測試（權限、判分、排行榜）
         run: npm run test:db
@@ -52,10 +53,11 @@ jobs:
           cache-dependency-path: pipeline/requirements.txt
 
       # 解析規則，以及 data/ 裡難解析的題目有沒有被改壞。考選部的原始 PDF 沒進 repo，
-      # 重新解析 PDF 的比對在這裡會略過，改 pipeline 時要在本機跑
+      # 重新解析 PDF 的比對在這裡會略過，改 pipeline 時要在本機跑。
+      # 只裝現成的 wheel（不執行套件的 setup.py），檔案內容要和 requirements.txt 記的雜湊相同
       - name: 題庫 pipeline 測試
         run: |
-          pip install -r pipeline/requirements.txt
+          pip install --only-binary :all: --require-hashes -r pipeline/requirements.txt
           python -m pytest pipeline
 
   build:
@@ -74,7 +76,7 @@ jobs:
           cache: npm
           cache-dependency-path: web/package-lock.json
 
-      - run: npm ci
+      - run: npm ci --ignore-scripts
         working-directory: web
 
       # 含 TypeScript 型別檢查。VITE_BUILD 是回報、使用統計、錯誤訊息裡寫的版本
@@ -118,7 +120,7 @@ jobs:
           cache: npm
           cache-dependency-path: web/package-lock.json
 
-      - run: npm ci
+      - run: npm ci --ignore-scripts
         working-directory: web
 
       # 直接測 build 上傳的那一份網站，不重新建置

@@ -46,6 +46,7 @@ push 到 main 會由 GitHub Actions 跑測試，通過才部署。
 - **Supabase**：`npx supabase login`、`link`、`npm run db:push`、`npm run db:backup`（備份有個資，見 `supabase/README.md`）由 Roger 自己在終端機執行。**不要執行 `supabase config push`**，它會覆蓋線上的登入設定。
 - **資料庫變更**：新增 migration 要同時在 `supabase/tests/` 加測試；每張表都要開 RLS。判斷對錯用的正解放在 `question_keys`，前端讀不到這張表，對錯由資料庫算；正解本身是公開的（題庫 JSON、SEO 靜態頁），排行榜防偽造靠伺服器端規則（見 `docs/design.md`「技術架構」）。
 - **git**：Roger 說了才 commit、push。commit 訊息用中文寫，說明做了什麼。
+- **個人資訊**：repo 是公開的。學校、系所、學號、個人信箱都不要寫進檔案或 commit 訊息，也不要放會顯示這些的連結（例如 Roger 自己的 Dcard 貼文）。
 - **語言**：介面、文件、註解都用繁體中文（台灣用語）。
 - **台詞**：台詞中的醫學內容要正確，寫完要核對。角色都是成年人。
 - **考題資料**：正解以考選部答案與更正答案為準。疑似解析錯誤的題目寫 override，並寫明原因。

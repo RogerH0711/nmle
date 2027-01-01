@@ -50,7 +50,7 @@ function read<T>(key: string, fallback: T): T {
 
 function write(key: string, value: unknown) {
   try {
-    localStorage.setItem(key, JSON.stringify(value))
+    localStorage.setItem(key, JSON.stringify(value)) // NOSONAR 存的是這台裝置自己的回報，送出時資料庫會再檢查格式
   } catch {
     // 存不了就只在這次瀏覽有效
   }

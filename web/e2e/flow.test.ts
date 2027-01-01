@@ -6,7 +6,7 @@ import { readFileSync } from 'node:fs'
 import type { BrowserContext, Page } from 'playwright'
 import { encodeAnswers } from '../src/answerStorage.ts'
 import type { Index } from '../src/types.ts'
-import { browser, newContext, open, problems, replaced, SITE, WEBKIT } from './helpers.ts'
+import { browser, downloads, newContext, open, problems, replaced, SITE, WEBKIT } from './helpers.ts'
 
 const PHONE = { viewport: { width: 390, height: 664 }, hasTouch: true, isMobile: true }
 
@@ -264,6 +264,8 @@ test('網站更新後：打開過一次，下次重新整理就是新版，不�
   const ctx = await newContext()
   const page = await open(ctx)
   await page.evaluate(() => navigator.serviceWorker.ready)
+  const checks = () => downloads.filter((path) => path === '/sw.js').length // 瀏覽器問過幾次有沒有新版
+  const before = checks()
   await page.reload()
   await page.waitForFunction(() => !!navigator.serviceWorker.controller)
   const version = () =>
@@ -277,6 +279,9 @@ test('網站更新後：打開過一次，下次重新整理就是新版，不�
         }),
     )
   assert.equal(await version(), '舊版')
+  // 瀏覽器在重新整理後約 2 秒才檢查有沒有新版，等它檢查完再部署新版。不等的話，檢查可能剛好撞上下面的重新整理：
+  // 那一頁會一直是舊版，下一次打開才換（直接操作瀏覽器試過，使用者不會卡住），這裡就等不到了（1/1 在 GitHub 上失敗過）
+  for (let i = 0; i < 100 && checks() === before; i++) await page.waitForTimeout(100)
   const sw = readFileSync(new URL('../dist/sw.js', import.meta.url), 'utf-8')
   replaced.set('/sw.js', `${sw}\nself.addEventListener('message', (e) => e.data === 'version' && e.ports[0].postMessage('新版'))`)
   try {
